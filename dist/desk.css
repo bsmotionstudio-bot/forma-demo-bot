@@ -1,0 +1,10 @@
+.bank,.duo,.tickets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bank{grid-template-columns:repeat(3,minmax(0,1fr));background:linear-gradient(112deg,#0d2928,#1b493c);padding:26px;color:white;border-radius:18px}
+.bank strong{display:block;font-size:clamp(22px,3vw,34px);letter-spacing:-1px;margin:9px 0;color:#d0ff82}
+.bank small,.bank span{color:#d5e8e2;font-size:12px}
+.status{background:#f1f6f4;border-radius:12px;margin:14px 0;padding:10px 15px}
+.ticket{padding:18px;border:1px solid #dfe6e2;border-radius:16px;box-shadow:0 4px 12px #16393107}
+.ticket h2,section h2{margin:18px 0 6px}.ticket .duo{margin:12px 0}.red{color:#98352c;background:#ffedea}
+@media(max-width:1120px){header{flex-wrap:wrap;height:auto;padding-block:10px}nav{width:100%;order:4;flex-wrap:wrap;gap:2px}nav button{padding:9px}}
+@media(max-width:720px){.bank,.tickets{grid-template-columns:1fr}.bank{padding:18px}.bank>div+div{padding-top:12px;border-top:1px solid #ffffff30}.bank strong{margin:5px 0}.bank>div:first-child strong{font-size:30px}.duo{gap:6px}.ticket{padding:12px}.status{gap:6px}.status button{padding:7px}.logo{margin-right:0!important}header .tag{display:none}.stat b{flex-shrink:1}.tabs button{white-space:normal}}
+header{height:auto;flex-wrap:wrap;padding-block:10px}nav{flex-wrap:wrap;gap:3px}nav button{padding:9px}#list{max-height:70vh;overflow:auto}
