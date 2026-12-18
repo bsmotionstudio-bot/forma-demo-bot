@@ -25,5 +25,5 @@ else
  op=create-oidc
 fi
 pool providers "$op" github --workload-identity-pool=forma-ci --issuer-uri=https://token.actions.githubusercontent.com --attribute-mapping='google.subject=assertion.sub,attribute.repository_id=assertion.repository_id' --attribute-condition="$condition"
-g iam service-accounts add-iam-policy-binding "$sa" --role=roles/iam.workloadIdentityUser --member="principal://iam.googleapis.com/projects/$n/locations/global/workloadIdentityPools/forma-ci/subject/repo:$repo:ref:refs/heads/main" >/dev/null
+g iam service-accounts add-iam-policy-binding "$sa" --role=roles/iam.workloadIdentityUser --member="principal://iam.googleapis.com/projects/$n/locations/global/workloadIdentityPools/forma-ci/subject/repo:bsmotionstudio-bot@370862723/forma-demo-bot@1502508007:ref:refs/heads/main" >/dev/null
 echo 'FORMA OK. Uprawnienia moga aktywowac sie przez kilka minut. Wroc do czatu.'
