@@ -37,7 +37,14 @@ def predict(rows,m):
  for i,u in enumerate(poi(x)):
   for j,v in enumerate(poi(y)):p[0 if i>j else 1 if i==j else 2]+=u*v
  return p
-def ft(m):return (m.get('score') or {}).get('ft')
+def ft(m):
+    score = m.get('score')
+    if isinstance(score, dict):
+        score = score.get('ft')
+    if isinstance(score, list) and len(score) == 2:
+        if all(type(x) is int and x >= 0 for x in score):
+            return score
+    return None
 def run(d,leagues,market,now,paused=False):
  date=now.date().isoformat()
  d.setdefault('started',now.isoformat(timespec='seconds'))
