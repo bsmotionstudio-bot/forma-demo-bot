@@ -2,11 +2,11 @@
   "bets": [],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-18T23:30:19+01:00",
+  "updated": "2026-12-19T00:03:33+01:00",
   "paused": false,
   "reasons": {
-    "Mniej niż 8 meczów historii": 1,
-    "Brak pasującego kursu lub poza oknem 5–180 min": 1
+    "Mniej niż 8 meczów historii": 24,
+    "Brak pasującego kursu lub poza oknem 5–180 min": 9
   },
   "errors": [
     "STS · brak czytelnej oferty na dziś"
@@ -14,31 +14,277 @@
   "offers": 0,
   "events": [
     {
-      "name": "Telstar 1963 – Willem II Tilburg",
+      "name": "FC Schalke 04 – Borussia Mönchengladbach",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "FC Bayern München – SV Werder Bremen",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "SV 07 Elversberg – Hamburger SV",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Bayer 04 Leverkusen – Eintracht Frankfurt",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "SC Freiburg – VfB Stuttgart",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "RB Leipzig – Borussia Dortmund",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "1. FSV Mainz 05 – 1. FC Köln",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "1. FC Union Berlin – TSG 1899 Hoffenheim",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "FC Augsburg – SC Paderborn 07",
+      "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "SBV Excelsior – AZ",
       "league": "nl.1",
       "ctx": {},
       "prices": {}
     },
     {
-      "name": "West Bromwich Albion FC – Sheffield United FC",
+      "name": "Fortuna Sittard – Sparta Rotterdam",
+      "league": "nl.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "FC Utrecht – SC Heerenveen",
+      "league": "nl.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Leeds United FC – Fulham FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Leeds United – Fulham"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Brighton & Hove Albion FC – Ipswich Town FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Nottingham Forest FC – Everton FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Brentford FC – Newcastle United FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "13:30",
+        "state": "pre",
+        "teams": "Brentford – Newcastle United"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Manchester City FC – Hull City AFC",
+      "league": "en.1",
+      "ctx": {
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Manchester City – Hull City"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Sunderland AFC – Crystal Palace FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "AFC Bournemouth – Coventry City FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "16:00",
+        "state": "pre",
+        "teams": "AFC Bournemouth – Coventry City"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Arsenal FC – Manchester United FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Liverpool FC – Tottenham Hotspur FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "18:30",
+        "state": "pre",
+        "teams": "Liverpool – Tottenham Hotspur"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Chelsea FC – Aston Villa FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Bristol City FC – Cardiff City FC",
       "league": "en.2",
       "ctx": {},
       "prices": {},
       "p": [
-        0.45950976242230346,
-        0.2699903523682606,
-        0.2704998852094364
+        0.4417121843621606,
+        0.25704110592311813,
+        0.30124670971472095
+      ]
+    },
+    {
+      "name": "Millwall FC – Charlton Athletic FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.46317950132011154,
+        0.2503512905053279,
+        0.28646920817455995
+      ]
+    },
+    {
+      "name": "Birmingham City FC – West Ham United FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.36265712005207,
+        0.2410531140098727,
+        0.3962897659380573
+      ]
+    },
+    {
+      "name": "Swansea City AFC – Preston North End FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.5608032898623035,
+        0.24034143703169383,
+        0.19885527310600262
+      ]
+    },
+    {
+      "name": "Watford FC – Bolton Wanderers FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.4385524141534,
+        0.26159246241199047,
+        0.2998551234346096
+      ]
+    },
+    {
+      "name": "Middlesbrough FC – Portsmouth FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Norwich City FC – Wolverhampton Wanderers FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Burnley FC – Stoke City FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.36195831159680675,
+        0.2501253959670213,
+        0.3879162924361712
+      ]
+    },
+    {
+      "name": "Derby County FC – Lincoln City FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.3575858315628693,
+        0.2848283368742617,
+        0.35758583156286927
+      ]
+    },
+    {
+      "name": "Wrexham AFC – Queens Park Rangers FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.36223995612469667,
+        0.2792775956464598,
+        0.35848244822884273
+      ]
+    },
+    {
+      "name": "Southampton FC – Blackburn Rovers FC",
+      "league": "en.2",
+      "ctx": {},
+      "prices": {},
+      "p": [
+        0.5241405413157728,
+        0.22988409654680136,
+        0.24597536213742577
       ]
     }
   ],
   "leagues": [
-    "en.1",
-    "it.1",
-    "de.1",
-    "fr.1",
-    "nl.1",
     "es.1",
+    "de.1",
+    "nl.1",
+    "en.1",
+    "fr.1",
     "pt.1",
+    "it.1",
     "en.2"
   ],
   "cap": 2000,
