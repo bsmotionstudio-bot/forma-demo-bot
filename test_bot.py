@@ -1,0 +1,41 @@
+from bot import *
+t=datetime(2026,12,18,19,45,tzinfo=zone)
+s='OFERTA KURSOWA\nPIĄTEK 2026-12-18\n3318 Bayern Monachium - Werder Brema 1.35 6.00 7.50 1.11 3.35 1.15 20:30'
+o=offers(s,'2026-12-18')
+m=dict(team1='FC Bayern München',team2='SV Werder Bremen',date='2026-12-18')
+z=[dict(m,date='2026-11-%02d'%i,score={'ft':[3,0]}) for i in range(1,11)]+[m]
+d={'bets':[]}
+def step(now=t,pause=False):
+ run(d,{'de.1':z},o,now,pause)
+ return 100000+sum(b.get('ret',0)-b['stake'] for b in d['bets'])
+assert step(t,True)==100000
+assert step(t.replace(hour=21))==100000
+assert step()==step()==98500,d
+m['score']={'ft':[2,1]}
+assert step(t.replace(day=19))==step(t.replace(day=19))==100525
+print('OK')
+assert step(t.replace(day=26))==100525 and d['finished']
+print('7 days OK')
+m.pop('score')
+z2=[dict(r,team1='Test A',team2='Test B',score=[3,0]) for r in z[:-1]]+[dict(m,team1='Test A',team2='Test B')]
+leagues={'de.1':z,'en.1':z2}
+o[key(z2[-1])]=('3456',[1.4,5,7],'20:30')
+a={'bets':[]}
+for _ in range(2):run(a,leagues,o,t)
+assert len(a['bets'])==1 and a['bets'][0]['od']==1.89
+b=a['bets'][0]
+m['score']=[1,0]
+run(a,leagues,o,t.replace(day=19))
+assert 'ret' not in b
+z2[-1]['score']={'ft':[3,0]}
+run(a,leagues,o,t.replace(day=19))
+assert b['ret']==945
+m.pop('score')
+live={'de.1':{key(m):dict(state='in',score=[2,0],minute=55,start='18:45')}}
+r=dict(league='de.1',home=m['team1'],away=m['team2'],book='Betclic',live=True,active=True,market='1X2-90',score=[2,0],minute=55,kick=t.replace(hour=18).isoformat(),at=t.isoformat(),id='1',odds=[1.10,10,25])
+a={'bets':[]}
+run(a,leagues,o,t.replace(minute=47),False,live,[r])
+assert not a['bets']
+run(a,leagues,o,t,False,live,[r])
+assert a['bets'][0]['book']=='Betclic'
+print('AKO / LIVE OK')

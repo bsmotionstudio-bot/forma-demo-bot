@@ -2,7 +2,7 @@ name: FORMA
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '3,13,23,33,43,53 * * * *'
 permissions:
   contents: write
 concurrency: forma
@@ -11,8 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - run: |
+          node check.cjs
+          python3 test_bot.py
           command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
           python3 bot.py
           git config user.name "forma-bot"
@@ -22,3 +24,6 @@ jobs:
           git push
         env:
           PAUSE: ${{ vars.PAUSE }}
+          MAX_PLN: ${{ vars.MAX_PLN }}
+          AKO: ${{ vars.AKO }}
+          ODDS_URL: ${{ secrets.ODDS_URL }}
