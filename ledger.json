@@ -2,13 +2,88 @@
   "bets": [],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-18T21:17:37+01:00",
+  "updated": "2026-12-18T22:20:17+01:00",
   "paused": false,
   "reasons": {
-    "Brak jednoznacznego kursu STS": 1
+    "Mniej niż 8 meczów historii": 1,
+    "Brak aktualnych kursów LIVE": 1
   },
   "errors": [
     "STS · brak czytelnej oferty na dziś"
   ],
-  "offers": 0
+  "offers": 0,
+  "events": [
+    {
+      "name": "Telstar 1963 – Willem II Tilburg",
+      "league": "nl.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "West Bromwich Albion FC – Sheffield United FC",
+      "league": "en.2",
+      "ctx": {
+        "start": "21:00",
+        "state": "in",
+        "teams": "West Bromwich Albion – Sheffield United",
+        "score": [
+          2,
+          0
+        ],
+        "minute": 61,
+        "lineups": {
+          "home": [
+            "Max O'Leary",
+            "Nathaniel Phillips",
+            "Chris Mepham",
+            "Callum Styles",
+            "George Campbell",
+            "Jayson Molumby",
+            "Rabby Nzingoula",
+            "Tammer Bany",
+            "Harry Whitwell",
+            "Felix Horn Myhre",
+            "Jimmy Morgan"
+          ],
+          "away": [
+            "Michael Cooper",
+            "Liam Kitching",
+            "Rhys Norrington-Davies",
+            "Japhet Tanganga",
+            "Kalvin Phillips",
+            "Jairo Riedewald",
+            "Sydie Peck",
+            "Harrison Burrows",
+            "Hamza Choudhury",
+            "Jordan Ayew",
+            "Ben Brereton Díaz"
+          ]
+        },
+        "weather": {
+          "city": "West Bromwich",
+          "temp": 7.3,
+          "wind": 18.7,
+          "rain": 0.13
+        }
+      },
+      "prices": {},
+      "p": [
+        0.9717357608351366,
+        0.025333805570573895,
+        0.0029304335942894255
+      ]
+    }
+  ],
+  "leagues": [
+    "pt.1",
+    "fr.1",
+    "nl.1",
+    "es.1",
+    "it.1",
+    "en.2",
+    "en.1",
+    "de.1"
+  ],
+  "cap": 2000,
+  "external": false
 }
