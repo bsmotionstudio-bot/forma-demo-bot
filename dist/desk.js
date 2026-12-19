@@ -40,17 +40,29 @@ const titleRow=(a,b,i)=>'<div class="between"><h2>'+a+'</h2><button class="link"
 function statusText(){
  let stale=robot&&Date.now()-Date.parse(robot.updated)>600000
  let missing=false;let msg=problem?(robot?'Kopia offline':'Brak połączenia'):!robot?'Pobieranie danych…':robot.paused?'Bot wstrzymany':stale?'Dane opóźnione':missing?'Brak kursów':'Ostatni odczyt'
- return '<div class="between status"><span class="'+(missing||problem||stale||robot?.paused?'amber':'')+'">'+msg+(robot?' · '+esc(when(robot.updated)):'')+'</span><button aria-label="Odśwież dane" onclick="pull()">↻ Odśwież</button></div>'
+ return '<div class="between status"><span class="'+(missing||problem||stale||robot?.paused?'amber':'')+'">'+msg+(robot?' · '+esc(when(robot.updated)):'')+'</span><button aria-label="Odśwież dane" onclick="pull(true)">↻ Odśwież</button></div>'
 }
-async function pull(){
+let lastBackup=0
+async function pull(manual=false){
  if(busy)return
  const previous=robot,oldProblem=problem
  busy=true
  try{
- let r=await fetch(window.ledgerURL+'?v='+Math.floor(Date.now()/15000),{cache:'no-store',signal:AbortSignal.timeout(15000)})
+ async function readLedger(url,raw=false){
+ let r=await fetch(url+'?v='+(manual?Date.now():Math.floor(Date.now()/15000)),{headers:raw?{Accept:'application/vnd.github.raw+json'}:{},cache:'no-store',signal:AbortSignal.timeout(15000)})
  if(!r.ok)throw Error()
  let data=await r.json()
  if(!Array.isArray(data.bets)||!Date.parse(data.updated)||!data.bets.every(b=>Number.isInteger(b.stake)&&Array.isArray(b.p)&&typeof b.kick==='string'))throw Error()
+ return data
+ }
+ let data=await readLedger(window.ledgerURL).catch(()=>null)
+ if((!data||Date.now()-Date.parse(data.updated)>600000)&&
+    (manual||Date.now()-lastBackup>180000)){
+  lastBackup=Date.now()
+  const alt=await readLedger('https://api.github.com/repos/bsmotionstudio-bot/forma-demo-bot/contents/ledger.json',true).catch(()=>null)
+  if(alt&&(!data||Date.parse(alt.updated)>Date.parse(data.updated)))data=alt
+ }
+ if(!data)throw Error()
  if(!robot||Date.parse(data.updated)>Date.parse(robot.updated))robot=data
  problem=''
  if(previous!==robot)try{localStorage.setItem('forma-last',JSON.stringify(robot))}catch{}
@@ -139,7 +151,7 @@ function home(){
  let next=ev.filter(e=>e.ctx.state==='in'||e.ctx.start>now).sort((a,b)=>a.ctx.start.localeCompare(b.ctx.start)).slice(0,5)
  let forecasts=robot?.forecasts||[],settled=forecasts.filter(x=>x.actual!=null)
  return '<h1>Bot FORMA</h1>'+statusText()+(robot?.modelDemo?'<p>Symulacja FORMY · kursy modelowe bez marży. Saldo obejmuje też wcześniejsze kupony.</p>':robot&&!robot.connected?'<p>Bot analizuje mecze. Nowe kupony czekają na połączenie z Betclic.</p>':'')+'<section class="balance"><small>Wolne środki · demo</small><strong>'+(robot?fmt(cashB()):'—')+'</strong><div class="duo">'+tile('W grze',robot?fmt(sumB(open,cost)):'—')+tile('Zysk / strata',robot?gain(profit):'—')+'</div></section>'+
- '<div class="columns"><div>'+titleRow('Aktywne kupony','Wszystkie',8)+(open.slice(-2).reverse().map(ticket).join('')||'<section>'+(robot?'Brak otwartych kuponów.':'Czekamy na dane portfela.')+'</section>')+
+ '<div class="columns"><div>'+titleRow('Aktywne kupony','Wszystkie',8)+(open.slice().reverse().map(ticket).join('')||'<section>'+(robot?'Brak otwartych kuponów.':'Czekamy na dane portfela.')+'</section>')+
  titleRow('Podsumowanie','Statystyki',3)+'<section>'+line('Prognozy dzisiaj',robot?forecasts.filter(f=>f.fixture===day()).length:'—')+line('Kupony dzisiaj',robot?all().filter(b=>b.date===day()).length:'—')+line('Trafność prognoz ogółem',settled.length?pc(settled.filter(f=>f.side===f.actual).length/settled.length):'—')+'</section></div><div>'+
  titleRow('Dziś na boisku','Mecze',0)+'<section>'+(next.map(matchRow).join('')||'<p>Brak nadchodzących spotkań w ostatnim odczycie.</p>')+'</section><h2>Aktywność</h2><section>'+activity()+'</section></div></div>'
 }
