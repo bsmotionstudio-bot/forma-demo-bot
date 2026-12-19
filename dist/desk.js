@@ -104,7 +104,7 @@ function reportsB(){
  let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=100000+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
- return historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 0.9.2</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
+ return historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 0.9.3</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
 const divisions={'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
@@ -269,12 +269,23 @@ function freshOdds(e){
  const age=Date.now()-Date.parse(e.quoted),od=e.prices?.Betclic
  return age>=0&&age<(e.ctx?.state==='in'?60000:900000)&&Array.isArray(od)&&od.length===3&&od.every(x=>Number.isFinite(x)&&x>1&&x<1000)
 }
+function liveStats(e){
+ const c=e.ctx,s=c.stats||{}
+ const labels={shots:'Strzały',target:'Celne',possession:'Posiadanie (%)',xg:'xG',corners:'Rzuty rożne',red:'Czerwone kartki',yellow:'Żółte kartki',saves:'Obrony',fouls:'Faule',subs:'Zmiany'}
+ const rows=obj=>Object.keys(labels).filter(k=>Array.isArray(obj[k])).map(k=>line(labels[k],obj[k].map(v=>Number(v).toLocaleString('pl-PL')).join(' / '))).join('')
+ const delta=c.trend?.delta
+ const blocked=['Niespójne dane LIVE','Opóźniony odczyt LIVE','Gra przerwana','LIVE poza zakresem minut'].includes(e.reason)
+ return (blocked?'<p class="amber">'+esc(e.reason)+' · bez nowej symulacji</p>':'')+
+ (rows(s)?'<details><summary>Statystyki LIVE · ESPN</summary><small>'+esc(c.home)+' / '+esc(c.away)+'</small>'+rows(s)+
+ (delta?'<b>Zmiana od '+Number(c.trend.since)+'′</b>'+rows(delta):'')+
+ '<small>Dane pomocnicze. Prognoza uwzględnia formę, czas i wynik.</small></details>':'<small>Brak potwierdzonych statystyk gry.</small>')
+}
 function livePanel(e){
  const c=e.ctx
- let title='<div class="reading"><b>LIVE · '+Number(c.minute)+'′ · '+esc(c.score.join(':'))+'</b><small>Stan z '+esc(when(robot.updated))+' · odczyt okresowy</small>'
+ let title='<div class="reading"><b>LIVE · '+Number(c.minute)+'′ · '+esc(c.score.join(':'))+'</b><small>Stan z '+esc(when(c.observed||robot.updated))+' · odczyt okresowy</small>'+liveStats(e)
  if(!freshOdds(e))return title+'<small>Brak świeżych kursów Betclic LIVE.</small></div>'
  const od=e.prices.Betclic,total=od.reduce((s,x)=>s+1/x,0)
- return '<div data-expiry="'+(Date.parse(e.quoted)+60000)+'">'+title+'<small>Betclic · '+esc(when(e.quoted))+' · 90 min + czas doliczony</small>'+
+ return title+'<div data-expiry="'+(Date.parse(e.quoted)+60000)+'">'+'<small>Betclic · '+esc(when(e.quoted))+' · 90 min + czas doliczony</small>'+
  [c.home,'Remis',c.away].map((n,i)=>line(esc(n),od[i].toFixed(2).replace('.',',')+' · '+pc(1/od[i]/total)+(e.metrics?.liveEdge?' · '+(e.metrics.liveEdge[i]>0?'+':'')+(100*e.metrics.liveEdge[i]).toFixed(1).replace('.',',')+' p.p.':''))).join('')+
  '<small>Procenty z kursów po odjęciu marży. Różnica w p.p. to prognoza modelu minus szansa z kursu.</small></div></div>'
 }

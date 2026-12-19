@@ -192,6 +192,8 @@ def is_final(status):
  if t.get('state')!='post' or t.get('completed') is False:return False
  return t.get('name') in ('STATUS_FINAL','STATUS_FULL_TIME') or (t.get('completed') is True and t.get('shortDetail')=='FT' and t.get('description')=='Full Time')
 
+from forma_live import enrich,extract,trend
+
 def context(code,date):
  base='https://site.api.espn.com/apis/site/v2/sports/soccer/'+codes[code]+'/'
  result={}
@@ -210,10 +212,15 @@ def context(code,date):
     info['final']=[int(t['score']) for t in pair]
    print(code,names,c['status']['type'].get('name'),info.get('final','pending'))
   if state=='in':
+   ids=[str(t['team']['id']) for t in pair]
+   info.update(eventId=str(e['id']),observed=clock().isoformat(timespec='seconds'),stats=extract(pair,ids),phase=c['status']['type'].get('name'))
    info.update(score=[int(t['score']) for t in pair],minute=int(c['status']['clock']//60))
   if state!='post' and abs((start-clock()).total_seconds())<10800:
    try:
     data=json.loads(get(base+'summary?event='+str(int(e['id']))))
+    if state=='in':
+     info['summaryState']=enrich(info,data,ids)
+     print('LIVE',code,info['summaryState'],list(info['stats']))
     lineups={r['homeAway']:[a['athlete']['displayName'] for a in r['roster'] if a.get('starter')] for r in data['rosters']}
     if all(len(lineups[k])==11 for k in ('home','away')):info['lineups']=lineups
    except Exception:pass
@@ -293,6 +300,15 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
    def reject(reason):
     ev['reason']=reason
     skip(reason)
+   if live and ctx.get('eventId'):
+    old=next((x['ctx'] for x in d.get('events',[]) if x.get('ctx',{}).get('eventId')==ctx['eventId']),{})
+    trend(ctx,old)
+    if ctx.get('phase') in ('STATUS_SUSPENDED','STATUS_DELAYED','STATUS_INTERRUPTED','STATUS_ABANDONED'):
+     reject('Gra przerwana');continue
+    if not 0<=(now-datetime.fromisoformat(ctx['observed'])).total_seconds()<=120:
+     reject('Opóźniony odczyt LIVE');continue
+    if ctx.get('summaryState') in ('score','minute','state','teams'):
+     reject('Niespójne dane LIVE');continue
    if live and not 1<=ctx['minute']<=85:reject('LIVE poza zakresem minut');continue
    options=list(quotes(feed,code,m,now,ctx))
    if contexts is None and not live and market.get(key(m)):options.append(('Betclic',*market[key(m)],at))
@@ -340,7 +356,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.2 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.3 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
