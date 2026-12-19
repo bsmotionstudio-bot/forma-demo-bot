@@ -124,7 +124,9 @@ function insight(e){
  let k=p.indexOf(Math.max(...p)),label=pickLabel({home:c.home,away:c.away,side:k})
  let valid=freshOdds(e)
  let form=e.metrics?.form||[]
- let result='<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<.55?'Poniżej progu symulacji 55%':'Próg modelu osiągnięty')+'</small></div>'+
+ let result='<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<(e.threshold??.55)?'Poniżej progu symulacji':'Próg modelu osiągnięty')+'</small></div>'+
+ (e.metrics?.venuePoints?'<p>Punkty na mecz · gospodarze u siebie / goście na wyjeździe<br>'+e.metrics.venuePoints.join(' / ')+'</p>':'')+
+ (e.threshold===.5?'<small>Próg demo 50% · przewaga w formie domowej lub wyjazdowej, oba składy znane, bez silnego wiatru i intensywnych opadów.</small>':'')+
  '<details><summary>Forma drużyn</summary>'+(form.length?form.map((x,i)=>'<p><b>'+esc(i?c.away:c.home)+'</b><br>'+esc(x.last.join(' · '))+'<br>Gole '+Number(x.gf)+' : '+Number(x.ga)+' w '+Number(x.n)+' meczach</p>').join('')+'<small>Od najnowszego · W wygrana, R remis, P porażka</small>':'<p>Brak historii spotkań.</p>')+'</details>'+
  (!c.lineups?'<p>Składy niepotwierdzone.</p>':'')+(!c.weather?'<small>Brak danych pogodowych.</small>':'')+
  (c.state==='in'?'':valid?line('Betclic · 1 / X / 2',esc(e.prices.Betclic.join(' / '))):'<p>Brak aktualnego kursu Betclic.</p>')
@@ -150,8 +152,9 @@ function matchRow(e){
  let desc=live?Number(c.minute)+'′ · '+esc(c.score.join(':')):e.result?esc(e.result):esc(c.start||e.kick||'—')
  let code=divisions[e.league]||e.l||'Inne'
  return '<details class="event" data-match="'+esc(JSON.stringify([e.league,e.name,e.fixture,e.at]))+'"><summary><span class="'+(live?'green':'')+'">'+desc+'</span><div><b>'+esc(e.name||e.home+' – '+e.away)+'</b><small>'+esc(code)+(e.fixture?' · '+esc(e.fixture):'')+'</small></div></summary>'+
+ (c.reference&&c.state==='pre'?'<p>'+esc(c.reference.book)+' · ESPN · 1 / X / 2<br><b>'+esc(c.reference.odds.join(' / '))+'</b><br><small>Odczyt przedmeczowy · '+esc(when(robot.updated))+' · czas zmiany kursu nieznany</small></p>':'')+
  (p?'<div class="grid odds">'+['Gospodarze','Remis','Goście'].map((s,i)=>tile(s,pc(p[i]))).join('')+'</div>':'<p>Za mało danych do prognozy.</p>')+extraB(m)+
- (p&&Math.max(...p)<.55&&!e.result&&!e.at?'<small>Najwyższa ocena '+pc(Math.max(...p))+' · poniżej progu 55%</small>':'')+
+ (p&&Math.max(...p)<(e.threshold??.55)&&!e.result&&!e.at?'<small>Najwyższa ocena '+pc(Math.max(...p))+' · poniżej progu</small>':'')+
  (live?livePanel(e):'')+insight(e)+
  (w?'<p>'+esc(w.city+' · '+w.temp+' °C · wiatr '+w.wind+' km/h')+'</p>':'')+
  (c.lineups?'<details><summary>Składy</summary><p>'+esc(c.lineups.home.join(', '))+'</p><p>'+esc(c.lineups.away.join(', '))+'</p></details>':'')+
