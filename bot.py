@@ -276,7 +276,7 @@ def demo_group(first,remaining):
   if len(group)==(3 if live else 4):break
  return group
 
-def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
+def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensemble=None):
  date=now.date().isoformat();at=now.isoformat(timespec='seconds')
  d.setdefault('started',at)
  d['finished']=False
@@ -332,6 +332,12 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
     if shadow is None:
      _,shadow=replay(past,predict,key,ft)
     ev['metrics']['models']=shadow.forecast(*key(m),p,ev['metrics']['rates'])
+    if ensemble:
+     from forma_ensemble import blend
+     report,cal=ensemble
+     q=blend(p,ev['metrics']['models'],cal)
+     ev['metrics'].update(poisson=p,ensemble=q,blendVersion='1.0',blendActive=report['active'])
+     if report['active']:p=ev['p']=q
    if live and valid:
     odds=valid[0][2]
     total=sum(1/x for x in odds)
@@ -352,11 +358,11 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
    book,num,od,t,stamp=max(valid,key=lambda z:z[2][k])
    if od[k]<=1:reject('Kurs nie przekracza 1');continue
    ev.update(reason='Niejednoznaczny kurs',candidate=dict(side=k,book=book,od=od[k]))
-   picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version='Poisson 2'+(' LIVE' if live else ''),ctx=ctx))
+   picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version=('FORMA 1.0' if ev['metrics'].get('blendActive') else 'Poisson 2')+(' LIVE' if live else ''),ctx=ctx))
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.4 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='1.0')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -429,9 +435,17 @@ if __name__=='__main__':
    if not isinstance(z,list):raise ValueError()
    feed.extend(x for x in z if isinstance(x,dict) and x.get("book")=="Betclic")
   except Exception:errors.append('Błąd źródła kursów')
+ from forma_ensemble import prepare
+ try:
+  ensemble=prepare(d)
+  d['intelligence']=ensemble[0]
+ except (OSError,ValueError,TypeError,KeyError,EOFError):
+  ensemble=None
+  d.pop('intelligence',None)
+  errors.append('Walidacja niedostępna')
  now=clock()
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
- run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url))
+ run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url),ensemble=ensemble)
  d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  report=Path('backtests/0.9.2.json')
  if report.exists():

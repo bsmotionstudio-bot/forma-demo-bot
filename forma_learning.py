@@ -53,7 +53,8 @@ def learn(d,root=Path('memory'),source=Path('backtests/0.9.2.jsonl.gz')):
         k=tuple(r[x] for x in ('fixture','league','home','away'))
         if r.get('actual') not in (0,1,2) or k[0]<'2026-07-01':continue
         outcomes[k]=r['actual']
-        if valid(r.get('p')):prematch.setdefault(k,(r['p'],r['actual']))
+        raw=r.get('metrics',{}).get('poisson',r.get('p'))
+        if valid(raw):prematch.setdefault(k,(raw,r['actual']))
     for ticket in d['bets']:
         for leg in ticket.get('legs') or [ticket]:
             if leg.get('actual') in (0,1,2):
@@ -73,7 +74,7 @@ def learn(d,root=Path('memory'),source=Path('backtests/0.9.2.jsonl.gz')):
                     if ctx.get('summaryState') in ('teams','score','state','minute'):continue
                     live.setdefault(k,(e['p'],outcomes[k]))
                 if valid(e.get('shadow094')):
-                    scored[phase].setdefault(k,(e['p'],e['shadow094'],outcomes[k]))
+                    scored[phase].setdefault(k,(e.get('metrics',{}).get('poisson',e['p']),e['shadow094'],outcomes[k]))
     pre=list(prematch.values());inplay=list(live.values())
     models={'pre':fit(past+pre)}
     if len(inplay)>=100:models['in']=fit(inplay)
@@ -88,5 +89,5 @@ def learn(d,root=Path('memory'),source=Path('backtests/0.9.2.jsonl.gz')):
         phase=e['ctx'].get('state')
         k=(d['updated'][:10],e['league'],e['home'],e['away'])
         if k not in outcomes and phase in models and valid(e.get('p')):
-            e['shadow094']=apply(e['p'],models[phase])
+            e['shadow094']=apply(e.get('metrics',{}).get('poisson',e['p']),models[phase])
     return report
