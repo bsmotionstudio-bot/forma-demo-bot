@@ -627,7 +627,9 @@
               "wind": 15.8,
               "rain": 0.15
             }
-          }
+          },
+          "actual": 1,
+          "result": "1:1"
         },
         {
           "name": "Middlesbrough – Portsmouth",
@@ -1252,7 +1254,9 @@
               "wind": 4.0,
               "rain": 0.0
             }
-          }
+          },
+          "actual": 0,
+          "result": "2:1"
         },
         {
           "name": "Leeds United – Fulham",
@@ -1463,12 +1467,12 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T17:49:03+01:00",
+  "updated": "2026-12-19T17:53:20+01:00",
   "paused": false,
   "reasons": {
     "Poniżej progu modelu": 9,
-    "Mecz już na kuponie": 4,
-    "LIVE poza zakresem minut": 8
+    "Mecz już na kuponie": 3,
+    "LIVE poza zakresem minut": 7
   },
   "errors": [],
   "offers": 0,
@@ -1596,9 +1600,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.45994421140421626,
-        0.22199128552283978,
-        0.31806450307294404
+        0.46000765250871645,
+        0.2220095405107579,
+        0.3179828069805256
       ]
     },
     {
@@ -1696,9 +1700,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.5141127023920785,
-        0.2585724871891419,
-        0.22731481041877963
+        0.5141646805307689,
+        0.25858343463762684,
+        0.22725188483160425
       ]
     },
     {
@@ -1790,9 +1794,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.4691941060449329,
-        0.29432180571606037,
-        0.23648408823900666
+        0.46925073649026366,
+        0.2943290505378942,
+        0.23642021297184218
       ]
     },
     {
@@ -1912,9 +1916,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.44114325956031836,
-        0.24800736809379684,
-        0.3108493723458849
+        0.44120818009455004,
+        0.2480235758999355,
+        0.31076824400551445
       ]
     },
     {
@@ -2006,371 +2010,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.5999852146339224,
-        0.2120485297595423,
-        0.18796625560653527
-      ]
-    },
-    {
-      "name": "Excelsior – AZ Alkmaar",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Excelsior",
-        "away": "AZ Alkmaar",
-        "start": "16:30",
-        "state": "in",
-        "teams": "Excelsior – AZ Alkmaar",
-        "eventId": "401875511",
-        "observed": "2026-12-19T17:48:58+01:00",
-        "stats": {
-          "shots": [
-            4.0,
-            7.0
-          ],
-          "target": [
-            2.0,
-            1.0
-          ],
-          "possession": [
-            39.0,
-            61.0
-          ],
-          "corners": [
-            2.0,
-            3.0
-          ],
-          "fouls": [
-            10.0,
-            4.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 61,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Stijn van Gassel",
-            "Jan Plug",
-            "Casper Widell",
-            "Kasey Bos",
-            "Glenn Bijl",
-            "Rick Meissen",
-            "Irakli Yegoian",
-            "Lennard Hartjes",
-            "Mario Dominguez",
-            "Ágúst Þorsteinsson",
-            "Aymen Sliti"
-          ],
-          "away": [
-            "Jari De Busser",
-            "Wesley Hoedt",
-            "Rion Ichihara",
-            "Wouter Goes",
-            "Peer Koopmeiners",
-            "Jordy Clasie",
-            "Mateo Chávez",
-            "Elijah Dijkstra",
-            "Bendegúz Kovács",
-            "Ro-Zangelo Daal",
-            "Calvin Stengs"
-          ]
-        },
-        "weather": {
-          "city": "Rotterdam",
-          "temp": 10.0,
-          "wind": 14.4,
-          "rain": 0.03
-        },
-        "trend": {
-          "since": 57,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              1.0
-            ]
-          }
-        }
-      },
-      "prices": {},
-      "home": "Excelsior",
-      "away": "AZ Alkmaar",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 10,
-            "ga": 26,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 15,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.4371481481481482,
-          0.5026666666666666
-        ],
-        "over": 0.6092998194550279,
-        "both": 1.0000000000000002,
-        "score": "1:1",
-        "exact": 0.39070018054497213
-      },
-      "p": [
-        0.23682503149572928,
-        0.4813856036536602,
-        0.2817893648506104
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Fortuna Sittard – Sparta Rotterdam",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Fortuna Sittard",
-        "away": "Sparta Rotterdam",
-        "start": "18:45",
-        "state": "pre",
-        "teams": "Fortuna Sittard – Sparta Rotterdam",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.75,
-            3.5,
-            2.45
-          ]
-        },
-        "lineups": {
-          "home": [
-            "Mattijs Branderhorst",
-            "Syb van Ottele",
-            "Iván Márquez",
-            "Daley Sinkgraven",
-            "Ivo Pinto",
-            "Mohamed Ihattaren",
-            "Nick De Groot",
-            "Sven Simons",
-            "Anthony Descotte",
-            "Kristoffer Peterson",
-            "Moussa Gbemou"
-          ],
-          "away": [
-            "Filip Bednarek",
-            "Nick Verschuren",
-            "Bruno Martins Indi",
-            "Marvin Young",
-            "Bas Kuipers",
-            "Boyd Reith",
-            "Jens Toornstra",
-            "Robin Van Cruijsen",
-            "Isaac Babadi",
-            "Shunsuke Mito",
-            "Milan Zonneveld"
-          ]
-        },
-        "weather": {
-          "city": "Sittard",
-          "temp": 9.8,
-          "wind": 17.6,
-          "rain": 0.05
-        }
-      },
-      "prices": {},
-      "home": "Fortuna Sittard",
-      "away": "Sparta Rotterdam",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 10,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "P",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 30,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.906666666666667,
-          1.08
-        ],
-        "over": 0.5738160664283918,
-        "both": 0.5622850040852877,
-        "score": "1:1",
-        "exact": 0.10389763859490946,
-        "models": {
-          "elo": [
-            0.5081414640329541,
-            0.2469436823026296,
-            0.24491485366441626
-          ],
-          "dc": [
-            0.5581700757469545,
-            0.23841328378030405,
-            0.2034166404727414
-          ],
-          "calibrated": [
-            0.5354998595802375,
-            0.23693734050940043,
-            0.22756279991036202
-          ],
-          "temperature": 1.15,
-          "samples": 70
-        },
-        "venuePoints": [
-          1.12,
-          1.14
-        ]
-      },
-      "p": [
-        0.5664818868345467,
-        0.2217896616051183,
-        0.21172845156033399
-      ],
-      "threshold": 0.55,
-      "shadow094": [
-        0.6203973935848733,
-        0.21112149498805477,
-        0.16848111142707184
-      ]
-    },
-    {
-      "name": "FC Utrecht – Heerenveen",
-      "league": "nl.1",
-      "ctx": {
-        "home": "FC Utrecht",
-        "away": "Heerenveen",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "FC Utrecht – Heerenveen",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.75,
-            3.65,
-            2.4
-          ]
-        }
-      },
-      "prices": {},
-      "home": "FC Utrecht",
-      "away": "Heerenveen",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 25,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 10,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.4300000000000002,
-          1.9200000000000004
-        ],
-        "over": 0.6505159777129567,
-        "both": 0.6491684697267399,
-        "score": "1:1",
-        "exact": 0.09632760261928007,
-        "models": {
-          "elo": [
-            0.3292266574065602,
-            0.2580369583662441,
-            0.4127363842271956
-          ],
-          "dc": [
-            0.27986837463091996,
-            0.23698655308407118,
-            0.48314507228500886
-          ],
-          "calibrated": [
-            0.29506931793513047,
-            0.23521333379847542,
-            0.46971734826639405
-          ],
-          "temperature": 1.15,
-          "samples": 70
-        },
-        "venuePoints": [
-          1.0,
-          2.0
-        ]
-      },
-      "p": [
-        0.28757458284046217,
-        0.22157413666498618,
-        0.4908512804945509
-      ],
-      "threshold": 0.55,
-      "shadow094": [
-        0.20595281019282455,
-        0.2108308548610989,
-        0.5832163349460765
+        0.5998969997458741,
+        0.2121316722628754,
+        0.18797132799125046
       ]
     },
     {
@@ -2383,10 +2025,10 @@
         "state": "in",
         "teams": "Valencia – Espanyol",
         "eventId": "401882757",
-        "observed": "2026-12-19T17:48:58+01:00",
+        "observed": "2026-12-19T17:53:16+01:00",
         "stats": {
           "shots": [
-            9.0,
+            10.0,
             12.0
           ],
           "target": [
@@ -2394,15 +2036,15 @@
             5.0
           ],
           "possession": [
-            48.7,
-            51.3
+            50.1,
+            49.9
           ],
           "corners": [
-            3.0,
+            4.0,
             7.0
           ],
           "fouls": [
-            14.0,
+            15.0,
             8.0
           ]
         },
@@ -2411,7 +2053,7 @@
           0,
           2
         ],
-        "minute": 72,
+        "minute": 77,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2448,19 +2090,19 @@
           "rain": 0.0
         },
         "trend": {
-          "since": 68,
+          "since": 72,
           "delta": {
             "shots": [
               1.0,
-              1.0
+              0.0
             ],
             "target": [
-              1.0,
+              0.0,
               0.0
             ],
             "corners": [
-              0.0,
-              1.0
+              1.0,
+              0.0
             ]
           }
         }
@@ -2498,18 +2140,18 @@
           }
         ],
         "rates": [
-          0.2566666666666666,
-          0.19799999999999998
+          0.1853703703703704,
+          0.14300000000000004
         ],
-        "over": 0.36534051414476293,
-        "both": 0.22637395386028736,
+        "over": 0.27990373201159263,
+        "both": 0.16920347555330054,
         "score": "0:2",
-        "exact": 0.634659485855237
+        "exact": 0.7200962679884073
       },
       "p": [
-        0.0019335168569253802,
-        0.021261365869830663,
-        0.9768051172732443
+        0.0008065260945188985,
+        0.012481718737704981,
+        0.9867117551677758
       ],
       "threshold": 0.55
     },
@@ -2636,9 +2278,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.26573052543766296,
-        0.24731225536261026,
-        0.48695721919972684
+        0.2657213810006388,
+        0.2473381571880342,
+        0.48694046181132705
       ]
     },
     {
@@ -2736,102 +2378,366 @@
       ]
     },
     {
-      "name": "AFC Bournemouth – Coventry City",
-      "league": "en.1",
+      "name": "Excelsior – AZ Alkmaar",
+      "league": "nl.1",
       "ctx": {
-        "home": "AFC Bournemouth",
-        "away": "Coventry City",
-        "start": "16:00",
+        "home": "Excelsior",
+        "away": "AZ Alkmaar",
+        "start": "16:30",
         "state": "in",
-        "teams": "AFC Bournemouth – Coventry City",
-        "eventId": "401878740",
-        "observed": "2026-12-19T17:48:58+01:00",
+        "teams": "Excelsior – AZ Alkmaar",
+        "eventId": "401875511",
+        "observed": "2026-12-19T17:53:16+01:00",
         "stats": {
           "shots": [
-            21.0,
-            6.0
+            4.0,
+            7.0
           ],
           "target": [
-            8.0,
-            3.0
+            2.0,
+            1.0
           ],
           "possession": [
-            71.5,
-            28.5
+            38.5,
+            61.5
           ],
           "corners": [
-            14.0,
+            3.0,
             3.0
           ],
           "fouls": [
-            7.0,
-            6.0
+            12.0,
+            4.0
           ]
         },
-        "phase": "STATUS_IN_PROGRESS",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
           1
         ],
-        "minute": 90,
+        "minute": 65,
         "summaryState": "missing",
         "lineups": {
           "home": [
-            "Djordje Petrovic",
-            "António Silva",
-            "James Hill",
-            "Adrien Truffert",
-            "Adam Smith",
-            "Justin Kluivert",
-            "Alex Scott",
-            "Tyler Adams",
-            "Evanilson",
-            "Marcus Tavernier",
-            "Amine Adli"
+            "Stijn van Gassel",
+            "Jan Plug",
+            "Casper Widell",
+            "Kasey Bos",
+            "Glenn Bijl",
+            "Rick Meissen",
+            "Irakli Yegoian",
+            "Lennard Hartjes",
+            "Mario Dominguez",
+            "Ágúst Þorsteinsson",
+            "Aymen Sliti"
           ],
           "away": [
-            "Carl Rushworth",
-            "Bobby Thomas",
-            "Ethan Pinnock",
-            "Aurèle Amenda",
-            "Gustavo Hamer",
-            "Victor Torp",
-            "Stephen Mfuni",
-            "Milan van Ewijk",
-            "Brandon Thomas-Asante",
-            "Jack Rudoni",
-            "Caleb Yirenkyi"
+            "Jari De Busser",
+            "Wesley Hoedt",
+            "Rion Ichihara",
+            "Wouter Goes",
+            "Peer Koopmeiners",
+            "Jordy Clasie",
+            "Mateo Chávez",
+            "Elijah Dijkstra",
+            "Bendegúz Kovács",
+            "Ro-Zangelo Daal",
+            "Calvin Stengs"
           ]
         },
         "weather": {
-          "city": "Bournemouth",
-          "temp": 9.7,
-          "wind": 26.6,
-          "rain": 0.05
+          "city": "Rotterdam",
+          "temp": 10.0,
+          "wind": 14.4,
+          "rain": 0.03
         },
         "trend": {
-          "since": 88,
+          "since": 61,
           "delta": {
             "shots": [
               0.0,
-              3.0
+              0.0
             ],
             "target": [
               0.0,
-              2.0
+              0.0
             ],
             "corners": [
-              0.0,
-              1.0
+              1.0,
+              0.0
             ]
           }
         }
       },
       "prices": {},
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
       "action": "skip",
-      "reason": "LIVE poza zakresem minut"
+      "reason": "Poniżej progu modelu",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 10,
+            "ga": 26,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 15,
+            "n": 10
+          }
+        ],
+        "rates": [
+          0.37685185185185194,
+          0.43333333333333335
+        ],
+        "over": 0.5552243072730223,
+        "both": 0.9999999999999999,
+        "score": "1:1",
+        "exact": 0.4447756927269774
+      },
+      "p": [
+        0.21956468636759321,
+        0.5204283043770691,
+        0.2600070092553374
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Fortuna Sittard – Sparta Rotterdam",
+      "league": "nl.1",
+      "ctx": {
+        "home": "Fortuna Sittard",
+        "away": "Sparta Rotterdam",
+        "start": "18:45",
+        "state": "pre",
+        "teams": "Fortuna Sittard – Sparta Rotterdam",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.75,
+            3.5,
+            2.45
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Mattijs Branderhorst",
+            "Syb van Ottele",
+            "Iván Márquez",
+            "Daley Sinkgraven",
+            "Ivo Pinto",
+            "Mohamed Ihattaren",
+            "Nick De Groot",
+            "Sven Simons",
+            "Anthony Descotte",
+            "Kristoffer Peterson",
+            "Moussa Gbemou"
+          ],
+          "away": [
+            "Filip Bednarek",
+            "Nick Verschuren",
+            "Bruno Martins Indi",
+            "Marvin Young",
+            "Bas Kuipers",
+            "Boyd Reith",
+            "Jens Toornstra",
+            "Robin Van Cruijsen",
+            "Isaac Babadi",
+            "Shunsuke Mito",
+            "Milan Zonneveld"
+          ]
+        },
+        "weather": {
+          "city": "Sittard",
+          "temp": 9.8,
+          "wind": 17.6,
+          "rain": 0.05
+        }
+      },
+      "prices": {},
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "W",
+              "R"
+            ],
+            "gf": 10,
+            "ga": 9,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "P",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 30,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.906666666666667,
+          1.08
+        ],
+        "over": 0.5738160664283918,
+        "both": 0.5622850040852877,
+        "score": "1:1",
+        "exact": 0.10389763859490946,
+        "models": {
+          "elo": [
+            0.5081414640329541,
+            0.2469436823026296,
+            0.24491485366441626
+          ],
+          "dc": [
+            0.5581700757469545,
+            0.23841328378030405,
+            0.2034166404727414
+          ],
+          "calibrated": [
+            0.5354998595802375,
+            0.23693734050940043,
+            0.22756279991036202
+          ],
+          "temperature": 1.15,
+          "samples": 70
+        },
+        "venuePoints": [
+          1.12,
+          1.14
+        ]
+      },
+      "p": [
+        0.5664818868345467,
+        0.2217896616051183,
+        0.21172845156033399
+      ],
+      "threshold": 0.55,
+      "shadow094": [
+        0.6203137597040737,
+        0.21120442944142817,
+        0.16848181085449812
+      ]
+    },
+    {
+      "name": "FC Utrecht – Heerenveen",
+      "league": "nl.1",
+      "ctx": {
+        "home": "FC Utrecht",
+        "away": "Heerenveen",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "FC Utrecht – Heerenveen",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.75,
+            3.65,
+            2.4
+          ]
+        }
+      },
+      "prices": {},
+      "home": "FC Utrecht",
+      "away": "Heerenveen",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 17,
+            "ga": 25,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 10,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.4300000000000002,
+          1.9200000000000004
+        ],
+        "over": 0.6505159777129567,
+        "both": 0.6491684697267399,
+        "score": "1:1",
+        "exact": 0.09632760261928007,
+        "models": {
+          "elo": [
+            0.3292266574065602,
+            0.2580369583662441,
+            0.4127363842271956
+          ],
+          "dc": [
+            0.27986837463091996,
+            0.23698655308407118,
+            0.48314507228500886
+          ],
+          "calibrated": [
+            0.29506931793513047,
+            0.23521333379847542,
+            0.46971734826639405
+          ],
+          "temperature": 1.15,
+          "samples": 70
+        },
+        "venuePoints": [
+          1.0,
+          2.0
+        ]
+      },
+      "p": [
+        0.28757458284046217,
+        0.22157413666498618,
+        0.4908512804945509
+      ],
+      "threshold": 0.55,
+      "shadow094": [
+        0.20594549256145733,
+        0.21085889453137627,
+        0.5831956129071664
+      ]
     },
     {
       "name": "Leeds United – Fulham",
@@ -2843,19 +2749,19 @@
         "state": "in",
         "teams": "Leeds United – Fulham",
         "eventId": "401879201",
-        "observed": "2026-12-19T17:48:59+01:00",
+        "observed": "2026-12-19T17:53:16+01:00",
         "stats": {
           "shots": [
-            12.0,
+            14.0,
             4.0
           ],
           "target": [
-            5.0,
+            6.0,
             1.0
           ],
           "possession": [
-            54.5,
-            45.5
+            54.1,
+            45.9
           ],
           "corners": [
             4.0,
@@ -2868,10 +2774,10 @@
         },
         "phase": "STATUS_SECOND_HALF",
         "score": [
-          1,
+          2,
           0
         ],
-        "minute": 85,
+        "minute": 90,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2902,14 +2808,14 @@
           ]
         },
         "trend": {
-          "since": 81,
+          "since": 85,
           "delta": {
             "shots": [
-              0.0,
+              2.0,
               0.0
             ],
             "target": [
-              0.0,
+              1.0,
               0.0
             ],
             "corners": [
@@ -2923,49 +2829,7 @@
       "home": "Leeds United",
       "away": "Fulham",
       "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "P",
-              "W",
-              "W"
-            ],
-            "gf": 12,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "P",
-              "R"
-            ],
-            "gf": 10,
-            "ga": 12,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.07333333333333338,
-          0.05166666666666669
-        ],
-        "over": 0.007190984592330176,
-        "both": 0.050354637455143,
-        "score": "1:0",
-        "exact": 0.8824969025845952
-      },
-      "p": [
-        0.9531179470730109,
-        0.04568210633380835,
-        0.0011999465931802444
-      ],
-      "threshold": 0.55
+      "reason": "LIVE poza zakresem minut"
     },
     {
       "name": "Manchester City – Hull City",
@@ -2977,35 +2841,35 @@
         "state": "in",
         "teams": "Manchester City – Hull City",
         "eventId": "401879199",
-        "observed": "2026-12-19T17:49:00+01:00",
+        "observed": "2026-12-19T17:53:17+01:00",
         "stats": {
           "shots": [
-            23.0,
-            4.0
+            24.0,
+            6.0
           ],
           "target": [
             5.0,
-            3.0
+            4.0
           ],
           "possession": [
-            80.1,
-            19.9
+            79.9,
+            20.1
           ],
           "corners": [
             4.0,
             3.0
           ],
           "fouls": [
-            9.0,
+            10.0,
             8.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
         "score": [
           2,
-          0
+          1
         ],
-        "minute": 86,
+        "minute": 90,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -3042,15 +2906,15 @@
           "rain": 0.0
         },
         "trend": {
-          "since": 82,
+          "since": 86,
           "delta": {
             "shots": [
-              2.0,
-              0.0
+              1.0,
+              2.0
             ],
             "target": [
               0.0,
-              0.0
+              1.0
             ],
             "corners": [
               0.0,
@@ -3188,9 +3052,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.352363469884549,
-        0.28594516401179554,
-        0.36169136610365543
+        0.3523712601783347,
+        0.28598919462644895,
+        0.36163954519521635
       ]
     },
     {
@@ -3203,10 +3067,10 @@
         "state": "in",
         "teams": "Burnley – Stoke City",
         "eventId": "401880086",
-        "observed": "2026-12-19T17:48:58+01:00",
+        "observed": "2026-12-19T17:53:16+01:00",
         "stats": {
           "shots": [
-            13.0,
+            15.0,
             15.0
           ],
           "target": [
@@ -3214,16 +3078,16 @@
             11.0
           ],
           "possession": [
-            45.7,
-            54.3
+            46.9,
+            53.1
           ],
           "corners": [
-            4.0,
+            5.0,
             3.0
           ],
           "fouls": [
-            11.0,
-            10.0
+            12.0,
+            11.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
@@ -3231,7 +3095,7 @@
           3,
           3
         ],
-        "minute": 88,
+        "minute": 90,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -3268,18 +3132,18 @@
           "rain": 0.0
         },
         "trend": {
-          "since": 84,
+          "since": 88,
           "delta": {
             "shots": [
-              1.0,
+              2.0,
               0.0
             ],
             "target": [
-              1.0,
+              0.0,
               0.0
             ],
             "corners": [
-              0.0,
+              1.0,
               0.0
             ]
           }
@@ -3301,32 +3165,32 @@
         "state": "in",
         "teams": "Derby County – Lincoln City",
         "eventId": "401880085",
-        "observed": "2026-12-19T17:48:59+01:00",
+        "observed": "2026-12-19T17:53:17+01:00",
         "stats": {
           "shots": [
-            11.0,
+            13.0,
             8.0
           ],
           "target": [
-            2.0,
+            3.0,
             3.0
           ],
           "possession": [
-            57.7,
-            42.3
+            57.4,
+            42.6
           ],
           "corners": [
             5.0,
             7.0
           ],
           "fouls": [
-            8.0,
+            9.0,
             9.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
         "score": [
-          0,
+          1,
           1
         ],
         "minute": 90,
@@ -3364,23 +3228,6 @@
           "temp": 7.9,
           "wind": 7.9,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 86,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -3399,7 +3246,7 @@
         "state": "in",
         "teams": "Middlesbrough – Portsmouth",
         "eventId": "401880084",
-        "observed": "2026-12-19T17:49:00+01:00",
+        "observed": "2026-12-19T17:53:18+01:00",
         "stats": {
           "shots": [
             17.0,
@@ -3410,15 +3257,15 @@
             1.0
           ],
           "possession": [
-            56.6,
-            43.4
+            53.9,
+            46.1
           ],
           "corners": [
             6.0,
             3.0
           ],
           "fouls": [
-            12.0,
+            13.0,
             16.0
           ]
         },
@@ -3462,23 +3309,6 @@
           "temp": 8.0,
           "wind": 6.8,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 86,
-          "delta": {
-            "shots": [
-              1.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -3497,23 +3327,23 @@
         "state": "in",
         "teams": "Norwich City – Wolverhampton Wanderers",
         "eventId": "401880082",
-        "observed": "2026-12-19T17:49:01+01:00",
+        "observed": "2026-12-19T17:53:19+01:00",
         "stats": {
           "shots": [
             7.0,
-            23.0
+            24.0
           ],
           "target": [
             4.0,
-            5.0
+            6.0
           ],
           "possession": [
-            39.0,
-            61.0
+            37.5,
+            62.5
           ],
           "corners": [
             3.0,
-            6.0
+            7.0
           ],
           "fouls": [
             11.0,
@@ -3525,7 +3355,7 @@
           3,
           1
         ],
-        "minute": 87,
+        "minute": 90,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -3562,15 +3392,15 @@
           "rain": 0.0
         },
         "trend": {
-          "since": 83,
+          "since": 87,
           "delta": {
             "shots": [
               0.0,
-              2.0
+              1.0
             ],
             "target": [
               0.0,
-              0.0
+              1.0
             ],
             "corners": [
               0.0,
@@ -3595,7 +3425,7 @@
         "state": "in",
         "teams": "Southampton – Blackburn Rovers",
         "eventId": "401880081",
-        "observed": "2026-12-19T17:49:01+01:00",
+        "observed": "2026-12-19T17:53:20+01:00",
         "stats": {
           "shots": [
             25.0,
@@ -3606,16 +3436,16 @@
             7.0
           ],
           "possession": [
-            54.0,
-            46.0
+            55.3,
+            44.7
           ],
           "corners": [
             7.0,
             5.0
           ],
           "fouls": [
-            14.0,
-            9.0
+            16.0,
+            10.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
@@ -3658,126 +3488,11 @@
           "temp": 9.0,
           "wind": 16.2,
           "rain": 0.08
-        },
-        "trend": {
-          "since": 86,
-          "delta": {
-            "shots": [
-              2.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Southampton",
       "away": "Blackburn Rovers",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Wrexham – Queens Park Rangers",
-      "league": "en.2",
-      "ctx": {
-        "home": "Wrexham",
-        "away": "Queens Park Rangers",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Wrexham – Queens Park Rangers",
-        "eventId": "401880077",
-        "observed": "2026-12-19T17:49:02+01:00",
-        "stats": {
-          "shots": [
-            7.0,
-            15.0
-          ],
-          "target": [
-            4.0,
-            1.0
-          ],
-          "possession": [
-            39.2,
-            60.8
-          ],
-          "corners": [
-            3.0,
-            4.0
-          ],
-          "fouls": [
-            9.0,
-            8.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Anthony Patterson",
-            "Joe Worrall",
-            "Callum Doyle",
-            "Max Cleworth",
-            "Benjamin Whiteman",
-            "George Dobson",
-            "Jacques Ekomie",
-            "Issa Kaboré",
-            "Kieffer Moore",
-            "Nathan Broadhead",
-            "George Thomason"
-          ],
-          "away": [
-            "Pierce Charles",
-            "Ronnie Edwards",
-            "Liam Morrison",
-            "Boy Kemper",
-            "Tariq Lamptey",
-            "Nicolas Madsen",
-            "Jonathan Varane",
-            "Ilias Chair",
-            "Harvey Vale",
-            "Rumarn Burrell",
-            "Richard Kone"
-          ]
-        },
-        "weather": {
-          "city": "Wrexham",
-          "temp": 5.6,
-          "wind": 4.3,
-          "rain": 0.0
-        },
-        "trend": {
-          "since": 87,
-          "delta": {
-            "shots": [
-              0.0,
-              2.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              1.0
-            ]
-          }
-        }
-      },
-      "prices": {},
-      "home": "Wrexham",
-      "away": "Queens Park Rangers",
       "action": "skip",
       "reason": "LIVE poza zakresem minut"
     }
@@ -3787,8 +3502,8 @@
     "de.1",
     "pt.1",
     "it.1",
-    "nl.1",
     "es.1",
+    "nl.1",
     "en.1",
     "en.2"
   ],
@@ -3895,7 +3610,9 @@
         "both": 0.5870808961293,
         "score": "1:1",
         "exact": 0.10594067906663206
-      }
+      },
+      "actual": 1,
+      "result": "1:1"
     },
     {
       "league": "en.1",
@@ -4477,7 +4194,9 @@
         "both": 0.4487362105328291,
         "score": "1:1",
         "exact": 0.13271158847359812
-      }
+      },
+      "actual": 0,
+      "result": "2:1"
     }
   ],
   "minimum": 10000,
@@ -4487,9 +4206,9 @@
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 105,
-    "live": 55,
-    "skipped": 101,
+    "decisions": 123,
+    "live": 64,
+    "skipped": 119,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4930,16 +4649,16 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 12,
-      "misses": 6,
+      "n": 14,
+      "misses": 7,
       "confidentMisses": 0,
-      "brier": 0.66172
+      "brier": 0.67168
     },
     "live": {
-      "n": 0,
-      "misses": 0,
-      "confidentMisses": 0,
-      "brier": null
+      "n": 2,
+      "misses": 1,
+      "confidentMisses": 1,
+      "brier": 0.73073
     },
     "minLive": 100,
     "forward": {}
