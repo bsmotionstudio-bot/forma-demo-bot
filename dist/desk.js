@@ -38,27 +38,69 @@ const todayEvents=()=>robot?.updated?.slice(0,10)===day()?robot.events||[]:[]
 const dateNext=()=>new Date(Date.parse(day())+86400000).toISOString().slice(0,10)
 const titleRow=(a,b,i)=>'<div class="between"><h2>'+a+'</h2><button class="link" onclick="go('+i+')">'+b+' →</button></div>'
 function statusText(){
- let stale=robot&&Date.now()-Date.parse(robot.updated)>1800000
+ let stale=robot&&Date.now()-Date.parse(robot.updated)>600000
  let missing=false;let msg=problem?(robot?'Kopia offline':'Brak połączenia'):!robot?'Pobieranie danych…':robot.paused?'Bot wstrzymany':stale?'Dane opóźnione':missing?'Brak kursów':'Ostatni odczyt'
  return '<div class="between status"><span class="'+(missing||problem||stale||robot?.paused?'amber':'')+'">'+msg+(robot?' · '+esc(when(robot.updated)):'')+'</span><button aria-label="Odśwież dane" onclick="pull()">↻ Odśwież</button></div>'
 }
 async function pull(){
  if(busy)return
+ const previous=robot,oldProblem=problem
  busy=true
  try{
- let r=await fetch(window.ledgerURL+'?v='+Math.floor(Date.now()/120000),{cache:'no-store',signal:AbortSignal.timeout(15000)})
+ let r=await fetch(window.ledgerURL+'?v='+Math.floor(Date.now()/15000),{cache:'no-store',signal:AbortSignal.timeout(15000)})
  if(!r.ok)throw Error()
  let data=await r.json()
  if(!Array.isArray(data.bets)||!Date.parse(data.updated)||!data.bets.every(b=>Number.isInteger(b.stake)&&Array.isArray(b.p)&&typeof b.kick==='string'))throw Error()
- if(!robot||Date.parse(data.updated)>=Date.parse(robot.updated))robot=data
+ if(!robot||Date.parse(data.updated)>Date.parse(robot.updated))robot=data
  problem=''
- try{localStorage.setItem('forma-last',JSON.stringify(robot))}catch{}
+ if(previous!==robot)try{localStorage.setItem('forma-last',JSON.stringify(robot))}catch{}
  }catch{problem='Nie udało się odświeżyć dziennika.'}
  busy=false
- if(page!==9&&!document.querySelector?.('details[open] > form')&&!document.activeElement?.matches('input,textarea,select'))render()
+ refreshView(previous!==robot||oldProblem!==problem)
 }
 try{let last=JSON.parse(localStorage.getItem('forma-last'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
-setInterval(()=>{if(!document.hidden)pull()},120000)
+let pendingView=false,lastViewMinute=-1
+function refreshView(changed){
+ const minute=Math.floor(Date.now()/60000)
+ pendingView ||= changed||lastViewMinute!==minute
+ if(!pendingView||document.querySelector?.('details[open] > form')||document.activeElement?.matches('input,textarea,select'))return
+ pendingView=false
+ lastViewMinute=minute
+ if(page===9)refreshDetail()
+ else render()
+}
+function refreshDetail(){
+ const m=matches[sel],box=$('liveDetail')
+ if(!box||!m)return
+ const e=todayEvents().find(e=>m.date===day()&&e.league===m.code&&e.ctx?.home===m.h&&e.ctx?.away===m.a)
+ box.innerHTML=e?.ctx?.state==='in'?livePanel(e):''
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)pull()})
+window.addEventListener('online',()=>{if(!document.hidden)pull()})
+setInterval(()=>{if(!document.hidden)pull()},15000)
+function expireLive(){
+ for(const box of document.querySelectorAll?.('[data-expiry]')||[]){
+  if(Date.now()>=Number(box.dataset.expiry)){
+   box.textContent='Kurs LIVE wygasł. Czekam na nowy odczyt Betclic.'
+   box.removeAttribute('data-expiry')
+  }
+ }
+}
+setInterval(()=>{if(!document.hidden)expireLive()},1000)
+document.addEventListener('visibilitychange',expireLive)
+function freshOdds(e){
+ const age=Date.now()-Date.parse(e.quoted),od=e.prices?.Betclic
+ return age>=0&&age<(e.ctx?.state==='in'?60000:900000)&&Array.isArray(od)&&od.length===3&&od.every(x=>Number.isFinite(x)&&x>1&&x<1000)
+}
+function livePanel(e){
+ const c=e.ctx
+ let title='<div class="reading"><b>LIVE · '+Number(c.minute)+'′ · '+esc(c.score.join(':'))+'</b><small>Stan z '+esc(when(robot.updated))+' · odczyt okresowy</small>'
+ if(!freshOdds(e))return title+'<small>Brak świeżych kursów Betclic LIVE.</small></div>'
+ const od=e.prices.Betclic,total=od.reduce((s,x)=>s+1/x,0)
+ return '<div data-expiry="'+(Date.parse(e.quoted)+60000)+'">'+title+'<small>Betclic · '+esc(when(e.quoted))+' · 90 min + czas doliczony</small>'+
+ [c.home,'Remis',c.away].map((n,i)=>line(esc(n),od[i].toFixed(2).replace('.',',')+' · '+pc(1/od[i]/total)+(e.metrics?.liveEdge?' · '+(e.metrics.liveEdge[i]>0?'+':'')+(100*e.metrics.liveEdge[i]).toFixed(1).replace('.',',')+' p.p.':''))).join('')+
+ '<small>Procenty z kursów po odjęciu marży. Różnica w p.p. to prognoza modelu minus szansa z kursu.</small></div></div>'
+}
 function pickLabel(l){
  return esc(['1 · Wygra '+l.home,'X · Remis','2 · Wygra '+l.away][l.side])
 }
@@ -80,12 +122,12 @@ function insight(e){
  let c=e.ctx,p=e.p
  if(!p||!c?.home)return ''
  let k=p.indexOf(Math.max(...p)),label=pickLabel({home:c.home,away:c.away,side:k})
- let valid=e.prices?.Betclic&&Date.now()-Date.parse(e.quoted)<(c.state==='in'?60000:900000)
+ let valid=freshOdds(e)
  let form=e.metrics?.form||[]
  let result='<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<.55?'Poniżej progu symulacji 55%':'Próg modelu osiągnięty')+'</small></div>'+
  '<details><summary>Forma drużyn</summary>'+(form.length?form.map((x,i)=>'<p><b>'+esc(i?c.away:c.home)+'</b><br>'+esc(x.last.join(' · '))+'<br>Gole '+Number(x.gf)+' : '+Number(x.ga)+' w '+Number(x.n)+' meczach</p>').join('')+'<small>Od najnowszego · W wygrana, R remis, P porażka</small>':'<p>Brak historii spotkań.</p>')+'</details>'+
  (!c.lineups?'<p>Składy niepotwierdzone.</p>':'')+(!c.weather?'<small>Brak danych pogodowych.</small>':'')+
- (valid?line('Betclic · 1 / X / 2',esc(e.prices.Betclic.join(' / '))):'<p>Brak aktualnego kursu Betclic.</p>')
+ (c.state==='in'?'':valid?line('Betclic · 1 / X / 2',esc(e.prices.Betclic.join(' / '))):'<p>Brak aktualnego kursu Betclic.</p>')
  if(c.state!=='pre'||!c.start||db.paused)return result
  return result+'<details><summary>Moja symulacja · Betclic</summary><form onsubmit="manualBet(event)"><input type="hidden" name="match" value="'+esc(e.name)+'"><input type="hidden" name="league" value="'+esc(e.league)+'"><label>Wynik po 90 minutach<select name="side" onchange="this.form.elements.price.value=this.selectedOptions[0].dataset.od">'+[0,1,2].map(i=>'<option value="'+i+'" data-od="'+(valid?Number(e.prices.Betclic[i]):'')+'" '+(k===i?'selected':'')+'>'+pickLabel({home:c.home,away:c.away,side:i})+'</option>').join('')+'</select></label><div class="duo"><label>Kurs Betclic<input required name="price" inputmode="decimal" value="'+(valid?Number(e.prices.Betclic[k]):'')+'"></label><label>Stawka demo (zł)<input required type="number" step="0.01" min="1" name="amount"></label></div><small>Saldo lokalne '+fmt(balance())+' · tylko na tym urządzeniu</small><button>Zapisz typ demo</button></form></details>'
 }
@@ -107,10 +149,10 @@ function matchRow(e){
  let c=e.ctx||{},m=e.metrics,w=c.weather,live=c.state==='in',p=e.p
  let desc=live?Number(c.minute)+'′ · '+esc(c.score.join(':')):e.result?esc(e.result):esc(c.start||e.kick||'—')
  let code=divisions[e.league]||e.l||'Inne'
- return '<details class="event"><summary><span class="'+(live?'green':'')+'">'+desc+'</span><div><b>'+esc(e.name||e.home+' – '+e.away)+'</b><small>'+esc(code)+(e.fixture?' · '+esc(e.fixture):'')+'</small></div></summary>'+
+ return '<details class="event" data-match="'+esc(JSON.stringify([e.league,e.name,e.fixture,e.at]))+'"><summary><span class="'+(live?'green':'')+'">'+desc+'</span><div><b>'+esc(e.name||e.home+' – '+e.away)+'</b><small>'+esc(code)+(e.fixture?' · '+esc(e.fixture):'')+'</small></div></summary>'+
  (p?'<div class="grid odds">'+['Gospodarze','Remis','Goście'].map((s,i)=>tile(s,pc(p[i]))).join('')+'</div>':'<p>Za mało danych do prognozy.</p>')+extraB(m)+
  (p&&Math.max(...p)<.55&&!e.result&&!e.at?'<small>Najwyższa ocena '+pc(Math.max(...p))+' · poniżej progu 55%</small>':'')+
- insight(e)+
+ (live?livePanel(e):'')+insight(e)+
  (w?'<p>'+esc(w.city+' · '+w.temp+' °C · wiatr '+w.wind+' km/h')+'</p>':'')+
  (c.lineups?'<details><summary>Składy</summary><p>'+esc(c.lineups.home.join(', '))+'</p><p>'+esc(c.lineups.away.join(', '))+'</p></details>':'')+
  (e.at?'<small>Prognoza z '+esc(when(e.at))+'</small>':'')+
@@ -148,9 +190,9 @@ function render(){
  if(document.documentElement)document.documentElement.dataset.theme=localStorage.theme||'dark'
  const ids=[1,0,7,3]
  $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2?1:page===8?7:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+['Start','Mecze','Bot','Statystyki'][i]+'</button>').join('')
- const expanded=[...document.querySelectorAll?.('main details[open]')||[]].map(d=>d.querySelector('summary').textContent)
- $('app').innerHTML=page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><section id="detail"></section>':settings()
+ const expanded=[...document.querySelectorAll?.('main details[open]')||[]].map(d=>d.dataset.match||d.querySelector('summary').textContent)
+ $('app').innerHTML=page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
  if(page===0)list()
- if(page===9)detail()
- if(expanded.length)for(let d of document.querySelectorAll('main details'))if(expanded.includes(d.querySelector('summary').textContent))d.open=true
+ if(page===9){detail();refreshDetail()}
+ if(expanded.length)for(let d of document.querySelectorAll('main details'))if(expanded.includes(d.dataset.match||d.querySelector('summary').textContent))d.open=true
 }

@@ -49,6 +49,14 @@ run(a,leagues,o,t.replace(minute=47),False,live,[r])
 assert not a['bets']
 run(a,leagues,o,t,False,live,[r])
 assert a['bets'][0]['book']=='Betclic'
+assert abs(sum(a['events'][0]['metrics']['liveEdge']))<.0001
+for bad in (dict(r,minute=61),dict(r,score=[1,0]),dict(r,active=False),dict(r,at=t.replace(minute=46).isoformat()),dict(r,live=False)):
+ trial={'bets':[]}
+ run(trial,leagues,o,t,False,live,[bad])
+ assert not trial['bets'] and not trial['events'][0]['prices']
+trial={'bets':[]}
+run(trial,leagues,o,t,False,live,[r,dict(r,odds=[1.11,9,24])])
+assert not trial['bets']
 print('AKO / LIVE OK')
 assert not offers(s.replace('Mecz 1','1. połowa 1'),'2026-12-18')
 many={};prices={}

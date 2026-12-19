@@ -216,9 +216,9 @@ def quotes(feed,code,m,now,ctx):
    kick=datetime.fromisoformat(r['kick'])
    if not kick.tzinfo or kick.astimezone(zone).date()!=now.date():continue
    t=kick.astimezone(zone).strftime('%H:%M')
-   if live and (r['score']!=ctx['score'] or abs(r['minute']-ctx['minute'])>1 or t!=ctx['start']):continue
+   if live and (type(r['minute']) is not int or r['score']!=ctx['score'] or abs(r['minute']-ctx['minute'])>1 or t!=ctx['start']):continue
    odds=r['odds']
-   if len(odds)==3 and all(type(x) in (float,int) and 1<x<1000 for x in odds):yield r['book'],str(r['id']),odds,t,r['at']
+   if isinstance(odds,list) and len(odds)==3 and all(type(x) in (float,int) and 1<x<1000 for x in odds):yield r['book'],str(r['id']),odds,t,r['at']
   except (ValueError,TypeError,KeyError):continue
 
 def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
@@ -242,6 +242,11 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
    options=list(quotes(feed,code,m,now,ctx))
    if contexts is None and not live and market.get(key(m)):options.append(('Betclic',*market[key(m)],at))
    valid=[]
+   if live and len(options)>1:
+    latest=max(datetime.fromisoformat(x[4]) for x in options)
+    options=[x for x in options if datetime.fromisoformat(x[4])==latest]
+    if len(options)>1:
+     options=[];skip('Sprzeczne kursy LIVE')
    for book,num,od,t,stamp in options:
     if any(not 1<x<1000 for x in od) or not .97<sum(1/x for x in od)<1.35:continue
     if ctx.get('start',t)!=t:continue
@@ -252,6 +257,10 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
    try:p=predict(past,m,ctx,ev['metrics'])
    except ValueError:skip('Mniej niż 8 meczów historii');continue
    ev['p']=p
+   if live and valid:
+    odds=valid[0][2]
+    total=sum(1/x for x in odds)
+    ev['metrics']['liveEdge']=[round(prob-1/x/total,5) for prob,x in zip(p,odds)]
    if not valid:skip('Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub mniej niż 5 min do startu');continue
    k=p.index(max(p))
    if paused or (code,date,m['team1'],m['team2']) in used:continue
@@ -261,7 +270,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.0 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.1 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -323,5 +332,5 @@ if __name__=='__main__':
  now=clock()
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed)
- d.update(errors=errors,provider="Betclic",connected=bool(api or url),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
+ d.update(errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

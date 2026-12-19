@@ -18,6 +18,13 @@ for(let m of read('dist/index.html').matchAll(/<script([^>]*)>(.*?)<\/script>/gs
 ctx.assert=assert
 vm.runInContext(`(async()=>{
  await pull();assert(robot)
+let ev={ctx:{state:'in',home:'A',away:'B',minute:65,score:[2,1]},metrics:{liveEdge:[.03,-.02,-.01]},prices:{Betclic:[1.5,4,6]},quoted:new Date().toISOString()}
+assert(livePanel(ev).includes('+3,0 p.p.'))
+ev.quoted=new Date(Date.now()-61000).toISOString()
+assert(!freshOdds(ev))
+ev.quoted=new Date(Date.now()+61000).toISOString()
+assert(!freshOdds(ev))
+
  await fetchLeague(false)
  assert.equal(seasons.size,codes.length)
  for(let i of [1,0,7,8,3,5,2,9])go(i)
@@ -32,3 +39,4 @@ vm.runInContext(`(async()=>{
  assert.equal(seasons.size,codes.length)
  console.log('OK: wszystkie ligi i widoki')
 })()`,ctx).catch(e=>{console.error(e);process.exitCode=1})
+
