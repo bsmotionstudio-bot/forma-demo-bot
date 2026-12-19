@@ -57,7 +57,9 @@
             "start": "18:45",
             "state": "pre",
             "teams": "Fortuna Sittard – Sparta Rotterdam"
-          }
+          },
+          "actual": 2,
+          "result": "1:2"
         }
       ],
       "kick": "2026-12-19T18:45",
@@ -1681,7 +1683,9 @@
               "wind": 10.9,
               "rain": 0.0
             }
-          }
+          },
+          "actual": 0,
+          "result": "2:0"
         }
       ],
       "kick": "2026-12-19T18:00",
@@ -1690,7 +1694,10 @@
       "p": [],
       "od": 1.9584,
       "book": "FORMA · kurs modelowy",
-      "stake": 10000
+      "stake": 10000,
+      "result": "Nietrafiony",
+      "closed": "2026-12-19",
+      "ret": 0
     },
     {
       "name": "Osasuna – Villarreal",
@@ -1784,7 +1791,11 @@
           "rain": 0.0
         }
       },
-      "stake": 12500
+      "stake": 12500,
+      "actual": 2,
+      "result": "1:3",
+      "closed": "2026-12-19",
+      "ret": 17500
     },
     {
       "name": "Liverpool – Tottenham Hotspur",
@@ -1878,17 +1889,114 @@
           "rain": 0.0
         }
       },
+      "stake": 15000,
+      "actual": 0,
+      "result": "2:1",
+      "closed": "2026-12-19",
+      "ret": 19800
+    },
+    {
+      "name": "Alverca – Gil Vicente",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "fixture": "2026-12-19",
+      "date": "2026-12-19",
+      "at": "2026-12-19T20:49:52+01:00",
+      "kick": "2026-12-19T19:00",
+      "league": "pt.1",
+      "sts": "('pt.1', '2026-12-19', ('alverca', 'gil vicente'))",
+      "book": "FORMA · kurs modelowy",
+      "quoted": "2026-12-19T20:49:52+01:00",
+      "side": 1,
+      "p": [
+        0.0912974744479556,
+        0.8474759048775535,
+        0.06122662067449084
+      ],
+      "od": 1.18,
+      "version": "Poisson 2 LIVE",
+      "ctx": {
+        "home": "Alverca",
+        "away": "Gil Vicente",
+        "start": "19:00",
+        "state": "in",
+        "teams": "Alverca – Gil Vicente",
+        "eventId": "401885366",
+        "observed": "2026-12-19T20:49:51+01:00",
+        "stats": {
+          "shots": [
+            15.0,
+            7.0
+          ],
+          "target": [
+            3.0,
+            2.0
+          ],
+          "possession": [
+            44.8,
+            55.2
+          ],
+          "corners": [
+            5.0,
+            3.0
+          ],
+          "fouls": [
+            14.0,
+            13.0
+          ]
+        },
+        "phase": "STATUS_SECOND_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 84,
+        "summaryState": "missing",
+        "lineups": {
+          "home": [
+            "Matheus Mendes",
+            "Sergi Gómez",
+            "Julián Martinez",
+            "Steven Baseya",
+            "Ian Luccas",
+            "Davy Gui",
+            "Isaac James",
+            "Diogo Spencer",
+            "Dawda Camara",
+            "Chiquinho",
+            "André Vidigal"
+          ],
+          "away": [
+            "Lucão",
+            "Buatu",
+            "Antonio Espigares",
+            "David Moreira",
+            "José Silva",
+            "Zé Carlos",
+            "Gil Martins",
+            "Santi García",
+            "Walace França",
+            "Agustín Moreira",
+            "Murilo"
+          ]
+        },
+        "weather": {
+          "city": "Alverca do Ribatejo",
+          "temp": 12.3,
+          "wind": 24.1,
+          "rain": 0.0
+        }
+      },
       "stake": 15000
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T20:18:38+01:00",
+  "updated": "2026-12-19T20:49:52+01:00",
   "paused": false,
   "reasons": {
-    "Poniżej progu modelu": 4,
-    "LIVE poza zakresem minut": 2,
-    "Mecz już na kuponie": 3
+    "Poniżej progu modelu": 3,
+    "Mecz już na kuponie": 1
   },
   "errors": [],
   "offers": 0,
@@ -1900,42 +2008,65 @@
         "home": "AS Roma",
         "away": "Juventus",
         "start": "20:45",
-        "state": "pre",
+        "state": "in",
         "teams": "AS Roma – Juventus",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.05,
-            3.25,
-            3.5
+        "eventId": "401874813",
+        "observed": "2026-12-19T20:49:51+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            57.7,
+            42.3
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            1.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 4,
+        "summaryState": "missing",
         "lineups": {
           "home": [
             "Mile Svilar",
+            "Evan Ndicka",
+            "Mario Hermoso",
+            "Leonardo Balerdi",
+            "Bryan Cristante",
             "Marten de Roon",
             "Devyne Rensch",
             "Emanuele Lulli",
-            "Paulo Dybala",
-            "Leonardo Balerdi",
-            "Bryan Cristante",
-            "Matìas Soulè",
             "Donyell Malen",
-            "Mario Hermoso",
-            "Evan Ndicka"
+            "Matìas Soulè",
+            "Paulo Dybala"
           ],
           "away": [
             "Guglielmo Vicario",
-            "Pierre Kalulu",
             "Bremer",
             "Jhon Lucumí",
-            "Nico González",
-            "Andrea Cambiaso",
-            "Randal Kolo Muani",
+            "Pierre Kalulu",
             "Teun Koopmeiners",
             "Weston McKennie",
+            "Andrea Cambiaso",
             "Zeki Çelik",
-            "Nick Woltemade"
+            "Nick Woltemade",
+            "Randal Kolo Muani",
+            "Nico González"
           ]
         }
       },
@@ -1972,367 +2103,26 @@
           }
         ],
         "rates": [
-          1.906666666666667,
-          1.17
+          1.8219259259259264,
+          1.1179999999999999
         ],
-        "over": 0.5937652157020954,
-        "both": 0.5871709570510946,
+        "over": 0.5632169980271277,
+        "both": 0.5642226360172885,
         "score": "1:1",
-        "exact": 0.10286823298692126,
-        "models": {
-          "elo": [
-            0.5021760711346261,
-            0.2479585506398726,
-            0.24986537822550114
-          ],
-          "dc": [
-            0.5372921189620549,
-            0.23920050741193571,
-            0.22350737362600948
-          ],
-          "calibrated": [
-            0.5834843152489867,
-            0.2034087523640855,
-            0.21310693238692782
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.5455215776010084,
-          0.2227415901340282,
-          0.23173683226496306
-        ],
-        "ensemble": [
-          0.5439436985910078,
-          0.229441057280797,
-          0.22661524412819511
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.71,
-          1.14
-        ]
+        "exact": 0.1076908767181074
       },
       "p": [
-        0.5455215776010084,
-        0.2227415901340282,
-        0.23173683226496306
+        0.5384273805791014,
+        0.2295275788437794,
+        0.23204504057711905
       ],
       "threshold": 0.55,
-      "shadow094": [
-        0.5999336773881931,
-        0.21211745460448064,
-        0.1879488680073261
-      ],
       "explanation": {
-        "support": [
-          "Forma domowa / wyjazdowa: przewaga"
-        ],
+        "support": [],
         "risks": [
-          "Różnica względem progu -0.4 p.p.",
+          "Różnica względem progu -1.2 p.p.",
           "Brak pogody"
         ]
-      }
-    },
-    {
-      "name": "Liverpool – Tottenham Hotspur",
-      "league": "en.1",
-      "ctx": {
-        "home": "Liverpool",
-        "away": "Tottenham Hotspur",
-        "start": "18:30",
-        "state": "in",
-        "teams": "Liverpool – Tottenham Hotspur",
-        "eventId": "401879200",
-        "observed": "2026-12-19T20:18:36+01:00",
-        "stats": {
-          "shots": [
-            21.0,
-            16.0
-          ],
-          "target": [
-            7.0,
-            5.0
-          ],
-          "possession": [
-            47.2,
-            52.8
-          ],
-          "corners": [
-            7.0,
-            4.0
-          ],
-          "fouls": [
-            13.0,
-            12.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Alisson Becker",
-            "Jérémy Jacquet",
-            "Ronald Araujo",
-            "Milos Kerkez",
-            "Dominik Szoboszlai",
-            "Florian Wirtz",
-            "Trey Nyoni",
-            "Alexis Mac Allister",
-            "Alexander Isak",
-            "Cody Gakpo",
-            "Bradley Barcola"
-          ],
-          "away": [
-            "Antonín Kinsky",
-            "Micky van de Ven",
-            "Jan Paul van Hecke",
-            "Andy Robertson",
-            "Pedro Porro",
-            "James Maddison",
-            "Mateus Fernandes",
-            "Sandro Tonali",
-            "Dominic Solanke",
-            "Mathys Tel",
-            "Mohammed Kudus"
-          ]
-        },
-        "weather": {
-          "city": "Liverpool",
-          "temp": 7.6,
-          "wind": 4.3,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut",
-      "explanation": {
-        "support": [],
-        "risks": []
-      }
-    },
-    {
-      "name": "RB Leipzig – Borussia Dortmund",
-      "league": "de.1",
-      "ctx": {
-        "home": "RB Leipzig",
-        "away": "Borussia Dortmund",
-        "start": "18:30",
-        "state": "in",
-        "teams": "RB Leipzig – Borussia Dortmund",
-        "eventId": "401884699",
-        "observed": "2026-12-19T20:18:36+01:00",
-        "stats": {
-          "shots": [
-            22.0,
-            7.0
-          ],
-          "target": [
-            7.0,
-            0.0
-          ],
-          "possession": [
-            64.0,
-            36.0
-          ],
-          "corners": [
-            7.0,
-            3.0
-          ],
-          "fouls": [
-            10.0,
-            13.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          0
-        ],
-        "minute": 88,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Maarten Vandevoordt",
-            "Castello Lukeba",
-            "Willi Orbán",
-            "David Raum",
-            "Benjamin Henrichs",
-            "Christoph Baumgartner",
-            "Neil El Aynaoui",
-            "Ezechiel Banzuzi",
-            "Christopher Nkunku",
-            "Antonio Nusa",
-            "Brajan Gruda"
-          ],
-          "away": [
-            "Alexander Meyer",
-            "Waldemar Anton",
-            "Nico Schlotterbeck",
-            "Kouakou Gadou",
-            "Jobe Bellingham",
-            "Carney Chukwuemeka",
-            "Joey Veerman",
-            "Maximilian Beier",
-            "Julian Ryerson",
-            "Fábio Silva",
-            "Serhou Guirassy"
-          ]
-        },
-        "weather": {
-          "city": "Leipzig",
-          "temp": 6.6,
-          "wind": 11.6,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut",
-      "explanation": {
-        "support": [],
-        "risks": []
-      }
-    },
-    {
-      "name": "Fortuna Sittard – Sparta Rotterdam",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Fortuna Sittard",
-        "away": "Sparta Rotterdam",
-        "start": "18:45",
-        "state": "in",
-        "teams": "Fortuna Sittard – Sparta Rotterdam",
-        "eventId": "401875508",
-        "observed": "2026-12-19T20:18:36+01:00",
-        "stats": {
-          "shots": [
-            8.0,
-            8.0
-          ],
-          "target": [
-            2.0,
-            4.0
-          ],
-          "possession": [
-            36.6,
-            63.4
-          ],
-          "corners": [
-            8.0,
-            4.0
-          ],
-          "fouls": [
-            7.0,
-            8.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 76,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Mattijs Branderhorst",
-            "Iván Márquez",
-            "Syb van Ottele",
-            "Nick De Groot",
-            "Ivo Pinto",
-            "Sven Simons",
-            "Daley Sinkgraven",
-            "Moussa Gbemou",
-            "Anthony Descotte",
-            "Kristoffer Peterson",
-            "Mohamed Ihattaren"
-          ],
-          "away": [
-            "Filip Bednarek",
-            "Bruno Martins Indi",
-            "Nick Verschuren",
-            "Bas Kuipers",
-            "Boyd Reith",
-            "Robin Van Cruijsen",
-            "Jens Toornstra",
-            "Marvin Young",
-            "Milan Zonneveld",
-            "Isaac Babadi",
-            "Shunsuke Mito"
-          ]
-        },
-        "weather": {
-          "city": "Sittard",
-          "temp": 8.7,
-          "wind": 14.8,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Fortuna Sittard",
-      "away": "Sparta Rotterdam",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 10,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "P",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 30,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.29659259259259263,
-          0.168
-        ],
-        "over": 0.3716089357793899,
-        "both": 0.9999999999999992,
-        "score": "1:1",
-        "exact": 0.6283910642206099
-      },
-      "p": [
-        0.22214309434186602,
-        0.6600944610607253,
-        0.11776244459740837
-      ],
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Różnica względem progu +11.0 p.p."
-        ],
-        "risks": []
       }
     },
     {
@@ -2347,9 +2137,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.75,
+            2.9,
             3.6,
-            2.4
+            2.3
           ]
         },
         "lineups": {
@@ -2382,8 +2172,8 @@
         },
         "weather": {
           "city": "Utrecht",
-          "temp": 8.2,
-          "wind": 14.8,
+          "temp": 7.8,
+          "wind": 11.9,
           "rain": 0.0
         }
       },
@@ -2452,9 +2242,9 @@
           0.4908512804945509
         ],
         "ensemble": [
-          0.28826515282205734,
-          0.23760056430680862,
-          0.4741342828711339
+          0.2882629434846381,
+          0.23760902978114595,
+          0.47412802673421583
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2470,9 +2260,9 @@
       ],
       "threshold": 0.5,
       "shadow094": [
-        0.20594428971291556,
-        0.21088735278360973,
-        0.5831683575034747
+        0.20590843123303942,
+        0.21077997448191207,
+        0.5833115942850485
       ],
       "explanation": {
         "support": [
@@ -2481,136 +2271,6 @@
         "risks": [
           "Różnica względem progu -0.9 p.p."
         ]
-      }
-    },
-    {
-      "name": "Osasuna – Villarreal",
-      "league": "es.1",
-      "ctx": {
-        "home": "Osasuna",
-        "away": "Villarreal",
-        "start": "18:30",
-        "state": "in",
-        "teams": "Osasuna – Villarreal",
-        "eventId": "401882760",
-        "observed": "2026-12-19T20:18:36+01:00",
-        "stats": {
-          "shots": [
-            12.0,
-            12.0
-          ],
-          "target": [
-            5.0,
-            6.0
-          ],
-          "possession": [
-            36.4,
-            63.6
-          ],
-          "corners": [
-            2.0,
-            5.0
-          ],
-          "fouls": [
-            11.0,
-            16.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          3
-        ],
-        "minute": 84,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Sergio Herrera",
-            "Enzo Boyomo",
-            "Alejandro Catena",
-            "Diego Rico",
-            "Valentin Rosier",
-            "Aimar Oroz",
-            "Moi Gómez",
-            "Jon Moncayola",
-            "Ante Budimir",
-            "Raúl Moro",
-            "Rubén García"
-          ],
-          "away": [
-            "Luiz Júnior",
-            "Logan Costa",
-            "Santiago Mouriño",
-            "Sergi Cardona",
-            "Alex Freeman",
-            "Santi Comesaña",
-            "Pape Gueye",
-            "Carlos Romero",
-            "Nicolas Pépé",
-            "Georges Mikautadze",
-            "Alberto Moleiro"
-          ]
-        },
-        "weather": {
-          "city": "Pamplona",
-          "temp": 7.5,
-          "wind": 9.2,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "R",
-              "W",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 17,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 16,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.0782222222222222,
-          0.08999999999999998
-        ],
-        "over": 0.9999999999999998,
-        "both": 0.9999999999999998,
-        "score": "1:3",
-        "exact": 0.8451659991483391
-      },
-      "p": [
-        6.887876376057772e-05,
-        0.002591738418531292,
-        0.997339382817708
-      ],
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Różnica względem progu +44.7 p.p.",
-          "Typowana drużyna prowadzi"
-        ],
-        "risks": []
       }
     },
     {
@@ -2660,8 +2320,8 @@
         },
         "weather": {
           "city": "Barcelona",
-          "temp": 14.5,
-          "wind": 10.5,
+          "temp": 14.4,
+          "wind": 10.0,
           "rain": 0.08
         }
       },
@@ -2770,27 +2430,27 @@
         "state": "in",
         "teams": "Alverca – Gil Vicente",
         "eventId": "401885366",
-        "observed": "2026-12-19T20:18:36+01:00",
+        "observed": "2026-12-19T20:49:51+01:00",
         "stats": {
           "shots": [
-            7.0,
-            6.0
+            15.0,
+            7.0
           ],
           "target": [
-            2.0,
+            3.0,
             2.0
           ],
           "possession": [
-            39.3,
-            60.7
+            44.8,
+            55.2
           ],
           "corners": [
-            1.0,
-            1.0
+            5.0,
+            3.0
           ],
           "fouls": [
-            9.0,
-            6.0
+            14.0,
+            13.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
@@ -2798,7 +2458,7 @@
           0,
           0
         ],
-        "minute": 53,
+        "minute": 84,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2831,15 +2491,15 @@
         "weather": {
           "city": "Alverca do Ribatejo",
           "temp": 12.3,
-          "wind": 23.8,
+          "wind": 24.1,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Alverca",
       "away": "Gil Vicente",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
+      "action": "demo",
+      "reason": "Próg i warunki symulacji spełnione",
       "metrics": {
         "form": [
           {
@@ -2868,25 +2528,35 @@
           }
         ],
         "rates": [
-          0.6331111111111111,
-          0.4316666666666666
+          0.10266666666666664,
+          0.06999999999999998
         ],
-        "over": 0.0925940642793912,
-        "both": 0.1644412300401526,
+        "over": 0.0007541855968056647,
+        "both": 0.006596488282271985,
         "score": "0:0",
-        "exact": 0.34480446946959786
+        "exact": 0.8414180407846316
       },
       "p": [
-        0.34352354052205514,
-        0.4456742637774305,
-        0.2108021957005143
+        0.0912974744479556,
+        0.8474759048775535,
+        0.06122662067449084
       ],
       "threshold": 0.55,
+      "candidate": {
+        "side": 1,
+        "book": "FORMA · kurs modelowy",
+        "od": 1.18
+      },
+      "ticketAt": "2026-12-19T20:49:52+01:00",
+      "stake": 15000,
+      "combinedOdds": 1.18,
+      "legs": 1,
+      "availableBefore": 73125,
       "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -10.4 p.p."
-        ]
+        "support": [
+          "Różnica względem progu +29.7 p.p."
+        ],
+        "risks": []
       }
     },
     {
@@ -2901,9 +2571,37 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.1,
+            2.25,
             3.3,
-            3.6
+            3.25
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Ignacio De Arruabarrena",
+            "José Fontán",
+            "Javi Sánchez",
+            "Orest Lebedenko",
+            "Leo Shahar",
+            "Lee Hyun-Ju",
+            "Taichi Fukui",
+            "Espen Van Ee",
+            "Barbero",
+            "Gabrijel Rukavina",
+            "Alfonso Trezza"
+          ],
+          "away": [
+            "Patrick Sequeira",
+            "David Sousa",
+            "Kaly",
+            "Pedro Rosas",
+            "André Geraldes",
+            "João Rêgo",
+            "Silvi Clua",
+            "Lawrence Ofori",
+            "Cassiano",
+            "Jeremy Livolant",
+            "Mohamed Salah El Boukammiri"
           ]
         }
       },
@@ -2972,9 +2670,9 @@
           0.2674843746662032
         ],
         "ensemble": [
-          0.4792938015614781,
-          0.273768770981499,
-          0.24693742745702293
+          0.4792798576404589,
+          0.2737815765146159,
+          0.24693856584492524
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2990,9 +2688,9 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.46930947648354765,
-        0.2943008311265743,
-        0.236389692389878
+        0.46932253667293694,
+        0.2941743947293233,
+        0.23650306859773979
       ],
       "explanation": {
         "support": [
@@ -3000,18 +2698,17 @@
         ],
         "risks": [
           "Różnica względem progu -10.7 p.p.",
-          "Brak potwierdzonych składów",
           "Brak pogody"
         ]
       }
     }
   ],
   "leagues": [
-    "fr.1",
-    "en.2",
-    "it.1",
-    "en.1",
     "de.1",
+    "en.1",
+    "en.2",
+    "fr.1",
+    "it.1",
     "nl.1",
     "es.1",
     "pt.1"
@@ -3059,7 +2756,9 @@
         "both": 0.5622850040852877,
         "score": "1:1",
         "exact": 0.10389763859490946
-      }
+      },
+      "actual": 2,
+      "result": "1:2"
     },
     {
       "league": "nl.1",
@@ -3187,7 +2886,9 @@
         "both": 0.4705173450992853,
         "score": "1:1",
         "exact": 0.13199125282521795
-      }
+      },
+      "actual": 0,
+      "result": "2:1"
     },
     {
       "league": "pt.1",
@@ -3291,7 +2992,9 @@
         "both": 0.5116174867749046,
         "score": "1:1",
         "exact": 0.12702389762610025
-      }
+      },
+      "actual": 2,
+      "result": "1:3"
     },
     {
       "league": "es.1",
@@ -3483,7 +3186,9 @@
         "both": 0.6258154509269583,
         "score": "1:1",
         "exact": 0.10423612855719049
-      }
+      },
+      "actual": 0,
+      "result": "2:0"
     },
     {
       "league": "en.2",
@@ -3735,9 +3440,9 @@
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 205,
-    "live": 101,
-    "skipped": 197,
+    "decisions": 210,
+    "live": 103,
+    "skipped": 201,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4178,23 +3883,23 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 24,
-      "misses": 11,
+      "n": 28,
+      "misses": 12,
       "confidentMisses": 0,
-      "brier": 0.64048
+      "brier": 0.63941
     },
     "live": {
-      "n": 12,
-      "misses": 6,
+      "n": 16,
+      "misses": 7,
       "confidentMisses": 3,
-      "brier": 0.56457
+      "brier": 0.56443
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 1,
-        "base": 0.834477,
-        "candidate": 0.856728
+        "n": 5,
+        "base": 0.673255,
+        "candidate": 0.689346
       }
     }
   },
@@ -4228,29 +3933,29 @@
   "review": {
     "groups": {
       "pre": {
-        "n": 24,
-        "miss": 11,
-        "confidence": 0.4462320529433945
+        "n": 28,
+        "miss": 12,
+        "confidence": 0.4473865770419187
       },
       "live": {
-        "n": 22,
-        "miss": 8,
-        "confidence": 0.7435278393315173
+        "n": 26,
+        "miss": 9,
+        "confidence": 0.705282319323053
       },
       "ticket": {
-        "n": 21,
-        "miss": 7,
-        "confidence": 0.7236099876135378
-      },
-      "leading": {
-        "n": 18,
-        "miss": 6,
-        "confidence": 0.7829147606997436
+        "n": 25,
+        "miss": 8,
+        "confidence": 0.7172364219103113
       },
       "early": {
-        "n": 7,
-        "miss": 4,
-        "confidence": 0.6847965557724642
+        "n": 11,
+        "miss": 5,
+        "confidence": 0.6157548843193859
+      },
+      "leading": {
+        "n": 19,
+        "miss": 6,
+        "confidence": 0.7783246031684811
       },
       "skipped": {
         "n": 3,
@@ -4258,9 +3963,9 @@
         "confidence": 0.4072793395373644
       },
       "high": {
-        "n": 12,
+        "n": 14,
         "miss": 4,
-        "confidence": 0.8159442401630068
+        "confidence": 0.804589145384948
       },
       "late": {
         "n": 15,
@@ -4268,11 +3973,35 @@
         "confidence": 0.7709357716590755
       }
     },
-    "pairs": 22,
-    "better": 15,
-    "worse": 7,
+    "pairs": 26,
+    "better": 17,
+    "worse": 9,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2026-12-19",
+        "home": "Fortuna Sittard",
+        "away": "Sparta Rotterdam",
+        "actual": 2,
+        "pre": {
+          "side": 0,
+          "prob": 0.5664818868345467,
+          "error": 0.991464
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.5233421764656297,
+          "error": 0.962948,
+          "minute": 20
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.5664818868345467,
+          "error": 0.991464
+        },
+        "notes": [],
+        "reason": null
+      },
       {
         "date": "2026-12-19",
         "home": "Excelsior",
@@ -4387,6 +4116,33 @@
         },
         "notes": [],
         "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Osasuna",
+        "away": "Villarreal",
+        "actual": 2,
+        "pre": {
+          "side": 2,
+          "prob": 0.40822403365809523,
+          "error": 0.526932
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.3929806568184007,
+          "error": 0.553011,
+          "minute": 12
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.7132350779458915,
+          "error": 0.130572
+        },
+        "notes": [
+          "Różnica względem progu +16.3 p.p.",
+          "Typowana drużyna prowadzi"
+        ],
+        "reason": "Próg i warunki symulacji spełnione"
       },
       {
         "date": "2026-12-19",
@@ -4674,6 +4430,33 @@
       },
       {
         "date": "2026-12-19",
+        "home": "Liverpool",
+        "away": "Tottenham Hotspur",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.38370650514469634,
+          "error": 0.571116
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.3677032362162095,
+          "error": 0.599786,
+          "minute": 13
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.7596820754872955,
+          "error": 0.09739
+        },
+        "notes": [
+          "Różnica względem progu +21.0 p.p.",
+          "Typowana drużyna prowadzi"
+        ],
+        "reason": "Próg i warunki symulacji spełnione"
+      },
+      {
+        "date": "2026-12-19",
         "home": "Leeds United",
         "away": "Fulham",
         "actual": 0,
@@ -4767,6 +4550,33 @@
         },
         "notes": [],
         "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.4588424608949178,
+          "error": 0.442285
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.6957017676057551,
+          "error": 0.140287,
+          "minute": 13
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.6957017676057551,
+          "error": 0.140287
+        },
+        "notes": [
+          "Różnica względem progu +14.6 p.p.",
+          "Typowana drużyna prowadzi"
+        ],
+        "reason": "Próg i warunki symulacji spełnione"
       },
       {
         "date": "2026-12-19",
