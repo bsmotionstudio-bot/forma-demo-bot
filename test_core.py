@@ -18,3 +18,11 @@ with TemporaryDirectory() as root:
     assert len(list(Path(root).glob('*.json')))==1
 d['bets']*=2
 assert summarize(d)['issues']
+
+from forma_core import evidence
+e=dict(ctx=dict(c,state='in'),pressure=pressure(c),profile=p,p=[.1,.2,.7])
+assert evidence(e)['blocked']
+assert not evidence(dict(e,p=[.7,.2,.1]))['blocked']
+assert evidence(dict(e,pressure=None,ctx=dict(state='in',stats={'red':[0,1]})))['blocked']
+assert not evidence(dict(e,pressure=None,ctx=dict(state='in')))['blocked']
+assert r['groups']['Kurs ≥ 2,00']['net']==-10000

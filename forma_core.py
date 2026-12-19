@@ -83,6 +83,7 @@ def summarize(d):
         row['net']+=ret-stake;row['turnover']+=stake;row['returned']+=ret
         keys=['AKO' if len(legs)>1 else 'Single','LIVE' if any(l.get('ctx',{}).get('state')=='in' for l in legs) else 'Przed meczem',
               'Kurs modelowy' if 'modelowy' in b.get('book','') else 'Pozostałe kursy']
+        keys.append('Kurs < 1,30' if b['od']<1.3 else 'Kurs 1,30–1,99' if b['od']<2 else 'Kurs ≥ 2,00')
         for k in keys:
             g=groups[k];g['n']+=1;g['won']+=int(ret>stake);g['net']+=ret-stake;g['staked']+=stake
     for f in d.get('forecasts',[]):
@@ -105,3 +106,39 @@ def save_reports(report,root=Path('reports')):
         path=root/(name+'.json')
         text=json.dumps(dict(day=name,**row),indent=2)+'\n'
         if not path.exists() or path.read_text()!=text:path.write_text(text)
+
+def evidence(e):
+    """Independent checks for the demo. Missing observations never count as support."""
+    k=e['p'].index(max(e['p']))
+    c=e['ctx']
+    good=[];bad=[];stop=[]
+    def compare(value,cut,label):
+        if abs(value)>=cut:
+            (good if value>0 else bad).append(label+f' {value:+.2f}')
+    if k!=1:
+        i=k//2
+        teams=e['profile']['teams']
+        a,b=teams[i],teams[1-i]
+        if a and b:
+            def pts(x):return x['points']/x['n']
+            compare(pts(a['form'][0])-pts(b['form'][0]),.6,'Forma z 5 meczów · różnica pkt/mecz')
+            compare(a['opposition']-b['opposition'],.35,'Siła dotychczasowych rywali · różnica pkt/mecz')
+            compare(b['load']-a['load'],2,'Przewaga odpoczynku · o tyle mniej gier w 14 dni')
+            if a['gap']<=3 and b['gap']>=6:bad.append('Krótka regeneracja względem rywala')
+            if all(x['venue'] and x['venue']['n']>=4 for x in teams):
+                compare(pts(a['venue'])-pts(b['venue']),.5,'Dom i wyjazd · różnica pkt/mecz')
+        if c.get('state')=='in':
+            s=c.get('stats') or {}
+            red=s.get('red')
+            if red and red[i]>red[1-i]:stop.append('Więcej czerwonych kartek po stronie typu')
+            q=e.get('pressure')
+            if q:
+                compare(q['index']*(1-2*i),.15,'Presja w grze')
+                if q['direction']==2-k and abs(q['index'])>=.30:
+                    stop.append('Silna presja rywala')
+            if s.get('xg'):compare(s['xg'][i]-s['xg'][1-i],.6,'Różnica xG')
+            if s.get('target'):compare(s['target'][i]-s['target'][1-i],3,'Różnica celnych strzałów')
+        elif len(bad)>=3 and not good:stop.append('Zbieżne ostrzeżenia przed meczem')
+    elif c.get('state')=='in' and abs((e.get('pressure') or {}).get('index',0))>=.30:
+        stop.append('Jednostronna presja przy typie na remis')
+    return dict(support=good,risks=bad+stop,blocked=bool(stop))

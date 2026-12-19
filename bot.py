@@ -267,7 +267,13 @@ def quotes(feed,code,m,now,ctx):
 def demo_group(first,remaining):
  live=first['ctx'].get('state')=='in'
  group=[first]
+ def qualified(x):
+  if 'evidence' not in x:return False
+  proof=x['evidence']
+  return bool(proof['support']) and not proof['risks'] and (not live or bool(x['ctx'].get('stats',{}).get('target')))
+ if not qualified(first):return group
  for x in remaining:
+  if not qualified(x):continue
   if x['book']!=first['book'] or (x['ctx'].get('state')=='in')!=live:continue
   if x['league'] in {y['league'] for y in group}:continue
   if any(identity(x)==identity(y) or x['sts']==y['sts'] for y in group):continue
@@ -276,7 +282,7 @@ def demo_group(first,remaining):
   if len(group)==(3 if live else 4):break
  return group
 
-from forma_core import profiles,pressure,risk,summarize,save_reports
+from forma_core import evidence,profiles,pressure,risk,summarize,save_reports
 
 def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensemble=None):
  date=now.date().isoformat();at=now.isoformat(timespec='seconds')
@@ -347,6 +353,9 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
     total=sum(1/x for x in odds)
     ev['metrics']['liveEdge']=[round(prob-1/x/total,5) for prob,x in zip(p,odds)]
    threshold=demo_threshold(past,m,ctx,p,ev['metrics']) if demo and not feed else .55
+   ev['evidence']=evidence(ev)
+   if demo and ev['evidence']['blocked']:
+    reject(ev['evidence']['risks'][-1]);continue
    ev['threshold']=threshold
    if demo and not feed and max(p)<threshold:reject('Poniżej progu modelu');continue
    if demo and not feed and not options and ctx.get('state') in ('pre','in') and ctx.get('start') and max(p)>=threshold:
@@ -362,11 +371,11 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
    book,num,od,t,stamp=max(valid,key=lambda z:z[2][k])
    if od[k]<=1:reject('Kurs nie przekracza 1');continue
    ev.update(reason='Niejednoznaczny kurs',candidate=dict(side=k,book=book,od=od[k]))
-   picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version=('FORMA 1.0' if ev['metrics'].get('blendActive') else 'Poisson 2')+(' LIVE' if live else ''),ctx=ctx))
+   picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],evidence=ev['evidence'],version=('FORMA 1.0' if ev['metrics'].get('blendActive') else 'Poisson 2')+(' LIVE' if live else ''),ctx=ctx))
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='2.0')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='2.1')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -377,12 +386,12 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
    skip('Rezerwa 25% · brak 100 zł na nowy kupon');break
   ctx=b['ctx']
   stake=10000
-  if ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
+  if not b.get('evidence',{}).get('risks') and ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
    stake=min(cash,15000 if max(b['p'])>=.75 else 12500 if max(b['p'])>=.65 else 10000)
   group=[b]
   if os.getenv('AKO')!='0' and demo and b['book']=='FORMA · kurs modelowy':
    group=demo_group(b,picks)
-  if len(group)==1 and os.getenv('AKO')!='0' and not ctx.get('minute'):
+  elif len(group)==1 and os.getenv('AKO')!='0' and not ctx.get('minute'):
    eligible=[x for x in picks if x['book']==b['book'] and not x['ctx'].get('minute')
              and identity(x)!=identity(b) and sum(y['book']==x['book'] and y['sts']==x['sts'] for y in picks)==1]
    target=2 if len(eligible)==3 else 3
@@ -466,7 +475,10 @@ if __name__=='__main__':
   d.pop('learning',None)
   errors.append('Uczenie · brak pełnych danych')
  from forma_review import audit,explain
- for event in d['events']:event['explanation']=explain(event)
+ for event in d['events']:
+  event['explanation']=explain(event)
+  for kind in ('support','risks'):
+   event['explanation'][kind].extend(event.get('evidence',{}).get(kind,[]))
  from forma_memory import archive
  d["memory"]=archive(d)
  try:d['review']=audit(d)

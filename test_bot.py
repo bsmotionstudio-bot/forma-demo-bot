@@ -121,7 +121,7 @@ for side,ret in [(0,0),(1,20125),(2,0)]:
 print('FT OK')
 
 def choice(i,state='pre',p=.86):
- return dict(book='FORMA · kurs modelowy',league=str(i),sts=str(i),home=str(i),away='Other',fixture='2026-12-19',ctx=dict(state=state),p=[p,1-p,0])
+ return dict(book='FORMA · kurs modelowy',league=str(i),sts=str(i),home=str(i),away='Other',fixture='2026-12-19',ctx=dict(state=state,stats=dict(target=[4,1])),evidence=dict(support=["form"],risks=[]),p=[p,1-p,0])
 assert len(demo_group(choice(0),[choice(i) for i in range(1,6)]))==4
 assert len(demo_group(choice(0,'in'),[choice(i,'in') for i in range(1,6)]))==3
 assert len(demo_group(choice(0,'in'),[choice(1),choice(0,'in'),choice(2,'in',.56)]))==1
@@ -143,3 +143,7 @@ with TemporaryDirectory() as tmp:
  archive(journal,root);archive(journal,root)
  assert len(next(root.glob('facts-*')).read_text().splitlines())==2
  print('Memory OK')
+
+assert len(demo_group(choice(0,p=.522),[choice(1,p=.502)]))==1
+assert len(demo_group(choice(0),[dict(choice(1),evidence=dict(support=['form'],risks=['red']))]))==1
+assert len(demo_group(choice(0,'in'),[dict(choice(1,'in'),ctx={'state':'in'})]))==1
