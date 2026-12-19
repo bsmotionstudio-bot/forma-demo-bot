@@ -1,0 +1,35 @@
+name: Test publicznych stron Betclic
+on:
+  push:
+    branches: [test/betclic-public-20261219]
+    paths: ['.github/workflows/betclic-read.yml']
+permissions: {}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - shell: python
+        run: |
+          import time, re, html, datetime, urllib.request, urllib.error, urllib.parse
+          def read(path):
+              try:
+                  with urllib.request.urlopen('https://www.betclic.pl/'+path, timeout=15) as r:
+                      host=urllib.parse.urlsplit(r.url).hostname
+                      print(datetime.datetime.now(datetime.timezone.utc),path,r.status,host,'Age',r.headers.get('Age'))
+                      if host not in ('betclic.pl','www.betclic.pl'): return
+                      s=r.read(8000000).decode(errors='replace')
+                  s=re.sub(r'<(script|style)\b.*?</\1>', ' ', s, flags=re.S|re.I)
+                  s=' '.join(html.unescape(re.sub('<[^>]+>', ' ', s)).split())
+                  rows=re.findall(r'\d+,\d\d\s*Remis\s*\d+,\d\d.{1,55}?\d+,\d\d',s)
+                  print('Possible 1X2',len(rows),'minutes',len(re.findall(r"\d+['’]",s)))
+                  return rows
+              except urllib.error.HTTPError as e: print(path,'HTTP',e.code)
+              except Exception as e: print(path,type(e).__name__)
+          a=read('live')
+          if a is not None:
+              read('pilka-nozna-sfootball/premier-league-c3')
+          if a:
+              time.sleep(25)
+              b=read('live')
+              if b: print('List changed',a!=b)
