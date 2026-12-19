@@ -20,6 +20,17 @@ m.pop('score')
 z2=[dict(r,team1='Test A',team2='Test B',score=[3,0]) for r in z[:-1]]+[dict(m,team1='Test A',team2='Test B')]
 leagues={'de.1':z,'en.1':z2}
 o[key(z2[-1])]=('3456',[1.4,5,7],'20:30')
+z3=[dict(r,team1='Team C',team2='Team D') for r in z]
+three={**leagues,'es.1':z3}
+market3={**o,key(z3[-1]):('777',[1.5,4,6],'20:00')}
+trial={'bets':[]}
+for _ in range(2):run(trial,three,market3,t)
+ticket,=trial['bets']
+assert {x['league'] for x in ticket['legs']}==set(three) and ticket['od']==2.835
+for rows3 in three.values():rows3[-1]['score']=[2,0]
+run(trial,three,market3,t.replace(day=19))
+assert ticket['ret']==28350
+for rows3 in three.values():rows3[-1].pop('score')
 a={'bets':[]}
 for _ in range(2):run(a,leagues,o,t)
 assert len(a['bets'])==1 and a['bets'][0]['od']==1.89

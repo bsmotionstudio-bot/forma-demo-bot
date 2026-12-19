@@ -267,10 +267,17 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
   stake=10000
   if ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
    stake=min(cash,15000 if max(b['p'])>=.75 else 12500 if max(b['p'])>=.65 else 10000)
-  other=next((x for x in picks if x['book']==b['book'] and identity(x)!=identity(b) and x['sts']!=b['sts'] and not x['ctx'].get('minute') and not ctx.get('minute')),None)
-  if other and os.getenv('AKO')!='0':
-   picks.remove(other)
-   b=dict(name='AKO · 2 mecze',legs=[b,other],kick=min(b['kick'],other['kick']),at=at,date=date,p=[],od=round(b['od']*other['od'],6),book=b['book'])
+  group=[b]
+  if os.getenv('AKO')!='0' and not ctx.get('minute'):
+   eligible=[x for x in picks if x['book']==b['book'] and not x['ctx'].get('minute')
+             and identity(x)!=identity(b) and sum(y['book']==x['book'] and y['sts']==x['sts'] for y in picks)==1]
+   for x in eligible:
+    if x['league'] not in {leg['league'] for leg in group}:group.append(x)
+    if len(group)==3:break
+   if len(group)==1 and eligible:group.append(eligible[0])
+  if len(group)>1:
+   for x in group[1:]:picks.remove(x)
+   b=dict(name=f'AKO · {len(group)} mecze',legs=group,kick=min(x['kick'] for x in group),at=at,date=date,p=[],od=round(math.prod(x['od'] for x in group),6),book=b['book'])
    stake=10000
   b['stake']=stake;bets.append(b)
 

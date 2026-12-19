@@ -59,10 +59,14 @@ async function pull(){
 }
 try{let last=JSON.parse(localStorage.getItem('forma-last'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
 setInterval(()=>{if(!document.hidden)pull()},120000)
+function pickLabel(l){
+ return esc(['1 · Wygra '+l.home,'X · Remis','2 · Wygra '+l.away][l.side])
+}
 function ticket(b){
  let done=paid(b), won=done&&b.ret>b.stake
  return '<section class="ticket"><div class="between"><b>'+(b.legs?'AKO · '+b.legs.length+' mecze':'Pojedynczy')+'</b><span class="pill '+(done?won?'green':'red':'amber')+'">'+(done?won?'Wygrany':b.ret===b.stake?'Zwrot':'Przegrany':'Otwarty')+'</span></div>'+
- (b.legs||[b]).map(l=>'<div class="leg"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><b>'+esc(l.home+' – '+l.away)+'</b><small>'+esc(['Wygrana: '+l.home,'Remis','Wygrana: '+l.away][l.side])+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
+ '<small>Wynik po 90 minutach + czas doliczony</small>'+
+ (b.legs||[b]).slice().sort((a,b)=>a.kick.localeCompare(b.kick)).map(l=>'<div class="leg"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><small>'+esc(divisions[l.league]||'Piłka nożna')+'</small><b>'+esc(l.home+' – '+l.away)+'</b><small style="color:var(--accent);font-weight:650">Typ '+pickLabel(l)+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
  '<div class="grid">'+tile('Stawka',fmt(b.stake))+tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5}))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
 }
 function home(){
@@ -84,6 +88,7 @@ function matchRow(e){
  let code=divisions[e.league]||e.l||'Inne'
  return '<details class="event"><summary><span class="'+(live?'green':'')+'">'+desc+'</span><div><b>'+esc(e.name||e.home+' – '+e.away)+'</b><small>'+esc(code)+(e.fixture?' · '+esc(e.fixture):'')+'</small></div></summary>'+
  (p?'<div class="grid odds">'+['Gospodarze','Remis','Goście'].map((s,i)=>tile(s,pc(p[i]))).join('')+'</div>':'<p>Za mało danych do prognozy.</p>')+extraB(m)+
+ (p&&Math.max(...p)<.55&&!e.result&&!e.at?'<small>Najwyższa ocena '+pc(Math.max(...p))+' · poniżej progu 55%</small>':'')+
  Object.entries(e.prices||{}).map(([k,v])=>line(esc(k),esc(v.join(' / ')))).join('')+
  (w?'<p>'+esc(w.city+' · '+w.temp+' °C · wiatr '+w.wind+' km/h')+'</p>':'')+
  (c.lineups?'<details><summary>Składy</summary><p>'+esc(c.lineups.home.join(', '))+'</p><p>'+esc(c.lineups.away.join(', '))+'</p></details>':'')+
