@@ -362,7 +362,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='1.0')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='1.1')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -461,6 +461,13 @@ if __name__=='__main__':
   print('Learning unavailable',type(exc).__name__)
   d.pop('learning',None)
   errors.append('Uczenie · brak pełnych danych')
+ from forma_review import audit,explain
+ for event in d['events']:event['explanation']=explain(event)
  from forma_memory import archive
  d["memory"]=archive(d)
+ try:d['review']=audit(d)
+ except (OSError,ValueError,TypeError,KeyError,IndexError) as exc:
+  print('Review unavailable',type(exc).__name__)
+  d.pop('review',None)
+  errors.append('Raport decyzji niedostępny')
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
