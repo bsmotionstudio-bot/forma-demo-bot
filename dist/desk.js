@@ -37,19 +37,58 @@ let filter=0,kind=0,busy=false
 const todayEvents=()=>robot?.updated?.slice(0,10)===day()?robot.events||[]:[]
 const dateNext=()=>new Date(Date.parse(day())+86400000).toISOString().slice(0,10)
 const titleRow=(a,b,i)=>'<div class="between"><h2>'+a+'</h2><button class="link" onclick="go('+i+')">'+b+' →</button></div>'
+let checked='',scoreIssue=false,scores=new Map(),requestId=0
+const scoreKey=l=>JSON.stringify([l.fixture||l.kick.slice(0,10),l.league,l.home,l.away])
+const espnCodes={'de.1':'ger.1','en.1':'eng.1','en.2':'eng.2','es.1':'esp.1','fr.1':'fra.1','it.1':'ita.1','nl.1':'ned.1','pt.1':'por.1'}
+async function readScores(){
+ const date=day(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
+ const legs=all().flatMap(b=>b.legs||[b]).filter(l=>!l.result&&l.fixture===date&&l.kick.slice(11,16)<=now&&espnCodes[l.league])
+ const next=new Map()
+ await Promise.all([...new Set(legs.map(l=>l.league))].map(async league=>{
+  try{
+   const url='https://site.api.espn.com/apis/site/v2/sports/soccer/'+espnCodes[league]+'/scoreboard?dates='+date.replaceAll('-','')
+   const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(4500)})
+   if(!res.ok)return
+   const data=await res.json()
+   for(const event of data.events){
+    const c=event.competitions[0],home=c.competitors.find(x=>x.homeAway==='home'),away=c.competitors.find(x=>x.homeAway==='away')
+    const l=legs.find(x=>x.league===league&&x.home===home.team.displayName&&x.away===away.team.displayName)
+    if(!l||!/^\d+$/.test(home.score)||!/^\d+$/.test(away.score))continue
+    const final=c.status.type.name==='STATUS_FINAL'
+    if(!final&&(c.status.type.state!=='in'||!Number.isFinite(c.status.clock)))continue
+    next.set(scoreKey(l),{state:final?'post':'in',score:[Number(home.score),Number(away.score)],minute:Math.floor(c.status.clock/60)})
+   }
+  }catch{}
+ }))
+ return {next,issue:next.size<legs.length}
+}
 function statusText(){
- let stale=robot&&Date.now()-Date.parse(robot.updated)>600000
- let missing=false;let msg=problem?(robot?'Kopia offline':'Brak połączenia'):!robot?'Pobieranie danych…':robot.paused?'Bot wstrzymany':stale?'Dane opóźnione':missing?'Brak kursów':'Ostatni odczyt'
- return '<div class="between status"><span class="'+(missing||problem||stale||robot?.paused?'amber':'')+'">'+msg+(robot?' · '+esc(when(robot.updated)):'')+'</span><button aria-label="Odśwież dane" onclick="pull(true)">↻ Odśwież</button></div>'
+ const stale=robot&&Date.now()-Date.parse(robot.updated)>600000
+ const msg=busy?'Odświeżanie…':problem?'Dziennik niedostępny':checked?'Sprawdzono '+checked:'Pobieranie…'
+ const info=robot?'<small>'+(stale?'Dziennik opóźniony':'Dziennik')+' · '+esc(when(robot.updated))+(scoreIssue?' · Brak części wyników ESPN':'')+'</small>':''
+ return '<div class="between status"><div role="status"><span class="'+(problem||stale||scoreIssue?'amber':'')+'">'+msg+'</span><br>'+info+'</div><button style="min-height:44px" aria-label="Odśwież dane" onclick="pull(true)">'+(busy?'↻ Pobieram…':'↻ Odśwież')+'</button></div>'
+}
+function paintStatus(){
+ for(const el of document.querySelectorAll?.('.status')||[])el.outerHTML=statusText()
 }
 let lastBackup=0
 async function pull(manual=false){
- if(busy)return
+ if(busy&&!manual)return
+ const id=++requestId
  const previous=robot,oldProblem=problem
  busy=true
+ paintStatus()
+ function applyScores(result){
+  if(id!==requestId)return
+  const changed=JSON.stringify([...scores])!==JSON.stringify([...result.next])
+  scores=result.next
+  scoreIssue=result.issue
+  if(changed)refreshView(true)
+ }
+ const scoreTask=robot?readScores().then(applyScores):null
  try{
  async function readLedger(url,raw=false){
- let r=await fetch(url+'?v='+(manual?Date.now():Math.floor(Date.now()/15000)),{headers:raw?{Accept:'application/vnd.github.raw+json'}:{},cache:'no-store',signal:AbortSignal.timeout(15000)})
+ let r=await fetch(url+'?v='+(manual?Date.now():Math.floor(Date.now()/15000)),{headers:raw?{Accept:'application/vnd.github.raw+json'}:{},cache:'no-store',signal:AbortSignal.timeout(4500)})
  if(!r.ok)throw Error()
  let data=await r.json()
  if(!Array.isArray(data.bets)||!Date.parse(data.updated)||!data.bets.every(b=>Number.isInteger(b.stake)&&Array.isArray(b.p)&&typeof b.kick==='string'))throw Error()
@@ -62,13 +101,20 @@ async function pull(manual=false){
   const alt=await readLedger('https://api.github.com/repos/bsmotionstudio-bot/forma-demo-bot/contents/ledger.json',true).catch(()=>null)
   if(alt&&(!data||Date.parse(alt.updated)>Date.parse(data.updated)))data=alt
  }
+ if(id!==requestId)return
  if(!data)throw Error()
  if(!robot||Date.parse(data.updated)>Date.parse(robot.updated))robot=data
  problem=''
  if(previous!==robot)try{localStorage.setItem('forma-last',JSON.stringify(robot))}catch{}
- }catch{problem='Nie udało się odświeżyć dziennika.'}
+ }catch{if(id!==requestId)return;problem='Nie udało się odświeżyć dziennika.'}
+ await scoreTask
+ if(id!==requestId)return
+ if(!previous||previous.bets.length!==robot?.bets.length)applyScores(await readScores())
+ if(id!==requestId)return
+ checked=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour12:false})
  busy=false
- refreshView(previous!==robot||oldProblem!==problem)
+ refreshView(manual||previous!==robot||oldProblem!==problem)
+ paintStatus()
 }
 try{let last=JSON.parse(localStorage.getItem('forma-last'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
 let pendingView=false,lastViewMinute=-1
@@ -137,10 +183,11 @@ function dailyBoard(){
   for(const l of legs){
 
   const e=events.find(x=>x.league===l.league&&x.ctx?.home===l.home&&x.ctx?.away===l.away)
-  const c=e?.ctx,start=l.kick.slice(11,16),playing=c?.state==='in'&&Array.isArray(c.score)
-  const group=l.result?3:playing?0:start>now?1:2
-  const label=[(c?.minute??'')+'′','Start','Brak wyniku','Koniec'][group]
-  const score=l.result||(playing?c.score.join(':'):start)
+  const fresh=!l.result&&scores.get(scoreKey(l))
+  const c=fresh||e?.ctx,start=l.kick.slice(11,16),playing=c?.state==='in'&&Array.isArray(c.score)
+  const group=l.result||c?.state==="post"?3:playing?0:start>now?1:2
+  const label=[(c?.minute??'')+'′'+(fresh?' · ESPN':' · zapis'),'Start','Brak wyniku','Koniec'][group]
+  const score=l.result||((playing||c?.state==='post')?c.score.join(':'):start)
   const at=new Date(l.at||b.at).toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
   const result=l.actual==null?'':l.actual===l.side?' · Trafiony':' · Nietrafiony'
   const source=l.book||b.book||'Demo'
@@ -156,7 +203,7 @@ function dailyBoard(){
   const header=b.legs?'<div class="between" style="padding-top:14px"><b>AKO · '+legs.length+' mecze</b><small>Stawka demo '+fmt(b.stake)+'</small></div>':''
   groups[current.group].push({start:current.start,html:'<section class="pickGroup">'+header+rows.map(x=>x.html).join('')+slipTotal(b)+'</section>'})
  }
- const stale=Date.now()-Date.parse(robot?.updated)>600000||problem
+ const stale=!scores.size&&(Date.now()-Date.parse(robot?.updated)>600000||problem)
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join(''):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
