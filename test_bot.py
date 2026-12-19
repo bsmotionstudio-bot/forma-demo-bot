@@ -92,3 +92,13 @@ assert not d['bets']
 run(d,{'de.1':z},{},t,False,pre,feed)
 assert d['bets'][0]['book']=='Betclic'
 print('Betclic OK')
+
+demo_trial={'bets':[]}
+for _ in range(2):
+ run(demo_trial,{'de.1':z},{},t,False,pre,[],demo=True)
+assert len(demo_trial['bets'])==1 and 'modelowy' in demo_trial['bets'][0]['book']
+live['de.1'][key(m)]['score']=[0,0]
+demo_trial={'bets':[]}
+for _ in range(2):
+ run(demo_trial,{'de.1':z},{},t,False,live,[],demo=True)
+assert len(demo_trial['bets'])==1 and 'modelowy' in demo_trial['bets'][0]['book']
