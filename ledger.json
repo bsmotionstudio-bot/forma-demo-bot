@@ -29,7 +29,9 @@
             "start": "21:00",
             "state": "pre",
             "teams": "Barcelona – Real Sociedad"
-          }
+          },
+          "actual": 0,
+          "result": "3:0"
         },
         {
           "name": "Fortuna Sittard – Sparta Rotterdam",
@@ -70,7 +72,10 @@
       "book": "STS",
       "stake": 10000,
       "source": "STS PDF · skan 19.12.2026 07:55 CET",
-      "pdfSha256": "662157f24f7cc38cbd48a53ecdf90be63fffa37e6421ef540eec02bd99664ae8"
+      "pdfSha256": "662157f24f7cc38cbd48a53ecdf90be63fffa37e6421ef540eec02bd99664ae8",
+      "result": "Nietrafiony",
+      "closed": "2026-12-19",
+      "ret": 0
     },
     {
       "name": "Watford – Bolton Wanderers",
@@ -2193,11 +2198,9 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T22:39:37+01:00",
+  "updated": "2026-12-19T23:06:00+01:00",
   "paused": false,
   "reasons": {
-    "Poniżej progu modelu": 1,
-    "Jednostronna presja przy typie na remis": 1,
     "Mecz już na kuponie": 1
   },
   "errors": [],
@@ -2213,35 +2216,35 @@
         "state": "in",
         "teams": "Arouca – Casa Pia",
         "eventId": "401885364",
-        "observed": "2026-12-19T22:39:35+01:00",
+        "observed": "2026-12-19T23:05:59+01:00",
         "stats": {
           "shots": [
-            12.0,
-            4.0
+            18.0,
+            9.0
           ],
           "target": [
-            3.0,
-            2.0
+            4.0,
+            4.0
           ],
           "possession": [
-            69.9,
-            30.1
+            71.5,
+            28.5
           ],
           "corners": [
-            6.0,
-            0.0
+            7.0,
+            3.0
           ],
           "fouls": [
-            7.0,
-            5.0
+            10.0,
+            9.0
           ]
         },
-        "phase": "STATUS_HALFTIME",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
           1
         ],
-        "minute": 45,
+        "minute": 71,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2276,7 +2279,7 @@
       "home": "Arouca",
       "away": "Casa Pia",
       "action": "skip",
-      "reason": "Poniżej progu modelu",
+      "reason": "Mecz już na kuponie",
       "profile": {
         "teams": [
           {
@@ -2363,9 +2366,9 @@
         ]
       },
       "pressure": {
-        "index": 0.263,
+        "index": 0.124,
         "against": false,
-        "direction": 0,
+        "direction": 1,
         "red": null,
         "recent": false
       },
@@ -2397,18 +2400,18 @@
           }
         ],
         "rates": [
-          0.6233333333333334,
-          0.45
+          0.26318518518518524,
+          0.19000000000000003
         ],
-        "over": 0.6581329408187205,
-        "both": 0.9999999999999993,
+        "over": 0.36439958105404313,
+        "both": 0.9999999999999998,
         "score": "1:1",
-        "exact": 0.3418670591812789
+        "exact": 0.635600418945957
       },
       "p": [
-        0.3346427635301335,
-        0.4446986131762254,
-        0.2206586232936408
+        0.19597098488718254,
+        0.6677832828038539,
+        0.1362457323089636
       ],
       "evidence": {
         "support": [],
@@ -2417,486 +2420,24 @@
       },
       "threshold": 0.55,
       "explanation": {
-        "support": [],
+        "support": [
+          "Różnica względem progu +11.8 p.p."
+        ],
         "risks": [
-          "Różnica względem progu -10.5 p.p.",
           "Brak pogody"
         ]
-      }
-    },
-    {
-      "name": "FC Utrecht – Heerenveen",
-      "league": "nl.1",
-      "ctx": {
-        "home": "FC Utrecht",
-        "away": "Heerenveen",
-        "start": "21:00",
-        "state": "in",
-        "teams": "FC Utrecht – Heerenveen",
-        "eventId": "401875510",
-        "observed": "2026-12-19T22:39:35+01:00",
-        "stats": {
-          "shots": [
-            6.0,
-            18.0
-          ],
-          "target": [
-            2.0,
-            6.0
-          ],
-          "possession": [
-            47.5,
-            52.5
-          ],
-          "corners": [
-            1.0,
-            6.0
-          ],
-          "fouls": [
-            10.0,
-            4.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          0,
-          0
-        ],
-        "minute": 78,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Vasilios Barkas",
-            "Nikolas Panagiotou",
-            "Jakov Medic",
-            "Arthur Zagre",
-            "Siebe Horemans",
-            "Dani de Wit",
-            "Joris van Overeem",
-            "Davy van den Berg",
-            "Sem van Duijn",
-            "Yoann Cathline",
-            "Nordin Amrabat"
-          ],
-          "away": [
-            "Bernt Klaverboer",
-            "Mees Hilgers",
-            "Sam Kersten",
-            "Vasilios Zagaritis",
-            "Oliver Braude",
-            "Levi Smans",
-            "Nolhan Courtens",
-            "Marcus Linday",
-            "Dylan Vente",
-            "Maxence Rivera",
-            "Jacob Trenskow"
-          ]
-        },
-        "weather": {
-          "city": "Utrecht",
-          "temp": 6.7,
-          "wind": 14.4,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "FC Utrecht",
-      "away": "Heerenveen",
-      "action": "skip",
-      "reason": "Jednostronna presja przy typie na remis",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 9,
-                "ga": 13
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 17,
-                "ga": 25
-              },
-              {
-                "n": 16,
-                "points": 18,
-                "gf": 28,
-                "ga": 44
-              },
-              {
-                "n": 16,
-                "points": 18,
-                "gf": 28,
-                "ga": 44
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 8,
-              "gf": 14,
-              "ga": 21
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.27,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 15,
-                "gf": 15,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 27,
-                "gf": 27,
-                "ga": 10
-              },
-              {
-                "n": 16,
-                "points": 33,
-                "gf": 34,
-                "ga": 19
-              },
-              {
-                "n": 16,
-                "points": 33,
-                "gf": 34,
-                "ga": 19
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 14,
-              "gf": 16,
-              "ga": 10
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.33,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": -0.378,
-        "against": false,
-        "direction": 2,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 25,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 10,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.19066666666666665,
-          0.256
-        ],
-        "over": 0.010665364902226885,
-        "both": 0.03920714473754356,
-        "score": "0:0",
-        "exact": 0.6397571251117244
-      },
-      "p": [
-        0.137585912359162,
-        0.6713672221396925,
-        0.1910468655011456
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [
-          "Jednostronna presja przy typie na remis"
-        ],
-        "blocked": true
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Jednostronna presja przy typie na remis"
-        ]
-      }
-    },
-    {
-      "name": "Barcelona – Real Sociedad",
-      "league": "es.1",
-      "ctx": {
-        "home": "Barcelona",
-        "away": "Real Sociedad",
-        "start": "21:00",
-        "state": "in",
-        "teams": "Barcelona – Real Sociedad",
-        "eventId": "401882762",
-        "observed": "2026-12-19T22:39:35+01:00",
-        "stats": {
-          "shots": [
-            17.0,
-            7.0
-          ],
-          "target": [
-            7.0,
-            2.0
-          ],
-          "possession": [
-            60.2,
-            39.8
-          ],
-          "corners": [
-            5.0,
-            3.0
-          ],
-          "fouls": [
-            8.0,
-            9.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          3,
-          0
-        ],
-        "minute": 72,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Joan García",
-            "Eric García",
-            "Pau Cubarsí",
-            "Gerard Martín",
-            "Jules Koundé",
-            "Rodri",
-            "Dani Olmo",
-            "Fermín López",
-            "Raphinha",
-            "Anthony Gordon",
-            "Karim Adeyemi"
-          ],
-          "away": [
-            "Álex Remiro",
-            "Mamadou Sarr",
-            "Jon Martín",
-            "Sergio Gómez",
-            "Héctor Fort",
-            "Beñat Turrientes",
-            "Jon Gorrotxategi",
-            "Gonçalo Guedes",
-            "Takefusa Kubo",
-            "Mikel Oyarzabal",
-            "Luka Sucic"
-          ]
-        },
-        "weather": {
-          "city": "Barcelona",
-          "temp": 13.0,
-          "wind": 4.7,
-          "rain": 0.03
-        }
-      },
-      "prices": {},
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 15,
-                "gf": 20,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 27,
-                "gf": 37,
-                "ga": 11
-              },
-              {
-                "n": 17,
-                "points": 48,
-                "gf": 68,
-                "ga": 18
-              },
-              {
-                "n": 17,
-                "points": 48,
-                "gf": 68,
-                "ga": 18
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 24,
-              "gf": 33,
-              "ga": 11
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.44,
-            "clean": 2
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 3,
-                "gf": 7,
-                "ga": 14
-              },
-              {
-                "n": 10,
-                "points": 15,
-                "gf": 19,
-                "ga": 21
-              },
-              {
-                "n": 17,
-                "points": 25,
-                "gf": 28,
-                "ga": 34
-              },
-              {
-                "n": 17,
-                "points": 25,
-                "gf": 28,
-                "ga": 34
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 9,
-              "gf": 16,
-              "ga": 19
-            },
-            "gap": 6,
-            "load": 2,
-            "opposition": 1.25,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.346,
-        "against": false,
-        "direction": 0,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 37,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 19,
-            "ga": 21,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.5133333333333333,
-          0.25199999999999995
-        ],
-        "over": 0.9999999999999997,
-        "both": 0.2227552619310537,
-        "score": "3:0",
-        "exact": 0.46517884551300154
-      },
-      "p": [
-        0.9986342335345317,
-        0.00128135749558667,
-        8.44089698812737e-05
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +2.40",
-          "Dom i wyjazd · różnica pkt/mecz +1.54",
-          "Presja w grze +0.35",
-          "Różnica celnych strzałów +5.00"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Różnica względem progu +44.9 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +2.40",
-          "Dom i wyjazd · różnica pkt/mecz +1.54",
-          "Presja w grze +0.35",
-          "Różnica celnych strzałów +5.00"
-        ],
-        "risks": []
       }
     }
   ],
   "leagues": [
+    "it.1",
     "de.1",
+    "nl.1",
+    "es.1",
     "en.1",
     "fr.1",
     "en.2",
-    "it.1",
-    "pt.1",
-    "nl.1",
-    "es.1"
+    "pt.1"
   ],
   "cap": 15000,
   "external": false,
@@ -2963,7 +2504,9 @@
         "both": 0.6491684697267399,
         "score": "1:1",
         "exact": 0.09632760261928007
-      }
+      },
+      "actual": 1,
+      "result": "0:0"
     },
     {
       "league": "en.1",
@@ -3201,7 +2744,9 @@
         "both": 0.6613369856796402,
         "score": "2:1",
         "exact": 0.09040225692779973
-      }
+      },
+      "actual": 0,
+      "result": "3:0"
     },
     {
       "league": "it.1",
@@ -3629,9 +3174,9 @@
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 234,
-    "live": 122,
-    "skipped": 223,
+    "decisions": 235,
+    "live": 123,
+    "skipped": 224,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4072,23 +3617,23 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 30,
-      "misses": 14,
+      "n": 32,
+      "misses": 15,
       "confidentMisses": 0,
-      "brier": 0.6564
+      "brier": 0.64997
     },
     "live": {
-      "n": 18,
-      "misses": 9,
+      "n": 20,
+      "misses": 10,
       "confidentMisses": 3,
-      "brier": 0.60074
+      "brier": 0.58548
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 7,
-        "base": 0.736414,
-        "candidate": 0.777041
+        "n": 9,
+        "base": 0.695766,
+        "candidate": 0.725698
       }
     }
   },
@@ -4122,19 +3667,19 @@
   "review": {
     "groups": {
       "pre": {
-        "n": 30,
-        "miss": 14,
-        "confidence": 0.4519534653822444
+        "n": 32,
+        "miss": 15,
+        "confidence": 0.45954859209583543
       },
       "live": {
-        "n": 28,
-        "miss": 11,
-        "confidence": 0.6912671084342046
+        "n": 30,
+        "miss": 12,
+        "confidence": 0.6922511559946068
       },
       "ticket": {
-        "n": 27,
+        "n": 28,
         "miss": 9,
-        "confidence": 0.7265070534524752
+        "confidence": 0.723992505297203
       },
       "high": {
         "n": 16,
@@ -4142,19 +3687,19 @@
         "confidence": 0.8093142456780198
       },
       "early": {
-        "n": 13,
-        "miss": 7,
-        "confidence": 0.5993417277901227
-      },
-      "leading": {
-        "n": 19,
-        "miss": 6,
-        "confidence": 0.7783246031684811
+        "n": 15,
+        "miss": 8,
+        "confidence": 0.6135665403301382
       },
       "skipped": {
-        "n": 3,
-        "miss": 2,
-        "confidence": 0.4072793395373644
+        "n": 4,
+        "miss": 3,
+        "confidence": 0.42817232477666095
+      },
+      "leading": {
+        "n": 20,
+        "miss": 6,
+        "confidence": 0.7861866511934179
       },
       "late": {
         "n": 15,
@@ -4162,8 +3707,8 @@
         "confidence": 0.7709357716590755
       }
     },
-    "pairs": 28,
-    "better": 19,
+    "pairs": 30,
+    "better": 21,
     "worse": 9,
     "conflicts": 0,
     "details": [
@@ -4216,6 +3761,28 @@
         },
         "notes": [],
         "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "FC Utrecht",
+        "away": "Heerenveen",
+        "actual": 1,
+        "pre": {
+          "side": 2,
+          "prob": 0.4908512804945509,
+          "error": 0.929581
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.4764900800132628,
+          "error": 0.889609,
+          "minute": 10
+        },
+        "pick": null,
+        "notes": [
+          "Jednostronna presja przy typie na remis"
+        ],
+        "reason": "Jednostronna presja przy typie na remis"
       },
       {
         "date": "2026-12-19",
@@ -4389,6 +3956,30 @@
           "Typowana drużyna prowadzi"
         ],
         "reason": "Próg i warunki symulacji spełnione"
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Barcelona",
+        "away": "Real Sociedad",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.6560997051048523,
+          "error": 0.177413
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.9355655636672155,
+          "error": 0.00658,
+          "minute": 9
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.6560997051048523,
+          "error": 0.177413
+        },
+        "notes": [],
+        "reason": null
       },
       {
         "date": "2026-12-19",
@@ -4891,14 +4482,38 @@
   },
   "dashboard": {
     "account": {
-      "equity": 70025,
-      "held": 20000,
+      "equity": 60025,
+      "held": 10000,
       "cash": 50025,
-      "reserve": 17507,
-      "available": 32518
+      "reserve": 15007,
+      "available": 35018
     },
-    "drawdown": 0.29975,
+    "drawdown": 0.39975,
     "groups": {
+      "AKO": {
+        "n": 4,
+        "won": 0,
+        "net": -40000,
+        "staked": 40000
+      },
+      "Przed meczem": {
+        "n": 2,
+        "won": 0,
+        "net": -20000,
+        "staked": 20000
+      },
+      "Pozostałe kursy": {
+        "n": 1,
+        "won": 0,
+        "net": -10000,
+        "staked": 10000
+      },
+      "Kurs ≥ 2,00": {
+        "n": 2,
+        "won": 0,
+        "net": -20000,
+        "staked": 20000
+      },
       "Single": {
         "n": 20,
         "won": 15,
@@ -4928,24 +4543,6 @@
         "won": 9,
         "net": -4075,
         "staked": 155000
-      },
-      "AKO": {
-        "n": 3,
-        "won": 0,
-        "net": -30000,
-        "staked": 30000
-      },
-      "Przed meczem": {
-        "n": 1,
-        "won": 0,
-        "net": -10000,
-        "staked": 10000
-      },
-      "Kurs ≥ 2,00": {
-        "n": 1,
-        "won": 0,
-        "net": -10000,
-        "staked": 10000
       }
     },
     "days": {
@@ -4953,14 +4550,14 @@
         "placed": 25,
         "staked": 285000,
         "won": 15,
-        "lost": 8,
+        "lost": 9,
         "refund": 0,
-        "net": -29975,
-        "turnover": 265000,
+        "net": -39975,
+        "turnover": 275000,
         "returned": 235025,
-        "forecasts": 30,
-        "hits": 16,
-        "equity": 70025
+        "forecasts": 32,
+        "hits": 17,
+        "equity": 60025
       }
     },
     "issues": []
