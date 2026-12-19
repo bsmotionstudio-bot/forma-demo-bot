@@ -275,6 +275,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  bets=d['bets'];reasons={};picks=[];events=[]
  for b in bets:settle(b,leagues,date)
  used={identity(l) for b in bets for l in legs(b)}
+ by_match={}
  def skip(s):reasons[s]=reasons.get(s,0)+1
  for code,rows in leagues.items():
   past=sorted([m for m in rows if m['date']<date and ft(m)],key=lambda m:m['date'],reverse=True)
@@ -283,8 +284,13 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
    ctx=(contexts or {}).get(code,{}).get(key(m),{})
    live=ctx.get('state')=='in'
    ev=dict(name=m['team1']+' – '+m['team2'],league=code,ctx=ctx,prices={})
+   ev.update(home=m['team1'],away=m['team2'],action='skip',reason='Brak kwalifikacji')
+   by_match[(code,date,m['team1'],m['team2'])]=ev
    events.append(ev)
-   if live and not 1<=ctx['minute']<=85:skip('LIVE poza zakresem minut');continue
+   def reject(reason):
+    ev['reason']=reason
+    skip(reason)
+   if live and not 1<=ctx['minute']<=85:reject('LIVE poza zakresem minut');continue
    options=list(quotes(feed,code,m,now,ctx))
    if contexts is None and not live and market.get(key(m)):options.append(('Betclic',*market[key(m)],at))
    valid=[]
@@ -292,7 +298,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
     latest=max(datetime.fromisoformat(x[4]) for x in options)
     options=[x for x in options if datetime.fromisoformat(x[4])==latest]
     if len(options)>1:
-     options=[];skip('Sprzeczne kursy LIVE')
+     options=[];reject('Sprzeczne kursy LIVE')
    for book,num,od,t,stamp in options:
     if any(not 1<x<1000 for x in od) or not .97<sum(1/x for x in od)<1.35:continue
     if ctx.get('start',t)!=t:continue
@@ -301,7 +307,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
     if live or 5<=(start-now).total_seconds()/60:valid.append((book,num,od,t,stamp))
    ev['metrics']={}
    try:p=predict(past,m,ctx,ev['metrics'])
-   except ValueError:skip('Mniej niż 8 meczów historii');continue
+   except ValueError:reject('Mniej niż 8 meczów historii');continue
    ev['p']=p
    if live and valid:
     odds=valid[0][2]
@@ -309,29 +315,33 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
     ev['metrics']['liveEdge']=[round(prob-1/x/total,5) for prob,x in zip(p,odds)]
    threshold=demo_threshold(past,m,ctx,p,ev['metrics']) if demo and not feed else .55
    ev['threshold']=threshold
-   if demo and not feed and max(p)<threshold:skip('Poniżej progu modelu');continue
+   if demo and not feed and max(p)<threshold:reject('Poniżej progu modelu');continue
    if demo and not feed and not options and ctx.get('state') in ('pre','in') and ctx.get('start') and max(p)>=threshold:
     t=ctx['start']
     start=datetime.fromisoformat(date+'T'+t).replace(tzinfo=zone)
     if (live and start<=now) or (not live and (start-now).total_seconds()>=300):
      valid.append(('FORMA · kurs modelowy',str((code,date,key(m))),[round(1/max(.001,x),2) for x in p],t,at))
-   if not valid:skip('Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub mniej niż 5 min do startu');continue
+   if not valid:reject(ev['reason'] if ev['reason']=='Sprzeczne kursy LIVE' else 'Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub mniej niż 5 min do startu');continue
    k=p.index(max(p))
-   if paused or (code,date,m['team1'],m['team2']) in used:continue
-   if p[k]<threshold:skip('Prognoza poniżej 55%');continue
+   if paused:reject('Pauza');continue
+   if (code,date,m['team1'],m['team2']) in used:reject('Mecz już na kuponie');continue
+   if p[k]<threshold:reject('Prognoza poniżej 55%');continue
    book,num,od,t,stamp=max(valid,key=lambda z:z[2][k])
-   if od[k]<=1:continue
+   if od[k]<=1:reject('Kurs nie przekracza 1');continue
+   ev.update(reason='Niejednoznaczny kurs',candidate=dict(side=k,book=book,od=od[k]))
    picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version='Poisson 2'+(' LIVE' if live else ''),ctx=ctx))
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.4 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.0 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
    picks=[x for x in picks if (x['book'],x['sts'])!=(b['book'],b['sts'])];skip('Niejednoznaczny kurs');continue
   cash=100000+sum(z.get('ret',0)-z['stake'] for z in bets)
-  if cash<10000:skip('Wolne saldo poniżej 100 zł');break
+  if cash<10000:
+   for candidate in [b]+picks:by_match[identity(candidate)]['reason']='Wolne saldo poniżej 100 zł'
+   skip('Wolne saldo poniżej 100 zł');break
   ctx=b['ctx']
   stake=10000
   if ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
@@ -354,6 +364,8 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
    b=dict(name=f'AKO · {len(group)} mecze',legs=group,kick=min(x['kick'] for x in group),at=at,date=date,p=[],od=round(math.prod(x['od'] for x in group),6),book=b['book'])
    stake=10000
   b['stake']=stake;bets.append(b)
+  for leg in group:
+   by_match[identity(leg)].update(action='demo',reason='Próg i warunki symulacji spełnione',ticketAt=at,stake=stake,combinedOdds=b['od'],legs=len(group),availableBefore=cash)
 
 if __name__=='__main__':
  from concurrent.futures import ThreadPoolExecutor
@@ -398,4 +410,6 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url))
  d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
+ from forma_memory import archive
+ d["memory"]=archive(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

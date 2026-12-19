@@ -125,3 +125,21 @@ def choice(i,state='pre',p=.86):
 assert len(demo_group(choice(0),[choice(i) for i in range(1,6)]))==4
 assert len(demo_group(choice(0,'in'),[choice(i,'in') for i in range(1,6)]))==3
 assert len(demo_group(choice(0,'in'),[choice(1),choice(0,'in'),choice(2,'in',.56)]))==1
+
+from tempfile import TemporaryDirectory
+from forma_memory import archive
+with TemporaryDirectory() as tmp:
+ root=Path(tmp)
+ journal={'bets':[]}
+ run(journal,{'de.1':z},{},t,True,live,[],demo=True)
+ first=archive(journal,root)
+ assert first['decisions']==first['live']==first['skipped']==1
+ assert archive(journal,root)==first
+ run(journal,{'de.1':z},{},t,False,live,[],demo=True)
+ before=json.dumps(journal)
+ assert archive(journal,root)['decisions']==2 and json.dumps(journal)==before
+ assert journal['events'][0]['action']=='demo'
+ journal['bets'][0]['ret']=0
+ archive(journal,root);archive(journal,root)
+ assert len(next(root.glob('facts-*')).read_text().splitlines())==2
+ print('Memory OK')
