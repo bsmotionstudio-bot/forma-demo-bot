@@ -2,7 +2,7 @@ name: FORMA
 on:
   push:
     branches: [main]
-    paths: ['forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
+    paths: ['backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
   workflow_dispatch:
   schedule:
     - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
@@ -15,6 +15,12 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Test chronologii
+        run: python3 test_backtest.py
+      - name: Testy historyczne
+        if: github.event_name != 'schedule'
+        timeout-minutes: 4
+        run: python3 backtest.py
       - run: |
           node check.cjs
           python3 test_bot.py
@@ -22,6 +28,7 @@ jobs:
           git config user.name "forma-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ledger.json memory/*.jsonl
+          if [ -f backtests/0.9.1.json ]; then git add backtests/0.9.1.json backtests/0.9.1.jsonl.gz; fi
           git diff --cached --quiet && exit 0
           git commit -m "Aktualizacja symulacji"
           git push

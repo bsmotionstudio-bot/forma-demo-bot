@@ -333,7 +333,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.0 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.1 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -410,6 +410,13 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url))
  d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
+ report=Path('backtests/0.9.1.json')
+ if report.exists():
+  stats=json.loads(report.read_text())
+  sets=stats.pop('sets')
+  stats['available']=sum('n' in s for s in sets)
+  stats['expected']=len(sets)
+  d['backtest']=stats
  from forma_memory import archive
  d["memory"]=archive(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
