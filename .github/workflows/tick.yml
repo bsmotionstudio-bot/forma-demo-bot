@@ -1,5 +1,8 @@
 name: FORMA
 on:
+  push:
+    branches: [main]
+    paths: ['bot.py', 'test_bot.py', '.github/workflows/tick.yml']
   workflow_dispatch:
   schedule:
     - cron: '3,13,23,33,43,53 * * * *'
@@ -24,6 +27,5 @@ jobs:
           git push
         env:
           PAUSE: ${{ vars.PAUSE }}
-          MAX_PLN: ${{ vars.MAX_PLN }}
           AKO: ${{ vars.AKO }}
           ODDS_URL: ${{ secrets.ODDS_URL }}

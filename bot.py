@@ -6,7 +6,7 @@ zone=ZoneInfo('Europe/Warsaw')
 def clock():return datetime.now(zone)
 def get(url):
  with http.urlopen(url,timeout=22) as r:return r.read(16000000)
-def norm(s):
+def basic(s):
  s=unicodedata.normalize('NFKD',s.lower().replace('ł','l')).encode('ascii','ignore').decode()
  s=' '.join(re.findall('[a-z]+',s))
  s=' '.join(w for w in s.split() if w not in 'fc sv cf afc ac sc vfb vfl fsv fk tsg bsc ssc as ud cd rc us cf rbv'.split())
@@ -14,8 +14,12 @@ def norm(s):
 def key(m):return norm(m['team1']),norm(m['team2'])
 def offers(text,date):
  if not re.search(r'OFERTA\s+KURSOWA\s+\S+\s+'+date,text[:450],re.I):raise ValueError('date')
- result={}
+ result={};active=False
  for s in text.splitlines():
+  if not re.match(r'^\s*\d+\s+',s):
+   active=' '.join(s.split())=='Mecz 1 X 2 1X X2 12'
+   continue
+  if not active:continue
   r=re.fullmatch(r'\s*(\d+)\s+(.+?)\s+[-–]\s+(.+?)\s+((?:\d+[.,]\d{2}\s+){6})([012]\d:[0-5]\d)\s*',s)
   if not r:continue
   num,h,a,od,t=r.groups()
@@ -24,11 +28,11 @@ def offers(text,date):
   if not all(k) or k[0]==k[1] or '(' in a:continue
   result[k]=None if k in result else (num,list(map(float,od.replace(',','.').split()[:3])),t)
  return result
-def predict(rows,m,ctx):
+def predict(rows,m,ctx,metrics=None):
  def form(team):
-  z=[r for r in rows if team in (r['team1'],r['team2'])][:10]
+  z=[r for r in rows if norm(team) in key(r)][:10]
   if len(z)<8:raise ValueError('history')
-  pairs=[ft(r)[::1 if team==r['team1'] else -1] for r in z]
+  pairs=[ft(r)[::1 if norm(team)==key(r)[0] else -1] for r in z]
   return [(sum(v)+6)/(len(z)+5) for v in zip(*pairs)]
  a,b=form(m['team1']),form(m['team2'])
  x,y=min(6,.55*(a[0]+b[1])),min(6,.45*(a[1]+b[0]))
@@ -37,8 +41,14 @@ def predict(rows,m,ctx):
  remaining=1-ctx.get('minute',0)/90
  h,a=ctx.get('score',[0,0])
  x*=remaining;y*=remaining
+ over=both=best=0.;score=''
  for i,u in enumerate(poi(x)):
-  for j,v in enumerate(poi(y)):p[0 if i+h>j+a else 1 if i+h==j+a else 2]+=u*v
+  for j,v in enumerate(poi(y)):
+   if i+h+j+a>=3:over+=u*v
+   if i+h and j+a:both+=u*v
+   if u*v>best:best=u*v;score=f'{i+h}:{j+a}'
+   p[0 if i+h>j+a else 1 if i+h==j+a else 2]+=u*v
+ if metrics is not None:metrics.update(over=over,both=both,score=score,exact=best)
  return p
 def ft(m):
  s=m.get('score')
@@ -46,21 +56,108 @@ def ft(m):
  if isinstance(s,list) and len(s)==2 and all(type(x)==int and 0<=x<100 for x in s):return s
 
 codes=dict(zip('de.1 en.1 en.2 es.1 fr.1 it.1 nl.1 pt.1'.split(),'ger.1 eng.1 eng.2 esp.1 fra.1 ita.1 ned.1 por.1'.split()))
+import csv,io
+divs=dict(zip(codes,'D1 E0 E1 SP1 F1 I1 N1 P1'.split()))
+aliases={}
+for group in """manchester city|man city
+manchester united|man united
+newcastle united|newcastle
+leeds united|leeds
+coventry city|coventry
+hull city|hull
+racing santander|santander
+espanyol|espanol
+real sociedad|sociedad
+koln|cologne|koeln
+rb leipzig|rb lipsk
+bayer leverkusen|leverkusen
+eintracht frankfurt|ein frankfurt
+hamburg|hamburg sv
+borussia dortmund|dortmund
+bayern munchen|bayern munich
+az alkmaar|az
+excelsior|excelsior rotterdam|sbv excelsior
+fortuna sittard|for sittard
+birmingham city|birmingham
+west ham united|west ham
+cardiff city|cardiff
+charlton athletic|charlton
+preston north end|preston
+swansea city|swansea
+bolton wanderers|bolton
+stoke city|stoke
+derby county|derby
+lincoln city|lincoln
+norwich city|norwich
+wolverhampton wanderers|wolves|wolverhampton
+blackburn rovers|blackburn
+queens park rangers|qpr
+west bromwich albion|west brom
+brighton hove albion|brighton
+nottingham forest|nott m forest
+ipswich town|ipswich
+atletico madrid|ath madrid
+athletic club|ath bilbao
+real betis|betis
+rayo vallecano|vallecano
+psg|paris sg
+sporting cp|sp lisbon
+braga|sp braga
+psv|psv eindhoven""".splitlines():
+ for name in group.split('|'):aliases[name]=group.split('|')[0]
+def norm(s):
+ n=basic(s)
+ return aliases.get(n,n)
+
+def history(c,raw):
+ out=[]
+ for r in csv.DictReader(io.StringIO(raw.decode('utf-8-sig',errors='replace'))):
+  try:
+   if r['Div']!=divs[c]:continue
+   out.append(dict(date=datetime.strptime(r['Date'],'%d/%m/%Y').date().isoformat(),team1=r['HomeTeam'],team2=r['AwayTeam'],score=[int(r['FTHG']),int(r['FTAG'])]))
+  except (KeyError,ValueError,TypeError):continue
+ if not out:raise ValueError('CSV')
+ return out
+def combine(rows,extra,ctx,date):
+ historyMap={}
+ for m in rows+extra:
+  if m['date']<date and ft(m):historyMap[(m['date'],key(m))]=m
+ fixtures=[dict(date=date,team1=v['home'],team2=v['away']) for v in ctx.values() if v['state'] in ('pre','in')]
+ if not ctx:fixtures=[m for m in rows if m['date']==date and not ft(m)]
+ return list(historyMap.values())+fixtures+[dict(date=date,team1=v['home'],team2=v['away'],score=v['final'],confirmed=True) for v in ctx.values() if 'final' in v]
+
+def forecasts(d,leagues,events,at):
+ records=d.setdefault('forecasts',[])
+ seen={identity(x) for x in records}
+ for r in records:
+  if 'actual' in r:continue
+  rows=[m for m in leagues.get(r['league'],[]) if m['date']==r['fixture'] and key(m)==(norm(r['home']),norm(r['away'])) and ft(m)]
+  if len(rows)==1:
+   a,b=ft(rows[0]);r.update(actual=0 if a>b else 1 if a==b else 2,result=f'{a}:{b}')
+ for e in events:
+  ctx=e['ctx']
+  if 'p' not in e or ctx.get('state')!='pre' or ctx['start']<=at[11:16]:continue
+  p=e['p'];k=p.index(max(p))
+  r=dict(league=e['league'],fixture=at[:10],at=at,home=ctx['home'],away=ctx['away'],side=k,p=p,kick=ctx['start'])
+  r['metrics']=e.get('metrics',{})
+  if identity(r) not in seen:records.append(r);seen.add(identity(r))
+
 def context(code,date):
  base='https://site.api.espn.com/apis/site/v2/sports/soccer/'+codes[code]+'/'
  result={}
- for e in json.loads(get(base+'scoreboard'))['events']:
+ for e in json.loads(get(base+'scoreboard?dates='+date.replace('-','')))['events']:
   start=datetime.fromisoformat(e['date'].replace('Z','+00:00')).astimezone(zone)
   if start.date().isoformat()!=date:continue
   c=e['competitions'][0];state=c['status']['type']['state']
-  if state not in ('in','pre'):continue
+  if state not in ('in','pre','post'):continue
   teams={t['homeAway']:t for t in c['competitors']}
   pair=[teams[k] for k in ('home','away')]
   names=tuple(norm(t['team']['displayName']) for t in pair)
-  info=dict(start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
+  info=dict(home=pair[0]['team']['displayName'],away=pair[1]['team']['displayName'],start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
+  if state=='post' and c['status']['type'].get('name')=='STATUS_FINAL':info['final']=[int(t['score']) for t in pair]
   if state=='in':
    info.update(score=[int(t['score']) for t in pair],minute=int(c['status']['clock']//60))
-  if abs((start-clock()).total_seconds())<10800:
+  if state!='post' and abs((start-clock()).total_seconds())<10800:
    try:
     data=json.loads(get(base+'summary?event='+str(int(e['id']))))
     lineups={r['homeAway']:[a['athlete']['displayName'] for a in r['roster'] if a.get('starter')] for r in data['rosters']}
@@ -83,7 +180,7 @@ def identity(b):return b['league'],b['fixture'],b['home'],b['away']
 def settle(b,leagues,date):
  if 'ret' in b:return
  for l in legs(b):
-  done=[m for m in leagues.get(l['league'],[]) if m['date']==l['fixture']<date and m['team1']==l['home'] and m['team2']==l['away'] and ft(m)]
+  done=[m for m in leagues.get(l['league'],[]) if m['date']==l['fixture'] and (m['date']<date or m.get('confirmed')) and key(m)==(norm(l['home']),norm(l['away'])) and ft(m)]
   if len(done)==1:
    x,y=ft(done[0]);l.update(actual=0 if x>y else 1 if x==y else 2,result=f'{x}:{y}')
  if all('actual' in l for l in legs(b)):
@@ -109,7 +206,7 @@ def quotes(feed,code,m,now,ctx):
 def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
  date=now.date().isoformat();at=now.isoformat(timespec='seconds')
  d.setdefault('started',at)
- d['finished']=now.timestamp()>=datetime.fromisoformat(d['started']).timestamp()+604800
+ d['finished']=False
  paused=paused or d['finished']
  bets=d['bets'];reasons={};picks=[];events=[]
  for b in bets:settle(b,leagues,date)
@@ -125,44 +222,43 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
    events.append(ev)
    if live and not 1<=ctx['minute']<=85:skip('LIVE poza zakresem minut');continue
    options=list(quotes(feed,code,m,now,ctx))
-   if not live and market.get(key(m)) and not any(o[0]=='STS' for o in options):options.append(('STS',*market[key(m)],at))
+   if not live and (contexts is None or ctx.get('state')=='pre') and market.get(key(m)) and not any(o[0]=='STS' for o in options):options.append(('STS',*market[key(m)],at))
    valid=[]
    for book,num,od,t,stamp in options:
     if any(not 1<x<1000 for x in od) or not .97<sum(1/x for x in od)<1.35:continue
     if ctx.get('start',t)!=t:continue
     ev['prices'][book]=od
     start=datetime.fromisoformat(date+'T'+t).replace(tzinfo=zone)
-    if live or 5<=(start-now).total_seconds()/60<=180:valid.append((book,num,od,t,stamp))
-   try:p=predict(past,m,ctx)
+    if live or 5<=(start-now).total_seconds()/60:valid.append((book,num,od,t,stamp))
+   ev['metrics']={}
+   try:p=predict(past,m,ctx,ev['metrics'])
    except ValueError:skip('Mniej niż 8 meczów historii');continue
    ev['p']=p
-   if not valid:skip('Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub poza oknem 5–180 min');continue
+   if not valid:skip('Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub mniej niż 5 min do startu');continue
    k=p.index(max(p))
    if paused or (code,date,m['team1'],m['team2']) in used:continue
    if p[k]<.55:skip('Prognoza poniżej 55%');continue
    book,num,od,t,stamp=max(valid,key=lambda z:z[2][k])
    picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version='Poisson 2'+(' LIVE' if live else ''),ctx=ctx))
  picks.sort(key=lambda b:-max(b['p']))
- cap=max(1,min(20,int(os.getenv('MAX_PLN') or 20)))*100
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap)
+ forecasts(d,leagues,events,at)
+ cap=15000
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.6.0 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
    picks=[x for x in picks if (x['book'],x['sts'])!=(b['book'],b['sts'])];skip('Niejednoznaczny kurs');continue
-  if sum(z['date']==date for z in bets)>=3:skip('Limit dzienny');break
   cash=100000+sum(z.get('ret',0)-z['stake'] for z in bets)
-  room=5000-sum(z['stake'] for z in bets if 'ret' not in z)
+  if cash<10000:skip('Wolne saldo poniżej 100 zł');break
   ctx=b['ctx']
-  rate=.02 if max(b['p'])>=.75 else .015 if max(b['p'])>=.65 else .01
-  if not ctx.get('lineups') or not ctx.get('weather'):rate*=.75
-  if ctx.get('weather',{}).get('wind',0)>=40 or ctx.get('weather',{}).get('rain',0)>=2:rate*=.5
-  stake=min(room,cap,int(cash*rate))
+  stake=10000
+  if ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
+   stake=min(cash,15000 if max(b['p'])>=.75 else 12500 if max(b['p'])>=.65 else 10000)
   other=next((x for x in picks if x['book']==b['book'] and identity(x)!=identity(b) and x['sts']!=b['sts'] and not x['ctx'].get('minute') and not ctx.get('minute')),None)
   if other and os.getenv('AKO')!='0':
    picks.remove(other)
    b=dict(name='AKO · 2 mecze',legs=[b,other],kick=min(b['kick'],other['kick']),at=at,date=date,p=[],od=round(b['od']*other['od'],6),book=b['book'])
-   stake=min(stake,500)
-  if stake<100:skip('Limit ekspozycji');break
+   stake=10000
   b['stake']=stake;bets.append(b)
 
 if __name__=='__main__':
@@ -171,21 +267,24 @@ if __name__=='__main__':
  d=json.loads(file.read_text()) if file.exists() else {'bets':[]}
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()
  def load(c):
-  try:
-   rows=json.loads(get('https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/'+c+'.json'))['matches']
-   leagues[c]=rows
-  except Exception:errors.append('OpenFootball '+c);return
-  if any(m['date']==date for m in rows):
-   try:contexts[c]=context(c,date)
-   except Exception:errors.append('ESPN '+c)
+  rows=[];extra=[];ctx={}
+  try:extra=history(c,get('https://www.football-data.co.uk/mmz4281/2627/'+divs[c]+'.csv'))
+  except Exception:errors.append('Football-Data '+c)
+  try:ctx=context(c,date)
+  except Exception:errors.append('ESPN '+c)
+  if not extra or not ctx:
+   try:rows=json.loads(get('https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/'+c+'.json'))['matches']
+   except Exception:errors.append('OpenFootball '+c)
+  contexts[c]=ctx
+  leagues[c]=combine(rows,extra,ctx,date)
  with ThreadPoolExecutor(8) as pool:list(pool.map(load,codes))
- if not leagues:raise RuntimeError('Brak lig')
+ if not any(leagues.values()):raise RuntimeError('Brak lig')
  try:
   pdf=get('https://www.sts.pl/userdata/files/pdf/oferta-dzisiaj-www.pdf')
   text=subprocess.run(['pdftotext','-raw','-','-'],input=pdf,capture_output=True,check=True,timeout=30).stdout.decode()
   market=offers(text,date)
   if not market:raise ValueError()
- except Exception:errors.append('STS · brak czytelnej oferty na dziś')
+ except Exception as exc:errors.append('STS · '+('niezgodna data' if str(exc)=='date' else type(exc).__name__))
  feed=[]
  url=os.getenv('ODDS_URL','')
  if url.startswith('https://'):
@@ -198,7 +297,4 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed)
  d.update(errors=errors,offers=sum(bool(o) for o in market.values()),external=bool(feed))
- if d['finished']:
-  z=d['bets']
-  d['week']={'available':100000+sum(b.get('ret',0)-b['stake'] for b in z),'pending':sum(b['stake'] for b in z if 'ret' not in b)}
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
