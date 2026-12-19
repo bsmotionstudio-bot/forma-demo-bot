@@ -527,14 +527,167 @@
         }
       },
       "stake": 10000
+    },
+    {
+      "name": "AKO · 2 mecze",
+      "legs": [
+        {
+          "name": "AFC Bournemouth – Coventry City",
+          "home": "AFC Bournemouth",
+          "away": "Coventry City",
+          "fixture": "2026-12-19",
+          "date": "2026-12-19",
+          "at": "2026-12-19T15:25:28+01:00",
+          "kick": "2026-12-19T16:00",
+          "league": "en.1",
+          "sts": "('en.1', '2026-12-19', ('bournemouth', 'coventry city'))",
+          "book": "FORMA · kurs modelowy",
+          "quoted": "2026-12-19T15:25:28+01:00",
+          "side": 0,
+          "p": [
+            0.5220874511773607,
+            0.22874783710191554,
+            0.24916471172072394
+          ],
+          "od": 1.92,
+          "version": "Poisson 2",
+          "ctx": {
+            "home": "AFC Bournemouth",
+            "away": "Coventry City",
+            "start": "16:00",
+            "state": "pre",
+            "teams": "AFC Bournemouth – Coventry City",
+            "reference": {
+              "book": "DraftKings",
+              "odds": [
+                1.41,
+                4.9,
+                7.5
+              ]
+            },
+            "lineups": {
+              "home": [
+                "Djordje Petrovic",
+                "António Silva",
+                "James Hill",
+                "Adrien Truffert",
+                "Adam Smith",
+                "Justin Kluivert",
+                "Alex Scott",
+                "Tyler Adams",
+                "Evanilson",
+                "Marcus Tavernier",
+                "Amine Adli"
+              ],
+              "away": [
+                "Carl Rushworth",
+                "Aurèle Amenda",
+                "Ethan Pinnock",
+                "Bobby Thomas",
+                "Victor Torp",
+                "Caleb Yirenkyi",
+                "Stephen Mfuni",
+                "Milan van Ewijk",
+                "Brandon Thomas-Asante",
+                "Gustavo Hamer",
+                "Jack Rudoni"
+              ]
+            },
+            "weather": {
+              "city": "Bournemouth",
+              "temp": 8.1,
+              "wind": 15.8,
+              "rain": 0.15
+            }
+          }
+        },
+        {
+          "name": "Middlesbrough – Portsmouth",
+          "home": "Middlesbrough",
+          "away": "Portsmouth",
+          "fixture": "2026-12-19",
+          "date": "2026-12-19",
+          "at": "2026-12-19T15:25:28+01:00",
+          "kick": "2026-12-19T16:00",
+          "league": "en.2",
+          "sts": "('en.2', '2026-12-19', ('middlesbrough', 'portsmouth'))",
+          "book": "FORMA · kurs modelowy",
+          "quoted": "2026-12-19T15:25:28+01:00",
+          "side": 0,
+          "p": [
+            0.501568965340561,
+            0.26958685410749433,
+            0.2288441805519446
+          ],
+          "od": 1.99,
+          "version": "Poisson 2",
+          "ctx": {
+            "home": "Middlesbrough",
+            "away": "Portsmouth",
+            "start": "16:00",
+            "state": "pre",
+            "teams": "Middlesbrough – Portsmouth",
+            "reference": {
+              "book": "DraftKings",
+              "odds": [
+                1.47,
+                4.6,
+                7.0
+              ]
+            },
+            "lineups": {
+              "home": [
+                "Radek Vítek",
+                "Adilson Malanda",
+                "Ashley Phillips",
+                "Max Arfsten",
+                "Sam Byram",
+                "Leo Castledine",
+                "Aidan Morris",
+                "Sebastian Berhalter",
+                "Kyle Joseph",
+                "Tommy Conway",
+                "Amario Cozier-Duberry"
+              ],
+              "away": [
+                "Nicolas Schmid",
+                "Madiodio Dia",
+                "Regan Poole",
+                "Zak Swanson",
+                "Terry Devlin",
+                "Adrian Segecic",
+                "Iyad Mohamed",
+                "Ebrima Adams",
+                "Tyrese Shade",
+                "Odin Bailey",
+                "Abu Kamara"
+              ]
+            },
+            "weather": {
+              "city": "Middlesbrough",
+              "temp": 8.7,
+              "wind": 5.4,
+              "rain": 0.0
+            }
+          }
+        }
+      ],
+      "kick": "2026-12-19T16:00",
+      "at": "2026-12-19T15:25:28+01:00",
+      "date": "2026-12-19",
+      "p": [],
+      "od": 3.8208,
+      "book": "FORMA · kurs modelowy",
+      "stake": 10000
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T14:59:14+01:00",
+  "updated": "2026-12-19T15:25:28+01:00",
   "paused": false,
   "reasons": {
-    "Poniżej progu modelu": 24
+    "Poniżej progu modelu": 22,
+    "LIVE poza zakresem minut": 2
   },
   "errors": [],
   "offers": 0,
@@ -675,15 +828,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            4.2,
+            4.0,
             3.9,
-            1.77
+            1.8
           ]
         },
         "weather": {
           "city": "Rotterdam",
-          "temp": 9.8,
-          "wind": 22.7,
+          "temp": 10.0,
+          "wind": 20.5,
           "rain": 0.0
         }
       },
@@ -862,40 +1015,37 @@
         "home": "Sassuolo",
         "away": "Parma",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Sassuolo – Parma",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.69,
-            3.6,
-            4.6
-          ]
-        },
+        "score": [
+          0,
+          0
+        ],
+        "minute": 25,
         "lineups": {
           "home": [
             "Arijanet Muric",
-            "Jay Idzes",
-            "Kristian Thorstvedt",
-            "Domenico Berardi",
-            "Sebastiano Esposito",
-            "Ignace van der Brempt",
-            "Armand Laurienté",
             "Duje Caleta-Car",
-            "Sulemana",
+            "Jay Idzes",
+            "Rafael Obrador",
+            "Ignace van der Brempt",
             "Nemanja Matic",
-            "Rafael Obrador"
+            "Kristian Thorstvedt",
+            "Sulemana",
+            "Sebastiano Esposito",
+            "Armand Laurienté",
+            "Domenico Berardi"
           ],
           "away": [
             "Giovanni Daffara",
             "Mariano Troilo",
             "Abdoulaye Ndiaye",
             "Enrico Del Prato",
-            "Adrián Bernabé",
             "Mandela Keita",
-            "Pontus Almqvist",
+            "Adrián Bernabé",
             "Hans Nicolussi Caviglia",
             "Emanuele Valeri",
+            "Pontus Almqvist",
             "Simone Lontani",
             "Nesta Elphege"
           ]
@@ -903,7 +1053,7 @@
         "weather": {
           "city": "Reggio Emilia",
           "temp": 9.3,
-          "wind": 1.0,
+          "wind": 2.2,
           "rain": 0.0
         }
       },
@@ -935,21 +1085,17 @@
             "n": 10
           }
         ],
-        "over": 0.5201533428467592,
-        "both": 0.5575391275880762,
-        "score": "1:1",
-        "exact": 0.12014785182883975,
-        "venuePoints": [
-          1.14,
-          0.43
-        ]
+        "over": 0.3208675159379104,
+        "both": 0.39595970630823385,
+        "score": "1:0",
+        "exact": 0.14466188687873083
       },
       "p": [
-        0.41331177668779473,
-        0.2539532737223352,
-        0.3327349495898697
+        0.3792118667516826,
+        0.3084777520035387,
+        0.31231038124477833
       ],
-      "threshold": 0.5
+      "threshold": 0.55
     },
     {
       "name": "AC Milan – Como",
@@ -1088,7 +1234,7 @@
           2,
           0
         ],
-        "minute": 45,
+        "minute": 64,
         "lineups": {
           "home": [
             "Odisseas Vlachodimos",
@@ -1096,9 +1242,9 @@
             "Andrés Castrín",
             "Gabriel Suazo",
             "Juan Iglesias",
+            "Youssouf Fofana",
             "Jon Guridi",
             "Lucien Agoumé",
-            "Youssouf Fofana",
             "Robbie Ure",
             "Felix Correia",
             "Rubén Vargas"
@@ -1146,15 +1292,15 @@
             "n": 10
           }
         ],
-        "over": 0.7940249017951166,
-        "both": 0.47533745789340676,
+        "over": 0.5986369456719908,
+        "both": 0.3111051738149983,
         "score": "2:0",
-        "exact": 0.20597509820488344
+        "exact": 0.4013630543280093
       },
       "p": [
-        0.9352681057793492,
-        0.05213444787350784,
-        0.012597446347142402
+        0.9662090028985256,
+        0.029788783051324617,
+        0.004002214050149844
       ],
       "threshold": 0.55
     },
@@ -1175,10 +1321,38 @@
             3.45
           ]
         },
+        "lineups": {
+          "home": [
+            "Stole Dimitrievski",
+            "Copete",
+            "Pablo Maffeo",
+            "César Tárrega",
+            "José Gayà",
+            "Filip Ugrinic",
+            "Guido Rodríguez",
+            "Luis Rioja",
+            "Arnaut Danjuma",
+            "Javi Guerra",
+            "Umar Sadiq"
+          ],
+          "away": [
+            "Ángel Fortuño",
+            "Clemens Riedel",
+            "Quilindschy Hartman",
+            "Vanja Drkusic",
+            "Edu Expósito",
+            "Javi Hernandez",
+            "Pol Lozano",
+            "Roger Hinojo",
+            "Bryan Zaragoza",
+            "Roberto Fernández",
+            "Omar El Hilali"
+          ]
+        },
         "weather": {
           "city": "Manises",
-          "temp": 21.7,
-          "wind": 26.7,
+          "temp": 21.6,
+          "wind": 27.2,
           "rain": 0.0
         }
       },
@@ -1633,8 +1807,8 @@
           "book": "DraftKings",
           "odds": [
             1.65,
-            4.1,
-            4.4
+            4.0,
+            4.5
           ]
         },
         "lineups": {
@@ -1668,7 +1842,7 @@
         "weather": {
           "city": "Spiesen-Elversberg",
           "temp": 8.7,
-          "wind": 17.9,
+          "wind": 17.1,
           "rain": 0.0
         }
       },
@@ -1791,7 +1965,7 @@
           1,
           4
         ],
-        "minute": 69,
+        "minute": 90,
         "lineups": {
           "home": [
             "Caoimhín Kelleher",
@@ -1821,45 +1995,7 @@
           ]
         }
       },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "R",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 18,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "W",
-              "R"
-            ],
-            "gf": 12,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "over": 1.0,
-        "both": 1.0,
-        "score": "1:4",
-        "exact": 0.5589038759450939
-      },
-      "p": [
-        0.00038494042195044654,
-        0.004102626969341737,
-        0.995512432608708
-      ],
-      "threshold": 0.55
+      "prices": {}
     },
     {
       "name": "AFC Bournemouth – Coventry City",
@@ -1878,11 +2014,39 @@
             7.5
           ]
         },
+        "lineups": {
+          "home": [
+            "Djordje Petrovic",
+            "António Silva",
+            "James Hill",
+            "Adrien Truffert",
+            "Adam Smith",
+            "Justin Kluivert",
+            "Alex Scott",
+            "Tyler Adams",
+            "Evanilson",
+            "Marcus Tavernier",
+            "Amine Adli"
+          ],
+          "away": [
+            "Carl Rushworth",
+            "Aurèle Amenda",
+            "Ethan Pinnock",
+            "Bobby Thomas",
+            "Victor Torp",
+            "Caleb Yirenkyi",
+            "Stephen Mfuni",
+            "Milan van Ewijk",
+            "Brandon Thomas-Asante",
+            "Gustavo Hamer",
+            "Jack Rudoni"
+          ]
+        },
         "weather": {
           "city": "Bournemouth",
-          "temp": 8.6,
-          "wind": 20.2,
-          "rain": 0.18
+          "temp": 8.1,
+          "wind": 15.8,
+          "rain": 0.15
         }
       },
       "prices": {},
@@ -1927,7 +2091,7 @@
         0.22874783710191554,
         0.24916471172072394
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     },
     {
       "name": "Leeds United – Fulham",
@@ -1941,9 +2105,37 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.87,
-            3.35,
-            4.7
+            1.91,
+            3.3,
+            4.5
+          ]
+        },
+        "lineups": {
+          "home": [
+            "James Trafford",
+            "Tarik Muharemovic",
+            "James Justin",
+            "Nico Elvedi",
+            "Ao Tanaka",
+            "Jayden Bogle",
+            "Sean Longstaff",
+            "Gabriel Gudmundsson",
+            "Harry Wilson",
+            "Ethan Ampadu",
+            "Dominic Calvert-Lewin"
+          ],
+          "away": [
+            "Bernd Leno",
+            "David Affengruber",
+            "Antonee Robinson",
+            "Kenny Tete",
+            "Calvin Bassey",
+            "Timothy Castagne",
+            "Alex Iwobi",
+            "Shea Charles",
+            "Tom Cairney",
+            "Sander Berge",
+            "Rodrigo Muniz"
           ]
         }
       },
@@ -2008,10 +2200,38 @@
             12.0
           ]
         },
+        "lineups": {
+          "home": [
+            "Gianluigi Donnarumma",
+            "Rúben Dias",
+            "Abdukodir Khusanov",
+            "Josko Gvardiol",
+            "Marc Guéhi",
+            "Rayan Cherki",
+            "Jérémy Doku",
+            "Enzo Fernández",
+            "Iliman Ndiaye",
+            "Elliot Anderson",
+            "Erling Haaland"
+          ],
+          "away": [
+            "Konstantinos Tzolakis",
+            "Semi Ajayi",
+            "Brooke Norton-Cuffy",
+            "Nobel Mendy",
+            "John Egan",
+            "Lewie Coyle",
+            "Matt Crooks",
+            "Regan Slater",
+            "Lucas Gourna-Douath",
+            "Mohamed Belloumi",
+            "Sorba Thomas"
+          ]
+        },
         "weather": {
           "city": "Manchester",
-          "temp": 8.4,
-          "wind": 10.4,
+          "temp": 8.5,
+          "wind": 10.1,
           "rain": 0.0
         }
       },
@@ -2057,7 +2277,7 @@
         0.2576483898930613,
         0.3319843758239267
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     },
     {
       "name": "Liverpool – Tottenham Hotspur",
@@ -2122,362 +2342,6 @@
       "threshold": 0.55
     },
     {
-      "name": "Birmingham City – West Ham United",
-      "league": "en.2",
-      "ctx": {
-        "home": "Birmingham City",
-        "away": "West Ham United",
-        "start": "13:30",
-        "state": "in",
-        "teams": "Birmingham City – West Ham United",
-        "score": [
-          0,
-          2
-        ],
-        "minute": 69,
-        "lineups": {
-          "home": [
-            "James Beadle",
-            "Christoph Klarer",
-            "Phil Neumann",
-            "Alex Cochrane",
-            "Bright Osayi-Samuel",
-            "Jay Stansfield",
-            "Max Bird",
-            "Jhon Solis",
-            "August Priske",
-            "Liam Millar",
-            "Patrick Roberts"
-          ],
-          "away": [
-            "Mads Hermansen",
-            "Morato",
-            "Konstantinos Mavropanos",
-            "Oliver Scarles",
-            "Airidas Golambeckis",
-            "Divine Mukasa",
-            "Tomás Soucek",
-            "Soungoutou Magassa",
-            "Pablo",
-            "Manor Solomon",
-            "Joshua Ajala"
-          ]
-        },
-        "weather": {
-          "city": "Birmingham",
-          "temp": 7.8,
-          "wind": 11.9,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "R",
-              "P",
-              "P",
-              "W"
-            ],
-            "gf": 17,
-            "ga": 13,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "R",
-              "W",
-              "P"
-            ],
-            "gf": 12,
-            "ga": 16,
-            "n": 10
-          }
-        ],
-        "over": 0.47481253293256376,
-        "both": 0.3195493637954123,
-        "score": "0:2",
-        "exact": 0.5251874670674362
-      },
-      "p": [
-        0.005651519135014266,
-        0.040232923576264276,
-        0.9541155572887217
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Bristol City – Cardiff City",
-      "league": "en.2",
-      "ctx": {
-        "home": "Bristol City",
-        "away": "Cardiff City",
-        "start": "13:30",
-        "state": "in",
-        "teams": "Bristol City – Cardiff City",
-        "score": [
-          1,
-          3
-        ],
-        "minute": 71,
-        "lineups": {
-          "home": [
-            "Bradley Collins",
-            "Robert Atkinson",
-            "Noah Eile",
-            "Rio Cardines",
-            "George Tanner",
-            "Adam Randell",
-            "Joe Williams",
-            "Scott Twine",
-            "Jason Knight",
-            "Sam Bell",
-            "Dominic Ballard"
-          ],
-          "away": [
-            "Nathan Trott",
-            "Joel Bagan",
-            "Krystian Bielik",
-            "David Turnbull",
-            "Calum Scanlon",
-            "Joel Colwill",
-            "Jack Moylan",
-            "Rubin Colwill",
-            "Chris Willock",
-            "Cian Ashford",
-            "Yousef Salech"
-          ]
-        },
-        "weather": {
-          "city": "Bristol",
-          "temp": 8.9,
-          "wind": 11.9,
-          "rain": 0.03
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "P",
-              "P",
-              "R"
-            ],
-            "gf": 7,
-            "ga": 22,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "R",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 18,
-            "ga": 23,
-            "n": 10
-          }
-        ],
-        "over": 1.0000000000000002,
-        "both": 1.0000000000000002,
-        "score": "1:3",
-        "exact": 0.5197307216863664
-      },
-      "p": [
-        0.0033212300404029116,
-        0.02846056246623303,
-        0.968218207493364
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Millwall – Charlton Athletic",
-      "league": "en.2",
-      "ctx": {
-        "home": "Millwall",
-        "away": "Charlton Athletic",
-        "start": "13:30",
-        "state": "in",
-        "teams": "Millwall – Charlton Athletic",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 71,
-        "lineups": {
-          "home": [
-            "Lukas Jensen",
-            "Jake Cooper",
-            "Caleb Taylor",
-            "Jordi Osei-Tutu",
-            "Mark Sykes",
-            "Casper de Norre",
-            "Jenson Metcalfe",
-            "Luke Cundle",
-            "Camiel Neghli",
-            "Taïryk Arconte",
-            "Lyndon Dykes"
-          ],
-          "away": [
-            "Arthur Okonkwo",
-            "Billy Koumetio",
-            "Tyler Bindon",
-            "Ivan Mesik",
-            "Dan McNamara",
-            "Sonny Carey",
-            "Conor Coventry",
-            "Joe Rankin-Costello",
-            "Matthew Godden",
-            "Karlan Grant",
-            "Tyreece Campbell"
-          ]
-        },
-        "weather": {
-          "city": "London",
-          "temp": 8.4,
-          "wind": 12.2,
-          "rain": 0.1
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "R",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 11,
-            "ga": 17,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "P",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 11,
-            "ga": 15,
-            "n": 10
-          }
-        ],
-        "over": 0.4215952995230118,
-        "both": 1.0000000000000007,
-        "score": "1:1",
-        "exact": 0.5784047004769882
-      },
-      "p": [
-        0.20489895753795154,
-        0.6223156202907334,
-        0.17278542217131534
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Swansea City – Preston North End",
-      "league": "en.2",
-      "ctx": {
-        "home": "Swansea City",
-        "away": "Preston North End",
-        "start": "13:30",
-        "state": "in",
-        "teams": "Swansea City – Preston North End",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 71,
-        "lineups": {
-          "home": [
-            "Lawrence Vigouroux",
-            "Stephen Welsh",
-            "Ben Cabango",
-            "Josh Tymon",
-            "Joshua Key",
-            "Melker Widell",
-            "Marko Stamenic",
-            "Stephen Eustáquio",
-            "Zan Vipotnik",
-            "Eom Ji-Sung",
-            "Elijah Just"
-          ],
-          "away": [
-            "Lee Nicholls",
-            "Lewis Gibson",
-            "Andrew Hughes",
-            "Odeluga Offiah",
-            "Jordan Thompson",
-            "Greg Docherty",
-            "Thierry Small",
-            "Stanley Mills",
-            "Delano Burgzorg",
-            "Andy Moran",
-            "Alfie Devine"
-          ]
-        },
-        "weather": {
-          "city": "Swansea",
-          "temp": 9.0,
-          "wind": 20.9,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "W",
-              "W",
-              "P"
-            ],
-            "gf": 18,
-            "ga": 19,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "R",
-              "W"
-            ],
-            "gf": 12,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.4540266888912746,
-        "both": 0.9999999999999996,
-        "score": "1:1",
-        "exact": 0.5459733111087253
-      },
-      "p": [
-        0.22499534811601124,
-        0.5965968658784526,
-        0.1784077860055364
-      ],
-      "threshold": 0.55
-    },
-    {
       "name": "Watford – Bolton Wanderers",
       "league": "en.2",
       "ctx": {
@@ -2490,7 +2354,7 @@
           3,
           2
         ],
-        "minute": 71,
+        "minute": 90,
         "lineups": {
           "home": [
             "Federico Ravaglia",
@@ -2520,45 +2384,7 @@
           ]
         }
       },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "R",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 17,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 19,
-            "n": 10
-          }
-        ],
-        "over": 0.9999999999999996,
-        "both": 0.9999999999999996,
-        "score": "3:2",
-        "exact": 0.5482834051890423
-      },
-      "p": [
-        0.8064890935059172,
-        0.16704676524492218,
-        0.0264641412491601
-      ],
-      "threshold": 0.55
+      "prices": {}
     },
     {
       "name": "Burnley – Stoke City",
@@ -2577,9 +2403,37 @@
             2.65
           ]
         },
+        "lineups": {
+          "home": [
+            "Max Weiß",
+            "Anel Ahmedhodzic",
+            "Connor Roberts",
+            "Bashir Humphreys",
+            "Lucas Pires",
+            "Reo Hatate",
+            "Josh Cullen",
+            "Josh Laurent",
+            "Enock Agyei",
+            "Jaydon Banel",
+            "Andreas Hountondji"
+          ],
+          "away": [
+            "Viktor Johansson",
+            "Ben Wilmot",
+            "Ben Johnson",
+            "Luca Bombino",
+            "Luke Graham",
+            "Ethan Galbraith",
+            "Bae Jun-Ho",
+            "Bosun Lawal",
+            "Jack McGlynn",
+            "Junior Tchamadeu",
+            "George Hirst"
+          ]
+        },
         "weather": {
           "city": "Burnley",
-          "temp": 7.7,
+          "temp": 7.8,
           "wind": 9.0,
           "rain": 0.0
         }
@@ -2626,7 +2480,7 @@
         0.2802522934397352,
         0.40815872920364404
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     },
     {
       "name": "Derby County – Lincoln City",
@@ -2640,14 +2494,42 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.3,
-            3.35,
-            3.15
+            2.4,
+            3.25,
+            3.1
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Jacob Widell Zetterström",
+            "Shane Duffy",
+            "Matthew Clarke",
+            "Dion Sanderson",
+            "Ryan Hedges",
+            "Joe Ward",
+            "Alex Mowatt",
+            "Bobby Clark",
+            "Oscar Fraulo",
+            "Carlton Morris",
+            "Sammie Szmodics"
+          ],
+          "away": [
+            "George Wickens",
+            "Sonny Bradley",
+            "Andrei Coubis",
+            "Thomas Hamer",
+            "Tom Bayliss",
+            "Ivan Varfolomeev",
+            "Adam Reach",
+            "Daniel Oyegoke",
+            "Freddie Draper",
+            "Ben House",
+            "Recco Hackett-Fairchild"
           ]
         },
         "weather": {
           "city": "Derby",
-          "temp": 8.3,
+          "temp": 8.6,
           "wind": 8.6,
           "rain": 0.0
         }
@@ -2708,15 +2590,43 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.44,
-            4.7,
+            1.47,
+            4.6,
             7.0
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Radek Vítek",
+            "Adilson Malanda",
+            "Ashley Phillips",
+            "Max Arfsten",
+            "Sam Byram",
+            "Leo Castledine",
+            "Aidan Morris",
+            "Sebastian Berhalter",
+            "Kyle Joseph",
+            "Tommy Conway",
+            "Amario Cozier-Duberry"
+          ],
+          "away": [
+            "Nicolas Schmid",
+            "Madiodio Dia",
+            "Regan Poole",
+            "Zak Swanson",
+            "Terry Devlin",
+            "Adrian Segecic",
+            "Iyad Mohamed",
+            "Ebrima Adams",
+            "Tyrese Shade",
+            "Odin Bailey",
+            "Abu Kamara"
           ]
         },
         "weather": {
           "city": "Middlesbrough",
-          "temp": 8.8,
-          "wind": 6.8,
+          "temp": 8.7,
+          "wind": 5.4,
           "rain": 0.0
         }
       },
@@ -2762,7 +2672,7 @@
         0.26958685410749433,
         0.2288441805519446
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     },
     {
       "name": "Norwich City – Wolverhampton Wanderers",
@@ -2776,16 +2686,44 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.15,
-            3.6,
-            2.25
+            3.2,
+            3.55,
+            2.2
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Daniel Grimshaw",
+            "Harry Darling",
+            "Jack Stacey",
+            "José Córdoba",
+            "Benjamin Chrisene",
+            "Andre Brooks",
+            "Anthony Musaba",
+            "Sam Field",
+            "Jacob Wright",
+            "Kenny McLean",
+            "Mathias Kvistgaarden"
+          ],
+          "away": [
+            "José Sá",
+            "Ladislav Krejcí",
+            "Nasser Djiga",
+            "Kieran Trippier",
+            "Hugo Bueno",
+            "Rodrigo Gomes",
+            "Mateus Mané",
+            "Tommy Doyle",
+            "André",
+            "Fernando López",
+            "Adam Armstrong"
           ]
         },
         "weather": {
           "city": "Norwich",
-          "temp": 9.6,
-          "wind": 11.9,
-          "rain": 0.0
+          "temp": 9.5,
+          "wind": 15.8,
+          "rain": 0.1
         }
       },
       "prices": {},
@@ -2844,15 +2782,43 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.5,
-            4.8,
-            5.75
+            1.49,
+            4.9,
+            6.0
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Daniel Peretz",
+            "Keven Schlotterbeck",
+            "Jack Stephens",
+            "Ryan Manning",
+            "Welington",
+            "Finn Azaz",
+            "James Ward-Prowse",
+            "Cameron Bragg",
+            "Cyle Larin",
+            "Lewis Dobbin",
+            "Kuryu Matsuki"
+          ],
+          "away": [
+            "Aynsley Pears",
+            "Sean McLoughlin",
+            "Harry Pickering",
+            "Gady Beyuku",
+            "Jake Garrett",
+            "Moussa Baradji",
+            "Todd Cantwell",
+            "Yuri Ribeiro",
+            "Matty Litherland",
+            "Yuki Ohashi",
+            "Jayden Fevrier"
           ]
         },
         "weather": {
           "city": "Southampton",
           "temp": 9.8,
-          "wind": 17.6,
+          "wind": 18.4,
           "rain": 0.0
         }
       },
@@ -2898,7 +2864,7 @@
         0.24960379054873277,
         0.28282142660209236
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     },
     {
       "name": "Wrexham – Queens Park Rangers",
@@ -2917,10 +2883,38 @@
             3.0
           ]
         },
+        "lineups": {
+          "home": [
+            "Kieffer Moore",
+            "Anthony Patterson",
+            "Joe Worrall",
+            "Max Cleworth",
+            "Callum Doyle",
+            "George Thomason",
+            "Issa Kaboré",
+            "George Dobson",
+            "Jacques Ekomie",
+            "Nathan Broadhead",
+            "Benjamin Whiteman"
+          ],
+          "away": [
+            "Pierce Charles",
+            "Tariq Lamptey",
+            "Ronnie Edwards",
+            "Boy Kemper",
+            "Liam Morrison",
+            "Jonathan Varane",
+            "Nicolas Madsen",
+            "Ilias Chair",
+            "Harvey Vale",
+            "Richard Kone",
+            "Rumarn Burrell"
+          ]
+        },
         "weather": {
           "city": "Wrexham",
           "temp": 7.6,
-          "wind": 11.9,
+          "wind": 10.4,
           "rain": 0.0
         }
       },
@@ -2966,7 +2960,7 @@
         0.28725882757271165,
         0.3088992432482243
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     }
   ],
   "leagues": [
