@@ -54,7 +54,8 @@ async function readScores(){
     const c=event.competitions[0],home=c.competitors.find(x=>x.homeAway==='home'),away=c.competitors.find(x=>x.homeAway==='away')
     const l=legs.find(x=>x.league===league&&x.home===home.team.displayName&&x.away===away.team.displayName)
     if(!l||!/^\d+$/.test(home.score)||!/^\d+$/.test(away.score))continue
-    const final=c.status.type.name==='STATUS_FINAL'
+    const t=c.status.type
+    const final=t.state==='post'&&t.completed!==false&&(['STATUS_FINAL','STATUS_FULL_TIME'].includes(t.name)||(t.completed===true&&t.shortDetail==='FT'&&t.description==='Full Time'))
     if(!final&&(c.status.type.state!=='in'||!Number.isFinite(c.status.clock)))continue
     next.set(scoreKey(l),{state:final?'post':'in',score:[Number(home.score),Number(away.score)],minute:Math.floor(c.status.clock/60)})
    }

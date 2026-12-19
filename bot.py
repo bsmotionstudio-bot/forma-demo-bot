@@ -185,6 +185,11 @@ def betclic(data,contexts):
    yield dict(id=e['id'],book='Betclic',league=league,home=info['home'],away=info['away'],live=False,active=True,market='1X2-90',at=age.isoformat(),kick=kick.isoformat(),odds=[odds[names[0]],odds.get('draw',odds.get('remis')),odds[names[1]]])
   except (KeyError,ValueError,TypeError,AttributeError):continue
 
+def is_final(status):
+ t=status.get('type',{})
+ if t.get('state')!='post' or t.get('completed') is False:return False
+ return t.get('name') in ('STATUS_FINAL','STATUS_FULL_TIME') or (t.get('completed') is True and t.get('shortDetail')=='FT' and t.get('description')=='Full Time')
+
 def context(code,date):
  base='https://site.api.espn.com/apis/site/v2/sports/soccer/'+codes[code]+'/'
  result={}
@@ -198,7 +203,10 @@ def context(code,date):
   names=tuple(norm(t['team']['displayName']) for t in pair)
   info=dict(home=pair[0]['team']['displayName'],away=pair[1]['team']['displayName'],start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
   if state=='pre' and start>clock():info['reference']=reference_odds(c)
-  if state=='post' and c['status']['type'].get('name')=='STATUS_FINAL':info['final']=[int(t['score']) for t in pair]
+  if state=='post':
+   if is_final(c['status']) and all(str(t.get('score','')).isdigit() for t in pair):
+    info['final']=[int(t['score']) for t in pair]
+   print(code,names,c['status']['type'].get('name'),info.get('final','pending'))
   if state=='in':
    info.update(score=[int(t['score']) for t in pair],minute=int(c['status']['clock']//60))
   if state!='post' and abs((start-clock()).total_seconds())<10800:
@@ -222,10 +230,10 @@ def context(code,date):
 def legs(b):return b.get('legs') or [b]
 def identity(b):return b['league'],b['fixture'],b['home'],b['away']
 def settle(b,leagues,date):
- if 'ret' in b:return
+ if b.get('ret') is not None:return
  for l in legs(b):
   done=[m for m in leagues.get(l['league'],[]) if m['date']==l['fixture'] and (m['date']<date or m.get('confirmed')) and key(m)==(norm(l['home']),norm(l['away'])) and ft(m)]
-  if len(done)==1:
+  if len({tuple(ft(row)) for row in done})==1:
    x,y=ft(done[0]);l.update(actual=0 if x>y else 1 if x==y else 2,result=f'{x}:{y}')
  if all('actual' in l for l in legs(b)):
   win=all(l['side']==l['actual'] for l in legs(b))
@@ -305,7 +313,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.2 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.3 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -347,6 +355,11 @@ if __name__=='__main__':
   if not extra or not ctx:
    try:rows=json.loads(get('https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/'+c+'.json'))['matches']
    except Exception:errors.append('OpenFootball '+c)
+  for past_date in sorted({l['fixture'] for b in d['bets'] if b.get('ret') is None for l in legs(b) if l['league']==c and l['fixture']<date and 'actual' not in l}):
+   try:
+    for v in context(c,past_date).values():
+     if 'final' in v:extra.append(dict(date=past_date,team1=v['home'],team2=v['away'],score=v['final']))
+   except Exception:errors.append('ESPN wyniki '+c)
   contexts[c]=ctx
   leagues[c]=combine(rows,extra,ctx,date)
  with ThreadPoolExecutor(8) as pool:list(pool.map(load,codes))

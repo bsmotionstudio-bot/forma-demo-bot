@@ -107,3 +107,15 @@ demo_trial={'bets':[]}
 for _ in range(2):
  run(demo_trial,{'de.1':z},{},t,False,live,[],demo=True)
 assert len(demo_trial['bets'])==1 and 'modelowy' in demo_trial['bets'][0]['book']
+
+for status in ('STATUS_FINAL','STATUS_FULL_TIME'):
+ assert is_final({'type':dict(name=status,completed=True,state='post')})
+for status in ('STATUS_POSTPONED','STATUS_CANCELED','STATUS_ABANDONED','STATUS_FINAL_PEN'):
+ assert not is_final({'type':dict(name=status,completed=True,state='post')})
+assert not is_final({'type':dict(name='STATUS_FULL_TIME',completed=False,state='post')})
+for side,ret in [(0,0),(1,20125),(2,0)]:
+ slip=dict(league='en.2',home='A',away='B',fixture='2026-12-19',side=side,od=1.61,stake=12500)
+ row=dict(date=slip['fixture'],team1='A',team2='B',confirmed=True,score=[0,0])
+ for _ in range(2):settle(slip,{'en.2':[row]},row['date'])
+ assert slip['ret']==ret
+print('FT OK')
