@@ -71,6 +71,48 @@ function statusText(){
 function paintStatus(){
  for(const el of document.querySelectorAll?.('.status')||[])el.outerHTML=statusText()
 }
+let winEntry=true
+function winKey(b){
+ return JSON.stringify([b.at,(b.legs||[b]).map(l=>[l.fixture,l.league,l.home,l.away,l.side])])
+}
+function showDemoWins(){
+ if(!winEntry||document.hidden||!document.body||!robot||problem||document.querySelector?.('#demoWin'))return
+ const storageKey='forma-wins-v1'
+ let seen
+ try{seen=new Set(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{return}
+ const wins=all().filter(b=>Number.isInteger(b.ret)&&b.ret>b.stake&&!seen.has(winKey(b)))
+ if(!wins.length){
+  if(Date.now()-Date.parse(robot.updated)<600000)winEntry=false
+  return
+ }
+ const box=document.createElement('dialog')
+ if(!box.showModal)return
+ box.id='demoWin'
+ box.setAttribute('aria-labelledby','winTitle')
+ box.style.cssText='width:min(90vw,390px);max-height:88dvh;border:1px solid #65dbab;border-radius:26px;padding:0;background:#102821;color:#f5fff9;text-align:center;box-shadow:0 20px 90px #0009;overflow:auto'
+ box.innerHTML='<style>#demoWin::backdrop{background:#04120fd9;backdrop-filter:blur(5px)}#demoWin small{color:#c2dcd3}</style>'+
+ '<div style="background:radial-gradient(ellipse at 50% 0%,#236950,transparent 70%);padding:26px 20px 22px;position:relative;overflow:hidden">'+
+ '<small>FORMA · PORTFEL DEMO</small><div aria-hidden="true" style="font-size:58px;margin:12px auto 2px">🏆</div>'+
+ '<h2 id="winTitle" style="font-size:25px;margin:0 0 16px">'+(wins.length===1?'Wygrany kupon!':'Wygrane kupony: '+wins.length)+'</h2>'+
+ '<small>Zysk w symulacji</small><strong style="display:block;color:#9af7bf;font-size:clamp(26px,8vw,38px)">'+gain(sumB(wins,net))+'</strong>'+
+ '<div style="max-height:26dvh;overflow:auto;margin:16px 0">'+wins.map(b=>'<div style="border-top:1px solid #ffffff30;padding:10px 0"><b>'+esc((b.legs||[b]).map(l=>l.home+' – '+l.away).join(' • '))+'</b><br><small>Stawka '+fmt(b.stake)+' · Zwrot '+fmt(b.ret)+'</small></div>').join('')+'</div>'+
+ '<button autofocus style="width:100%;min-height:48px;background:#a0f4c2;color:#10352b;border-radius:14px">Zamknij</button></div>'
+ box.querySelector('button').onclick=()=>box.close()
+ box.onclose=()=>box.remove()
+ document.body.append(box)
+ box.showModal()
+ winEntry=false
+ try{localStorage.setItem(storageKey,JSON.stringify([...seen,...wins.map(winKey)]))}catch{}
+ if(!box.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ box.animate([{opacity:0,transform:'translateY(24px) scale(.9)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'})
+ box.querySelector('[aria-hidden]').animate([{transform:'scale(.4) rotate(-16deg)'},{transform:'scale(1.14) rotate(6deg)'},{transform:'none'}],{duration:650})
+ for(let i=0;i<54;i++){
+  const bit=document.createElement('i'),x=Math.random()*100
+  bit.style.cssText='position:absolute;pointer-events:none;top:-16px;left:'+x+'%;width:7px;height:12px;border-radius:2px;background:'+['#ffda79','#86ffbc','#fb9daa','#86ccff'][i%4]
+  box.querySelector('div').append(bit)
+  bit.animate([{transform:'translateY(0)'},{transform:'translate('+((Math.random()-.5)*140)+'px,540px) rotate(540deg)',opacity:0}],{duration:1400+Math.random()*1100,delay:Math.random()*550,easing:'ease-in'}).onfinish=()=>bit.remove()
+ }
+}
 let lastBackup=0
 async function pull(manual=false){
  if(busy&&!manual)return
@@ -115,6 +157,7 @@ async function pull(manual=false){
  busy=false
  refreshView(manual||previous!==robot||oldProblem!==problem)
  paintStatus()
+ showDemoWins()
 }
 try{let last=JSON.parse(localStorage.getItem('forma-last'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
 let pendingView=false,lastViewMinute=-1
@@ -133,7 +176,7 @@ function refreshDetail(){
  const e=todayEvents().find(e=>m.date===day()&&e.league===m.code&&e.ctx?.home===m.h&&e.ctx?.away===m.a)
  box.innerHTML=e?.ctx?.state==='in'?livePanel(e):''
 }
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)pull()})
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){winEntry=true;pull()}})
 window.addEventListener('online',()=>{if(!document.hidden)pull()})
 setInterval(()=>{if(!document.hidden)pull()},15000)
 function expireLive(){
