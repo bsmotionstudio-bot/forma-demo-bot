@@ -1,4 +1,4 @@
-name: Test publicznych stron Betclic
+name: Betclic Chrome
 on:
   push:
     branches: [test/betclic-public-20261219]
@@ -7,29 +7,21 @@ permissions: {}
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 4
     steps:
-      - shell: python
-        run: |
-          import time, re, html, datetime, urllib.request, urllib.error, urllib.parse
-          def read(path):
-              try:
-                  with urllib.request.urlopen('https://www.betclic.pl/'+path, timeout=15) as r:
-                      host=urllib.parse.urlsplit(r.url).hostname
-                      print(datetime.datetime.now(datetime.timezone.utc),path,r.status,host,'Age',r.headers.get('Age'))
-                      if host not in ('betclic.pl','www.betclic.pl'): return
-                      s=r.read(8000000).decode(errors='replace')
-                  s=re.sub(r'<(script|style)\b.*?</\1>', ' ', s, flags=re.S|re.I)
-                  s=' '.join(html.unescape(re.sub('<[^>]+>', ' ', s)).split())
-                  rows=re.findall(r'\d+,\d\d\s*Remis\s*\d+,\d\d.{1,55}?\d+,\d\d',s)
-                  print('Possible 1X2',len(rows),'minutes',len(re.findall(r"\d+['’]",s)))
-                  return rows
-              except urllib.error.HTTPError as e: print(path,'HTTP',e.code)
-              except Exception as e: print(path,type(e).__name__)
-          a=read('live')
-          if a is not None:
-              read('pilka-nozna-sfootball/premier-league-c3')
-          if a:
-              time.sleep(25)
-              b=read('live')
-              if b: print('List changed',a!=b)
+      - run: |
+          npm install --ignore-scripts playwright-core
+          node <<'JS'
+          ;(async()=>{
+            const b=await require('playwright-core').chromium.launch({channel:'chrome'})
+            try {
+              const p=await b.newPage()
+              const r=await p.goto('https://www.betclic.pl/live',{waitUntil:'domcontentloaded'})
+              console.log('HTTP',r.status(),new URL(p.url()).hostname)
+              if(!r.ok())throw Error('Brak dostępu')
+              const odds=p.getByRole('button',{name:/Remis [0-9]+,[0-9]+/})
+              await odds.first().waitFor({timeout:15000})
+              console.log('Markets',await odds.count())
+            } finally {await b.close()}
+          })()
+          JS
