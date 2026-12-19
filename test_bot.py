@@ -25,6 +25,11 @@ three={**leagues,'es.1':z3}
 market3={**o,key(z3[-1]):('777',[1.5,4,6],'20:00')}
 trial={'bets':[]}
 for _ in range(2):run(trial,three,market3,t)
+fourth=[dict(r,team1='Team E',team2='Team F') for r in z]
+pairs={'bets':[]}
+run(pairs,{**three,'it.1':fourth},{**market3,key(fourth[-1]):('888',[1.5,4,6],'20:00')},t)
+assert [len(x['legs']) for x in pairs['bets']]==[2,2]
+assert sum(x['stake'] for x in pairs['bets'])==20000
 ticket,=trial['bets']
 assert {x['league'] for x in ticket['legs']}==set(three) and ticket['od']==2.835
 for rows3 in three.values():rows3[-1]['score']=[2,0]

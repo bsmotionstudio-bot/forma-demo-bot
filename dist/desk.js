@@ -121,13 +121,21 @@ function ticket(b){
  return '<section class="ticket"><div class="between"><b>'+(b.legs?'AKO · '+b.legs.length+' mecze':'Pojedynczy')+'</b><span class="pill '+(done?won?'green':'red':'amber')+'">'+(done?won?'Wygrany':b.ret===b.stake?'Zwrot':'Przegrany':'Otwarty')+'</span></div>'+
  '<small>Wynik po 90 minutach + czas doliczony</small>'+
  (b.legs||[b]).slice().sort((a,b)=>a.kick.localeCompare(b.kick)).map(l=>'<div class="leg"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><small>'+esc(divisions[l.league]||'Piłka nożna')+'</small><b>'+esc(l.home+' – '+l.away)+'</b><small style="color:var(--accent);font-weight:650">Typ '+pickLabel(l)+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
- '<div class="grid">'+tile('Stawka',fmt(b.stake))+tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5}))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
+ slipTotal(b)+'<div class="'+(b.legs?'duo':'grid')+'">'+tile('Stawka',fmt(b.stake))+(b.legs?'':tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5})))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
+}
+function slipTotal(b){
+ const price=x=>Number(x).toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:6})
+ if(!b.legs)return ''
+ return '<div style="border-top:1px solid var(--line);padding:12px 0"><div class="between"><b>Łączny kurs AKO</b><strong class="green">'+price(b.od)+'</strong></div><small>'+b.legs.map(l=>price(l.od)).join(' × ')+' = '+price(b.od)+'</small></div>'
 }
 function dailyBoard(){
  const today=day(),events=todayEvents(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
  const groups=[[],[],[],[]]
- for(const b of all())for(const l of b.legs||[b]){
-  if((l.fixture||l.kick.slice(0,10))!==today)continue
+ for(const b of all()){
+  const legs=b.legs||[b],rows=[]
+  if(!legs.some(l=>(l.fixture||l.kick.slice(0,10))===today))continue
+  for(const l of legs){
+
   const e=events.find(x=>x.league===l.league&&x.ctx?.home===l.home&&x.ctx?.away===l.away)
   const c=e?.ctx,start=l.kick.slice(11,16),playing=c?.state==='in'&&Array.isArray(c.score)
   const group=l.result?3:playing?0:start>now?1:2
@@ -140,11 +148,16 @@ function dailyBoard(){
   const html='<article class="pickRow"><div class="pickTeams"><b>'+esc(l.home)+'</b><b>'+esc(l.away)+'</b></div>'+
    '<div class="pickScore '+(group===0?'green':'')+'"><strong>'+esc(score)+'</strong><small>'+esc(label)+'</small></div>'+
    '<div class="pickChoice"><span>'+pickLabel(l)+'</span><b>× '+Number(l.od).toFixed(2).replace('.',',')+'</b></div>'+
-   '<small>Obstawiono o '+esc(at)+' · '+esc(tag)+(b.legs?' · AKO':'')+result+'</small></article>'
-  groups[group].push({start,html})
+   '<small>Obstawiono o '+esc(at)+' · '+esc(tag)+ (b.legs?'':' · Singiel')+result+'</small></article>'
+  rows.push({start,html,group})
+  }
+  rows.sort((a,b)=>a.start.localeCompare(b.start))
+  const current=rows.find(x=>x.group===0)||rows.find(x=>x.group===2)||rows.find(x=>x.group===1)||rows[0]
+  const header=b.legs?'<div class="between" style="padding-top:14px"><b>AKO · '+legs.length+' mecze</b><small>Stawka demo '+fmt(b.stake)+'</small></div>':''
+  groups[current.group].push({start:current.start,html:'<section class="pickGroup">'+header+rows.map(x=>x.html).join('')+slipTotal(b)+'</section>'})
  }
  const stale=Date.now()-Date.parse(robot?.updated)>600000||problem
- return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2><section class="pickGroup">'+items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')+'</section>':'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
+ return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join(''):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
  return '<div class="pickBoard"><div class="between"><h1>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+statusText()+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'

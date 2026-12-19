@@ -320,10 +320,13 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
   if os.getenv('AKO')!='0' and not ctx.get('minute'):
    eligible=[x for x in picks if x['book']==b['book'] and not x['ctx'].get('minute')
              and identity(x)!=identity(b) and sum(y['book']==x['book'] and y['sts']==x['sts'] for y in picks)==1]
+   target=2 if len(eligible)==3 else 3
    for x in eligible:
     if x['league'] not in {leg['league'] for leg in group}:group.append(x)
-    if len(group)==3:break
-   if len(group)==1 and eligible:group.append(eligible[0])
+    if len(group)==target:break
+   for x in eligible:
+    if len(group)>=target:break
+    if all(identity(y)!=identity(x) for y in group):group.append(x)
   if len(group)>1:
    for x in group[1:]:picks.remove(x)
    b=dict(name=f'AKO · {len(group)} mecze',legs=group,kick=min(x['kick'] for x in group),at=at,date=date,p=[],od=round(math.prod(x['od'] for x in group),6),book=b['book'])
