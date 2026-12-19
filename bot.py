@@ -221,7 +221,7 @@ def quotes(feed,code,m,now,ctx):
    if isinstance(odds,list) and len(odds)==3 and all(type(x) in (float,int) and 1<x<1000 for x in odds):yield r['book'],str(r['id']),odds,t,r['at']
   except (ValueError,TypeError,KeyError):continue
 
-def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
+def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  date=now.date().isoformat();at=now.isoformat(timespec='seconds')
  d.setdefault('started',at)
  d['finished']=False
@@ -261,11 +261,17 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
     odds=valid[0][2]
     total=sum(1/x for x in odds)
     ev['metrics']['liveEdge']=[round(prob-1/x/total,5) for prob,x in zip(p,odds)]
+   if demo and not feed and not options and ctx.get('state') in ('pre','in') and ctx.get('start') and max(p)>=.55:
+    t=ctx['start']
+    start=datetime.fromisoformat(date+'T'+t).replace(tzinfo=zone)
+    if (live and start<=now) or (not live and (start-now).total_seconds()>=300):
+     valid.append(('FORMA · kurs modelowy',str((code,date,key(m))),[round(1/max(.001,x),2) for x in p],t,at))
    if not valid:skip('Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub mniej niż 5 min do startu');continue
    k=p.index(max(p))
    if paused or (code,date,m['team1'],m['team2']) in used:continue
    if p[k]<.55:skip('Prognoza poniżej 55%');continue
    book,num,od,t,stamp=max(valid,key=lambda z:z[2][k])
+   if od[k]<=1:continue
    picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version='Poisson 2'+(' LIVE' if live else ''),ctx=ctx))
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
@@ -331,6 +337,6 @@ if __name__=='__main__':
   except Exception:errors.append('Błąd źródła kursów')
  now=clock()
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
- run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed)
- d.update(errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
+ run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url))
+ d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
