@@ -73,85 +73,16 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T07:56:34+01:00",
+  "updated": "2026-12-19T07:58:40+01:00",
   "paused": false,
   "reasons": {
-    "Brak pasującego kursu lub mniej niż 5 min do startu": 33
+    "Prognoza poniżej 55%": 31
   },
   "errors": [
-    "STS · HTTPError"
+    "STS · HTTP 403"
   ],
   "offers": 0,
   "events": [
-    {
-      "name": "Excelsior – AZ Alkmaar",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Excelsior",
-        "away": "AZ Alkmaar",
-        "start": "16:30",
-        "state": "pre",
-        "teams": "Excelsior – AZ Alkmaar"
-      },
-      "prices": {},
-      "metrics": {
-        "over": 0.557883014158683,
-        "both": 0.5864599546664698,
-        "score": "1:1",
-        "exact": 0.11452637483397962
-      },
-      "p": [
-        0.3320225475603015,
-        0.2455397206449498,
-        0.42243773179474814
-      ]
-    },
-    {
-      "name": "Fortuna Sittard – Sparta Rotterdam",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Fortuna Sittard",
-        "away": "Sparta Rotterdam",
-        "start": "18:45",
-        "state": "pre",
-        "teams": "Fortuna Sittard – Sparta Rotterdam"
-      },
-      "prices": {},
-      "metrics": {
-        "over": 0.5738160664283918,
-        "both": 0.5622850040852877,
-        "score": "1:1",
-        "exact": 0.10389763859490946
-      },
-      "p": [
-        0.5664818868345467,
-        0.2217896616051183,
-        0.21172845156033399
-      ]
-    },
-    {
-      "name": "FC Utrecht – Heerenveen",
-      "league": "nl.1",
-      "ctx": {
-        "home": "FC Utrecht",
-        "away": "Heerenveen",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "FC Utrecht – Heerenveen"
-      },
-      "prices": {},
-      "metrics": {
-        "over": 0.6505159777129567,
-        "both": 0.6491684697267399,
-        "score": "1:1",
-        "exact": 0.09632760261928007
-      },
-      "p": [
-        0.28757458284046217,
-        0.22157413666498618,
-        0.4908512804945509
-      ]
-    },
     {
       "name": "Brentford – Newcastle United",
       "league": "en.1",
@@ -160,9 +91,22 @@
         "away": "Newcastle United",
         "start": "13:30",
         "state": "pre",
-        "teams": "Brentford – Newcastle United"
+        "teams": "Brentford – Newcastle United",
+        "reference": [
+          2.05,
+          3.65,
+          3.55
+        ],
+        "event": "401879203",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.05,
+          3.65,
+          3.55
+        ]
+      },
       "metrics": {
         "over": 0.45447564346542696,
         "both": 0.4886697379137016,
@@ -183,9 +127,22 @@
         "away": "Coventry City",
         "start": "16:00",
         "state": "pre",
-        "teams": "AFC Bournemouth – Coventry City"
+        "teams": "AFC Bournemouth – Coventry City",
+        "reference": [
+          1.4,
+          5.0,
+          7.5
+        ],
+        "event": "401878740",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.4,
+          5.0,
+          7.5
+        ]
+      },
       "metrics": {
         "over": 0.584236340056937,
         "both": 0.5870808961293,
@@ -206,9 +163,22 @@
         "away": "Fulham",
         "start": "16:00",
         "state": "pre",
-        "teams": "Leeds United – Fulham"
+        "teams": "Leeds United – Fulham",
+        "reference": [
+          1.8696,
+          3.5,
+          4.3
+        ],
+        "event": "401879201",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.8696,
+          3.5,
+          4.3
+        ]
+      },
       "metrics": {
         "over": 0.39066073300172194,
         "both": 0.4437102122244131,
@@ -229,9 +199,22 @@
         "away": "Hull City",
         "start": "16:00",
         "state": "pre",
-        "teams": "Manchester City – Hull City"
+        "teams": "Manchester City – Hull City",
+        "reference": [
+          1.2105,
+          7.0,
+          12.0
+        ],
+        "event": "401879199",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.2105,
+          7.0,
+          12.0
+        ]
+      },
       "metrics": {
         "over": 0.5039227010241983,
         "both": 0.5449179906282361,
@@ -252,9 +235,22 @@
         "away": "Tottenham Hotspur",
         "start": "18:30",
         "state": "pre",
-        "teams": "Liverpool – Tottenham Hotspur"
+        "teams": "Liverpool – Tottenham Hotspur",
+        "reference": [
+          1.9091,
+          3.85,
+          3.85
+        ],
+        "event": "401879200",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.9091,
+          3.85,
+          3.85
+        ]
+      },
       "metrics": {
         "over": 0.4092578222150622,
         "both": 0.4705173450992853,
@@ -268,52 +264,6 @@
       ]
     },
     {
-      "name": "Alverca – Gil Vicente",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Alverca",
-        "away": "Gil Vicente",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Alverca – Gil Vicente"
-      },
-      "prices": {},
-      "metrics": {
-        "over": 0.47905709064548513,
-        "both": 0.5107011895471932,
-        "score": "1:1",
-        "exact": 0.12130740481797371
-      },
-      "p": [
-        0.48625822669260077,
-        0.2551272371895034,
-        0.2586145361178956
-      ]
-    },
-    {
-      "name": "Arouca – Casa Pia",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Arouca",
-        "away": "Casa Pia",
-        "start": "21:30",
-        "state": "pre",
-        "teams": "Arouca – Casa Pia"
-      },
-      "prices": {},
-      "metrics": {
-        "over": 0.3629533763552166,
-        "both": 0.42284202009959443,
-        "score": "1:0",
-        "exact": 0.1457017807377259
-      },
-      "p": [
-        0.4428065279626449,
-        0.28970909737115225,
-        0.2674843746662032
-      ]
-    },
-    {
       "name": "Sevilla – Racing Santander",
       "league": "es.1",
       "ctx": {
@@ -321,9 +271,22 @@
         "away": "Racing Santander",
         "start": "14:00",
         "state": "pre",
-        "teams": "Sevilla – Racing Santander"
+        "teams": "Sevilla – Racing Santander",
+        "reference": [
+          1.4348,
+          5.0,
+          6.5
+        ],
+        "event": "401882758",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.4348,
+          5.0,
+          6.5
+        ]
+      },
       "metrics": {
         "over": 0.6116856770382949,
         "both": 0.6130312961756271,
@@ -344,9 +307,22 @@
         "away": "Espanyol",
         "start": "16:15",
         "state": "pre",
-        "teams": "Valencia – Espanyol"
+        "teams": "Valencia – Espanyol",
+        "reference": [
+          2.15,
+          3.35,
+          3.5
+        ],
+        "event": "401882757",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.15,
+          3.35,
+          3.5
+        ]
+      },
       "metrics": {
         "over": 0.3968775904715937,
         "both": 0.45427963605829946,
@@ -367,9 +343,22 @@
         "away": "Villarreal",
         "start": "18:30",
         "state": "pre",
-        "teams": "Osasuna – Villarreal"
+        "teams": "Osasuna – Villarreal",
+        "reference": [
+          3.15,
+          3.7,
+          2.2
+        ],
+        "event": "401882760",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          3.15,
+          3.7,
+          2.2
+        ]
+      },
       "metrics": {
         "over": 0.4621581320664568,
         "both": 0.5116174867749046,
@@ -390,9 +379,22 @@
         "away": "Real Sociedad",
         "start": "21:00",
         "state": "pre",
-        "teams": "Barcelona – Real Sociedad"
+        "teams": "Barcelona – Real Sociedad",
+        "reference": [
+          1.1538,
+          9.5,
+          14.0
+        ],
+        "event": "401882762",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.1538,
+          9.5,
+          14.0
+        ]
+      },
       "metrics": {
         "over": 0.7353832830919216,
         "both": 0.6613369856796402,
@@ -406,72 +408,183 @@
       ]
     },
     {
-      "name": "Sassuolo – Parma",
-      "league": "it.1",
+      "name": "Excelsior – AZ Alkmaar",
+      "league": "nl.1",
       "ctx": {
-        "home": "Sassuolo",
-        "away": "Parma",
-        "start": "15:00",
+        "home": "Excelsior",
+        "away": "AZ Alkmaar",
+        "start": "16:30",
         "state": "pre",
-        "teams": "Sassuolo – Parma"
+        "teams": "Excelsior – AZ Alkmaar",
+        "reference": [
+          4.1,
+          3.95,
+          1.7692
+        ],
+        "event": "401875511",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          4.1,
+          3.95,
+          1.7692
+        ]
+      },
       "metrics": {
-        "over": 0.5201533428467592,
-        "both": 0.5575391275880762,
+        "over": 0.557883014158683,
+        "both": 0.5864599546664698,
         "score": "1:1",
-        "exact": 0.12014785182883975
+        "exact": 0.11452637483397962
       },
       "p": [
-        0.41331177668779473,
-        0.2539532737223352,
-        0.3327349495898697
+        0.3320225475603015,
+        0.2455397206449498,
+        0.42243773179474814
       ]
     },
     {
-      "name": "AC Milan – Como",
-      "league": "it.1",
+      "name": "Fortuna Sittard – Sparta Rotterdam",
+      "league": "nl.1",
       "ctx": {
-        "home": "AC Milan",
-        "away": "Como",
-        "start": "18:00",
+        "home": "Fortuna Sittard",
+        "away": "Sparta Rotterdam",
+        "start": "18:45",
         "state": "pre",
-        "teams": "AC Milan – Como"
+        "teams": "Fortuna Sittard – Sparta Rotterdam",
+        "reference": [
+          2.65,
+          3.6,
+          2.45
+        ],
+        "event": "401875508",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.65,
+          3.6,
+          2.45
+        ]
+      },
       "metrics": {
-        "over": 0.4907359595860826,
-        "both": 0.5305394138268256,
+        "over": 0.5738160664283918,
+        "both": 0.5622850040852877,
         "score": "1:1",
-        "exact": 0.12286480608792197
+        "exact": 0.10389763859490946
       },
       "p": [
-        0.4396342371918919,
-        0.25837867810365506,
-        0.3019870847044532
+        0.5664818868345467,
+        0.2217896616051183,
+        0.21172845156033399
       ]
     },
     {
-      "name": "AS Roma – Juventus",
-      "league": "it.1",
+      "name": "FC Utrecht – Heerenveen",
+      "league": "nl.1",
       "ctx": {
-        "home": "AS Roma",
-        "away": "Juventus",
-        "start": "20:45",
+        "home": "FC Utrecht",
+        "away": "Heerenveen",
+        "start": "21:00",
         "state": "pre",
-        "teams": "AS Roma – Juventus"
+        "teams": "FC Utrecht – Heerenveen",
+        "reference": [
+          2.9,
+          3.75,
+          2.25
+        ],
+        "event": "401875510",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.9,
+          3.75,
+          2.25
+        ]
+      },
       "metrics": {
-        "over": 0.5937652157020954,
-        "both": 0.5871709570510946,
+        "over": 0.6505159777129567,
+        "both": 0.6491684697267399,
         "score": "1:1",
-        "exact": 0.10286823298692126
+        "exact": 0.09632760261928007
       },
       "p": [
-        0.5455215776010084,
-        0.2227415901340282,
-        0.23173683226496306
+        0.28757458284046217,
+        0.22157413666498618,
+        0.4908512804945509
+      ]
+    },
+    {
+      "name": "Alverca – Gil Vicente",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Alverca",
+        "away": "Gil Vicente",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Alverca – Gil Vicente",
+        "reference": [
+          2.45,
+          3.1,
+          3.05
+        ],
+        "event": "401885366",
+        "observed": "2026-12-19T07:58:39+01:00"
+      },
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.45,
+          3.1,
+          3.05
+        ]
+      },
+      "metrics": {
+        "over": 0.47905709064548513,
+        "both": 0.5107011895471932,
+        "score": "1:1",
+        "exact": 0.12130740481797371
+      },
+      "p": [
+        0.48625822669260077,
+        0.2551272371895034,
+        0.2586145361178956
+      ]
+    },
+    {
+      "name": "Arouca – Casa Pia",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Arouca",
+        "away": "Casa Pia",
+        "start": "21:30",
+        "state": "pre",
+        "teams": "Arouca – Casa Pia",
+        "reference": [
+          2.0,
+          3.35,
+          3.8
+        ],
+        "event": "401885364",
+        "observed": "2026-12-19T07:58:39+01:00"
+      },
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.0,
+          3.35,
+          3.8
+        ]
+      },
+      "metrics": {
+        "over": 0.3629533763552166,
+        "both": 0.42284202009959443,
+        "score": "1:0",
+        "exact": 0.1457017807377259
+      },
+      "p": [
+        0.4428065279626449,
+        0.28970909737115225,
+        0.2674843746662032
       ]
     },
     {
@@ -482,9 +595,22 @@
         "away": "Eintracht Frankfurt",
         "start": "15:30",
         "state": "pre",
-        "teams": "Bayer Leverkusen – Eintracht Frankfurt"
+        "teams": "Bayer Leverkusen – Eintracht Frankfurt",
+        "reference": [
+          1.4167,
+          5.25,
+          5.5
+        ],
+        "event": "401884698",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.4167,
+          5.25,
+          5.5
+        ]
+      },
       "metrics": {
         "over": 0.6145030696913882,
         "both": 0.6063455072430991,
@@ -505,9 +631,22 @@
         "away": "SC Paderborn 07",
         "start": "15:30",
         "state": "pre",
-        "teams": "FC Augsburg – SC Paderborn 07"
+        "teams": "FC Augsburg – SC Paderborn 07",
+        "reference": [
+          1.5263,
+          4.6,
+          4.8
+        ],
+        "event": "401884696",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.5263,
+          4.6,
+          4.8
+        ]
+      },
       "metrics": {
         "over": 0.6602601118038809,
         "both": 0.662713940829188,
@@ -528,9 +667,22 @@
         "away": "FC Cologne",
         "start": "15:30",
         "state": "pre",
-        "teams": "Mainz – FC Cologne"
+        "teams": "Mainz – FC Cologne",
+        "reference": [
+          2.0,
+          3.7,
+          3.2
+        ],
+        "event": "401884695",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.0,
+          3.7,
+          3.2
+        ]
+      },
       "metrics": {
         "over": 0.598836852685368,
         "both": 0.6205320297658153,
@@ -551,9 +703,22 @@
         "away": "Hamburg SV",
         "start": "15:30",
         "state": "pre",
-        "teams": "SV Elversberg – Hamburg SV"
+        "teams": "SV Elversberg – Hamburg SV",
+        "reference": [
+          1.6897,
+          4.0,
+          4.1
+        ],
+        "event": "401884692",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.6897,
+          4.0,
+          4.1
+        ]
+      },
       "metrics": {
         "over": 0.5849743842500611,
         "both": 0.6036187292034718,
@@ -574,9 +739,22 @@
         "away": "Borussia Dortmund",
         "start": "18:30",
         "state": "pre",
-        "teams": "RB Leipzig – Borussia Dortmund"
+        "teams": "RB Leipzig – Borussia Dortmund",
+        "reference": [
+          1.6897,
+          4.3,
+          3.85
+        ],
+        "event": "401884699",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.6897,
+          4.3,
+          3.85
+        ]
+      },
       "metrics": {
         "over": 0.6138000192566656,
         "both": 0.6258154509269583,
@@ -590,6 +768,114 @@
       ]
     },
     {
+      "name": "Sassuolo – Parma",
+      "league": "it.1",
+      "ctx": {
+        "home": "Sassuolo",
+        "away": "Parma",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Sassuolo – Parma",
+        "reference": [
+          1.8,
+          3.55,
+          4.0
+        ],
+        "event": "401874973",
+        "observed": "2026-12-19T07:58:39+01:00"
+      },
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.8,
+          3.55,
+          4.0
+        ]
+      },
+      "metrics": {
+        "over": 0.5201533428467592,
+        "both": 0.5575391275880762,
+        "score": "1:1",
+        "exact": 0.12014785182883975
+      },
+      "p": [
+        0.41331177668779473,
+        0.2539532737223352,
+        0.3327349495898697
+      ]
+    },
+    {
+      "name": "AC Milan – Como",
+      "league": "it.1",
+      "ctx": {
+        "home": "AC Milan",
+        "away": "Como",
+        "start": "18:00",
+        "state": "pre",
+        "teams": "AC Milan – Como",
+        "reference": [
+          2.55,
+          3.35,
+          2.55
+        ],
+        "event": "401875044",
+        "observed": "2026-12-19T07:58:39+01:00"
+      },
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.55,
+          3.35,
+          2.55
+        ]
+      },
+      "metrics": {
+        "over": 0.4907359595860826,
+        "both": 0.5305394138268256,
+        "score": "1:1",
+        "exact": 0.12286480608792197
+      },
+      "p": [
+        0.4396342371918919,
+        0.25837867810365506,
+        0.3019870847044532
+      ]
+    },
+    {
+      "name": "AS Roma – Juventus",
+      "league": "it.1",
+      "ctx": {
+        "home": "AS Roma",
+        "away": "Juventus",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "AS Roma – Juventus",
+        "reference": [
+          1.9524,
+          3.45,
+          3.55
+        ],
+        "event": "401874813",
+        "observed": "2026-12-19T07:58:39+01:00"
+      },
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.9524,
+          3.45,
+          3.55
+        ]
+      },
+      "metrics": {
+        "over": 0.5937652157020954,
+        "both": 0.5871709570510946,
+        "score": "1:1",
+        "exact": 0.10286823298692126
+      },
+      "p": [
+        0.5455215776010084,
+        0.2227415901340282,
+        0.23173683226496306
+      ]
+    },
+    {
       "name": "Birmingham City – West Ham United",
       "league": "en.2",
       "ctx": {
@@ -597,9 +883,22 @@
         "away": "West Ham United",
         "start": "13:30",
         "state": "pre",
-        "teams": "Birmingham City – West Ham United"
+        "teams": "Birmingham City – West Ham United",
+        "reference": [
+          2.75,
+          3.5,
+          2.5
+        ],
+        "event": "401880088",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.75,
+          3.5,
+          2.5
+        ]
+      },
       "metrics": {
         "over": 0.5209572636395509,
         "both": 0.541682898663697,
@@ -620,9 +919,22 @@
         "away": "Cardiff City",
         "start": "13:30",
         "state": "pre",
-        "teams": "Bristol City – Cardiff City"
+        "teams": "Bristol City – Cardiff City",
+        "reference": [
+          2.7,
+          3.8,
+          2.4
+        ],
+        "event": "401880087",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.7,
+          3.8,
+          2.4
+        ]
+      },
       "metrics": {
         "over": 0.598836852685368,
         "both": 0.6205320297658153,
@@ -643,9 +955,22 @@
         "away": "Charlton Athletic",
         "start": "13:30",
         "state": "pre",
-        "teams": "Millwall – Charlton Athletic"
+        "teams": "Millwall – Charlton Athletic",
+        "reference": [
+          1.8696,
+          3.7,
+          4.1
+        ],
+        "event": "401880083",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.8696,
+          3.7,
+          4.1
+        ]
+      },
       "metrics": {
         "over": 0.47989550837580747,
         "both": 0.5253297418564398,
@@ -666,9 +991,22 @@
         "away": "Preston North End",
         "start": "13:30",
         "state": "pre",
-        "teams": "Swansea City – Preston North End"
+        "teams": "Swansea City – Preston North End",
+        "reference": [
+          1.5405,
+          4.5,
+          5.5
+        ],
+        "event": "401880080",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.5405,
+          4.5,
+          5.5
+        ]
+      },
       "metrics": {
         "over": 0.5462846946129809,
         "both": 0.5749546278121697,
@@ -689,9 +1027,22 @@
         "away": "Bolton Wanderers",
         "start": "13:30",
         "state": "pre",
-        "teams": "Watford – Bolton Wanderers"
+        "teams": "Watford – Bolton Wanderers",
+        "reference": [
+          2.4,
+          3.6,
+          2.8
+        ],
+        "event": "401880079",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.4,
+          3.6,
+          2.8
+        ]
+      },
       "metrics": {
         "over": 0.5415956599695325,
         "both": 0.5757657216777345,
@@ -712,9 +1063,22 @@
         "away": "Stoke City",
         "start": "16:00",
         "state": "pre",
-        "teams": "Burnley – Stoke City"
+        "teams": "Burnley – Stoke City",
+        "reference": [
+          2.55,
+          3.5,
+          2.7
+        ],
+        "event": "401880086",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.55,
+          3.5,
+          2.7
+        ]
+      },
       "metrics": {
         "over": 0.4101391985567585,
         "both": 0.468989645597529,
@@ -735,9 +1099,22 @@
         "away": "Lincoln City",
         "start": "16:00",
         "state": "pre",
-        "teams": "Derby County – Lincoln City"
+        "teams": "Derby County – Lincoln City",
+        "reference": [
+          2.45,
+          3.35,
+          2.9
+        ],
+        "event": "401880085",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.45,
+          3.35,
+          2.9
+        ]
+      },
       "metrics": {
         "over": 0.4890754243436181,
         "both": 0.5315753280828097,
@@ -758,9 +1135,22 @@
         "away": "Portsmouth",
         "start": "16:00",
         "state": "pre",
-        "teams": "Middlesbrough – Portsmouth"
+        "teams": "Middlesbrough – Portsmouth",
+        "reference": [
+          1.4348,
+          4.7,
+          7.0
+        ],
+        "event": "401880084",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.4348,
+          4.7,
+          7.0
+        ]
+      },
       "metrics": {
         "over": 0.4039611740679315,
         "both": 0.44199837223141003,
@@ -781,9 +1171,22 @@
         "away": "Wolverhampton Wanderers",
         "start": "16:00",
         "state": "pre",
-        "teams": "Norwich City – Wolverhampton Wanderers"
+        "teams": "Norwich City – Wolverhampton Wanderers",
+        "reference": [
+          3.15,
+          3.6,
+          2.25
+        ],
+        "event": "401880082",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          3.15,
+          3.6,
+          2.25
+        ]
+      },
       "metrics": {
         "over": 0.5145053876227572,
         "both": 0.5503220450984383,
@@ -804,9 +1207,22 @@
         "away": "Blackburn Rovers",
         "start": "16:00",
         "state": "pre",
-        "teams": "Southampton – Blackburn Rovers"
+        "teams": "Southampton – Blackburn Rovers",
+        "reference": [
+          1.5882,
+          4.4,
+          5.25
+        ],
+        "event": "401880081",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          1.5882,
+          4.4,
+          5.25
+        ]
+      },
       "metrics": {
         "over": 0.517737171900433,
         "both": 0.5471115409174625,
@@ -827,9 +1243,22 @@
         "away": "Queens Park Rangers",
         "start": "16:00",
         "state": "pre",
-        "teams": "Wrexham – Queens Park Rangers"
+        "teams": "Wrexham – Queens Park Rangers",
+        "reference": [
+          2.35,
+          3.3,
+          3.1
+        ],
+        "event": "401880077",
+        "observed": "2026-12-19T07:58:39+01:00"
       },
-      "prices": {},
+      "prices": {
+        "DraftKings (ESPN)": [
+          2.35,
+          3.3,
+          3.1
+        ]
+      },
       "metrics": {
         "over": 0.38531910555023485,
         "both": 0.4487362105328291,
@@ -844,13 +1273,13 @@
     }
   ],
   "leagues": [
-    "nl.1",
-    "en.1",
     "fr.1",
-    "pt.1",
+    "en.1",
     "es.1",
-    "it.1",
+    "nl.1",
+    "pt.1",
     "de.1",
+    "it.1",
     "en.2"
   ],
   "cap": 15000,
@@ -1518,5 +1947,6 @@
     }
   ],
   "minimum": 10000,
-  "engine": "0.6.0 beta"
+  "engine": "0.6.0 beta",
+  "matched": 33
 }
