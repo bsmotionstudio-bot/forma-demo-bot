@@ -1992,11 +1992,12 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T20:49:52+01:00",
+  "updated": "2026-12-19T20:55:59+01:00",
   "paused": false,
   "reasons": {
     "Poniżej progu modelu": 3,
-    "Mecz już na kuponie": 1
+    "Brak pasującego kursu lub mniej niż 5 min do startu": 1,
+    "LIVE poza zakresem minut": 1
   },
   "errors": [],
   "offers": 0,
@@ -2011,19 +2012,19 @@
         "state": "in",
         "teams": "AS Roma – Juventus",
         "eventId": "401874813",
-        "observed": "2026-12-19T20:49:51+01:00",
+        "observed": "2026-12-19T20:55:56+01:00",
         "stats": {
           "shots": [
             0.0,
-            0.0
+            2.0
           ],
           "target": [
             0.0,
-            0.0
+            1.0
           ],
           "possession": [
-            57.7,
-            42.3
+            59.8,
+            40.2
           ],
           "corners": [
             0.0,
@@ -2031,7 +2032,7 @@
           ],
           "fouls": [
             0.0,
-            1.0
+            2.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
@@ -2039,7 +2040,7 @@
           0,
           0
         ],
-        "minute": 4,
+        "minute": 10,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2068,6 +2069,23 @@
             "Randal Kolo Muani",
             "Nico González"
           ]
+        },
+        "trend": {
+          "since": 4,
+          "delta": {
+            "shots": [
+              0.0,
+              2.0
+            ],
+            "target": [
+              0.0,
+              1.0
+            ],
+            "corners": [
+              0.0,
+              0.0
+            ]
+          }
         }
       },
       "prices": {},
@@ -2075,6 +2093,98 @@
       "away": "Juventus",
       "action": "skip",
       "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 13,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 20,
+                "gf": 27,
+                "ga": 11
+              },
+              {
+                "n": 15,
+                "points": 33,
+                "gf": 41,
+                "ga": 14
+              },
+              {
+                "n": 15,
+                "points": 33,
+                "gf": 41,
+                "ga": 14
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 19,
+              "gf": 21,
+              "ga": 5
+            },
+            "gap": 6,
+            "load": 1,
+            "opposition": 1.3,
+            "clean": 4
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 11,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 14,
+                "gf": 16,
+                "ga": 13
+              },
+              {
+                "n": 15,
+                "points": 24,
+                "gf": 24,
+                "ga": 17
+              },
+              {
+                "n": 15,
+                "points": 24,
+                "gf": 24,
+                "ga": 17
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 8,
+              "gf": 8,
+              "ga": 11
+            },
+            "gap": 5,
+            "load": 2,
+            "opposition": 1.24,
+            "clean": 4
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pressure": {
+        "index": -0.23,
+        "against": false,
+        "direction": 2,
+        "red": null,
+        "recent": true
+      },
       "metrics": {
         "form": [
           {
@@ -2103,24 +2213,24 @@
           }
         ],
         "rates": [
-          1.8219259259259264,
-          1.1179999999999999
+          1.694814814814815,
+          1.0399999999999998
         ],
-        "over": 0.5632169980271277,
-        "both": 0.5642226360172885,
+        "over": 0.5148650487438333,
+        "both": 0.5278181116333283,
         "score": "1:1",
-        "exact": 0.1076908767181074
+        "exact": 0.1144038415526767
       },
       "p": [
-        0.5384273805791014,
-        0.2295275788437794,
-        0.23204504057711905
+        0.5270381639298612,
+        0.24076335119869954,
+        0.23219848487143854
       ],
       "threshold": 0.55,
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -1.2 p.p.",
+          "Różnica względem progu -2.3 p.p.",
           "Brak pogody"
         ]
       }
@@ -2182,6 +2292,91 @@
       "away": "Heerenveen",
       "action": "skip",
       "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 9,
+                "ga": 13
+              },
+              {
+                "n": 10,
+                "points": 13,
+                "gf": 17,
+                "ga": 25
+              },
+              {
+                "n": 16,
+                "points": 18,
+                "gf": 28,
+                "ga": 44
+              },
+              {
+                "n": 16,
+                "points": 18,
+                "gf": 28,
+                "ga": 44
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 8,
+              "gf": 14,
+              "ga": 21
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.27,
+            "clean": 1
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 15,
+                "gf": 15,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 27,
+                "gf": 27,
+                "ga": 10
+              },
+              {
+                "n": 16,
+                "points": 33,
+                "gf": 34,
+                "ga": 19
+              },
+              {
+                "n": 16,
+                "points": 33,
+                "gf": 34,
+                "ga": 19
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 14,
+              "gf": 16,
+              "ga": 10
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.33,
+            "clean": 4
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
       "metrics": {
         "form": [
           {
@@ -2242,9 +2437,9 @@
           0.4908512804945509
         ],
         "ensemble": [
-          0.2882629434846381,
-          0.23760902978114595,
-          0.47412802673421583
+          0.28825577178866285,
+          0.2375875541208064,
+          0.4741566740905306
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2285,9 +2480,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.13,
-            10.0,
-            15.0
+            1.15,
+            9.0,
+            14.0
           ]
         },
         "lineups": {
@@ -2329,7 +2524,92 @@
       "home": "Barcelona",
       "away": "Real Sociedad",
       "action": "skip",
-      "reason": "Mecz już na kuponie",
+      "reason": "Brak pasującego kursu lub mniej niż 5 min do startu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 15,
+                "gf": 20,
+                "ga": 5
+              },
+              {
+                "n": 10,
+                "points": 27,
+                "gf": 37,
+                "ga": 11
+              },
+              {
+                "n": 17,
+                "points": 48,
+                "gf": 68,
+                "ga": 18
+              },
+              {
+                "n": 17,
+                "points": 48,
+                "gf": 68,
+                "ga": 18
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 24,
+              "gf": 33,
+              "ga": 11
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.44,
+            "clean": 2
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 3,
+                "gf": 7,
+                "ga": 14
+              },
+              {
+                "n": 10,
+                "points": 15,
+                "gf": 19,
+                "ga": 21
+              },
+              {
+                "n": 17,
+                "points": 25,
+                "gf": 28,
+                "ga": 34
+              },
+              {
+                "n": 17,
+                "points": 25,
+                "gf": 28,
+                "ga": 34
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 9,
+              "gf": 16,
+              "ga": 19
+            },
+            "gap": 6,
+            "load": 2,
+            "opposition": 1.25,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
       "metrics": {
         "form": [
           {
@@ -2430,7 +2710,7 @@
         "state": "in",
         "teams": "Alverca – Gil Vicente",
         "eventId": "401885366",
-        "observed": "2026-12-19T20:49:51+01:00",
+        "observed": "2026-12-19T20:55:58+01:00",
         "stats": {
           "shots": [
             15.0,
@@ -2441,16 +2721,16 @@
             2.0
           ],
           "possession": [
-            44.8,
-            55.2
+            44.1,
+            55.9
           ],
           "corners": [
             5.0,
-            3.0
+            4.0
           ],
           "fouls": [
-            14.0,
-            13.0
+            16.0,
+            14.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
@@ -2458,7 +2738,7 @@
           0,
           0
         ],
-        "minute": 84,
+        "minute": 90,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2493,69 +2773,117 @@
           "temp": 12.3,
           "wind": 24.1,
           "rain": 0.0
+        },
+        "trend": {
+          "since": 84,
+          "delta": {
+            "shots": [
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              0.0,
+              1.0
+            ]
+          }
         }
       },
       "prices": {},
       "home": "Alverca",
       "away": "Gil Vicente",
-      "action": "demo",
-      "reason": "Próg i warunki symulacji spełnione",
-      "metrics": {
-        "form": [
+      "action": "skip",
+      "reason": "LIVE poza zakresem minut",
+      "profile": {
+        "teams": [
           {
-            "last": [
-              "P",
-              "W",
-              "W",
-              "R",
-              "P"
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 8,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 17,
+                "ga": 12
+              },
+              {
+                "n": 14,
+                "points": 18,
+                "gf": 21,
+                "ga": 20
+              },
+              {
+                "n": 14,
+                "points": 18,
+                "gf": 21,
+                "ga": 20
+              }
             ],
-            "gf": 17,
-            "ga": 12,
-            "n": 10
+            "venue": {
+              "n": 7,
+              "points": 9,
+              "gf": 10,
+              "ga": 9
+            },
+            "gap": 6,
+            "load": 2,
+            "opposition": 1.32,
+            "clean": 1
           },
           {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "R"
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 6,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 14,
+                "gf": 11,
+                "ga": 13
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 14,
+                "ga": 14
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 14,
+                "ga": 14
+              }
             ],
-            "gf": 11,
-            "ga": 13,
-            "n": 10
+            "venue": {
+              "n": 6,
+              "points": 10,
+              "gf": 6,
+              "ga": 6
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.51,
+            "clean": 2
           }
         ],
-        "rates": [
-          0.10266666666666664,
-          0.06999999999999998
-        ],
-        "over": 0.0007541855968056647,
-        "both": 0.006596488282271985,
-        "score": "0:0",
-        "exact": 0.8414180407846316
+        "h2h": [
+          0,
+          0,
+          0
+        ]
       },
-      "p": [
-        0.0912974744479556,
-        0.8474759048775535,
-        0.06122662067449084
-      ],
-      "threshold": 0.55,
-      "candidate": {
-        "side": 1,
-        "book": "FORMA · kurs modelowy",
-        "od": 1.18
-      },
-      "ticketAt": "2026-12-19T20:49:52+01:00",
-      "stake": 15000,
-      "combinedOdds": 1.18,
-      "legs": 1,
-      "availableBefore": 73125,
       "explanation": {
-        "support": [
-          "Różnica względem progu +29.7 p.p."
-        ],
+        "support": [],
         "risks": []
       }
     },
@@ -2610,6 +2938,91 @@
       "away": "Casa Pia",
       "action": "skip",
       "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 4,
+                "ga": 5
+              },
+              {
+                "n": 10,
+                "points": 13,
+                "gf": 9,
+                "ga": 9
+              },
+              {
+                "n": 14,
+                "points": 22,
+                "gf": 16,
+                "ga": 12
+              },
+              {
+                "n": 14,
+                "points": 22,
+                "gf": 16,
+                "ga": 12
+              }
+            ],
+            "venue": {
+              "n": 6,
+              "points": 13,
+              "gf": 9,
+              "ga": 3
+            },
+            "gap": 8,
+            "load": 2,
+            "opposition": 1.29,
+            "clean": 5
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 3,
+                "gf": 4,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 10,
+                "gf": 9,
+                "ga": 13
+              },
+              {
+                "n": 14,
+                "points": 10,
+                "gf": 9,
+                "ga": 24
+              },
+              {
+                "n": 14,
+                "points": 10,
+                "gf": 9,
+                "ga": 24
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 9,
+              "gf": 7,
+              "ga": 7
+            },
+            "gap": 6,
+            "load": 2,
+            "opposition": 1.4,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
       "metrics": {
         "form": [
           {
@@ -2670,9 +3083,9 @@
           0.2674843746662032
         ],
         "ensemble": [
-          0.4792798576404589,
-          0.2737815765146159,
-          0.24693856584492524
+          0.47928246967833676,
+          0.2737562892351657,
+          0.24696124108649758
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2704,13 +3117,13 @@
     }
   ],
   "leagues": [
-    "de.1",
-    "en.1",
-    "en.2",
     "fr.1",
+    "en.2",
     "it.1",
+    "en.1",
     "nl.1",
     "es.1",
+    "de.1",
     "pt.1"
   ],
   "cap": 15000,
@@ -3434,15 +3847,15 @@
     }
   ],
   "minimum": 10000,
-  "engine": "1.1",
+  "engine": "2.0",
   "matched": 0,
   "provider": "Betclic",
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 210,
-    "live": 103,
-    "skipped": 201,
+    "decisions": 215,
+    "live": 105,
+    "skipped": 206,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4642,5 +5055,63 @@
         "reason": null
       }
     ]
+  },
+  "dashboard": {
+    "account": {
+      "equity": 83125,
+      "held": 25000,
+      "cash": 58125,
+      "reserve": 20782,
+      "available": 37343
+    },
+    "drawdown": 0.16875,
+    "groups": {
+      "Single": {
+        "n": 18,
+        "won": 14,
+        "net": 13125,
+        "staked": 210000
+      },
+      "LIVE": {
+        "n": 20,
+        "won": 14,
+        "net": -6875,
+        "staked": 230000
+      },
+      "Kurs modelowy": {
+        "n": 21,
+        "won": 14,
+        "net": -16875,
+        "staked": 240000
+      },
+      "AKO": {
+        "n": 3,
+        "won": 0,
+        "net": -30000,
+        "staked": 30000
+      },
+      "Przed meczem": {
+        "n": 1,
+        "won": 0,
+        "net": -10000,
+        "staked": 10000
+      }
+    },
+    "days": {
+      "2026-12-19": {
+        "placed": 23,
+        "staked": 265000,
+        "won": 14,
+        "lost": 7,
+        "refund": 0,
+        "net": -16875,
+        "turnover": 240000,
+        "returned": 223125,
+        "forecasts": 28,
+        "hits": 16,
+        "equity": 83125
+      }
+    },
+    "issues": []
   }
 }
