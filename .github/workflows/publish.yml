@@ -41,5 +41,12 @@ jobs:
           project_id: forma-sport-analytics
       - run: '"$RUNNER_TEMP/cli/node_modules/.bin/firebase" deploy --only hosting --project forma-sport-analytics --non-interactive'
       - run: |
-          curl -fsS --retry 3 "https://forma-sport-analytics.web.app/index.html?check=$GITHUB_SHA" -o "$RUNNER_TEMP/live.html"
-          cmp dist/index.html "$RUNNER_TEMP/live.html"
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsSL --max-time 15 -H 'Cache-Control: no-cache' "https://forma-sport-analytics.web.app/index.html?check=$GITHUB_SHA-$GITHUB_RUN_ATTEMPT-$attempt" -o "$RUNNER_TEMP/live.html" && cmp -s dist/index.html "$RUNNER_TEMP/live.html"; then
+              echo "Hosting zgodny z wydaniem."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Hosting nie zwrócił pliku zgodnego z wydaniem."
+          exit 1
