@@ -73,121 +73,72 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T12:13:17+01:00",
+  "updated": "2026-12-19T12:16:08+01:00",
   "paused": false,
   "reasons": {
-    "Brak pasującego kursu lub mniej niż 5 min do startu": 33
+    "Brak pasującego kursu lub mniej niż 5 min do startu": 31
   },
   "errors": [],
   "offers": 0,
   "events": [
     {
-      "name": "Brentford – Newcastle United",
-      "league": "en.1",
+      "name": "Alverca – Gil Vicente",
+      "league": "pt.1",
       "ctx": {
-        "home": "Brentford",
-        "away": "Newcastle United",
-        "start": "13:30",
+        "home": "Alverca",
+        "away": "Gil Vicente",
+        "start": "19:00",
         "state": "pre",
-        "teams": "Brentford – Newcastle United"
+        "teams": "Alverca – Gil Vicente"
       },
       "prices": {},
       "metrics": {
         "form": [
           {
             "last": [
+              "P",
+              "W",
               "W",
               "R",
-              "R",
-              "W",
-              "W"
+              "P"
             ],
-            "gf": 18,
-            "ga": 9,
+            "gf": 17,
+            "ga": 12,
             "n": 10
           },
           {
             "last": [
-              "W",
+              "P",
               "P",
               "W",
               "W",
               "R"
             ],
-            "gf": 12,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "over": 0.45447564346542696,
-        "both": 0.4886697379137016,
-        "score": "1:0",
-        "exact": 0.12422653704629066
-      },
-      "p": [
-        0.49123328995688414,
-        0.25969234909074734,
-        0.24907436095236826
-      ]
-    },
-    {
-      "name": "AFC Bournemouth – Coventry City",
-      "league": "en.1",
-      "ctx": {
-        "home": "AFC Bournemouth",
-        "away": "Coventry City",
-        "start": "16:00",
-        "state": "pre",
-        "teams": "AFC Bournemouth – Coventry City"
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 15,
+            "gf": 11,
             "ga": 13,
             "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 23,
-            "n": 10
           }
         ],
-        "over": 0.584236340056937,
-        "both": 0.5870808961293,
+        "over": 0.47905709064548513,
+        "both": 0.5107011895471932,
         "score": "1:1",
-        "exact": 0.10594067906663206
+        "exact": 0.12130740481797371
       },
       "p": [
-        0.5220874511773607,
-        0.22874783710191554,
-        0.24916471172072394
+        0.48625822669260077,
+        0.2551272371895034,
+        0.2586145361178956
       ]
     },
     {
-      "name": "Leeds United – Fulham",
-      "league": "en.1",
+      "name": "Arouca – Casa Pia",
+      "league": "pt.1",
       "ctx": {
-        "home": "Leeds United",
-        "away": "Fulham",
-        "start": "16:00",
+        "home": "Arouca",
+        "away": "Casa Pia",
+        "start": "21:30",
         "state": "pre",
-        "teams": "Leeds United – Fulham"
+        "teams": "Arouca – Casa Pia"
       },
       "prices": {},
       "metrics": {
@@ -195,12 +146,12 @@
           {
             "last": [
               "R",
-              "W",
               "P",
-              "W",
+              "R",
+              "P",
               "W"
             ],
-            "gf": 12,
+            "gf": 9,
             "ga": 9,
             "n": 10
           },
@@ -209,121 +160,170 @@
               "P",
               "R",
               "R",
+              "R",
+              "P"
+            ],
+            "gf": 9,
+            "ga": 13,
+            "n": 10
+          }
+        ],
+        "over": 0.3629533763552166,
+        "both": 0.42284202009959443,
+        "score": "1:0",
+        "exact": 0.1457017807377259
+      },
+      "p": [
+        0.4428065279626449,
+        0.28970909737115225,
+        0.2674843746662032
+      ]
+    },
+    {
+      "name": "Excelsior – AZ Alkmaar",
+      "league": "nl.1",
+      "ctx": {
+        "home": "Excelsior",
+        "away": "AZ Alkmaar",
+        "start": "16:30",
+        "state": "pre",
+        "teams": "Excelsior – AZ Alkmaar"
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
               "P",
+              "P"
+            ],
+            "gf": 10,
+            "ga": 26,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 15,
+            "n": 10
+          }
+        ],
+        "over": 0.557883014158683,
+        "both": 0.5864599546664698,
+        "score": "1:1",
+        "exact": 0.11452637483397962
+      },
+      "p": [
+        0.3320225475603015,
+        0.2455397206449498,
+        0.42243773179474814
+      ]
+    },
+    {
+      "name": "Fortuna Sittard – Sparta Rotterdam",
+      "league": "nl.1",
+      "ctx": {
+        "home": "Fortuna Sittard",
+        "away": "Sparta Rotterdam",
+        "start": "18:45",
+        "state": "pre",
+        "teams": "Fortuna Sittard – Sparta Rotterdam"
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "W",
               "R"
             ],
             "gf": 10,
-            "ga": 12,
+            "ga": 9,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "P",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 30,
             "n": 10
           }
         ],
-        "over": 0.39066073300172194,
-        "both": 0.4437102122244131,
-        "score": "1:0",
-        "exact": 0.13912697642166091
+        "over": 0.5738160664283918,
+        "both": 0.5622850040852877,
+        "score": "1:1",
+        "exact": 0.10389763859490946
       },
       "p": [
-        0.4563816202147864,
-        0.2803495403453491,
-        0.2632688394398647
+        0.5664818868345467,
+        0.2217896616051183,
+        0.21172845156033399
       ]
     },
     {
-      "name": "Manchester City – Hull City",
-      "league": "en.1",
+      "name": "FC Utrecht – Heerenveen",
+      "league": "nl.1",
       "ctx": {
-        "home": "Manchester City",
-        "away": "Hull City",
-        "start": "16:00",
+        "home": "FC Utrecht",
+        "away": "Heerenveen",
+        "start": "21:00",
         "state": "pre",
-        "teams": "Manchester City – Hull City"
+        "teams": "FC Utrecht – Heerenveen"
       },
       "prices": {},
       "metrics": {
         "form": [
           {
             "last": [
-              "R",
-              "R",
               "W",
-              "R",
-              "R"
+              "P",
+              "W",
+              "P",
+              "P"
             ],
             "gf": 17,
-            "ga": 15,
+            "ga": 25,
             "n": 10
           },
           {
             "last": [
               "W",
               "W",
-              "R",
+              "W",
               "W",
               "W"
             ],
-            "gf": 15,
+            "gf": 27,
             "ga": 10,
             "n": 10
           }
         ],
-        "over": 0.5039227010241983,
-        "both": 0.5449179906282361,
+        "over": 0.6505159777129567,
+        "both": 0.6491684697267399,
         "score": "1:1",
-        "exact": 0.12230787656003976
+        "exact": 0.09632760261928007
       },
       "p": [
-        0.4103672342830123,
-        0.2576483898930613,
-        0.3319843758239267
-      ]
-    },
-    {
-      "name": "Liverpool – Tottenham Hotspur",
-      "league": "en.1",
-      "ctx": {
-        "home": "Liverpool",
-        "away": "Tottenham Hotspur",
-        "start": "18:30",
-        "state": "pre",
-        "teams": "Liverpool – Tottenham Hotspur"
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "W",
-              "R",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 7,
-            "n": 10
-          }
-        ],
-        "over": 0.4092578222150622,
-        "both": 0.4705173450992853,
-        "score": "1:1",
-        "exact": 0.13199125282521795
-      },
-      "p": [
-        0.38370650514469634,
-        0.28178429678945655,
-        0.33450919806584734
+        0.28757458284046217,
+        0.22157413666498618,
+        0.4908512804945509
       ]
     },
     {
@@ -572,14 +572,14 @@
       ]
     },
     {
-      "name": "Excelsior – AZ Alkmaar",
-      "league": "nl.1",
+      "name": "Brentford – Newcastle United",
+      "league": "en.1",
       "ctx": {
-        "home": "Excelsior",
-        "away": "AZ Alkmaar",
-        "start": "16:30",
+        "home": "Brentford",
+        "away": "Newcastle United",
+        "start": "13:30",
         "state": "pre",
-        "teams": "Excelsior – AZ Alkmaar"
+        "teams": "Brentford – Newcastle United"
       },
       "prices": {},
       "metrics": {
@@ -587,15 +587,52 @@
           {
             "last": [
               "W",
+              "R",
+              "R",
               "W",
-              "W",
-              "P",
-              "P"
+              "W"
             ],
-            "gf": 10,
-            "ga": 26,
+            "gf": 18,
+            "ga": 9,
             "n": 10
           },
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "W",
+              "R"
+            ],
+            "gf": 12,
+            "ga": 11,
+            "n": 10
+          }
+        ],
+        "over": 0.45447564346542696,
+        "both": 0.4886697379137016,
+        "score": "1:0",
+        "exact": 0.12422653704629066
+      },
+      "p": [
+        0.49123328995688414,
+        0.25969234909074734,
+        0.24907436095236826
+      ]
+    },
+    {
+      "name": "AFC Bournemouth – Coventry City",
+      "league": "en.1",
+      "ctx": {
+        "home": "AFC Bournemouth",
+        "away": "Coventry City",
+        "start": "16:00",
+        "state": "pre",
+        "teams": "AFC Bournemouth – Coventry City"
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
           {
             "last": [
               "P",
@@ -604,44 +641,56 @@
               "W",
               "W"
             ],
-            "gf": 14,
-            "ga": 15,
+            "gf": 15,
+            "ga": 13,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "P",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 23,
             "n": 10
           }
         ],
-        "over": 0.557883014158683,
-        "both": 0.5864599546664698,
+        "over": 0.584236340056937,
+        "both": 0.5870808961293,
         "score": "1:1",
-        "exact": 0.11452637483397962
+        "exact": 0.10594067906663206
       },
       "p": [
-        0.3320225475603015,
-        0.2455397206449498,
-        0.42243773179474814
+        0.5220874511773607,
+        0.22874783710191554,
+        0.24916471172072394
       ]
     },
     {
-      "name": "Fortuna Sittard – Sparta Rotterdam",
-      "league": "nl.1",
+      "name": "Leeds United – Fulham",
+      "league": "en.1",
       "ctx": {
-        "home": "Fortuna Sittard",
-        "away": "Sparta Rotterdam",
-        "start": "18:45",
+        "home": "Leeds United",
+        "away": "Fulham",
+        "start": "16:00",
         "state": "pre",
-        "teams": "Fortuna Sittard – Sparta Rotterdam"
+        "teams": "Leeds United – Fulham"
       },
       "prices": {},
       "metrics": {
         "form": [
           {
             "last": [
-              "P",
               "R",
+              "W",
               "P",
               "W",
-              "R"
+              "W"
             ],
-            "gf": 10,
+            "gf": 12,
             "ga": 9,
             "n": 10
           },
@@ -649,73 +698,122 @@
             "last": [
               "P",
               "R",
+              "R",
               "P",
-              "P",
-              "W"
+              "R"
             ],
-            "gf": 15,
-            "ga": 30,
+            "gf": 10,
+            "ga": 12,
             "n": 10
           }
         ],
-        "over": 0.5738160664283918,
-        "both": 0.5622850040852877,
-        "score": "1:1",
-        "exact": 0.10389763859490946
+        "over": 0.39066073300172194,
+        "both": 0.4437102122244131,
+        "score": "1:0",
+        "exact": 0.13912697642166091
       },
       "p": [
-        0.5664818868345467,
-        0.2217896616051183,
-        0.21172845156033399
+        0.4563816202147864,
+        0.2803495403453491,
+        0.2632688394398647
       ]
     },
     {
-      "name": "FC Utrecht – Heerenveen",
-      "league": "nl.1",
+      "name": "Manchester City – Hull City",
+      "league": "en.1",
       "ctx": {
-        "home": "FC Utrecht",
-        "away": "Heerenveen",
-        "start": "21:00",
+        "home": "Manchester City",
+        "away": "Hull City",
+        "start": "16:00",
         "state": "pre",
-        "teams": "FC Utrecht – Heerenveen"
+        "teams": "Manchester City – Hull City"
       },
       "prices": {},
       "metrics": {
         "form": [
           {
             "last": [
+              "R",
+              "R",
               "W",
-              "P",
-              "W",
-              "P",
-              "P"
+              "R",
+              "R"
             ],
             "gf": 17,
-            "ga": 25,
+            "ga": 15,
             "n": 10
           },
           {
             "last": [
               "W",
               "W",
-              "W",
+              "R",
               "W",
               "W"
             ],
-            "gf": 27,
+            "gf": 15,
             "ga": 10,
             "n": 10
           }
         ],
-        "over": 0.6505159777129567,
-        "both": 0.6491684697267399,
+        "over": 0.5039227010241983,
+        "both": 0.5449179906282361,
         "score": "1:1",
-        "exact": 0.09632760261928007
+        "exact": 0.12230787656003976
       },
       "p": [
-        0.28757458284046217,
-        0.22157413666498618,
-        0.4908512804945509
+        0.4103672342830123,
+        0.2576483898930613,
+        0.3319843758239267
+      ]
+    },
+    {
+      "name": "Liverpool – Tottenham Hotspur",
+      "league": "en.1",
+      "ctx": {
+        "home": "Liverpool",
+        "away": "Tottenham Hotspur",
+        "start": "18:30",
+        "state": "pre",
+        "teams": "Liverpool – Tottenham Hotspur"
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "P",
+              "W",
+              "R",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 7,
+            "n": 10
+          }
+        ],
+        "over": 0.4092578222150622,
+        "both": 0.4705173450992853,
+        "score": "1:1",
+        "exact": 0.13199125282521795
+      },
+      "p": [
+        0.38370650514469634,
+        0.28178429678945655,
+        0.33450919806584734
       ]
     },
     {
@@ -915,6 +1013,159 @@
       ]
     },
     {
+      "name": "Sassuolo – Parma",
+      "league": "it.1",
+      "ctx": {
+        "home": "Sassuolo",
+        "away": "Parma",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Sassuolo – Parma",
+        "weather": {
+          "city": "Reggio Emilia",
+          "temp": 8.4,
+          "wind": 7.9,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "R",
+              "P",
+              "P"
+            ],
+            "gf": 9,
+            "ga": 24,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 7,
+            "ga": 19,
+            "n": 10
+          }
+        ],
+        "over": 0.5201533428467592,
+        "both": 0.5575391275880762,
+        "score": "1:1",
+        "exact": 0.12014785182883975
+      },
+      "p": [
+        0.41331177668779473,
+        0.2539532737223352,
+        0.3327349495898697
+      ]
+    },
+    {
+      "name": "AC Milan – Como",
+      "league": "it.1",
+      "ctx": {
+        "home": "AC Milan",
+        "away": "Como",
+        "start": "18:00",
+        "state": "pre",
+        "teams": "AC Milan – Como"
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 21,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "W",
+              "P"
+            ],
+            "gf": 16,
+            "ga": 7,
+            "n": 10
+          }
+        ],
+        "over": 0.4907359595860826,
+        "both": 0.5305394138268256,
+        "score": "1:1",
+        "exact": 0.12286480608792197
+      },
+      "p": [
+        0.4396342371918919,
+        0.25837867810365506,
+        0.3019870847044532
+      ]
+    },
+    {
+      "name": "AS Roma – Juventus",
+      "league": "it.1",
+      "ctx": {
+        "home": "AS Roma",
+        "away": "Juventus",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "AS Roma – Juventus"
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "P",
+              "W",
+              "R"
+            ],
+            "gf": 16,
+            "ga": 13,
+            "n": 10
+          }
+        ],
+        "over": 0.5937652157020954,
+        "both": 0.5871709570510946,
+        "score": "1:1",
+        "exact": 0.10286823298692126
+      },
+      "p": [
+        0.5455215776010084,
+        0.2227415901340282,
+        0.23173683226496306
+      ]
+    },
+    {
       "name": "Birmingham City – West Ham United",
       "league": "en.2",
       "ctx": {
@@ -925,8 +1176,8 @@
         "teams": "Birmingham City – West Ham United",
         "weather": {
           "city": "Birmingham",
-          "temp": 7.0,
-          "wind": 13.3,
+          "temp": 7.1,
+          "wind": 12.6,
           "rain": 0.0
         }
       },
@@ -980,8 +1231,8 @@
         "teams": "Bristol City – Cardiff City",
         "weather": {
           "city": "Bristol",
-          "temp": 8.4,
-          "wind": 13.3,
+          "temp": 8.5,
+          "wind": 14.0,
           "rain": 0.0
         }
       },
@@ -1035,9 +1286,9 @@
         "teams": "Millwall – Charlton Athletic",
         "weather": {
           "city": "London",
-          "temp": 9.1,
-          "wind": 12.2,
-          "rain": 0.0
+          "temp": 9.0,
+          "wind": 12.6,
+          "rain": 0.05
         }
       },
       "prices": {},
@@ -1090,8 +1341,8 @@
         "teams": "Swansea City – Preston North End",
         "weather": {
           "city": "Swansea",
-          "temp": 8.8,
-          "wind": 24.1,
+          "temp": 8.9,
+          "wind": 23.8,
           "rain": 0.0
         }
       },
@@ -1476,268 +1727,17 @@
         0.28725882757271165,
         0.3088992432482243
       ]
-    },
-    {
-      "name": "Alverca – Gil Vicente",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Alverca",
-        "away": "Gil Vicente",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Alverca – Gil Vicente"
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "W",
-              "R",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 12,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.47905709064548513,
-        "both": 0.5107011895471932,
-        "score": "1:1",
-        "exact": 0.12130740481797371
-      },
-      "p": [
-        0.48625822669260077,
-        0.2551272371895034,
-        0.2586145361178956
-      ]
-    },
-    {
-      "name": "Arouca – Casa Pia",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Arouca",
-        "away": "Casa Pia",
-        "start": "21:30",
-        "state": "pre",
-        "teams": "Arouca – Casa Pia"
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "R",
-              "P",
-              "W"
-            ],
-            "gf": 9,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "R",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.3629533763552166,
-        "both": 0.42284202009959443,
-        "score": "1:0",
-        "exact": 0.1457017807377259
-      },
-      "p": [
-        0.4428065279626449,
-        0.28970909737115225,
-        0.2674843746662032
-      ]
-    },
-    {
-      "name": "Sassuolo – Parma",
-      "league": "it.1",
-      "ctx": {
-        "home": "Sassuolo",
-        "away": "Parma",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Sassuolo – Parma",
-        "weather": {
-          "city": "Reggio Emilia",
-          "temp": 8.2,
-          "wind": 8.6,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "R",
-              "P",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 24,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 7,
-            "ga": 19,
-            "n": 10
-          }
-        ],
-        "over": 0.5201533428467592,
-        "both": 0.5575391275880762,
-        "score": "1:1",
-        "exact": 0.12014785182883975
-      },
-      "p": [
-        0.41331177668779473,
-        0.2539532737223352,
-        0.3327349495898697
-      ]
-    },
-    {
-      "name": "AC Milan – Como",
-      "league": "it.1",
-      "ctx": {
-        "home": "AC Milan",
-        "away": "Como",
-        "start": "18:00",
-        "state": "pre",
-        "teams": "AC Milan – Como"
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 21,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "W",
-              "P"
-            ],
-            "gf": 16,
-            "ga": 7,
-            "n": 10
-          }
-        ],
-        "over": 0.4907359595860826,
-        "both": 0.5305394138268256,
-        "score": "1:1",
-        "exact": 0.12286480608792197
-      },
-      "p": [
-        0.4396342371918919,
-        0.25837867810365506,
-        0.3019870847044532
-      ]
-    },
-    {
-      "name": "AS Roma – Juventus",
-      "league": "it.1",
-      "ctx": {
-        "home": "AS Roma",
-        "away": "Juventus",
-        "start": "20:45",
-        "state": "pre",
-        "teams": "AS Roma – Juventus"
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 16,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.5937652157020954,
-        "both": 0.5871709570510946,
-        "score": "1:1",
-        "exact": 0.10286823298692126
-      },
-      "p": [
-        0.5455215776010084,
-        0.2227415901340282,
-        0.23173683226496306
-      ]
     }
   ],
   "leagues": [
-    "en.1",
-    "de.1",
-    "nl.1",
-    "es.1",
-    "fr.1",
-    "en.2",
     "pt.1",
-    "it.1"
+    "fr.1",
+    "nl.1",
+    "de.1",
+    "en.1",
+    "es.1",
+    "it.1",
+    "en.2"
   ],
   "cap": 15000,
   "external": false,
@@ -2407,5 +2407,6 @@
   "engine": "0.8.1 beta",
   "matched": 0,
   "provider": "Betclic",
-  "connected": false
+  "connected": false,
+  "modelDemo": true
 }
