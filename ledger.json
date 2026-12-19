@@ -683,10 +683,11 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T16:21:19+01:00",
+  "updated": "2026-12-19T16:52:54+01:00",
   "paused": false,
   "reasons": {
-    "Poniżej progu modelu": 19,
+    "Poniżej progu modelu": 16,
+    "LIVE poza zakresem minut": 1,
     "Wolne saldo poniżej 100 zł": 1
   },
   "errors": [],
@@ -711,7 +712,7 @@
         },
         "weather": {
           "city": "Alverca do Ribatejo",
-          "temp": 14.8,
+          "temp": 14.0,
           "wind": 32.2,
           "rain": 0.0
         }
@@ -823,6 +824,444 @@
       "threshold": 0.55
     },
     {
+      "name": "Valencia – Espanyol",
+      "league": "es.1",
+      "ctx": {
+        "home": "Valencia",
+        "away": "Espanyol",
+        "start": "16:15",
+        "state": "in",
+        "teams": "Valencia – Espanyol",
+        "score": [
+          0,
+          1
+        ],
+        "minute": 35,
+        "lineups": {
+          "home": [
+            "Stole Dimitrievski",
+            "Copete",
+            "César Tárrega",
+            "José Gayà",
+            "Pablo Maffeo",
+            "Javi Guerra",
+            "Guido Rodríguez",
+            "Filip Ugrinic",
+            "Luis Rioja",
+            "Umar Sadiq",
+            "Arnaut Danjuma"
+          ],
+          "away": [
+            "Ángel Fortuño",
+            "Vanja Drkusic",
+            "Quilindschy Hartman",
+            "Clemens Riedel",
+            "Edu Expósito",
+            "Pol Lozano",
+            "Roger Hinojo",
+            "Omar El Hilali",
+            "Roberto Fernández",
+            "Bryan Zaragoza",
+            "Javi Hernandez"
+          ]
+        },
+        "weather": {
+          "city": "Manises",
+          "temp": 20.8,
+          "wind": 21.6,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "W",
+              "R",
+              "W",
+              "P"
+            ],
+            "gf": 13,
+            "ga": 13,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "R",
+              "R",
+              "W",
+              "R"
+            ],
+            "gf": 8,
+            "ga": 10,
+            "n": 10
+          }
+        ],
+        "over": 0.4044535399769197,
+        "both": 0.54354230660197,
+        "score": "0:1",
+        "exact": 0.24925987320761378
+      },
+      "p": [
+        0.1171335590634618,
+        0.24567669189739302,
+        0.6371897490391455
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Osasuna – Villarreal",
+      "league": "es.1",
+      "ctx": {
+        "home": "Osasuna",
+        "away": "Villarreal",
+        "start": "18:30",
+        "state": "pre",
+        "teams": "Osasuna – Villarreal",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            3.4,
+            3.65,
+            2.1
+          ]
+        },
+        "weather": {
+          "city": "Pamplona",
+          "temp": 10.9,
+          "wind": 6.8,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "R",
+              "W",
+              "R"
+            ],
+            "gf": 11,
+            "ga": 17,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "P",
+              "W"
+            ],
+            "gf": 16,
+            "ga": 9,
+            "n": 10
+          }
+        ],
+        "over": 0.4621581320664568,
+        "both": 0.5116174867749046,
+        "score": "1:1",
+        "exact": 0.12702389762610025,
+        "venuePoints": [
+          1.88,
+          1.38
+        ]
+      },
+      "p": [
+        0.32447118399200436,
+        0.26730478234990046,
+        0.40822403365809523
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Barcelona – Real Sociedad",
+      "league": "es.1",
+      "ctx": {
+        "home": "Barcelona",
+        "away": "Real Sociedad",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "Barcelona – Real Sociedad",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.13,
+            10.0,
+            15.0
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 37,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 19,
+            "ga": 21,
+            "n": 10
+          }
+        ],
+        "over": 0.7353832830919216,
+        "both": 0.6613369856796402,
+        "score": "2:1",
+        "exact": 0.09040225692779973,
+        "venuePoints": [
+          2.62,
+          1.12
+        ]
+      },
+      "p": [
+        0.6560997051048523,
+        0.1743671575196402,
+        0.16953313737550793
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Excelsior – AZ Alkmaar",
+      "league": "nl.1",
+      "ctx": {
+        "home": "Excelsior",
+        "away": "AZ Alkmaar",
+        "start": "16:30",
+        "state": "in",
+        "teams": "Excelsior – AZ Alkmaar",
+        "score": [
+          1,
+          0
+        ],
+        "minute": 22,
+        "lineups": {
+          "home": [
+            "Stijn van Gassel",
+            "Jan Plug",
+            "Casper Widell",
+            "Kasey Bos",
+            "Glenn Bijl",
+            "Rick Meissen",
+            "Irakli Yegoian",
+            "Lennard Hartjes",
+            "Mario Dominguez",
+            "Ágúst Þorsteinsson",
+            "Aymen Sliti"
+          ],
+          "away": [
+            "Jari De Busser",
+            "Wesley Hoedt",
+            "Rion Ichihara",
+            "Wouter Goes",
+            "Peer Koopmeiners",
+            "Jordy Clasie",
+            "Mateo Chávez",
+            "Elijah Dijkstra",
+            "Bendegúz Kovács",
+            "Ro-Zangelo Daal",
+            "Calvin Stengs"
+          ]
+        },
+        "weather": {
+          "city": "Rotterdam",
+          "temp": 9.5,
+          "wind": 18.7,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 10,
+            "ga": 26,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 15,
+            "n": 10
+          }
+        ],
+        "over": 0.6463318220183386,
+        "both": 0.6923112831559753,
+        "score": "2:1",
+        "exact": 0.13337492896396558
+      },
+      "p": [
+        0.6063461553841473,
+        0.22624084976075012,
+        0.1674129948551018
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Fortuna Sittard – Sparta Rotterdam",
+      "league": "nl.1",
+      "ctx": {
+        "home": "Fortuna Sittard",
+        "away": "Sparta Rotterdam",
+        "start": "18:45",
+        "state": "pre",
+        "teams": "Fortuna Sittard – Sparta Rotterdam",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.65,
+            3.5,
+            2.55
+          ]
+        },
+        "weather": {
+          "city": "Sittard",
+          "temp": 9.9,
+          "wind": 10.8,
+          "rain": 0.05
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "W",
+              "R"
+            ],
+            "gf": 10,
+            "ga": 9,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "P",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 30,
+            "n": 10
+          }
+        ],
+        "over": 0.5738160664283918,
+        "both": 0.5622850040852877,
+        "score": "1:1",
+        "exact": 0.10389763859490946,
+        "venuePoints": [
+          1.12,
+          1.14
+        ]
+      },
+      "p": [
+        0.5664818868345467,
+        0.2217896616051183,
+        0.21172845156033399
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "FC Utrecht – Heerenveen",
+      "league": "nl.1",
+      "ctx": {
+        "home": "FC Utrecht",
+        "away": "Heerenveen",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "FC Utrecht – Heerenveen",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.8,
+            3.65,
+            2.35
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 17,
+            "ga": 25,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 10,
+            "n": 10
+          }
+        ],
+        "over": 0.6505159777129567,
+        "both": 0.6491684697267399,
+        "score": "1:1",
+        "exact": 0.09632760261928007,
+        "venuePoints": [
+          1.0,
+          2.0
+        ]
+      },
+      "p": [
+        0.28757458284046217,
+        0.22157413666498618,
+        0.4908512804945509
+      ],
+      "threshold": 0.55
+    },
+    {
       "name": "Sassuolo – Parma",
       "league": "it.1",
       "ctx": {
@@ -832,10 +1271,10 @@
         "state": "in",
         "teams": "Sassuolo – Parma",
         "score": [
-          0,
+          3,
           1
         ],
-        "minute": 63,
+        "minute": 90,
         "lineups": {
           "home": [
             "Arijanet Muric",
@@ -866,50 +1305,12 @@
         },
         "weather": {
           "city": "Reggio Emilia",
-          "temp": 8.8,
-          "wind": 4.0,
+          "temp": 8.5,
+          "wind": 4.3,
           "rain": 0.0
         }
       },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "R",
-              "P",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 24,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 7,
-            "ga": 19,
-            "n": 10
-          }
-        ],
-        "over": 0.20094437918534913,
-        "both": 0.35596357891685887,
-        "score": "0:1",
-        "exact": 0.4373593983659829
-      },
-      "p": [
-        0.05204261831807176,
-        0.20929395583457772,
-        0.7386634258473502
-      ],
-      "threshold": 0.55
+      "prices": {}
     },
     {
       "name": "AC Milan – Como",
@@ -1036,451 +1437,6 @@
       "threshold": 0.55
     },
     {
-      "name": "Excelsior – AZ Alkmaar",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Excelsior",
-        "away": "AZ Alkmaar",
-        "start": "16:30",
-        "state": "pre",
-        "teams": "Excelsior – AZ Alkmaar",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.65,
-            3.75,
-            1.95
-          ]
-        },
-        "lineups": {
-          "home": [
-            "Stijn van Gassel",
-            "Jan Plug",
-            "Casper Widell",
-            "Kasey Bos",
-            "Glenn Bijl",
-            "Irakli Yegoian",
-            "Rick Meissen",
-            "Lennard Hartjes",
-            "Mario Dominguez",
-            "Ágúst Þorsteinsson",
-            "Aymen Sliti"
-          ],
-          "away": [
-            "Jari De Busser",
-            "Wouter Goes",
-            "Peer Koopmeiners",
-            "Wesley Hoedt",
-            "Jordy Clasie",
-            "Elijah Dijkstra",
-            "Mateo Chávez",
-            "Rion Ichihara",
-            "Bendegúz Kovács",
-            "Ro-Zangelo Daal",
-            "Calvin Stengs"
-          ]
-        },
-        "weather": {
-          "city": "Rotterdam",
-          "temp": 10.0,
-          "wind": 14.8,
-          "rain": 0.13
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 10,
-            "ga": 26,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 15,
-            "n": 10
-          }
-        ],
-        "over": 0.557883014158683,
-        "both": 0.5864599546664698,
-        "score": "1:1",
-        "exact": 0.11452637483397962,
-        "venuePoints": [
-          0.86,
-          1.75
-        ]
-      },
-      "p": [
-        0.3320225475603015,
-        0.2455397206449498,
-        0.42243773179474814
-      ],
-      "threshold": 0.5
-    },
-    {
-      "name": "Fortuna Sittard – Sparta Rotterdam",
-      "league": "nl.1",
-      "ctx": {
-        "home": "Fortuna Sittard",
-        "away": "Sparta Rotterdam",
-        "start": "18:45",
-        "state": "pre",
-        "teams": "Fortuna Sittard – Sparta Rotterdam",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.65,
-            3.5,
-            2.55
-          ]
-        },
-        "weather": {
-          "city": "Sittard",
-          "temp": 10.4,
-          "wind": 13.7,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 10,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "P",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 30,
-            "n": 10
-          }
-        ],
-        "over": 0.5738160664283918,
-        "both": 0.5622850040852877,
-        "score": "1:1",
-        "exact": 0.10389763859490946,
-        "venuePoints": [
-          1.12,
-          1.14
-        ]
-      },
-      "p": [
-        0.5664818868345467,
-        0.2217896616051183,
-        0.21172845156033399
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "FC Utrecht – Heerenveen",
-      "league": "nl.1",
-      "ctx": {
-        "home": "FC Utrecht",
-        "away": "Heerenveen",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "FC Utrecht – Heerenveen",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.8,
-            3.65,
-            2.35
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 25,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 10,
-            "n": 10
-          }
-        ],
-        "over": 0.6505159777129567,
-        "both": 0.6491684697267399,
-        "score": "1:1",
-        "exact": 0.09632760261928007,
-        "venuePoints": [
-          1.0,
-          2.0
-        ]
-      },
-      "p": [
-        0.28757458284046217,
-        0.22157413666498618,
-        0.4908512804945509
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Valencia – Espanyol",
-      "league": "es.1",
-      "ctx": {
-        "home": "Valencia",
-        "away": "Espanyol",
-        "start": "16:15",
-        "state": "in",
-        "teams": "Valencia – Espanyol",
-        "score": [
-          0,
-          0
-        ],
-        "minute": 3,
-        "lineups": {
-          "home": [
-            "Stole Dimitrievski",
-            "Copete",
-            "César Tárrega",
-            "José Gayà",
-            "Pablo Maffeo",
-            "Filip Ugrinic",
-            "Guido Rodríguez",
-            "Arnaut Danjuma",
-            "Luis Rioja",
-            "Umar Sadiq",
-            "Javi Guerra"
-          ],
-          "away": [
-            "Ángel Fortuño",
-            "Vanja Drkusic",
-            "Quilindschy Hartman",
-            "Clemens Riedel",
-            "Pol Lozano",
-            "Edu Expósito",
-            "Roger Hinojo",
-            "Javi Hernandez",
-            "Roberto Fernández",
-            "Bryan Zaragoza",
-            "Omar El Hilali"
-          ]
-        },
-        "weather": {
-          "city": "Manises",
-          "temp": 21.2,
-          "wind": 23.7,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "R",
-              "W",
-              "P"
-            ],
-            "gf": 13,
-            "ga": 13,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "R",
-              "R",
-              "W",
-              "R"
-            ],
-            "gf": 8,
-            "ga": 10,
-            "n": 10
-          }
-        ],
-        "over": 0.3766307152000599,
-        "both": 0.4378075588844477,
-        "score": "1:0",
-        "exact": 0.1377938918476227
-      },
-      "p": [
-        0.42731371579826455,
-        0.28764695104478083,
-        0.28503933315695457
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Osasuna – Villarreal",
-      "league": "es.1",
-      "ctx": {
-        "home": "Osasuna",
-        "away": "Villarreal",
-        "start": "18:30",
-        "state": "pre",
-        "teams": "Osasuna – Villarreal",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.4,
-            3.65,
-            2.1
-          ]
-        },
-        "weather": {
-          "city": "Pamplona",
-          "temp": 11.5,
-          "wind": 12.7,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "R",
-              "W",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 17,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 16,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "over": 0.4621581320664568,
-        "both": 0.5116174867749046,
-        "score": "1:1",
-        "exact": 0.12702389762610025,
-        "venuePoints": [
-          1.88,
-          1.38
-        ]
-      },
-      "p": [
-        0.32447118399200436,
-        0.26730478234990046,
-        0.40822403365809523
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Barcelona – Real Sociedad",
-      "league": "es.1",
-      "ctx": {
-        "home": "Barcelona",
-        "away": "Real Sociedad",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Barcelona – Real Sociedad",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.13,
-            10.0,
-            15.0
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 37,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 19,
-            "ga": 21,
-            "n": 10
-          }
-        ],
-        "over": 0.7353832830919216,
-        "both": 0.6613369856796402,
-        "score": "2:1",
-        "exact": 0.09040225692779973,
-        "venuePoints": [
-          2.62,
-          1.12
-        ]
-      },
-      "p": [
-        0.6560997051048523,
-        0.1743671575196402,
-        0.16953313737550793
-      ],
-      "threshold": 0.55
-    },
-    {
       "name": "AFC Bournemouth – Coventry City",
       "league": "en.1",
       "ctx": {
@@ -1490,10 +1446,10 @@
         "state": "in",
         "teams": "AFC Bournemouth – Coventry City",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "Djordje Petrovic",
@@ -1524,9 +1480,9 @@
         },
         "weather": {
           "city": "Bournemouth",
-          "temp": 9.6,
-          "wind": 22.0,
-          "rain": 0.43
+          "temp": 9.1,
+          "wind": 20.5,
+          "rain": 0.4
         }
       },
       "prices": {},
@@ -1557,15 +1513,15 @@
             "n": 10
           }
         ],
-        "over": 0.41072655590307783,
-        "both": 0.4539793146386559,
+        "over": 0.44773727346855635,
+        "both": 0.4511883639059734,
         "score": "1:0",
-        "exact": 0.13736372864311902
+        "exact": 0.21944214299262663
       },
       "p": [
-        0.4824405687370396,
-        0.271327596670141,
-        0.24623183459281867
+        0.7708518243657559,
+        0.1713486866076079,
+        0.05779948902663533
       ],
       "threshold": 0.55
     },
@@ -1582,33 +1538,33 @@
           0,
           0
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "James Trafford",
-            "Nico Elvedi",
             "Tarik Muharemovic",
+            "Nico Elvedi",
+            "Gabriel Gudmundsson",
             "James Justin",
+            "Sean Longstaff",
             "Ao Tanaka",
             "Ethan Ampadu",
-            "Gabriel Gudmundsson",
-            "Jayden Bogle",
             "Dominic Calvert-Lewin",
             "Harry Wilson",
-            "Sean Longstaff"
+            "Jayden Bogle"
           ],
           "away": [
             "Bernd Leno",
-            "Calvin Bassey",
             "David Affengruber",
-            "Antonee Robinson",
+            "Calvin Bassey",
             "Kenny Tete",
-            "Tom Cairney",
             "Shea Charles",
             "Sander Berge",
+            "Antonee Robinson",
+            "Timothy Castagne",
             "Rodrigo Muniz",
             "Alex Iwobi",
-            "Timothy Castagne"
+            "Tom Cairney"
           ]
         }
       },
@@ -1640,15 +1596,15 @@
             "n": 10
           }
         ],
-        "over": 0.2493903403279864,
-        "both": 0.32451030715121104,
-        "score": "1:0",
-        "exact": 0.1803111283941732
+        "over": 0.10466936736330115,
+        "both": 0.17966602767700968,
+        "score": "0:0",
+        "exact": 0.32465246735834974
       },
       "p": [
-        0.41677830634945,
-        0.3318716465015425,
-        0.2513500471490072
+        0.3470167215120194,
+        0.43219861114883806,
+        0.22078466733914254
       ],
       "threshold": 0.55
     },
@@ -1662,10 +1618,10 @@
         "state": "in",
         "teams": "Manchester City – Hull City",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 20,
+        "minute": 45,
         "lineups": {
           "home": [
             "Gianluigi Donnarumma",
@@ -1696,8 +1652,8 @@
         },
         "weather": {
           "city": "Manchester",
-          "temp": 8.2,
-          "wind": 11.5,
+          "temp": 8.3,
+          "wind": 6.8,
           "rain": 0.0
         }
       },
@@ -1729,15 +1685,15 @@
             "n": 10
           }
         ],
-        "over": 0.3482681410360633,
-        "both": 0.41927406088671704,
+        "over": 0.38903438506835725,
+        "both": 0.4674081989931029,
         "score": "1:0",
-        "exact": 0.13726221474507402
+        "exact": 0.2605397078599756
       },
       "p": [
-        0.3842895275758327,
-        0.29933994225696464,
-        0.3163705301672024
+        0.7218258039313031,
+        0.20399042013088792,
+        0.0741837759378088
       ],
       "threshold": 0.55
     },
@@ -1761,8 +1717,8 @@
         "weather": {
           "city": "Liverpool",
           "temp": 7.8,
-          "wind": 12.6,
-          "rain": 0.0
+          "wind": 11.9,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -1822,7 +1778,7 @@
           1,
           0
         ],
-        "minute": 45,
+        "minute": 63,
         "lineups": {
           "home": [
             "Mark Flekken",
@@ -1880,15 +1836,15 @@
             "n": 10
           }
         ],
-        "over": 0.47075119196094634,
-        "both": 0.4593591046906837,
+        "over": 0.24658985034147937,
+        "both": 0.3085745895496915,
         "score": "1:0",
-        "exact": 0.20460649795324246
+        "exact": 0.3859683143742421
       },
       "p": [
-        0.7748854983190896,
-        0.1673670138703883,
-        0.057747487810521775
+        0.8097412481416311,
+        0.15830097445926902,
+        0.03195777739910005
       ],
       "threshold": 0.55
     },
@@ -1902,10 +1858,10 @@
         "state": "in",
         "teams": "FC Augsburg – SC Paderborn 07",
         "score": [
-          0,
+          1,
           1
         ],
-        "minute": 45,
+        "minute": 65,
         "lineups": {
           "home": [
             "Finn Dahmen",
@@ -1963,15 +1919,15 @@
             "n": 10
           }
         ],
-        "over": 0.506754485057616,
-        "both": 0.607414134468481,
-        "score": "0:1",
-        "exact": 0.1826835240527346
+        "over": 0.6111044360107772,
+        "both": 0.9999999999999998,
+        "score": "1:1",
+        "exact": 0.38889556398922276
       },
       "p": [
-        0.1384884348953022,
-        0.23962923326648544,
-        0.6218823318382123
+        0.29254774614459944,
+        0.4796058791264725,
+        0.22784637472892783
       ],
       "threshold": 0.55
     },
@@ -1988,7 +1944,7 @@
           2,
           1
         ],
-        "minute": 45,
+        "minute": 64,
         "lineups": {
           "home": [
             "Robin Zentner",
@@ -2046,15 +2002,15 @@
             "n": 10
           }
         ],
-        "over": 1.0000000000000007,
-        "both": 1.0000000000000007,
+        "over": 1.0000000000000004,
+        "both": 1.0000000000000004,
         "score": "2:1",
-        "exact": 0.21224797382674304
+        "exact": 0.40838065746443397
       },
       "p": [
-        0.6771991077276771,
-        0.2205023597678121,
-        0.10229853250451093
+        0.745216672391228,
+        0.20312053564742796,
+        0.05166279196134428
       ],
       "threshold": 0.55
     },
@@ -2068,10 +2024,10 @@
         "state": "in",
         "teams": "SV Elversberg – Hamburg SV",
         "score": [
-          0,
-          0
+          1,
+          1
         ],
-        "minute": 45,
+        "minute": 64,
         "lineups": {
           "home": [
             "Nicolas Kristof",
@@ -2102,8 +2058,8 @@
         },
         "weather": {
           "city": "Spiesen-Elversberg",
-          "temp": 8.6,
-          "wind": 16.2,
+          "temp": 8.5,
+          "wind": 16.3,
           "rain": 0.0
         }
       },
@@ -2135,15 +2091,15 @@
             "n": 10
           }
         ],
-        "over": 0.19576909075024407,
-        "both": 0.27964640601147267,
-        "score": "0:0",
-        "exact": 0.21907671069914098
+        "over": 0.5840787166155461,
+        "both": 1.0,
+        "score": "1:1",
+        "exact": 0.41592128338445394
       },
       "p": [
-        0.36771165319465626,
-        0.3626972417416718,
-        0.269591105063672
+        0.2846433055462236,
+        0.49879441829501836,
+        0.21656227615875784
       ],
       "threshold": 0.55
     },
@@ -2166,8 +2122,8 @@
         },
         "weather": {
           "city": "Leipzig",
-          "temp": 8.0,
-          "wind": 5.1,
+          "temp": 7.9,
+          "wind": 5.8,
           "rain": 0.0
         }
       },
@@ -2226,9 +2182,9 @@
         "teams": "Burnley – Stoke City",
         "score": [
           0,
-          0
+          2
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "Max Weiß",
@@ -2260,7 +2216,7 @@
         "weather": {
           "city": "Burnley",
           "temp": 7.2,
-          "wind": 6.1,
+          "wind": 5.4,
           "rain": 0.0
         }
       },
@@ -2292,15 +2248,15 @@
             "n": 10
           }
         ],
-        "over": 0.26435594697870324,
-        "both": 0.34528877892165627,
-        "score": "0:0",
-        "exact": 0.1684321598843112
+        "over": 0.6870358609298454,
+        "both": 0.41237522155152073,
+        "score": "0:2",
+        "exact": 0.31296413907015436
       },
       "p": [
-        0.29387500907331043,
-        0.3295882087625122,
-        0.37653678216417724
+        0.009759809769816314,
+        0.049382735071500136,
+        0.940857455158683
       ],
       "threshold": 0.55
     },
@@ -2317,7 +2273,7 @@
           0,
           0
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "Jacob Widell Zetterström",
@@ -2348,8 +2304,8 @@
         },
         "weather": {
           "city": "Derby",
-          "temp": 8.1,
-          "wind": 10.1,
+          "temp": 8.0,
+          "wind": 7.6,
           "rain": 0.0
         }
       },
@@ -2381,15 +2337,15 @@
             "n": 10
           }
         ],
-        "over": 0.3277444385196608,
-        "both": 0.40052986882222424,
-        "score": "1:0",
-        "exact": 0.1459688472860487
+        "over": 0.14635568589948283,
+        "both": 0.23047057534887855,
+        "score": "0:0",
+        "exact": 0.26847432323923653
       },
       "p": [
-        0.3932852105035496,
-        0.30534066880141914,
-        0.30137412069503106
+        0.3370446032779512,
+        0.39660724603648434,
+        0.2663481506855639
       ],
       "threshold": 0.55
     },
@@ -2406,7 +2362,7 @@
           0,
           0
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "Radek Vítek",
@@ -2438,7 +2394,7 @@
         "weather": {
           "city": "Middlesbrough",
           "temp": 8.2,
-          "wind": 7.6,
+          "wind": 6.5,
           "rain": 0.0
         }
       },
@@ -2470,15 +2426,15 @@
             "n": 10
           }
         ],
-        "over": 0.25958150187807166,
-        "both": 0.3241324757986369,
-        "score": "1:0",
-        "exact": 0.18799083735853012
+        "over": 0.1098548820831366,
+        "both": 0.18017999050468703,
+        "score": "0:0",
+        "exact": 0.3166367693790532
       },
       "p": [
-        0.45630180108055535,
-        0.32173536567417993,
-        0.22196283324526445
+        0.3782290080243561,
+        0.42304615002644236,
+        0.19872484194920143
       ],
       "threshold": 0.55
     },
@@ -2492,10 +2448,10 @@
         "state": "in",
         "teams": "Norwich City – Wolverhampton Wanderers",
         "score": [
-          0,
+          1,
           1
         ],
-        "minute": 20,
+        "minute": 45,
         "lineups": {
           "home": [
             "Daniel Grimshaw",
@@ -2526,8 +2482,8 @@
         },
         "weather": {
           "city": "Norwich",
-          "temp": 8.7,
-          "wind": 12.2,
+          "temp": 8.2,
+          "wind": 13.0,
           "rain": 0.0
         }
       },
@@ -2559,15 +2515,15 @@
             "n": 10
           }
         ],
-        "over": 0.6270069119952352,
-        "both": 0.6894030721268317,
+        "over": 0.7450446039734897,
+        "both": 0.9999999999999996,
         "score": "1:1",
-        "exact": 0.1395188600510715
+        "exact": 0.25495539602650996
       },
       "p": [
-        0.17308456371404096,
-        0.2335336923283275,
-        0.5933817439576318
+        0.34784412237364076,
+        0.3871559908223494,
+        0.26499988680401004
       ],
       "threshold": 0.55
     },
@@ -2584,7 +2540,7 @@
           1,
           1
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "Daniel Peretz",
@@ -2615,9 +2571,9 @@
         },
         "weather": {
           "city": "Southampton",
-          "temp": 9.7,
-          "wind": 17.3,
-          "rain": 0.23
+          "temp": 9.2,
+          "wind": 15.1,
+          "rain": 0.08
         }
       },
       "prices": {},
@@ -2648,15 +2604,15 @@
             "n": 10
           }
         ],
-        "over": 0.8782490577436813,
-        "both": 0.9999999999999998,
-        "score": "2:1",
-        "exact": 0.14716983342294296
+        "over": 0.7467386535076326,
+        "both": 0.9999999999999992,
+        "score": "1:1",
+        "exact": 0.25326134649236665
       },
       "p": [
-        0.4324760708555306,
-        0.29416268342557206,
-        0.2733612457188967
+        0.36932219267316835,
+        0.38423548813771236,
+        0.24644231918911935
       ],
       "threshold": 0.55
     },
@@ -2673,7 +2629,7 @@
           0,
           0
         ],
-        "minute": 21,
+        "minute": 45,
         "lineups": {
           "home": [
             "Anthony Patterson",
@@ -2704,8 +2660,8 @@
         },
         "weather": {
           "city": "Wrexham",
-          "temp": 6.9,
-          "wind": 9.4,
+          "temp": 6.7,
+          "wind": 5.8,
           "rain": 0.0
         }
       },
@@ -2737,15 +2693,15 @@
             "n": 10
           }
         ],
-        "over": 0.2453307274601995,
-        "both": 0.3279605651855948,
+        "over": 0.10262294882239964,
+        "both": 0.1813452734476132,
         "score": "0:0",
-        "exact": 0.18092609126387724
+        "exact": 0.32791527889958855
       },
       "p": [
-        0.3715891423511434,
-        0.33798786253473373,
-        0.29042299511412306
+        0.3123085742837464,
+        0.43717096932027966,
+        0.25052045639597387
       ],
       "threshold": 0.55
     }
@@ -2753,9 +2709,9 @@
   "leagues": [
     "fr.1",
     "pt.1",
-    "it.1",
-    "nl.1",
     "es.1",
+    "nl.1",
+    "it.1",
     "en.1",
     "de.1",
     "en.2"
