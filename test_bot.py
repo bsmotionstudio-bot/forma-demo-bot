@@ -58,3 +58,14 @@ m.update(confirmed=True,score=[1,0])
 run(d,{'de.1':z},{},t)
 assert d['forecasts'][0]['actual']==0
 print('100 PLN, 10 singles, forecasts OK')
+def market_case(h,d,a):
+ return dict(provider={'name':'DraftKings'},moneyline={k:{'close':{'odds':v}} for k,v in zip(['home','draw','away'],[h,d,a])})
+assert reference({'odds':[market_case('-200','+300','+500')]})==[1.5,4,6]
+assert reference({'odds':[market_case('-200',None,'+500')]}) is None
+m.pop('score')
+pre['de.1'][key(m)].update(reference=[1.5,4,6],observed=t.isoformat(),event='1234')
+d={'bets':[]}
+run(d,{'de.1':z},{},t,False,pre)
+run(d,{'de.1':z},o,t,False,pre)
+assert len(d['bets'])==1 and d['bets'][0]['book']=='DraftKings (ESPN)'
+print('ESPN fallback OK')

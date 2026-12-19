@@ -3,10 +3,10 @@ const all=()=>robot?.bets||[],openB=b=>b.ret==null,paid=b=>!openB(b),sumB=(bs,f)
 const when=s=>new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})
 function stateB(){
  let out=!robot?'Bot niepołączony':robot.finished?'Symulacja zakończona':robot.paused?'Wstrzymano nowe zakłady':Date.now()-Date.parse(robot.updated)>1200000?'Dane opóźnione':robot.errors.length?'Niepełne dane':'Ostatni odczyt'
- return '<div class="status row wrap"><b>'+out+'</b> '+(robot?esc(when(robot.updated))+' · '+robot.offers+' ofert STS 1X2':'')+'<button class="push" onclick="pull()">Odśwież</button></div>'+(problem?'<p class="warn">'+esc(problem)+'</p>':'')+(robot?.errors.length?'<p class="warn">'+esc(robot.errors.join(' · '))+'</p>':'')
+ return '<div class="status row wrap"><b>'+out+'</b> '+(robot?esc(when(robot.updated))+' · '+(robot.matched??0)+' meczów z kursami':'')+'<button class="push" onclick="pull()">Odśwież</button></div>'+(problem?'<p class="warn">'+esc(problem)+'</p>':'')+(robot?.errors.length?'<p class="warn">'+esc(robot.errors.join(' · '))+'</p>':'')
 }
 function cardB(b){
- if(b.legs)return '<div class="ticket"><h2>AKO · '+esc(b.book)+' × '+Number(b.od).toFixed(3)+'</h2>'+b.legs.map(l=>line(esc(l.name),['1','X','2'][l.side]+' × '+Number(l.od)+' · '+(l.actual==null?'czeka':esc(l.result)+(l.side===l.actual?' ✓':' ✕')))).join('')+line('Stawka',fmt(b.stake))+line(paid(b)?'Zwrot':'Możliwy zwrot',fmt(paid(b)?b.ret:possible(b)))+'</div>'
+ if(b.legs)return '<div class="ticket"><h2>AKO · '+esc(b.book)+' × '+Number(b.od).toFixed(3)+'</h2>'+b.legs.map(l=>line(esc(l.kick.slice(11,16)+' · '+l.name),['1','X','2'][l.side]+' × '+Number(l.od)+' · '+(l.actual==null?'czeka':esc(l.result)+(l.side===l.actual?' ✓':' ✕')))).join('')+line('Stawka',fmt(b.stake))+line(paid(b)?'Zwrot':'Możliwy zwrot',fmt(paid(b)?b.ret:possible(b)))+'</div>'
  const closed=paid(b),side=['1 · '+b.home,'X · Remis','2 · '+b.away][b.side]
  return '<div class="ticket"><div class="line wrap"><small>'+esc(b.kick.replace('T',' · '))+'　 '+esc(b.book||'STS')+' #'+esc(b.sts)+'</small><span class="tag '+(closed&&net(b)<0?'red':'')+'">'+(closed?esc(b.result)+'　'+gain(net(b)):'Otwarty')+'</span></div><h2>'+esc(b.name)+'</h2><p>'+esc(side)+'　·　'+pc(b.p[b.side])+'　·　kurs '+Number(b.od).toFixed(2).replace('.',',')+'</p><div class="duo">'+tile('Stawka',fmt(b.stake))+tile(closed?'Zwrot':'Możliwy zwrot',fmt(closed?b.ret:possible(b)))+'</div><small>Zapisano '+esc(when(b.at))+' · '+esc(b.version)+'</small></div>'
 }
@@ -74,12 +74,12 @@ function combos(){
 }
 function radar(live){
  let rows=(robot?.events||[]).filter(e=>!live||e.ctx.state==='in')
- return stateB()+'<p>'+esc((robot?.leagues||[]).join(' · '))+'</p>'+(live?'<p>Odczyt okresowy ESPN. Wynik może być opóźniony. Kurs przedmeczowy nie jest używany w trakcie gry.</p>':'<p>Poisson · do 10 spotkań, przewaga gospodarza, w LIVE wynik i pozostały czas. Wyższe stawki wymagają składów i pogody. Próg 55% to szacunek modelu.</p>'+audit())+(!robot?.external?'<p class="warn">Brak dodatkowego źródła kursów Betclic i LIVE.</p>':'')+
+ return stateB()+'<p>'+esc((robot?.leagues||[]).join(' · '))+'</p>'+(live?'<p>Odczyt okresowy ESPN. Wynik może być opóźniony. Kurs przedmeczowy nie jest używany w trakcie gry.</p>':'<p>Poisson · do 10 spotkań, przewaga gospodarza, w LIVE wynik i pozostały czas. Wyższe stawki wymagają składów i pogody. Próg 55% to szacunek modelu.</p>'+audit())+(!robot?.external?'<p class="warn">Betclic i kursy LIVE niedostępne. W razie braku STS symulator może użyć przedmeczowych kursów DraftKings z ESPN.</p>':'')+
  (rows.map(e=>{
  let c=e.ctx,w=c.weather
  return '<div class="ticket"><small>'+esc(e.league)+' · '+esc(c.start||'Godzina nieznana')+'</small><h2>'+esc(e.name)+'</h2>'+
  (c.score?line('LIVE · '+Number(c.minute)+' min',esc(c.score.join(' : '))):'')+
- extraB(e.metrics)+line('Model 1 / X / 2',e.p?e.p.map(pc).join(' / '):'Brak danych')+['STS','Betclic'].map(k=>line(k,esc(e.prices[k]?.join(' / ')||'Brak kursu'))).join('')+
+ extraB(e.metrics)+line('Model 1 / X / 2',e.p?e.p.map(pc).join(' / '):'Brak danych')+['STS','Betclic','DraftKings (ESPN)'].map(k=>line(k,esc(e.prices[k]?.join(' / ')||'Brak kursu'))).join('')+
  '<p>'+esc(w?w.city+' · '+w.temp+' °C · '+w.wind+' km/h · '+w.rain+' mm (Open-Meteo)':'Brak danych pogodowych')+'</p>'+
  (c.lineups?'<details><summary>Składy ESPN</summary><p>'+esc(c.lineups.home.join(', '))+'</p><p>'+esc(c.lineups.away.join(', '))+'</p></details>':'Brak potwierdzonych składów')+'</div>'
  }).join('')||'<p>Brak spotkań w tym odczycie.</p>')

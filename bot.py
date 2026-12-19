@@ -142,6 +142,15 @@ def forecasts(d,leagues,events,at):
   r['metrics']=e.get('metrics',{})
   if identity(r) not in seen:records.append(r);seen.add(identity(r))
 
+def reference(c):
+ for offer in c.get('odds') or []:
+  try:
+   if offer['provider']['name']!='DraftKings':continue
+   values=[int(offer['moneyline'][side]['close']['odds']) for side in ('home','draw','away')]
+   if any(abs(x)<100 for x in values):continue
+   return [round(1+(x/100 if x>0 else 100/abs(x)),4) for x in values]
+  except (KeyError,TypeError,ValueError):continue
+
 def context(code,date):
  base='https://site.api.espn.com/apis/site/v2/sports/soccer/'+codes[code]+'/'
  result={}
@@ -154,6 +163,8 @@ def context(code,date):
   pair=[teams[k] for k in ('home','away')]
   names=tuple(norm(t['team']['displayName']) for t in pair)
   info=dict(home=pair[0]['team']['displayName'],away=pair[1]['team']['displayName'],start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
+  if state=='pre' and reference(c):
+   info.update(reference=reference(c),event=str(e['id']),observed=clock().isoformat(timespec='seconds'))
   if state=='post' and c['status']['type'].get('name')=='STATUS_FINAL':info['final']=[int(t['score']) for t in pair]
   if state=='in':
    info.update(score=[int(t['score']) for t in pair],minute=int(c['status']['clock']//60))
@@ -223,6 +234,8 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
    if live and not 1<=ctx['minute']<=85:skip('LIVE poza zakresem minut');continue
    options=list(quotes(feed,code,m,now,ctx))
    if not live and (contexts is None or ctx.get('state')=='pre') and market.get(key(m)) and not any(o[0]=='STS' for o in options):options.append(('STS',*market[key(m)],at))
+   if not options and ctx.get('state')=='pre' and ctx.get('reference') and 0<=(now-datetime.fromisoformat(ctx['observed'])).total_seconds()<=900:
+    options.append(('DraftKings (ESPN)',ctx['event'],ctx['reference'],ctx['start'],ctx['observed']))
    valid=[]
    for book,num,od,t,stamp in options:
     if any(not 1<x<1000 for x in od) or not .97<sum(1/x for x in od)<1.35:continue
@@ -284,7 +297,7 @@ if __name__=='__main__':
   text=subprocess.run(['pdftotext','-raw','-','-'],input=pdf,capture_output=True,check=True,timeout=30).stdout.decode()
   market=offers(text,date)
   if not market:raise ValueError()
- except Exception as exc:errors.append('STS · '+('niezgodna data' if str(exc)=='date' else type(exc).__name__))
+ except Exception as exc:errors.append('STS · '+('niezgodna data' if str(exc)=='date' else 'HTTP '+str(exc.code) if hasattr(exc,'code') else type(exc).__name__))
  feed=[]
  url=os.getenv('ODDS_URL','')
  if url.startswith('https://'):
@@ -296,5 +309,5 @@ if __name__=='__main__':
  now=clock()
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed)
- d.update(errors=errors,offers=sum(bool(o) for o in market.values()),external=bool(feed))
+ d.update(errors=errors,offers=sum(bool(o) for o in market.values()),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
