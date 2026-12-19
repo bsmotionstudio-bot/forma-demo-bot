@@ -39,7 +39,7 @@ const dateNext=()=>new Date(Date.parse(day())+86400000).toISOString().slice(0,10
 const titleRow=(a,b,i)=>'<div class="between"><h2>'+a+'</h2><button class="link" onclick="go('+i+')">'+b+' →</button></div>'
 function statusText(){
  let stale=robot&&Date.now()-Date.parse(robot.updated)>1800000
- let missing=todayEvents().length>0&&robot?.matched===0;let msg=problem?(robot?'Kopia offline':'Brak połączenia'):!robot?'Pobieranie danych…':robot.paused?'Bot wstrzymany':stale?'Dane opóźnione':missing?'Brak kursów':'Ostatni odczyt'
+ let missing=false;let msg=problem?(robot?'Kopia offline':'Brak połączenia'):!robot?'Pobieranie danych…':robot.paused?'Bot wstrzymany':stale?'Dane opóźnione':missing?'Brak kursów':'Ostatni odczyt'
  return '<div class="between status"><span class="'+(missing||problem||stale||robot?.paused?'amber':'')+'">'+msg+(robot?' · '+esc(when(robot.updated)):'')+'</span><button aria-label="Odśwież dane" onclick="pull()">↻ Odśwież</button></div>'
 }
 async function pull(){
@@ -55,7 +55,7 @@ async function pull(){
  try{localStorage.setItem('forma-last',JSON.stringify(robot))}catch{}
  }catch{problem='Nie udało się odświeżyć dziennika.'}
  busy=false
- if(page!==9&&!document.activeElement?.matches('input,textarea,select'))render()
+ if(page!==9&&!document.querySelector?.('details[open] > form')&&!document.activeElement?.matches('input,textarea,select'))render()
 }
 try{let last=JSON.parse(localStorage.getItem('forma-last'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
 setInterval(()=>{if(!document.hidden)pull()},120000)
@@ -69,11 +69,32 @@ function ticket(b){
  (b.legs||[b]).slice().sort((a,b)=>a.kick.localeCompare(b.kick)).map(l=>'<div class="leg"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><small>'+esc(divisions[l.league]||'Piłka nożna')+'</small><b>'+esc(l.home+' – '+l.away)+'</b><small style="color:var(--accent);font-weight:650">Typ '+pickLabel(l)+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
  '<div class="grid">'+tile('Stawka',fmt(b.stake))+tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5}))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
 }
+function personal(){
+ let events=todayEvents().filter(e=>e.ctx.state==='in'||e.ctx.state==='pre').sort((a,b)=>Number(b.ctx.state==='in')-Number(a.ctx.state==='in')||Number(Math.max(...(b.p||[0]))>=.55)-Number(Math.max(...(a.p||[0]))>=.55)||a.ctx.start.localeCompare(b.ctx.start))
+ let top=events[0]
+ return '<div class="between"><h1>Twoje mecze</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+statusText()+
+ (top?'<section class="feature"><small>'+(top.ctx.state==='in'?'Trwa mecz':'Mecz dnia')+' · '+esc(divisions[top.league])+'</small>'+matchRow(top)+'</section>':'<section>'+(robot?'Brak nowych spotkań na dziś.':'Pobieranie spotkań…')+'</section>')+
+ titleRow('Pozostałe dzisiaj','Terminarz',0)+(events.length>1?'<section>'+events.slice(1).map(matchRow).join('')+'</section>':'')
+}
+function insight(e){
+ let c=e.ctx,p=e.p
+ if(!p||!c?.home)return ''
+ let k=p.indexOf(Math.max(...p)),label=pickLabel({home:c.home,away:c.away,side:k})
+ let valid=e.prices?.Betclic&&Date.now()-Date.parse(e.quoted)<(c.state==='in'?60000:900000)
+ let form=e.metrics?.form||[]
+ let result='<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<.55?'Poniżej progu symulacji 55%':'Próg modelu osiągnięty')+'</small></div>'+
+ '<details><summary>Forma drużyn</summary>'+(form.length?form.map((x,i)=>'<p><b>'+esc(i?c.away:c.home)+'</b><br>'+esc(x.last.join(' · '))+'<br>Gole '+Number(x.gf)+' : '+Number(x.ga)+' w '+Number(x.n)+' meczach</p>').join('')+'<small>Od najnowszego · W wygrana, R remis, P porażka</small>':'<p>Brak historii spotkań.</p>')+'</details>'+
+ (!c.lineups?'<p>Składy niepotwierdzone.</p>':'')+(!c.weather?'<small>Brak danych pogodowych.</small>':'')+
+ (valid?line('Betclic · 1 / X / 2',esc(e.prices.Betclic.join(' / '))):'<p>Brak aktualnego kursu Betclic.</p>')
+ if(c.state!=='pre'||!c.start||db.paused)return result
+ return result+'<details><summary>Moja symulacja · Betclic</summary><form onsubmit="manualBet(event)"><input type="hidden" name="match" value="'+esc(e.name)+'"><input type="hidden" name="league" value="'+esc(e.league)+'"><label>Wynik po 90 minutach<select name="side" onchange="this.form.elements.price.value=this.selectedOptions[0].dataset.od">'+[0,1,2].map(i=>'<option value="'+i+'" data-od="'+(valid?Number(e.prices.Betclic[i]):'')+'" '+(k===i?'selected':'')+'>'+pickLabel({home:c.home,away:c.away,side:i})+'</option>').join('')+'</select></label><div class="duo"><label>Kurs Betclic<input required name="price" inputmode="decimal" value="'+(valid?Number(e.prices.Betclic[k]):'')+'"></label><label>Stawka demo (zł)<input required type="number" step="0.01" min="1" name="amount"></label></div><small>Saldo lokalne '+fmt(balance())+' · tylko na tym urządzeniu</small><button>Zapisz typ demo</button></form></details>'
+}
+
 function home(){
  let open=all().filter(openB),closed=all().filter(paid),profit=sumB(closed,net),ev=todayEvents(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
  let next=ev.filter(e=>e.ctx.state==='in'||e.ctx.start>now).sort((a,b)=>a.ctx.start.localeCompare(b.ctx.start)).slice(0,5)
  let forecasts=robot?.forecasts||[],settled=forecasts.filter(x=>x.actual!=null)
- return statusText()+'<section class="balance"><small>Wolne środki · demo</small><strong>'+(robot?fmt(cashB()):'—')+'</strong><div class="duo">'+tile('W grze',robot?fmt(sumB(open,cost)):'—')+tile('Zysk / strata',robot?gain(profit):'—')+'</div></section>'+
+ return '<h1>Bot FORMA</h1>'+statusText()+(robot&&!robot.connected?'<p>Bot analizuje mecze. Nowe kupony czekają na połączenie z Betclic.</p>':'')+'<section class="balance"><small>Wolne środki · demo</small><strong>'+(robot?fmt(cashB()):'—')+'</strong><div class="duo">'+tile('W grze',robot?fmt(sumB(open,cost)):'—')+tile('Zysk / strata',robot?gain(profit):'—')+'</div></section>'+
  '<div class="columns"><div>'+titleRow('Aktywne kupony','Wszystkie',8)+(open.slice(-2).reverse().map(ticket).join('')||'<section>'+(robot?'Brak otwartych kuponów.':'Czekamy na dane portfela.')+'</section>')+
  titleRow('Podsumowanie','Statystyki',3)+'<section>'+line('Prognozy dzisiaj',robot?forecasts.filter(f=>f.fixture===day()).length:'—')+line('Kupony dzisiaj',robot?all().filter(b=>b.date===day()).length:'—')+line('Trafność prognoz ogółem',settled.length?pc(settled.filter(f=>f.side===f.actual).length/settled.length):'—')+'</section></div><div>'+
  titleRow('Dziś na boisku','Mecze',0)+'<section>'+(next.map(matchRow).join('')||'<p>Brak nadchodzących spotkań w ostatnim odczycie.</p>')+'</section><h2>Aktywność</h2><section>'+activity()+'</section></div></div>'
@@ -89,11 +110,11 @@ function matchRow(e){
  return '<details class="event"><summary><span class="'+(live?'green':'')+'">'+desc+'</span><div><b>'+esc(e.name||e.home+' – '+e.away)+'</b><small>'+esc(code)+(e.fixture?' · '+esc(e.fixture):'')+'</small></div></summary>'+
  (p?'<div class="grid odds">'+['Gospodarze','Remis','Goście'].map((s,i)=>tile(s,pc(p[i]))).join('')+'</div>':'<p>Za mało danych do prognozy.</p>')+extraB(m)+
  (p&&Math.max(...p)<.55&&!e.result&&!e.at?'<small>Najwyższa ocena '+pc(Math.max(...p))+' · poniżej progu 55%</small>':'')+
- Object.entries(e.prices||{}).map(([k,v])=>line(esc(k),esc(v.join(' / ')))).join('')+
+ insight(e)+
  (w?'<p>'+esc(w.city+' · '+w.temp+' °C · wiatr '+w.wind+' km/h')+'</p>':'')+
  (c.lineups?'<details><summary>Składy</summary><p>'+esc(c.lineups.home.join(', '))+'</p><p>'+esc(c.lineups.away.join(', '))+'</p></details>':'')+
  (e.at?'<small>Prognoza z '+esc(when(e.at))+'</small>':'')+
- (e.idx!=null?'<button onclick="openMatch('+e.idx+')">Analiza i symulacja ręczna</button>':'')+'</details>'
+ (e.idx!=null?'<button onclick="openMatch('+e.idx+')">Analiza spotkania</button>':'')+'</details>'
 }
 function openMatch(i){sel=i;tab=0;go(9)}
 function changeFilter(i){filter=i;render()}
@@ -117,18 +138,18 @@ function games(){
 }
 function coupons(){
  let shown=all().filter(b=>(!kind||!!b.legs===(kind===1))&&[true,openB(b),paid(b)&&net(b)>0,paid(b)&&net(b)<0][view]).reverse()
- return '<h1>Kupony</h1><div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(shown.map(ticket).join('')||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
+ return '<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1><div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(shown.map(ticket).join('')||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
 }
 function settings(){
- return '<h1>Ustawienia</h1><section><h2>Wygląd</h2><div class="tabs">'+buttons(['Ciemny','Jasny'],localStorage.theme==='light'?1:0,'theme')+'</div><h2>Instalacja na telefonie</h2><p>iPhone · Safari → Udostępnij → Do ekranu początkowego.</p><p>Android · Chrome → ⋮ → Dodaj do ekranu głównego → Zainstaluj.</p><button onclick="installApp()">Zainstaluj FORMĘ</button></section><section><details><summary>Dane i diagnostyka</summary>'+statusText()+'<p>'+esc([problem,...(robot?.errors||[])].filter(Boolean).join(' · ')||'Brak zgłoszonych błędów')+'</p>'+Object.entries(robot?.reasons||{}).map(([k,v])=>line(esc(k),Number(v))).join('')+'<p>Terminarz i wyniki: ESPN, Football-Data, OpenFootball. Pogoda: Open-Meteo. Kursy zapasowe: DraftKings przez ESPN. Dane mogą być opóźnione.</p><button onclick="fetchLeague()">Odśwież ligi</button><p>Import sezonu JSON</p><input type=file accept=".json" onchange="this.files[0]?.text().then(JSON.parse).then(loadData).catch(()=>alert(\'Nieprawidłowy plik\'))"></details></section>'
+ return '<h1>Ustawienia</h1><section><h2>Wygląd</h2><div class="tabs">'+buttons(['Ciemny','Jasny'],localStorage.theme==='light'?1:0,'theme')+'</div><h2>Instalacja na telefonie</h2><p>iPhone · Safari → Udostępnij → Do ekranu początkowego.</p><p>Android · Chrome → ⋮ → Dodaj do ekranu głównego → Zainstaluj.</p><button onclick="installApp()">Zainstaluj FORMĘ</button></section><section><details><summary>Dane i diagnostyka</summary>'+statusText()+'<p>'+esc([problem,...(robot?.errors||[])].filter(Boolean).join(' · ')||'Brak zgłoszonych błędów')+'</p>'+Object.entries(robot?.reasons||{}).map(([k,v])=>line(esc(k),Number(v))).join('')+'<p>Terminarz i wyniki: ESPN, Football-Data, OpenFootball. Pogoda: Open-Meteo. Kursy: Betclic po podłączeniu źródła. Dane mogą być opóźnione.</p><button onclick="fetchLeague()">Odśwież ligi</button><p>Import sezonu JSON</p><input type=file accept=".json" onchange="this.files[0]?.text().then(JSON.parse).then(loadData).catch(()=>alert(\'Nieprawidłowy plik\'))"></details></section>'
 }
 function theme(i){localStorage.theme=i?'light':'dark';render()}
 function render(){
  if(document.documentElement)document.documentElement.dataset.theme=localStorage.theme||'dark'
- const ids=[1,0,8,3]
- $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2?8:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+['Start','Mecze','Kupony','Statystyki'][i]+'</button>').join('')
+ const ids=[1,0,7,3]
+ $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2?1:page===8?7:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+['Start','Mecze','Bot','Statystyki'][i]+'</button>').join('')
  const expanded=[...document.querySelectorAll?.('main details[open]')||[]].map(d=>d.querySelector('summary').textContent)
- $('app').innerHTML=page===1?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(8)">← Kupony</button><h1>Portfel ręczny</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><section id="detail"></section>':settings()
+ $('app').innerHTML=page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><section id="detail"></section>':settings()
  if(page===0)list()
  if(page===9)detail()
  if(expanded.length)for(let d of document.querySelectorAll('main details'))if(expanded.includes(d.querySelector('summary').textContent))d.open=true

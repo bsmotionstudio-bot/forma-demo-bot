@@ -33,6 +33,8 @@ def predict(rows,m,ctx,metrics=None):
   z=[r for r in rows if norm(team) in key(r)][:10]
   if len(z)<8:raise ValueError('history')
   pairs=[ft(r)[::1 if norm(team)==key(r)[0] else -1] for r in z]
+  if metrics is not None:
+   metrics.setdefault('form',[]).append(dict(last=['W' if x>y else 'R' if x==y else 'P' for x,y in pairs[:5]],gf=sum(x for x,y in pairs),ga=sum(y for x,y in pairs),n=len(pairs)))
   return [(sum(v)+6)/(len(z)+5) for v in zip(*pairs)]
  a,b=form(m['team1']),form(m['team2'])
  x,y=min(6,.55*(a[0]+b[1])),min(6,.45*(a[1]+b[0]))
@@ -142,14 +144,21 @@ def forecasts(d,leagues,events,at):
   r['metrics']=e.get('metrics',{})
   if identity(r) not in seen:records.append(r);seen.add(identity(r))
 
-def reference(c):
- for offer in c.get('odds') or []:
+def betclic(data,contexts):
+ for e in data['events']:
   try:
-   if offer['provider']['name']!='DraftKings':continue
-   values=[int(offer['moneyline'][side]['close']['odds']) for side in ('home','draw','away')]
-   if any(abs(x)<100 for x in values):continue
-   return [round(1+(x/100 if x>0 else 100/abs(x)),4) for x in values]
-  except (KeyError,TypeError,ValueError):continue
+   if e['sport'].lower() not in ('football','soccer') or e.get('event_scope','fixture')!='fixture':continue
+   kick=datetime.fromisoformat(e['commence_time']).astimezone(zone)
+   names=norm(e['home_team']),norm(e['away_team'])
+   (league,info),=[(code,events[names]) for code,events in contexts.items() if names in events and events[names]['start']==kick.strftime('%H:%M') and events[names]['state']=='pre']
+   book,=[b for b in e['bookmakers'] if b['key'].lower()=='betclic']
+   market,=[m for m in book['markets'] if m['key']=='h2h']
+   outcomes=market['outcomes']
+   if len(outcomes)!=3:continue
+   odds={norm(o['name']):float(o['price']) for o in outcomes}
+   age=min(datetime.fromisoformat(o.get('last_update') or market['last_update']) for o in outcomes)
+   yield dict(id=e['id'],book='Betclic',league=league,home=info['home'],away=info['away'],live=False,active=True,market='1X2-90',at=age.isoformat(),kick=kick.isoformat(),odds=[odds[names[0]],odds.get('draw',odds.get('remis')),odds[names[1]]])
+  except (KeyError,ValueError,TypeError,AttributeError):continue
 
 def context(code,date):
  base='https://site.api.espn.com/apis/site/v2/sports/soccer/'+codes[code]+'/'
@@ -163,8 +172,6 @@ def context(code,date):
   pair=[teams[k] for k in ('home','away')]
   names=tuple(norm(t['team']['displayName']) for t in pair)
   info=dict(home=pair[0]['team']['displayName'],away=pair[1]['team']['displayName'],start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
-  if state=='pre' and reference(c):
-   info.update(reference=reference(c),event=str(e['id']),observed=clock().isoformat(timespec='seconds'))
   if state=='post' and c['status']['type'].get('name')=='STATUS_FINAL':info['final']=[int(t['score']) for t in pair]
   if state=='in':
    info.update(score=[int(t['score']) for t in pair],minute=int(c['status']['clock']//60))
@@ -202,7 +209,7 @@ def settle(b,leagues,date):
 def quotes(feed,code,m,now,ctx):
  for r in feed:
   try:
-   if r['league']!=code or r['home']!=m['team1'] or r['away']!=m['team2'] or r['book'] not in ('STS','Betclic'):continue
+   if r['league']!=code or r['home']!=m['team1'] or r['away']!=m['team2'] or r['book']!='Betclic':continue
    live=ctx.get('state')=='in'
    if r['live'] is not live or r['market']!='1X2-90' or r['active'] is not True:continue
    if not 0<=(now-datetime.fromisoformat(r['at'])).total_seconds()<=(60 if live else 900):continue
@@ -233,14 +240,12 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
    events.append(ev)
    if live and not 1<=ctx['minute']<=85:skip('LIVE poza zakresem minut');continue
    options=list(quotes(feed,code,m,now,ctx))
-   if not live and (contexts is None or ctx.get('state')=='pre') and market.get(key(m)) and not any(o[0]=='STS' for o in options):options.append(('STS',*market[key(m)],at))
-   if not options and ctx.get('state')=='pre' and ctx.get('reference') and 0<=(now-datetime.fromisoformat(ctx['observed'])).total_seconds()<=900:
-    options.append(('DraftKings (ESPN)',ctx['event'],ctx['reference'],ctx['start'],ctx['observed']))
+   if contexts is None and not live and market.get(key(m)):options.append(('Betclic',*market[key(m)],at))
    valid=[]
    for book,num,od,t,stamp in options:
     if any(not 1<x<1000 for x in od) or not .97<sum(1/x for x in od)<1.35:continue
     if ctx.get('start',t)!=t:continue
-    ev['prices'][book]=od
+    ev['prices'][book]=od;ev['quoted']=stamp
     start=datetime.fromisoformat(date+'T'+t).replace(tzinfo=zone)
     if live or 5<=(start-now).total_seconds()/60:valid.append((book,num,od,t,stamp))
    ev['metrics']={}
@@ -256,7 +261,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=()):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.6.0 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.0 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -299,22 +304,24 @@ if __name__=='__main__':
   leagues[c]=combine(rows,extra,ctx,date)
  with ThreadPoolExecutor(8) as pool:list(pool.map(load,codes))
  if not any(leagues.values()):raise RuntimeError('Brak lig')
- try:
-  pdf=get('https://www.sts.pl/userdata/files/pdf/oferta-dzisiaj-www.pdf')
-  text=subprocess.run(['pdftotext','-raw','-','-'],input=pdf,capture_output=True,check=True,timeout=30).stdout.decode()
-  market=offers(text,date)
-  if not market:raise ValueError()
- except Exception as exc:errors.append('STS · '+('niezgodna data' if str(exc)=='date' else 'HTTP '+str(exc.code) if hasattr(exc,'code') else type(exc).__name__))
  feed=[]
+ api=os.getenv('ARBISCAN_API_KEY')
+ if api:
+  try:
+   req=http.Request('https://api.arbiscan.pl/v1/odds?bookmakers=betclic&markets=h2h&max_age_seconds=900&limit=100',headers={'X-API-Key':api})
+   result=json.loads(get(req))
+   feed=list(betclic(result,contexts))
+   if result.get('has_more'):errors.append('Betclic · niepełny zakres oferty')
+  except Exception:errors.append('Betclic · nie udało się odczytać oferty')
  url=os.getenv('ODDS_URL','')
  if url.startswith('https://'):
   try:
    z=json.loads(get(url))
    if not isinstance(z,list):raise ValueError()
-   feed=z
+   feed.extend(x for x in z if isinstance(x,dict) and x.get("book")=="Betclic")
   except Exception:errors.append('Błąd źródła kursów')
  now=clock()
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed)
- d.update(errors=errors,offers=sum(bool(o) for o in market.values()),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
+ d.update(errors=errors,provider="Betclic",connected=bool(api or url),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

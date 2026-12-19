@@ -69,14 +69,18 @@ m.update(confirmed=True,score=[1,0])
 run(d,{'de.1':z},{},t)
 assert d['forecasts'][0]['actual']==0
 print('100 PLN, 10 singles, forecasts OK')
-def market_case(h,d,a):
- return dict(provider={'name':'DraftKings'},moneyline={k:{'close':{'odds':v}} for k,v in zip(['home','draw','away'],[h,d,a])})
-assert reference({'odds':[market_case('-200','+300','+500')]})==[1.5,4,6]
-assert reference({'odds':[market_case('-200',None,'+500')]}) is None
 m.pop('score')
-pre['de.1'][key(m)].update(reference=[1.5,4,6],observed=t.isoformat(),event='1234')
+ctx=pre['de.1'][key(m)]
+ctx.update(reference=[1.5,4,6],observed=t.isoformat(),event='1234')
 d={'bets':[]}
 run(d,{'de.1':z},{},t,False,pre)
-run(d,{'de.1':z},o,t,False,pre)
-assert len(d['bets'])==1 and d['bets'][0]['book']=='DraftKings (ESPN)'
-print('ESPN fallback OK')
+assert not d['bets']
+market=dict(key='h2h',last_update=t.isoformat(),outcomes=[dict(name=n,price=x) for n,x in [('Draw',4),(m['team2'],6),(m['team1'],1.5)]])
+event=dict(sport='Football',id='123',commence_time=t.replace(hour=20,minute=30).isoformat(),home_team=m['team1'],away_team=m['team2'],bookmakers=[dict(key='Betclic',markets=[market])])
+feed=list(betclic({'events':[event]},pre))
+assert feed[0]['odds']==[1.5,4,6]
+run(d,{'de.1':z},{},t,False,pre,[dict(feed[0],book='STS')])
+assert not d['bets']
+run(d,{'de.1':z},{},t,False,pre,feed)
+assert d['bets'][0]['book']=='Betclic'
+print('Betclic OK')

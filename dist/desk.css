@@ -45,3 +45,10 @@ footer{padding-bottom:calc(95px + env(safe-area-inset-bottom))}
 main{padding-top:3px}.columns{display:block}section{padding:15px;border-radius:16px}.balance{padding:19px}.balance:after{right:-195px}.balance b{font-size:17px}
 .status{margin:3px 0;font-size:12px}h2{font-size:18px}.ticket .tile b{font-size:clamp(12px,3.8vw,16px)}small,.tile small{font-size:12px}.leg{grid-template-columns:43px 1fr auto;gap:9px}.stat{font-size:13px}.tabs button{padding:8px 11px;font-size:13px}.duo{gap:8px}.link{font-size:12px}.grid{gap:6px}.event>summary{grid-template-columns:55px 1fr 10px}input,select{padding:10px;font-size:16px}
 }
+.feature{background:linear-gradient(125deg,var(--shade),var(--card));border-color:var(--accent)}
+.feature .event>summary b{font-size:18px}
+.reading{border-left:3px solid var(--accent);padding:10px 12px;background:var(--shade);border-radius:8px;margin:12px 0}
+.reading b{display:block;font-size:16px;margin:4px 0}
+.event form{display:grid;gap:12px;padding:8px 0}.event form button{color:var(--accent)}
+.event>summary small{font-weight:500}.event>summary b{display:block}
+@media(max-width:480px){h1{font-size:23px}.feature .event>summary b{font-size:16px}}
