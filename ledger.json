@@ -1996,7 +1996,7 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T21:13:23+01:00",
+  "updated": "2026-12-19T21:16:30+01:00",
   "paused": false,
   "reasons": {
     "Poniżej progu modelu": 3,
@@ -2005,6 +2005,254 @@
   "errors": [],
   "offers": 0,
   "events": [
+    {
+      "name": "AS Roma – Juventus",
+      "league": "it.1",
+      "ctx": {
+        "home": "AS Roma",
+        "away": "Juventus",
+        "start": "20:45",
+        "state": "in",
+        "teams": "AS Roma – Juventus",
+        "eventId": "401874813",
+        "observed": "2026-12-19T21:16:29+01:00",
+        "stats": {
+          "shots": [
+            1.0,
+            6.0
+          ],
+          "target": [
+            0.0,
+            4.0
+          ],
+          "possession": [
+            55.5,
+            44.5
+          ],
+          "corners": [
+            2.0,
+            1.0
+          ],
+          "fouls": [
+            2.0,
+            3.0
+          ]
+        },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          1
+        ],
+        "minute": 31,
+        "summaryState": "missing",
+        "lineups": {
+          "home": [
+            "Mile Svilar",
+            "Evan Ndicka",
+            "Mario Hermoso",
+            "Leonardo Balerdi",
+            "Bryan Cristante",
+            "Marten de Roon",
+            "Devyne Rensch",
+            "Emanuele Lulli",
+            "Donyell Malen",
+            "Matìas Soulè",
+            "Paulo Dybala"
+          ],
+          "away": [
+            "Guglielmo Vicario",
+            "Bremer",
+            "Jhon Lucumí",
+            "Pierre Kalulu",
+            "Teun Koopmeiners",
+            "Weston McKennie",
+            "Andrea Cambiaso",
+            "Zeki Çelik",
+            "Nick Woltemade",
+            "Randal Kolo Muani",
+            "Nico González"
+          ]
+        },
+        "trend": {
+          "since": 28,
+          "delta": {
+            "shots": [
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              0.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "prices": {},
+      "home": "AS Roma",
+      "away": "Juventus",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 13,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 20,
+                "gf": 27,
+                "ga": 11
+              },
+              {
+                "n": 15,
+                "points": 33,
+                "gf": 41,
+                "ga": 14
+              },
+              {
+                "n": 15,
+                "points": 33,
+                "gf": 41,
+                "ga": 14
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 19,
+              "gf": 21,
+              "ga": 5
+            },
+            "gap": 6,
+            "load": 1,
+            "opposition": 1.3,
+            "clean": 4
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 11,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 14,
+                "gf": 16,
+                "ga": 13
+              },
+              {
+                "n": 15,
+                "points": 24,
+                "gf": 24,
+                "ga": 17
+              },
+              {
+                "n": 15,
+                "points": 24,
+                "gf": 24,
+                "ga": 17
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 8,
+              "gf": 8,
+              "ga": 11
+            },
+            "gap": 5,
+            "load": 2,
+            "opposition": 1.24,
+            "clean": 4
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pressure": {
+        "index": -0.251,
+        "against": false,
+        "direction": 2,
+        "red": null,
+        "recent": true
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "P",
+              "W",
+              "R"
+            ],
+            "gf": 16,
+            "ga": 13,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.249925925925926,
+          0.7669999999999999
+        ],
+        "over": 0.5985561148108033,
+        "both": 0.7134739797762235,
+        "score": "1:1",
+        "exact": 0.16631999996765157
+      },
+      "p": [
+        0.21742386926462626,
+        0.2598516300073529,
+        0.5227245007280212
+      ],
+      "evidence": {
+        "support": [
+          "Presja w grze +0.25",
+          "Różnica celnych strzałów +4.00"
+        ],
+        "risks": [
+          "Dom i wyjazd · różnica pkt/mecz -1.57"
+        ],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "explanation": {
+        "support": [
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.25",
+          "Różnica celnych strzałów +4.00"
+        ],
+        "risks": [
+          "Różnica względem progu -2.7 p.p.",
+          "Brak pogody",
+          "Dom i wyjazd · różnica pkt/mecz -1.57"
+        ]
+      }
+    },
     {
       "name": "Arouca – Casa Pia",
       "league": "pt.1",
@@ -2201,9 +2449,9 @@
           0.2674843746662032
         ],
         "ensemble": [
-          0.47928246967833676,
-          0.2737562892351657,
-          0.24696124108649758
+          0.4792610854053884,
+          0.2737502742350478,
+          0.24698864035956386
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2217,6 +2465,13 @@
         0.28970909737115225,
         0.2674843746662032
       ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +0.88"
+        ],
+        "risks": [],
+        "blocked": false
+      },
       "threshold": 0.55,
       "shadow094": [
         0.46921561530819517,
@@ -2225,228 +2480,11 @@
       ],
       "explanation": {
         "support": [
-          "Forma domowa / wyjazdowa: przewaga"
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +0.88"
         ],
         "risks": [
           "Różnica względem progu -10.7 p.p.",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "AS Roma – Juventus",
-      "league": "it.1",
-      "ctx": {
-        "home": "AS Roma",
-        "away": "Juventus",
-        "start": "20:45",
-        "state": "in",
-        "teams": "AS Roma – Juventus",
-        "eventId": "401874813",
-        "observed": "2026-12-19T21:13:22+01:00",
-        "stats": {
-          "shots": [
-            1.0,
-            6.0
-          ],
-          "target": [
-            0.0,
-            4.0
-          ],
-          "possession": [
-            57.7,
-            42.3
-          ],
-          "corners": [
-            2.0,
-            0.0
-          ],
-          "fouls": [
-            2.0,
-            3.0
-          ]
-        },
-        "phase": "STATUS_FIRST_HALF",
-        "score": [
-          0,
-          1
-        ],
-        "minute": 28,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Mile Svilar",
-            "Evan Ndicka",
-            "Mario Hermoso",
-            "Leonardo Balerdi",
-            "Bryan Cristante",
-            "Marten de Roon",
-            "Devyne Rensch",
-            "Emanuele Lulli",
-            "Donyell Malen",
-            "Matìas Soulè",
-            "Paulo Dybala"
-          ],
-          "away": [
-            "Guglielmo Vicario",
-            "Bremer",
-            "Jhon Lucumí",
-            "Pierre Kalulu",
-            "Teun Koopmeiners",
-            "Weston McKennie",
-            "Andrea Cambiaso",
-            "Zeki Çelik",
-            "Nick Woltemade",
-            "Randal Kolo Muani",
-            "Nico González"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "AS Roma",
-      "away": "Juventus",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 13,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 20,
-                "gf": 27,
-                "ga": 11
-              },
-              {
-                "n": 15,
-                "points": 33,
-                "gf": 41,
-                "ga": 14
-              },
-              {
-                "n": 15,
-                "points": 33,
-                "gf": 41,
-                "ga": 14
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 19,
-              "gf": 21,
-              "ga": 5
-            },
-            "gap": 6,
-            "load": 1,
-            "opposition": 1.3,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 11,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 14,
-                "gf": 16,
-                "ga": 13
-              },
-              {
-                "n": 15,
-                "points": 24,
-                "gf": 24,
-                "ga": 17
-              },
-              {
-                "n": 15,
-                "points": 24,
-                "gf": 24,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 8,
-              "gf": 8,
-              "ga": 11
-            },
-            "gap": 5,
-            "load": 2,
-            "opposition": 1.24,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": -0.368,
-        "against": false,
-        "direction": 2,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 16,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.3134814814814817,
-          0.8059999999999999
-        ],
-        "over": 0.6253693550926234,
-        "both": 0.7311176838351703,
-        "score": "1:1",
-        "exact": 0.15774109171746484
-      },
-      "p": [
-        0.22826716524404256,
-        0.2573423759369336,
-        0.5143904588190231
-      ],
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Typowana drużyna prowadzi"
-        ],
-        "risks": [
-          "Różnica względem progu -3.6 p.p.",
           "Brak pogody"
         ]
       }
@@ -2461,7 +2499,7 @@
         "state": "in",
         "teams": "FC Utrecht – Heerenveen",
         "eventId": "401875510",
-        "observed": "2026-12-19T21:13:22+01:00",
+        "observed": "2026-12-19T21:16:29+01:00",
         "stats": {
           "shots": [
             1.0,
@@ -2472,8 +2510,8 @@
             0.0
           ],
           "possession": [
-            33.9,
-            66.1
+            34.5,
+            65.5
           ],
           "corners": [
             0.0,
@@ -2489,7 +2527,7 @@
           0,
           0
         ],
-        "minute": 10,
+        "minute": 13,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2521,9 +2559,26 @@
         },
         "weather": {
           "city": "Utrecht",
-          "temp": 7.6,
+          "temp": 7.4,
           "wind": 11.5,
           "rain": 0.0
+        },
+        "trend": {
+          "since": 10,
+          "delta": {
+            "shots": [
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              0.0,
+              0.0
+            ]
+          }
         }
       },
       "prices": {},
@@ -2621,7 +2676,7 @@
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": false
+        "recent": true
       },
       "metrics": {
         "form": [
@@ -2651,24 +2706,35 @@
           }
         ],
         "rates": [
-          1.271111111111111,
-          1.706666666666667
+          1.2234444444444448,
+          1.6426666666666672
         ],
-        "over": 0.5718128186736415,
-        "both": 0.588916387884804,
+        "over": 0.5461548240137731,
+        "both": 0.5692413880901982,
         "score": "1:1",
-        "exact": 0.1104332272693853
+        "exact": 0.11439247527673434
       },
       "p": [
-        0.28570400013233105,
-        0.23780591985440636,
-        0.4764900800132628
+        0.28488677522518396,
+        0.24336947303646175,
+        0.4717437517383541
       ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +1.80",
+          "Dom i wyjazd · różnica pkt/mecz +1.00"
+        ],
+        "risks": [],
+        "blocked": false
+      },
       "threshold": 0.55,
       "explanation": {
-        "support": [],
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +1.80",
+          "Dom i wyjazd · różnica pkt/mecz +1.00"
+        ],
         "risks": [
-          "Różnica względem progu -7.4 p.p."
+          "Różnica względem progu -7.8 p.p."
         ]
       }
     },
@@ -2682,19 +2748,19 @@
         "state": "in",
         "teams": "Barcelona – Real Sociedad",
         "eventId": "401882762",
-        "observed": "2026-12-19T21:13:22+01:00",
+        "observed": "2026-12-19T21:16:29+01:00",
         "stats": {
           "shots": [
-            3.0,
-            1.0
+            4.0,
+            2.0
           ],
           "target": [
             2.0,
             0.0
           ],
           "possession": [
-            71.7,
-            28.3
+            64.0,
+            36.0
           ],
           "corners": [
             0.0,
@@ -2702,15 +2768,15 @@
           ],
           "fouls": [
             0.0,
-            1.0
+            2.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_IN_PROGRESS",
         "score": [
           2,
           0
         ],
-        "minute": 9,
+        "minute": 12,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2732,19 +2798,36 @@
             "Jon Martín",
             "Sergio Gómez",
             "Héctor Fort",
-            "Luka Sucic",
             "Beñat Turrientes",
             "Jon Gorrotxategi",
-            "Mikel Oyarzabal",
             "Gonçalo Guedes",
-            "Takefusa Kubo"
+            "Takefusa Kubo",
+            "Mikel Oyarzabal",
+            "Luka Sucic"
           ]
         },
         "weather": {
           "city": "Barcelona",
-          "temp": 14.4,
-          "wind": 10.1,
-          "rain": 0.08
+          "temp": 14.2,
+          "wind": 9.4,
+          "rain": 0.0
+        },
+        "trend": {
+          "since": 9,
+          "delta": {
+            "shots": [
+              1.0,
+              1.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              0.0,
+              0.0
+            ]
+          }
         }
       },
       "prices": {},
@@ -2838,11 +2921,11 @@
         ]
       },
       "pressure": {
-        "index": 0.262,
+        "index": 0.158,
         "against": false,
         "direction": 0,
         "red": null,
-        "recent": false
+        "recent": true
       },
       "metrics": {
         "form": [
@@ -2872,36 +2955,48 @@
           }
         ],
         "rates": [
-          2.31,
-          1.1340000000000001
+          2.224444444444445,
+          1.092
         ],
-        "over": 0.9680633172376492,
-        "both": 0.6782562957796294,
+        "over": 0.9637183960514775,
+        "both": 0.6644552672957575,
         "score": "4:1",
-        "exact": 0.0966266277475969
+        "exact": 0.09802170408474647
       },
       "p": [
-        0.9355655636672155,
-        0.04548222537309936,
-        0.018952210959684846
+        0.9363217738210498,
+        0.045421008173690935,
+        0.01825721800526
       ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +2.40",
+          "Dom i wyjazd · różnica pkt/mecz +1.54",
+          "Presja w grze +0.16"
+        ],
+        "risks": [],
+        "blocked": false
+      },
       "threshold": 0.55,
       "explanation": {
         "support": [
           "Różnica względem progu +38.6 p.p.",
-          "Typowana drużyna prowadzi"
+          "Typowana drużyna prowadzi",
+          "Forma z 5 meczów · różnica pkt/mecz +2.40",
+          "Dom i wyjazd · różnica pkt/mecz +1.54",
+          "Presja w grze +0.16"
         ],
         "risks": []
       }
     }
   ],
   "leagues": [
+    "en.1",
     "de.1",
     "fr.1",
-    "en.1",
     "en.2",
-    "pt.1",
     "it.1",
+    "pt.1",
     "nl.1",
     "es.1"
   ],
@@ -3628,15 +3723,15 @@
     }
   ],
   "minimum": 10000,
-  "engine": "2.0",
+  "engine": "2.1",
   "matched": 0,
   "provider": "Betclic",
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 219,
-    "live": 108,
-    "skipped": 210,
+    "decisions": 223,
+    "live": 111,
+    "skipped": 214,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4891,6 +4986,18 @@
         "net": -31875,
         "staked": 255000
       },
+      "Kurs < 1,30": {
+        "n": 7,
+        "won": 5,
+        "net": -17800,
+        "staked": 90000
+      },
+      "Kurs 1,30–1,99": {
+        "n": 14,
+        "won": 9,
+        "net": -4075,
+        "staked": 155000
+      },
       "AKO": {
         "n": 3,
         "won": 0,
@@ -4898,6 +5005,12 @@
         "staked": 30000
       },
       "Przed meczem": {
+        "n": 1,
+        "won": 0,
+        "net": -10000,
+        "staked": 10000
+      },
+      "Kurs ≥ 2,00": {
         "n": 1,
         "won": 0,
         "net": -10000,
