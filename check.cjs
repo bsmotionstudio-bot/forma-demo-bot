@@ -20,7 +20,14 @@ vm.runInContext(`(async()=>{
  await pull();assert(robot)
  await fetchLeague(false)
  assert.equal(seasons.size,codes.length)
- for(let i=0;i<10;i++)go(i)
+ for(let i of [1,0,8,3,5,2,9])go(i)
+ robot.errors=['STS · HTTPError']
+ for(let i of [1,0,8,3]){
+  go(i)
+  assert(!$('app').innerHTML.includes('HTTPError'))
+  assert.equal(($('nav').innerHTML.match(/<button/g)||[]).length,4)
+ }
+ go(5);assert($('app').innerHTML.includes('HTTPError'))
  await fetchLeague(true)
  assert.equal(seasons.size,codes.length)
  console.log('OK: wszystkie ligi i widoki')

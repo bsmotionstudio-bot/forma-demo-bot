@@ -56,7 +56,7 @@ function applySeason(data,label,at,stale){
  past.sort((a,b)=>b.date.localeCompare(a.date))
  let next=out.sort((a,b)=>a.date.localeCompare(b.date)).map(m=>{
  let e=estimate(past,m)
- return {...e,h:m.team1,a:m.team2,id:label+m.date+m.team1+m.team2,t:m.date.slice(5).split('-').reverse().join('.'),time:m.confirmedTime,date:m.date,l:String(data.name||label),f:e.A.f,g:e.B.f}
+ return {...e,code:label.split(" · ")[1],h:m.team1,a:m.team2,id:label+m.date+m.team1+m.team2,t:m.date.slice(5).split('-').reverse().join('.'),time:m.confirmedTime,date:m.date,l:String(data.name||label),f:e.A.f,g:e.B.f}
  }).filter(m=>m.n>=3)
  let old=matches[sel]?.id
  seasons.set(label==='Plik JSON'?label+' '+(data.name||next[0]?.l):label,{past,next,stats:testSeason(past),at,stale})
@@ -66,17 +66,17 @@ function applySeason(data,label,at,stale){
  historyRows=parts.flatMap(x=>x.past);source='OpenFootball · wszystkie ligi';stamp=at;offline=parts.some(x=>x.stale)
  sel=matches.findIndex(m=>m.id===old);if(sel<0){sel=0;tab=0}
  notice=(stale?'Kopia lokalna · ':'')+label+' · pobrano '+new Date(at).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw'})+' · sezon 2026/27'+(!next.length?' · Brak meczów z historią min. 3 występów.':'')
- render()
+ if(label==='Plik JSON')render()
 }
 function loadData(data){
- try{generation++;q=league='';applySeason(data,'Plik JSON',Date.now(),true);go(0)}catch{alert('Nieprawidłowy sezon lub powtórzony mecz.')}
+ try{generation++;q=league='';applySeason(data,'Plik JSON',Date.now(),true);filter=5;go(0)}catch{alert('Nieprawidłowy sezon lub powtórzony mecz.')}
 }
 async function fetchLeague(manual=true){
  const token=++generation
  await Promise.all(codes.map(code=>fetchOne(code,token)))
  if(token!==generation)return
  notice='Wczytano '+codes.filter(c=>seasons.has('OpenFootball · '+c)).length+' / '+codes.length+' lig · '+matches.length+' spotkań'+(codes.some(c=>!seasons.has('OpenFootball · '+c))?' · brak '+codes.filter(c=>!seasons.has('OpenFootball · '+c)).join(', '):'')+(offline?' · część danych lokalnie':'')
- if(manual){q=league='';go(0)}else render()
+ if(manual){q=league='';go(0)}else if(page===0&&!document.activeElement?.matches('input,textarea,select'))render()
  reconcile()
 }
 async function fetchOne(code,id){
@@ -93,7 +93,7 @@ async function fetchOne(code,id){
  try{({data,at}=JSON.parse(localStorage.getItem(key)))}catch{}
  }
  if(id!==generation)return
- if(page===0&&document.activeElement?.matches('input,textarea,select')){if($('state'))$('state').textContent='Odświeżanie odłożone na czas edycji.';return}
+ if(page===0&&document.activeElement?.matches('textarea')){if($('state'))$('state').textContent='Odświeżanie odłożone na czas edycji.';return}
  try{
  if(manual)q=league=''
  applySeason(data,'OpenFootball · '+code,at,stale)
