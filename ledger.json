@@ -2089,7 +2089,11 @@
           ]
         }
       },
-      "stake": 10000
+      "stake": 10000,
+      "actual": 2,
+      "result": "0:3",
+      "closed": "2026-12-19",
+      "ret": 11900
     },
     {
       "name": "Arouca – Casa Pia",
@@ -2189,246 +2193,16 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T22:11:42+01:00",
+  "updated": "2026-12-19T22:39:37+01:00",
   "paused": false,
   "reasons": {
-    "Mecz już na kuponie": 2,
-    "Poniżej progu modelu": 2
+    "Poniżej progu modelu": 1,
+    "Jednostronna presja przy typie na remis": 1,
+    "Mecz już na kuponie": 1
   },
   "errors": [],
   "offers": 0,
   "events": [
-    {
-      "name": "AS Roma – Juventus",
-      "league": "it.1",
-      "ctx": {
-        "home": "AS Roma",
-        "away": "Juventus",
-        "start": "20:45",
-        "state": "in",
-        "teams": "AS Roma – Juventus",
-        "eventId": "401874813",
-        "observed": "2026-12-19T22:11:41+01:00",
-        "stats": {
-          "shots": [
-            7.0,
-            11.0
-          ],
-          "target": [
-            2.0,
-            5.0
-          ],
-          "possession": [
-            59.8,
-            40.2
-          ],
-          "corners": [
-            5.0,
-            1.0
-          ],
-          "fouls": [
-            8.0,
-            7.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          0,
-          2
-        ],
-        "minute": 67,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Mile Svilar",
-            "Evan Ndicka",
-            "Mario Hermoso",
-            "Leonardo Balerdi",
-            "Marten de Roon",
-            "Bryan Cristante",
-            "Devyne Rensch",
-            "Emanuele Lulli",
-            "Donyell Malen",
-            "Matìas Soulè",
-            "Paulo Dybala"
-          ],
-          "away": [
-            "Guglielmo Vicario",
-            "Bremer",
-            "Jhon Lucumí",
-            "Pierre Kalulu",
-            "Teun Koopmeiners",
-            "Weston McKennie",
-            "Andrea Cambiaso",
-            "Zeki Çelik",
-            "Nick Woltemade",
-            "Randal Kolo Muani",
-            "Nico González"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "AS Roma",
-      "away": "Juventus",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 13,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 20,
-                "gf": 27,
-                "ga": 11
-              },
-              {
-                "n": 15,
-                "points": 33,
-                "gf": 41,
-                "ga": 14
-              },
-              {
-                "n": 15,
-                "points": 33,
-                "gf": 41,
-                "ga": 14
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 19,
-              "gf": 21,
-              "ga": 5
-            },
-            "gap": 6,
-            "load": 1,
-            "opposition": 1.3,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 11,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 14,
-                "gf": 16,
-                "ga": 13
-              },
-              {
-                "n": 15,
-                "points": 24,
-                "gf": 24,
-                "ga": 17
-              },
-              {
-                "n": 15,
-                "points": 24,
-                "gf": 24,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 8,
-              "gf": 8,
-              "ga": 11
-            },
-            "gap": 5,
-            "load": 2,
-            "opposition": 1.24,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": -0.151,
-        "against": false,
-        "direction": 2,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 16,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.4872592592592593,
-          0.29899999999999993
-        ],
-        "over": 0.5444543096816851,
-        "both": 0.3856922526741418,
-        "score": "0:2",
-        "exact": 0.4555456903183151
-      },
-      "p": [
-        0.01032559035125324,
-        0.056752711002101726,
-        0.932921698646645
-      ],
-      "evidence": {
-        "support": [
-          "Presja w grze +0.15",
-          "Różnica celnych strzałów +3.00"
-        ],
-        "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -1.57"
-        ],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Różnica względem progu +38.3 p.p.",
-          "Typowana drużyna prowadzi",
-          "Presja w grze +0.15",
-          "Różnica celnych strzałów +3.00"
-        ],
-        "risks": [
-          "Brak pogody",
-          "Dom i wyjazd · różnica pkt/mecz -1.57"
-        ]
-      }
-    },
     {
       "name": "Arouca – Casa Pia",
       "league": "pt.1",
@@ -2439,35 +2213,35 @@
         "state": "in",
         "teams": "Arouca – Casa Pia",
         "eventId": "401885364",
-        "observed": "2026-12-19T22:11:41+01:00",
+        "observed": "2026-12-19T22:39:35+01:00",
         "stats": {
           "shots": [
-            7.0,
+            12.0,
             4.0
           ],
           "target": [
-            2.0,
+            3.0,
             2.0
           ],
           "possession": [
-            72.2,
-            27.8
+            69.9,
+            30.1
           ],
           "corners": [
-            3.0,
+            6.0,
             0.0
           ],
           "fouls": [
-            5.0,
-            2.0
+            7.0,
+            5.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           1,
           1
         ],
-        "minute": 39,
+        "minute": 45,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2589,9 +2363,9 @@
         ]
       },
       "pressure": {
-        "index": 0.118,
+        "index": 0.263,
         "against": false,
-        "direction": 1,
+        "direction": 0,
         "red": null,
         "recent": false
       },
@@ -2623,18 +2397,18 @@
           }
         ],
         "rates": [
-          0.7064444444444445,
-          0.51
+          0.6233333333333334,
+          0.45
         ],
-        "over": 0.7037182574558744,
-        "both": 0.9999999999999992,
+        "over": 0.6581329408187205,
+        "both": 0.9999999999999993,
         "score": "1:1",
-        "exact": 0.296281742544125
+        "exact": 0.3418670591812789
       },
       "p": [
-        0.3554246348969702,
-        0.41303661909252715,
-        0.23153874601050228
+        0.3346427635301335,
+        0.4446986131762254,
+        0.2206586232936408
       ],
       "evidence": {
         "support": [],
@@ -2645,8 +2419,7 @@
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -13.7 p.p.",
-          "Dwa zbliżone typy",
+          "Różnica względem progu -10.5 p.p.",
           "Brak pogody"
         ]
       }
@@ -2661,26 +2434,26 @@
         "state": "in",
         "teams": "FC Utrecht – Heerenveen",
         "eventId": "401875510",
-        "observed": "2026-12-19T22:11:41+01:00",
+        "observed": "2026-12-19T22:39:35+01:00",
         "stats": {
           "shots": [
-            2.0,
-            10.0
+            6.0,
+            18.0
           ],
           "target": [
-            0.0,
-            5.0
+            2.0,
+            6.0
           ],
           "possession": [
-            46.8,
-            53.2
+            47.5,
+            52.5
           ],
           "corners": [
-            0.0,
-            5.0
+            1.0,
+            6.0
           ],
           "fouls": [
-            5.0,
+            10.0,
             4.0
           ]
         },
@@ -2689,7 +2462,7 @@
           0,
           0
         ],
-        "minute": 50,
+        "minute": 78,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2721,8 +2494,8 @@
         },
         "weather": {
           "city": "Utrecht",
-          "temp": 6.9,
-          "wind": 14.0,
+          "temp": 6.7,
+          "wind": 14.4,
           "rain": 0.0
         }
       },
@@ -2730,7 +2503,7 @@
       "home": "FC Utrecht",
       "away": "Heerenveen",
       "action": "skip",
-      "reason": "Poniżej progu modelu",
+      "reason": "Jednostronna presja przy typie na remis",
       "profile": {
         "teams": [
           {
@@ -2817,7 +2590,7 @@
         ]
       },
       "pressure": {
-        "index": -0.54,
+        "index": -0.378,
         "against": false,
         "direction": 2,
         "red": null,
@@ -2851,40 +2624,30 @@
           }
         ],
         "rates": [
-          0.6355555555555555,
-          0.8533333333333335
+          0.19066666666666665,
+          0.256
         ],
-        "over": 0.18836925219910675,
-        "both": 0.2699894598935081,
+        "over": 0.010665364902226885,
+        "both": 0.03920714473754356,
         "score": "0:0",
-        "exact": 0.2256232087716122
+        "exact": 0.6397571251117244
       },
       "p": [
-        0.25332538745358923,
-        0.36561310154948795,
-        0.3810615109969224
+        0.137585912359162,
+        0.6713672221396925,
+        0.1910468655011456
       ],
       "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.00",
-          "Presja w grze +0.54",
-          "Różnica celnych strzałów +5.00"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.00",
-          "Presja w grze +0.54",
-          "Różnica celnych strzałów +5.00"
-        ],
+        "support": [],
         "risks": [
-          "Różnica względem progu -16.9 p.p.",
-          "Dwa zbliżone typy"
+          "Jednostronna presja przy typie na remis"
+        ],
+        "blocked": true
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Jednostronna presja przy typie na remis"
         ]
       }
     },
@@ -2898,35 +2661,35 @@
         "state": "in",
         "teams": "Barcelona – Real Sociedad",
         "eventId": "401882762",
-        "observed": "2026-12-19T22:11:41+01:00",
+        "observed": "2026-12-19T22:39:35+01:00",
         "stats": {
           "shots": [
-            15.0,
-            6.0
+            17.0,
+            7.0
           ],
           "target": [
-            6.0,
-            1.0
+            7.0,
+            2.0
           ],
           "possession": [
-            64.5,
-            35.5
+            60.2,
+            39.8
           ],
           "corners": [
             5.0,
-            2.0
+            3.0
           ],
           "fouls": [
-            7.0,
-            5.0
+            8.0,
+            9.0
           ]
         },
-        "phase": "STATUS_HALFTIME",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
-          2,
+          3,
           0
         ],
-        "minute": 45,
+        "minute": 72,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2958,9 +2721,9 @@
         },
         "weather": {
           "city": "Barcelona",
-          "temp": 13.7,
-          "wind": 6.5,
-          "rain": 0.0
+          "temp": 13.0,
+          "wind": 4.7,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -3054,7 +2817,7 @@
         ]
       },
       "pressure": {
-        "index": 0.402,
+        "index": 0.346,
         "against": false,
         "direction": 0,
         "red": null,
@@ -3088,24 +2851,24 @@
           }
         ],
         "rates": [
-          1.2833333333333334,
-          0.63
+          0.5133333333333333,
+          0.25199999999999995
         ],
-        "over": 0.8524123929376897,
-        "both": 0.4674081989931031,
+        "over": 0.9999999999999997,
+        "both": 0.2227552619310537,
         "score": "3:0",
-        "exact": 0.1894040957299646
+        "exact": 0.46517884551300154
       },
       "p": [
-        0.9531851374968897,
-        0.038024279895252616,
-        0.008790582607857665
+        0.9986342335345317,
+        0.00128135749558667,
+        8.44089698812737e-05
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +2.40",
           "Dom i wyjazd · różnica pkt/mecz +1.54",
-          "Presja w grze +0.40",
+          "Presja w grze +0.35",
           "Różnica celnych strzałów +5.00"
         ],
         "risks": [],
@@ -3114,11 +2877,11 @@
       "threshold": 0.55,
       "explanation": {
         "support": [
-          "Różnica względem progu +40.3 p.p.",
+          "Różnica względem progu +44.9 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +2.40",
           "Dom i wyjazd · różnica pkt/mecz +1.54",
-          "Presja w grze +0.40",
+          "Presja w grze +0.35",
           "Różnica celnych strzałów +5.00"
         ],
         "risks": []
@@ -3126,8 +2889,8 @@
     }
   ],
   "leagues": [
-    "en.1",
     "de.1",
+    "en.1",
     "fr.1",
     "en.2",
     "it.1",
@@ -3502,7 +3265,9 @@
         "both": 0.5871709570510946,
         "score": "1:1",
         "exact": 0.10286823298692126
-      }
+      },
+      "actual": 2,
+      "result": "0:3"
     },
     {
       "league": "de.1",
@@ -3864,9 +3629,9 @@
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 231,
-    "live": 119,
-    "skipped": 220,
+    "decisions": 234,
+    "live": 122,
+    "skipped": 223,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4307,23 +4072,23 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 29,
-      "misses": 13,
+      "n": 30,
+      "misses": 14,
       "confidentMisses": 0,
-      "brier": 0.64671
+      "brier": 0.6564
     },
     "live": {
-      "n": 17,
-      "misses": 8,
+      "n": 18,
+      "misses": 9,
       "confidentMisses": 3,
-      "brier": 0.58124
+      "brier": 0.60074
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 6,
-        "base": 0.702911,
-        "candidate": 0.729157
+        "n": 7,
+        "base": 0.736414,
+        "candidate": 0.777041
       }
     }
   },
@@ -4357,29 +4122,29 @@
   "review": {
     "groups": {
       "pre": {
-        "n": 29,
-        "miss": 13,
-        "confidence": 0.4487269787540112
+        "n": 30,
+        "miss": 14,
+        "confidence": 0.4519534653822444
       },
       "live": {
-        "n": 27,
-        "miss": 10,
-        "confidence": 0.6969278390955046
+        "n": 28,
+        "miss": 11,
+        "confidence": 0.6912671084342046
       },
       "ticket": {
-        "n": 26,
+        "n": 27,
         "miss": 9,
-        "confidence": 0.722245632793667
+        "confidence": 0.7265070534524752
       },
       "high": {
-        "n": 15,
+        "n": 16,
         "miss": 5,
-        "confidence": 0.8074482626844549
+        "confidence": 0.8093142456780198
       },
       "early": {
-        "n": 12,
-        "miss": 6,
-        "confidence": 0.6044179233910411
+        "n": 13,
+        "miss": 7,
+        "confidence": 0.5993417277901227
       },
       "leading": {
         "n": 19,
@@ -4397,8 +4162,8 @@
         "confidence": 0.7709357716590755
       }
     },
-    "pairs": 27,
-    "better": 18,
+    "pairs": 28,
+    "better": 19,
     "worse": 9,
     "conflicts": 0,
     "details": [
@@ -4490,6 +4255,37 @@
         "pick": null,
         "notes": [],
         "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "AS Roma",
+        "away": "Juventus",
+        "actual": 2,
+        "pre": {
+          "side": 0,
+          "prob": 0.5455215776010084,
+          "error": 0.937436
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.5384273805791014,
+          "error": 0.932342,
+          "minute": 4
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.8373039905814926,
+          "error": 0.042252
+        },
+        "notes": [
+          "Różnica względem progu +28.7 p.p.",
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.34",
+          "Różnica celnych strzałów +4.00",
+          "Brak pogody",
+          "Dom i wyjazd · różnica pkt/mecz -1.57"
+        ],
+        "reason": "Próg i warunki symulacji spełnione"
       },
       {
         "date": "2026-12-19",
@@ -5095,37 +4891,37 @@
   },
   "dashboard": {
     "account": {
-      "equity": 68125,
-      "held": 30000,
-      "cash": 38125,
-      "reserve": 17032,
-      "available": 21093
+      "equity": 70025,
+      "held": 20000,
+      "cash": 50025,
+      "reserve": 17507,
+      "available": 32518
     },
-    "drawdown": 0.31875,
+    "drawdown": 0.29975,
     "groups": {
       "Single": {
-        "n": 19,
-        "won": 14,
-        "net": -1875,
-        "staked": 225000
+        "n": 20,
+        "won": 15,
+        "net": 25,
+        "staked": 235000
       },
       "LIVE": {
-        "n": 21,
-        "won": 14,
-        "net": -21875,
-        "staked": 245000
-      },
-      "Kurs modelowy": {
         "n": 22,
-        "won": 14,
-        "net": -31875,
+        "won": 15,
+        "net": -19975,
         "staked": 255000
       },
+      "Kurs modelowy": {
+        "n": 23,
+        "won": 15,
+        "net": -29975,
+        "staked": 265000
+      },
       "Kurs < 1,30": {
-        "n": 7,
-        "won": 5,
-        "net": -17800,
-        "staked": 90000
+        "n": 8,
+        "won": 6,
+        "net": -15900,
+        "staked": 100000
       },
       "Kurs 1,30–1,99": {
         "n": 14,
@@ -5156,15 +4952,15 @@
       "2026-12-19": {
         "placed": 25,
         "staked": 285000,
-        "won": 14,
+        "won": 15,
         "lost": 8,
         "refund": 0,
-        "net": -31875,
-        "turnover": 255000,
-        "returned": 223125,
-        "forecasts": 29,
+        "net": -29975,
+        "turnover": 265000,
+        "returned": 235025,
+        "forecasts": 30,
         "hits": 16,
-        "equity": 68125
+        "equity": 70025
       }
     },
     "issues": []
