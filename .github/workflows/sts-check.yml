@@ -1,0 +1,50 @@
+name: FORMA – test dostępności PDF STS
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sts-check.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sprawdź dostęp, datę oferty i format 1X2
+        shell: bash
+        run: |
+          set -eu
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y poppler-utils
+          python3 - <<'PY'
+          import datetime as dt, os, re, subprocess, time, urllib.request, urllib.error
+          from zoneinfo import ZoneInfo
+          url = 'https://www.sts.pl/userdata/files/pdf/oferta-dzisiaj-www.pdf'
+          for i in range(3):
+              if i:
+                  time.sleep(30)
+              now = dt.datetime.now(ZoneInfo('Europe/Warsaw'))
+              status = 'brak odpowiedzi'
+              try:
+                  with urllib.request.urlopen(url, timeout=15) as response:
+                      status = 'HTTP ' + str(response.status)
+                      data = response.read(10000001)
+                  if not data.startswith(b'%PDF-') or len(data)>10000000:
+                      raise ValueError('format')
+                  doc = subprocess.run(['pdftotext','-layout','-','-'],input=data,
+                      capture_output=True,check=True,timeout=10).stdout.decode()
+                  valid = str(now.date()) in doc[:1500] and 'PIŁKA NOŻNA' in doc
+                  rows = len(re.findall(r'(?m)^ *[0-9]+ +.+? - .+?(?: +[0-9]+[.,][0-9]{2}){3} +.*[0-9]{2}:[0-9]{2}',doc))
+                  status += f' | dzisiejsza oferta: {valid} | wiersze podobne do 1X2: {rows}'
+                  ok = valid and rows > 0
+              except urllib.error.HTTPError as e:
+                  status, ok = f'HTTP {e.code}', False
+              except Exception as e:
+                  status, ok = status + ' ' + type(e).__name__, False
+              line = f'{now:%F %T} PL — {status}'
+              print(line,flush=True)
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+                  print('- '+line,file=f)
+              if not ok:
+                  raise SystemExit('Test przerwany. Źródło nie zostało włączone.')
+          PY
