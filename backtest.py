@@ -7,33 +7,15 @@ from bot import codes, divs, history, get, predict, key, ft, clock
 import json, math, gzip
 from pathlib import Path
 
+from forma_models import replay
+
 def evaluate(rows):
-    recent = defaultdict(lambda: deque(maxlen=10))
-    counts = [1,1,1]
-    result = []
-    for date, matches in groupby(sorted(rows,key=lambda m:m['date']),key=lambda m:m['date']):
-        batch = list(matches)
-        for m in batch:
-            a,b = key(m)
-            if min(len(recent[a]),len(recent[b])) < 8:
-                continue
-            past = {(r['date'],key(r)):r for r in [*recent[a],*recent[b]]}
-            fixture = {k:m[k] for k in ('date','team1','team2')}
-            p = predict(sorted(past.values(),key=lambda r:r['date'],reverse=True),fixture,{})
-            if not all(0<=v<=1.00000001 for v in p) or abs(sum(p)-1)>1e-6:
-                raise ValueError('Invalid probability')
-            x,y = ft(m)
-            result.append(dict(**fixture,p=p,baseline=[n/sum(counts) for n in counts],actual=0 if x>y else 1 if x==y else 2))
-        for m in batch:
-            x,y=ft(m)
-            counts[0 if x>y else 1 if x==y else 2]+=1
-            for team in key(m):
-                recent[team].appendleft(m)
-    return result
+    return replay(rows,predict,key,ft)[0]
 
 def summarize(rows):
     out={'n':len(rows)}
-    for model in ('p','baseline'):
+    for model in ('p','baseline','elo','dc','calibrated'):
+        if model not in rows[0]:continue
         hit=loss=brier=0
         for r in rows:
             p,k=r[model],r['actual']
@@ -60,12 +42,13 @@ def season(job):
         return dict(league=code,season=tag,error=type(exc).__name__),[]
 
 def main():
-    report=dict(version='0.9.1',at=clock().isoformat(),sets=[],leagues={},seasons={})
+    report=dict(version='0.9.2',at=clock().isoformat(),sets=[],leagues={},seasons={})
     observations=[]
     with ThreadPoolExecutor(4) as pool:
         for info,rows in pool.map(season,[(c,y) for c in codes for y in range(2020,2026)]):
             report['sets'].append(info)
             observations.extend(dict(r,league=info['league'],season=info['season']) for r in rows)
+    if not observations:raise RuntimeError('No valid observations')
     report.update(summarize(observations))
     report['matches']=sum(s.get('matches',0) for s in report['sets'])
     for field in ('league','season'):
@@ -74,10 +57,10 @@ def main():
     print('Evaluated',report['n'],report['p'],report['baseline'])
     out=Path('backtests')
     out.mkdir(exist_ok=True)
-    file=out/'0.9.1.json'
+    file=out/'0.9.2.json'
     if file.exists() and json.loads(file.read_text())['n']>report['n']:
         raise RuntimeError('Existing report has better coverage')
-    with gzip.open(out/'0.9.1.jsonl.gz','wt',encoding='utf8') as f:
+    with gzip.open(out/'0.9.2.jsonl.gz','wt',encoding='utf8') as f:
         for row in observations:
             print(json.dumps(row,ensure_ascii=False),file=f)
     file.write_text(json.dumps(report,indent=2))

@@ -70,19 +70,26 @@ function performanceB(){
  let xy=pts.map((v,i)=>[10+460*i/Math.max(1,pts.length-1),90-80*(v-lo)/Math.max(1,hi-lo)].join(',')).join(' ')
  return '<h2>Wyniki prognoz przedmeczowych</h2>'+line('Trafione / rozliczone',w+' / '+z.length)+line('Trafność 1X2',z.length?pc(w/z.length):'—')+'<h2>Kapitał po rozliczeniach</h2>'+line('Start → teraz',fmt(100000)+' → '+fmt(pts.at(-1)))+'<div class="historyPanel">'+(pts.length>1?balanceChart(pts,xy):'<p>Wykres pojawi się po pierwszym rozliczeniu.</p>')+'<div class="slipPreview"></div><h2>Dzisiejsze kupony</h2>'+layoutSwitch()+dailyBoard(true)+'</div>'
 }
+const comparisonNames={p:'Poisson',elo:'Elo',dc:'Dixon-Coles',calibrated:'Poisson po kalibracji'}
+function compareModels(r){
+ if(!r.elo)return ''
+ return '<h3>Modele 1X2</h3><small>Trafność · Brier · strata logarytmiczna</small>'+
+ Object.entries(comparisonNames).map(([k,name])=>line(name,pc(r[k].hits/r.n)+' · '+Number(r[k].brier).toFixed(4)+' · '+Number(r[k].logLoss).toFixed(4))).join('')+
+ '<p>Niższe wartości obu miar błędu są lepsze. Modele porównawcze nie zmieniają kuponów.</p>'
+}
 function historicalReport(){
  const r=robot?.backtest
  if(!r?.n)return ''
  const rate=x=>pc(x.p.hits/x.n)
  const score=x=>Number(x.brier).toFixed(4).replace('.',',')
  const group=(title,rows)=>'<details><summary>'+title+'</summary>'+Object.entries(rows).map(([k,x])=>line(esc(divisions[k]||k),rate(x)+' · '+Number(x.n)+' meczów')).join('')+'</details>'
- return '<details><summary>Testy historyczne · 0.9.1</summary><p>Prognozy 1X2 przed meczem · 2020/21–2025/26</p>'+
+ return '<details><summary>Testy historyczne · 0.9.2</summary><p>Prognozy 1X2 przed meczem · 2020/21–2025/26</p>'+
  line('Zestawy liga / sezon',Number(r.available)+' / '+Number(r.expected))+line('Ocenione mecze',Number(r.n).toLocaleString('pl-PL'))+
  line('Pominięte na początku sezonu',Number(r.matches)-Number(r.n))+
  line('Trafność FORMY',rate(r))+line('Trafność punktu odniesienia',pc(r.baseline.hits/r.n))+
  line('Brier · FORMA',score(r.p))+line('Brier · punkt odniesienia',score(r.baseline))+
  '<p>Niższy wynik Brier oznacza lepsze prognozy prawdopodobieństwa. Punktem odniesienia jest rozkład wyników ligi z wcześniejszych dni sezonu. Wymagamy 8 wcześniejszych spotkań każdej drużyny.</p>'+
- group('Trafność według lig',r.leagues)+group('Trafność według sezonów',r.seasons)+'<p>Test nie obejmuje LIVE, kursów ani zysku z kuponów.</p></details>'
+ compareModels(r)+group('Trafność według lig',r.leagues)+group('Trafność według sezonów',r.seasons)+'<p>Test nie obejmuje LIVE, kursów ani zysku z kuponów.</p></details>'
 }
 function reportsB(){
  let start=i=>new Date(Date.parse(day())-i*86400000).toISOString().slice(0,10)
@@ -97,7 +104,7 @@ function reportsB(){
  let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=100000+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
- return historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 0.9.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
+ return historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 0.9.2</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
 const divisions={'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
@@ -333,6 +340,7 @@ function insight(e){
  let result='<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<(e.threshold??.55)?'Poniżej progu symulacji':'Próg modelu osiągnięty')+'</small></div>'+
  (e.metrics?.venuePoints?'<p>Punkty na mecz · gospodarze u siebie / goście na wyjeździe<br>'+e.metrics.venuePoints.join(' / ')+'</p>':'')+
  (e.threshold===.5?'<small>Próg demo 50% · przewaga w formie domowej lub wyjazdowej, oba składy znane, bez silnego wiatru i intensywnych opadów.</small>':'')+
+ (e.metrics?.models?'<details><summary>Porównaj modele · 1 / X / 2</summary>'+Object.entries(comparisonNames).map(([k,n])=>line(n,(k==='p'?p:e.metrics.models[k]).map(v=>pc(v)).join(' / '))).join('')+'<small>Kalibracja od 30 wcześniejszych prognoz w sezonie. Liczba próbek: '+Number(e.metrics.models.samples)+'</small></details>':'')+
  '<details><summary>Forma drużyn</summary>'+(form.length?form.map((x,i)=>'<p><b>'+esc(i?c.away:c.home)+'</b><br>'+esc(x.last.join(' · '))+'<br>Gole '+Number(x.gf)+' : '+Number(x.ga)+' w '+Number(x.n)+' meczach</p>').join('')+'<small>Od najnowszego · W wygrana, R remis, P porażka</small>':'<p>Brak historii spotkań.</p>')+'</details>'+
  (!c.lineups?'<p>Składy niepotwierdzone.</p>':'')+(!c.weather?'<small>Brak danych pogodowych.</small>':'')+
  (c.state==='in'?'':valid?line('Betclic · 1 / X / 2',esc(e.prices.Betclic.join(' / '))):'<p>Brak aktualnego kursu Betclic.</p>')

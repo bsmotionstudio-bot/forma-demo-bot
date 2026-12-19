@@ -53,6 +53,8 @@ def reference_odds(c):
    if 1<=sum(1/x for x in odds)<1.35:return dict(book=book,odds=odds)
   except (KeyError,ValueError,TypeError):continue
 
+from forma_models import replay
+
 def predict(rows,m,ctx,metrics=None):
  def form(team):
   z=[r for r in rows if norm(team) in key(r)][:10]
@@ -75,7 +77,7 @@ def predict(rows,m,ctx,metrics=None):
    if i+h and j+a:both+=u*v
    if u*v>best:best=u*v;score=f'{i+h}:{j+a}'
    p[0 if i+h>j+a else 1 if i+h==j+a else 2]+=u*v
- if metrics is not None:metrics.update(over=over,both=both,score=score,exact=best)
+ if metrics is not None:metrics.update(rates=[x,y],over=over,both=both,score=score,exact=best)
  return p
 def ft(m):
  s=m.get('score')
@@ -279,6 +281,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  def skip(s):reasons[s]=reasons.get(s,0)+1
  for code,rows in leagues.items():
   past=sorted([m for m in rows if m['date']<date and ft(m)],key=lambda m:m['date'],reverse=True)
+  shadow=None
   for m in rows:
    if m['date']!=date or ft(m):continue
    ctx=(contexts or {}).get(code,{}).get(key(m),{})
@@ -309,6 +312,10 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
    try:p=predict(past,m,ctx,ev['metrics'])
    except ValueError:reject('Mniej niż 8 meczów historii');continue
    ev['p']=p
+   if ctx.get('state')=='pre':
+    if shadow is None:
+     _,shadow=replay(past,predict,key,ft)
+    ev['metrics']['models']=shadow.forecast(*key(m),p,ev['metrics']['rates'])
    if live and valid:
     odds=valid[0][2]
     total=sum(1/x for x in odds)
@@ -333,7 +340,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.1 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.2 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -410,7 +417,7 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url))
  d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
- report=Path('backtests/0.9.1.json')
+ report=Path('backtests/0.9.2.json')
  if report.exists():
   stats=json.loads(report.read_text())
   sets=stats.pop('sets')
