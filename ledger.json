@@ -699,7 +699,9 @@
               "wind": 5.4,
               "rain": 0.0
             }
-          }
+          },
+          "actual": 0,
+          "result": "1:0"
         }
       ],
       "kick": "2026-12-19T16:00",
@@ -708,7 +710,10 @@
       "p": [],
       "od": 3.8208,
       "book": "FORMA · kurs modelowy",
-      "stake": 10000
+      "stake": 10000,
+      "result": "Nietrafiony",
+      "closed": "2026-12-19",
+      "ret": 0
     },
     {
       "name": "Burnley – Stoke City",
@@ -776,7 +781,11 @@
           "rain": 0.0
         }
       },
-      "stake": 15000
+      "stake": 15000,
+      "actual": 1,
+      "result": "3:3",
+      "closed": "2026-12-19",
+      "ret": 0
     },
     {
       "name": "Bayer Leverkusen – Eintracht Frankfurt",
@@ -976,7 +985,11 @@
           "rain": 0.0
         }
       },
-      "stake": 12500
+      "stake": 12500,
+      "actual": 0,
+      "result": "2:1",
+      "closed": "2026-12-19",
+      "ret": 17375
     },
     {
       "name": "Valencia – Espanyol",
@@ -1317,7 +1330,9 @@
                 "Tom Cairney"
               ]
             }
-          }
+          },
+          "actual": 0,
+          "result": "3:0"
         }
       ],
       "kick": "2026-12-19T16:00",
@@ -1326,7 +1341,10 @@
       "p": [],
       "od": 1.734,
       "book": "FORMA · kurs modelowy",
-      "stake": 10000
+      "stake": 10000,
+      "result": "Nietrafiony",
+      "closed": "2026-12-19",
+      "ret": 0
     },
     {
       "name": "Southampton – Blackburn Rovers",
@@ -1394,7 +1412,11 @@
           "rain": 0.15
         }
       },
-      "stake": 15000
+      "stake": 15000,
+      "actual": 0,
+      "result": "3:2",
+      "closed": "2026-12-19",
+      "ret": 18150
     },
     {
       "name": "Norwich City – Wolverhampton Wanderers",
@@ -1462,161 +1484,25 @@
           "rain": 0.0
         }
       },
-      "stake": 15000
+      "stake": 15000,
+      "actual": 0,
+      "result": "3:1",
+      "closed": "2026-12-19",
+      "ret": 18750
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T17:54:11+01:00",
+  "updated": "2026-12-19T18:08:05+01:00",
   "paused": false,
   "reasons": {
-    "Poniżej progu modelu": 9,
+    "Poniżej progu modelu": 8,
     "Mecz już na kuponie": 3,
-    "LIVE poza zakresem minut": 9
+    "LIVE poza zakresem minut": 1
   },
   "errors": [],
   "offers": 0,
   "events": [
-    {
-      "name": "RB Leipzig – Borussia Dortmund",
-      "league": "de.1",
-      "ctx": {
-        "home": "RB Leipzig",
-        "away": "Borussia Dortmund",
-        "start": "18:30",
-        "state": "pre",
-        "teams": "RB Leipzig – Borussia Dortmund",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.8,
-            4.2,
-            3.45
-          ]
-        },
-        "lineups": {
-          "home": [
-            "Maarten Vandevoordt",
-            "Brajan Gruda",
-            "Neil El Aynaoui",
-            "Castello Lukeba",
-            "Willi Orbán",
-            "Ezechiel Banzuzi",
-            "Antonio Nusa",
-            "Christoph Baumgartner",
-            "David Raum",
-            "Christopher Nkunku",
-            "Benjamin Henrichs"
-          ],
-          "away": [
-            "Alexander Meyer",
-            "Nico Schlotterbeck",
-            "Waldemar Anton",
-            "Kouakou Gadou",
-            "Maximilian Beier",
-            "Jobe Bellingham",
-            "Carney Chukwuemeka",
-            "Joey Veerman",
-            "Julian Ryerson",
-            "Fábio Silva",
-            "Serhou Guirassy"
-          ]
-        },
-        "weather": {
-          "city": "Leipzig",
-          "temp": 8.1,
-          "wind": 9.4,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 20,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "P",
-              "W",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.7600000000000002,
-          1.41
-        ],
-        "over": 0.6138000192566656,
-        "both": 0.6258154509269583,
-        "score": "1:1",
-        "exact": 0.10423612855719049,
-        "models": {
-          "elo": [
-            0.3742787114294513,
-            0.2592485956797637,
-            0.3664726928907851
-          ],
-          "dc": [
-            0.4505035706103426,
-            0.24847680791637167,
-            0.30101962147328587
-          ],
-          "calibrated": [
-            0.4815241133417661,
-            0.2156419969096215,
-            0.3028338897486124
-          ],
-          "temperature": 0.85,
-          "samples": 45
-        },
-        "poisson": [
-          0.4588424608949178,
-          0.2317990273472212,
-          0.3093585117578611
-        ],
-        "ensemble": [
-          0.42781835827006065,
-          0.24006518080422065,
-          0.3321164609257188
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.5,
-          2.33
-        ]
-      },
-      "p": [
-        0.4588424608949178,
-        0.2317990273472212,
-        0.3093585117578611
-      ],
-      "threshold": 0.55,
-      "shadow094": [
-        0.46000765250871645,
-        0.2220095405107579,
-        0.3179828069805256
-      ]
-    },
     {
       "name": "Alverca – Gil Vicente",
       "league": "pt.1",
@@ -1634,10 +1520,38 @@
             3.2
           ]
         },
+        "lineups": {
+          "home": [
+            "Matheus Mendes",
+            "Sergi Gómez",
+            "Julián Martinez",
+            "Steven Baseya",
+            "Ian Luccas",
+            "Davy Gui",
+            "Isaac James",
+            "Diogo Spencer",
+            "Dawda Camara",
+            "André Vidigal",
+            "Chiquinho"
+          ],
+          "away": [
+            "Lucão",
+            "Buatu",
+            "Antonio Espigares",
+            "David Moreira",
+            "José Silva",
+            "Santi García",
+            "Agustín Moreira",
+            "Zé Carlos",
+            "Walace França",
+            "Gil Martins",
+            "Murilo"
+          ]
+        },
         "weather": {
           "city": "Alverca do Ribatejo",
-          "temp": 13.3,
-          "wind": 26.4,
+          "temp": 13.1,
+          "wind": 25.1,
           "rain": 0.0
         }
       },
@@ -1724,10 +1638,16 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.5141646805307689,
-        0.25858343463762684,
-        0.22725188483160425
-      ]
+        0.5143736787522999,
+        0.258544390730316,
+        0.2270819305173841
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -6.4 p.p."
+        ]
+      }
     },
     {
       "name": "Arouca – Casa Pia",
@@ -1830,10 +1750,313 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.46925073649026366,
-        0.2943290505378942,
-        0.23642021297184218
-      ]
+        0.46946895754395634,
+        0.2942826664643386,
+        0.2362483759917051
+      ],
+      "explanation": {
+        "support": [
+          "Forma domowa / wyjazdowa: przewaga"
+        ],
+        "risks": [
+          "Różnica względem progu -10.7 p.p.",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Liverpool – Tottenham Hotspur",
+      "league": "en.1",
+      "ctx": {
+        "home": "Liverpool",
+        "away": "Tottenham Hotspur",
+        "start": "18:30",
+        "state": "pre",
+        "teams": "Liverpool – Tottenham Hotspur",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.91,
+            3.9,
+            3.7
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Alisson Becker",
+            "Jérémy Jacquet",
+            "Ronald Araujo",
+            "Milos Kerkez",
+            "Dominik Szoboszlai",
+            "Florian Wirtz",
+            "Trey Nyoni",
+            "Alexis Mac Allister",
+            "Alexander Isak",
+            "Bradley Barcola",
+            "Cody Gakpo"
+          ],
+          "away": [
+            "Antonín Kinsky",
+            "Micky van de Ven",
+            "Jan Paul van Hecke",
+            "Andy Robertson",
+            "Pedro Porro",
+            "James Maddison",
+            "Mateus Fernandes",
+            "Sandro Tonali",
+            "Dominic Solanke",
+            "Mathys Tel",
+            "Mohammed Kudus"
+          ]
+        },
+        "weather": {
+          "city": "Liverpool",
+          "temp": 7.9,
+          "wind": 9.0,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "P",
+              "W",
+              "R",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 7,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.2100000000000002,
+          1.11
+        ],
+        "over": 0.4092578222150622,
+        "both": 0.4705173450992853,
+        "score": "1:1",
+        "exact": 0.13199125282521795,
+        "models": {
+          "elo": [
+            0.4729739418953457,
+            0.25231963757382875,
+            0.27470642053082556
+          ],
+          "dc": [
+            0.37314720491867887,
+            0.3029028972414914,
+            0.32394989783982986
+          ],
+          "calibrated": [
+            0.3927171085658014,
+            0.27310889879410566,
+            0.334173992640093
+          ],
+          "temperature": 0.85,
+          "samples": 70
+        },
+        "poisson": [
+          0.38370650514469634,
+          0.28178429678945655,
+          0.33450919806584734
+        ],
+        "ensemble": [
+          0.4134420913422478,
+          0.27164996301650474,
+          0.3149079456412475
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.5,
+          1.14
+        ]
+      },
+      "p": [
+        0.38370650514469634,
+        0.28178429678945655,
+        0.33450919806584734
+      ],
+      "threshold": 0.55,
+      "shadow094": [
+        0.3523908759681753,
+        0.28607024478960774,
+        0.36153887924221695
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -16.6 p.p.",
+          "Dwa zbliżone typy"
+        ]
+      }
+    },
+    {
+      "name": "RB Leipzig – Borussia Dortmund",
+      "league": "de.1",
+      "ctx": {
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "start": "18:30",
+        "state": "pre",
+        "teams": "RB Leipzig – Borussia Dortmund",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.8,
+            4.2,
+            3.45
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Maarten Vandevoordt",
+            "Brajan Gruda",
+            "Neil El Aynaoui",
+            "Castello Lukeba",
+            "Willi Orbán",
+            "Ezechiel Banzuzi",
+            "Antonio Nusa",
+            "Christoph Baumgartner",
+            "David Raum",
+            "Christopher Nkunku",
+            "Benjamin Henrichs"
+          ],
+          "away": [
+            "Alexander Meyer",
+            "Nico Schlotterbeck",
+            "Waldemar Anton",
+            "Kouakou Gadou",
+            "Maximilian Beier",
+            "Jobe Bellingham",
+            "Carney Chukwuemeka",
+            "Joey Veerman",
+            "Julian Ryerson",
+            "Fábio Silva",
+            "Serhou Guirassy"
+          ]
+        },
+        "weather": {
+          "city": "Leipzig",
+          "temp": 8.0,
+          "wind": 9.7,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 20,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "P",
+              "W",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 9,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.7600000000000002,
+          1.41
+        ],
+        "over": 0.6138000192566656,
+        "both": 0.6258154509269583,
+        "score": "1:1",
+        "exact": 0.10423612855719049,
+        "models": {
+          "elo": [
+            0.3742787114294513,
+            0.2592485956797637,
+            0.3664726928907851
+          ],
+          "dc": [
+            0.4505035706103426,
+            0.24847680791637167,
+            0.30101962147328587
+          ],
+          "calibrated": [
+            0.4815241133417661,
+            0.2156419969096215,
+            0.3028338897486124
+          ],
+          "temperature": 0.85,
+          "samples": 45
+        },
+        "poisson": [
+          0.4588424608949178,
+          0.2317990273472212,
+          0.3093585117578611
+        ],
+        "ensemble": [
+          0.42781835827006065,
+          0.24006518080422065,
+          0.3321164609257188
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.5,
+          2.33
+        ]
+      },
+      "p": [
+        0.4588424608949178,
+        0.2317990273472212,
+        0.3093585117578611
+      ],
+      "threshold": 0.55,
+      "shadow094": [
+        0.460243142618343,
+        0.22199273765673286,
+        0.3177641197249241
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -9.1 p.p."
+        ]
+      }
     },
     {
       "name": "AC Milan – Como",
@@ -1842,42 +2065,65 @@
         "home": "AC Milan",
         "away": "Como",
         "start": "18:00",
-        "state": "pre",
+        "state": "in",
         "teams": "AC Milan – Como",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.6,
-            3.25,
-            2.55
+        "eventId": "401875044",
+        "observed": "2026-12-19T18:08:02+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            63.6,
+            36.4
+          ],
+          "corners": [
+            1.0,
+            0.0
+          ],
+          "fouls": [
+            2.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 7,
+        "summaryState": "missing",
         "lineups": {
           "home": [
             "Mike Maignan",
-            "Mario Gila",
-            "Strahinja Pavlovic",
             "Koni De Winter",
-            "Christian Pulisic",
-            "Alphadjo Cissè",
+            "Strahinja Pavlovic",
+            "Mario Gila",
             "Luka Modric",
             "Yunus Musah",
             "Davide Bartesaghi",
             "Diego Moreira",
-            "Gonçalo Ramos"
+            "Gonçalo Ramos",
+            "Alphadjo Cissè",
+            "Christian Pulisic"
           ],
           "away": [
             "Jean Butez",
-            "Trevoh Chalobah",
             "Marc-Oliver Kempf",
-            "Álex Valle",
             "Jacobo Ramón",
-            "Assane Diao",
+            "Álex Valle",
+            "Trevoh Chalobah",
             "Nico Paz",
-            "Máximo Perrone",
-            "Maxence Caqueret",
             "Lucas Da Cunha",
-            "Tasos Douvikas"
+            "Máximo Perrone",
+            "Tasos Douvikas",
+            "Maxence Caqueret",
+            "Assane Diao"
           ]
         }
       },
@@ -1914,60 +2160,27 @@
           }
         ],
         "rates": [
-          1.466666666666667,
-          1.17
+          1.352592592592593,
+          1.079
         ],
-        "over": 0.4907359595860826,
-        "both": 0.5305394138268256,
+        "over": 0.43852321308998543,
+        "both": 0.48939241957646684,
         "score": "1:1",
-        "exact": 0.12286480608792197,
-        "models": {
-          "elo": [
-            0.4592863274317578,
-            0.25401227473955296,
-            0.28670139782868936
-          ],
-          "dc": [
-            0.429805052704858,
-            0.27803704707772253,
-            0.2921579002174194
-          ],
-          "calibrated": [
-            0.4591474070812802,
-            0.24568675410136293,
-            0.29516583881735686
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.4396342371918919,
-          0.25837867810365506,
-          0.3019870847044532
-        ],
-        "ensemble": [
-          0.44975391890307476,
-          0.2546231446143332,
-          0.2956229364825921
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.57,
-          1.62
-        ]
+        "exact": 0.1282806654623111
       },
       "p": [
-        0.4396342371918919,
-        0.25837867810365506,
-        0.3019870847044532
+        0.43011660076060193,
+        0.2713064359370926,
+        0.29857696330230565
       ],
       "threshold": 0.55,
-      "shadow094": [
-        0.44120818009455004,
-        0.2480235758999355,
-        0.31076824400551445
-      ]
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -12.0 p.p.",
+          "Brak pogody"
+        ]
+      }
     },
     {
       "name": "AS Roma – Juventus",
@@ -2070,10 +2283,20 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.5998969997458741,
-        0.2121316722628754,
-        0.18797132799125046
-      ]
+        0.6000231401703552,
+        0.21213262500706478,
+        0.18784423482258011
+      ],
+      "explanation": {
+        "support": [
+          "Forma domowa / wyjazdowa: przewaga"
+        ],
+        "risks": [
+          "Różnica względem progu -0.4 p.p.",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
     },
     {
       "name": "Excelsior – AZ Alkmaar",
@@ -2085,35 +2308,35 @@
         "state": "in",
         "teams": "Excelsior – AZ Alkmaar",
         "eventId": "401875511",
-        "observed": "2026-12-19T17:54:06+01:00",
+        "observed": "2026-12-19T18:08:02+01:00",
         "stats": {
           "shots": [
             4.0,
-            7.0
+            9.0
           ],
           "target": [
             2.0,
-            1.0
+            2.0
           ],
           "possession": [
-            38.7,
-            61.3
+            40.0,
+            60.0
           ],
           "corners": [
-            2.0,
+            3.0,
             3.0
           ],
           "fouls": [
-            11.0,
-            4.0
+            15.0,
+            5.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
-          1
+          2
         ],
-        "minute": 65,
+        "minute": 80,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2145,16 +2368,33 @@
         },
         "weather": {
           "city": "Rotterdam",
-          "temp": 10.0,
+          "temp": 9.9,
           "wind": 14.4,
           "rain": 0.03
+        },
+        "trend": {
+          "since": 65,
+          "delta": {
+            "shots": [
+              0.0,
+              2.0
+            ],
+            "target": [
+              0.0,
+              1.0
+            ],
+            "corners": [
+              1.0,
+              0.0
+            ]
+          }
         }
       },
       "prices": {},
       "home": "Excelsior",
       "away": "AZ Alkmaar",
       "action": "skip",
-      "reason": "Poniżej progu modelu",
+      "reason": "Mecz już na kuponie",
       "metrics": {
         "form": [
           {
@@ -2183,20 +2423,27 @@
           }
         ],
         "rates": [
-          0.37685185185185194,
-          0.43333333333333335
+          0.15074074074074084,
+          0.17333333333333342
         ],
-        "over": 0.5552243072730223,
-        "both": 0.9999999999999999,
-        "score": "1:1",
-        "exact": 0.4447756927269774
+        "over": 1.0,
+        "both": 1.0,
+        "score": "1:2",
+        "exact": 0.7231966702719907
       },
       "p": [
-        0.21956468636759321,
-        0.5204283043770691,
-        0.2600070092553374
+        0.008719993340768827,
+        0.11044561342278834,
+        0.8808343932364427
       ],
-      "threshold": 0.55
+      "threshold": 0.55,
+      "explanation": {
+        "support": [
+          "Różnica względem progu +33.1 p.p.",
+          "Typowana drużyna prowadzi"
+        ],
+        "risks": []
+      }
     },
     {
       "name": "Fortuna Sittard – Sparta Rotterdam",
@@ -2210,9 +2457,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.75,
-            3.5,
-            2.45
+            2.8,
+            3.55,
+            2.4
           ]
         },
         "lineups": {
@@ -2222,31 +2469,31 @@
             "Iván Márquez",
             "Daley Sinkgraven",
             "Ivo Pinto",
-            "Sven Simons",
-            "Moussa Gbemou",
-            "Nick De Groot",
-            "Anthony Descotte",
             "Mohamed Ihattaren",
-            "Kristoffer Peterson"
+            "Nick De Groot",
+            "Sven Simons",
+            "Anthony Descotte",
+            "Kristoffer Peterson",
+            "Moussa Gbemou"
           ],
           "away": [
             "Filip Bednarek",
             "Nick Verschuren",
-            "Boyd Reith",
-            "Jens Toornstra",
             "Bruno Martins Indi",
             "Marvin Young",
-            "Isaac Babadi",
-            "Robin Van Cruijsen",
             "Bas Kuipers",
+            "Boyd Reith",
+            "Jens Toornstra",
+            "Robin Van Cruijsen",
+            "Isaac Babadi",
             "Shunsuke Mito",
             "Milan Zonneveld"
           ]
         },
         "weather": {
           "city": "Sittard",
-          "temp": 9.8,
-          "wind": 17.6,
+          "temp": 9.7,
+          "wind": 17.3,
           "rain": 0.05
         }
       },
@@ -2333,10 +2580,16 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.6203137597040737,
-        0.21120442944142817,
-        0.16848181085449812
-      ]
+        0.6204387169024137,
+        0.21120543592274071,
+        0.1683558471748455
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +1.6 p.p."
+        ],
+        "risks": []
+      }
     },
     {
       "name": "FC Utrecht – Heerenveen",
@@ -2354,6 +2607,12 @@
             3.65,
             2.4
           ]
+        },
+        "weather": {
+          "city": "Utrecht",
+          "temp": 8.5,
+          "wind": 13.7,
+          "rain": 0.08
         }
       },
       "prices": {},
@@ -2439,10 +2698,19 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.20594549256145733,
-        0.21085889453137627,
-        0.5831956129071664
-      ]
+        0.20599666673105538,
+        0.21092453169956987,
+        0.5830788015693747
+      ],
+      "explanation": {
+        "support": [
+          "Forma domowa / wyjazdowa: przewaga"
+        ],
+        "risks": [
+          "Różnica względem progu -5.9 p.p.",
+          "Brak potwierdzonych składów"
+        ]
+      }
     },
     {
       "name": "Valencia – Espanyol",
@@ -2454,27 +2722,27 @@
         "state": "in",
         "teams": "Valencia – Espanyol",
         "eventId": "401882757",
-        "observed": "2026-12-19T17:54:06+01:00",
+        "observed": "2026-12-19T18:08:02+01:00",
         "stats": {
           "shots": [
-            10.0,
-            12.0
+            14.0,
+            13.0
           ],
           "target": [
             4.0,
-            5.0
+            6.0
           ],
           "possession": [
-            49.5,
-            50.5
+            51.8,
+            48.2
           ],
           "corners": [
-            3.0,
+            7.0,
             7.0
           ],
           "fouls": [
-            15.0,
-            8.0
+            19.0,
+            10.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
@@ -2482,7 +2750,7 @@
           0,
           2
         ],
-        "minute": 75,
+        "minute": 90,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -2514,58 +2782,37 @@
         },
         "weather": {
           "city": "Manises",
-          "temp": 20.0,
-          "wind": 15.3,
+          "temp": 19.6,
+          "wind": 14.5,
           "rain": 0.0
+        },
+        "trend": {
+          "since": 75,
+          "delta": {
+            "shots": [
+              4.0,
+              1.0
+            ],
+            "target": [
+              0.0,
+              1.0
+            ],
+            "corners": [
+              4.0,
+              0.0
+            ]
+          }
         }
       },
       "prices": {},
       "home": "Valencia",
       "away": "Espanyol",
       "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "R",
-              "W",
-              "P"
-            ],
-            "gf": 13,
-            "ga": 13,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "R",
-              "R",
-              "W",
-              "R"
-            ],
-            "gf": 8,
-            "ga": 10,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.21388888888888882,
-          0.16499999999999998
-        ],
-        "over": 0.3153783224843453,
-        "both": 0.19256190461738826,
-        "score": "0:2",
-        "exact": 0.6846216775156546
-      },
-      "p": [
-        0.0011891879588697462,
-        0.015845231996408658,
-        0.9829655800447216
-      ],
-      "threshold": 0.55
+      "reason": "LIVE poza zakresem minut",
+      "explanation": {
+        "support": [],
+        "risks": []
+      }
     },
     {
       "name": "Osasuna – Villarreal",
@@ -2584,10 +2831,38 @@
             2.15
           ]
         },
+        "lineups": {
+          "home": [
+            "Sergio Herrera",
+            "Alejandro Catena",
+            "Valentin Rosier",
+            "Enzo Boyomo",
+            "Diego Rico",
+            "Raúl Moro",
+            "Rubén García",
+            "Aimar Oroz",
+            "Jon Moncayola",
+            "Moi Gómez",
+            "Ante Budimir"
+          ],
+          "away": [
+            "Luiz Júnior",
+            "Santiago Mouriño",
+            "Alex Freeman",
+            "Sergi Cardona",
+            "Logan Costa",
+            "Nicolas Pépé",
+            "Carlos Romero",
+            "Santi Comesaña",
+            "Pape Gueye",
+            "Alberto Moleiro",
+            "Georges Mikautadze"
+          ]
+        },
         "weather": {
           "city": "Pamplona",
-          "temp": 9.3,
-          "wind": 4.3,
+          "temp": 9.5,
+          "wind": 7.3,
           "rain": 0.0
         }
       },
@@ -2674,10 +2949,18 @@
       ],
       "threshold": 0.55,
       "shadow094": [
-        0.2657213810006388,
-        0.2473381571880342,
-        0.48694046181132705
-      ]
+        0.2657431611679504,
+        0.24742471717024295,
+        0.4868321216618066
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -14.2 p.p.",
+          "Dwa zbliżone typy",
+          "Forma domowa / wyjazdowa: przewaga rywala"
+        ]
+      }
     },
     {
       "name": "Barcelona – Real Sociedad",
@@ -2695,6 +2978,12 @@
             10.0,
             15.0
           ]
+        },
+        "weather": {
+          "city": "Barcelona",
+          "temp": 16.1,
+          "wind": 15.1,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -2783,853 +3072,27 @@
         0.7602609810690665,
         0.13464838474182306,
         0.10509063418911044
-      ]
-    },
-    {
-      "name": "AFC Bournemouth – Coventry City",
-      "league": "en.1",
-      "ctx": {
-        "home": "AFC Bournemouth",
-        "away": "Coventry City",
-        "start": "16:00",
-        "state": "in",
-        "teams": "AFC Bournemouth – Coventry City",
-        "eventId": "401878740",
-        "observed": "2026-12-19T17:54:06+01:00",
-        "stats": {
-          "shots": [
-            22.0,
-            6.0
-          ],
-          "target": [
-            8.0,
-            3.0
-          ],
-          "possession": [
-            71.1,
-            28.9
-          ],
-          "corners": [
-            14.0,
-            3.0
-          ],
-          "fouls": [
-            8.0,
-            6.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Djordje Petrovic",
-            "António Silva",
-            "James Hill",
-            "Adrien Truffert",
-            "Adam Smith",
-            "Justin Kluivert",
-            "Alex Scott",
-            "Tyler Adams",
-            "Evanilson",
-            "Marcus Tavernier",
-            "Amine Adli"
-          ],
-          "away": [
-            "Carl Rushworth",
-            "Bobby Thomas",
-            "Ethan Pinnock",
-            "Aurèle Amenda",
-            "Gustavo Hamer",
-            "Victor Torp",
-            "Stephen Mfuni",
-            "Milan van Ewijk",
-            "Brandon Thomas-Asante",
-            "Jack Rudoni",
-            "Caleb Yirenkyi"
-          ]
-        },
-        "weather": {
-          "city": "Bournemouth",
-          "temp": 9.7,
-          "wind": 26.6,
-          "rain": 0.05
-        }
-      },
-      "prices": {},
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Leeds United – Fulham",
-      "league": "en.1",
-      "ctx": {
-        "home": "Leeds United",
-        "away": "Fulham",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Leeds United – Fulham",
-        "eventId": "401879201",
-        "observed": "2026-12-19T17:54:07+01:00",
-        "stats": {
-          "shots": [
-            14.0,
-            4.0
-          ],
-          "target": [
-            6.0,
-            1.0
-          ],
-          "possession": [
-            54.6,
-            45.4
-          ],
-          "corners": [
-            4.0,
-            1.0
-          ],
-          "fouls": [
-            5.0,
-            11.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          0
-        ],
-        "minute": 88,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "James Trafford",
-            "Tarik Muharemovic",
-            "Nico Elvedi",
-            "Gabriel Gudmundsson",
-            "James Justin",
-            "Sean Longstaff",
-            "Ao Tanaka",
-            "Ethan Ampadu",
-            "Dominic Calvert-Lewin",
-            "Harry Wilson",
-            "Jayden Bogle"
-          ],
-          "away": [
-            "Bernd Leno",
-            "David Affengruber",
-            "Calvin Bassey",
-            "Kenny Tete",
-            "Shea Charles",
-            "Sander Berge",
-            "Antonee Robinson",
-            "Timothy Castagne",
-            "Rodrigo Muniz",
-            "Alex Iwobi",
-            "Tom Cairney"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Leeds United",
-      "away": "Fulham",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Manchester City – Hull City",
-      "league": "en.1",
-      "ctx": {
-        "home": "Manchester City",
-        "away": "Hull City",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Manchester City – Hull City",
-        "eventId": "401879199",
-        "observed": "2026-12-19T17:54:07+01:00",
-        "stats": {
-          "shots": [
-            24.0,
-            6.0
-          ],
-          "target": [
-            5.0,
-            4.0
-          ],
-          "possession": [
-            79.9,
-            20.1
-          ],
-          "corners": [
-            4.0,
-            3.0
-          ],
-          "fouls": [
-            9.0,
-            8.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Gianluigi Donnarumma",
-            "Marc Guéhi",
-            "Rúben Dias",
-            "Josko Gvardiol",
-            "Abdukodir Khusanov",
-            "Rayan Cherki",
-            "Elliot Anderson",
-            "Enzo Fernández",
-            "Erling Haaland",
-            "Jérémy Doku",
-            "Iliman Ndiaye"
-          ],
-          "away": [
-            "Konstantinos Tzolakis",
-            "John Egan",
-            "Nobel Mendy",
-            "Semi Ajayi",
-            "Lewie Coyle",
-            "Brooke Norton-Cuffy",
-            "Lucas Gourna-Douath",
-            "Regan Slater",
-            "Matt Crooks",
-            "Sorba Thomas",
-            "Mohamed Belloumi"
-          ]
-        },
-        "weather": {
-          "city": "Manchester",
-          "temp": 8.4,
-          "wind": 4.3,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Manchester City",
-      "away": "Hull City",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Liverpool – Tottenham Hotspur",
-      "league": "en.1",
-      "ctx": {
-        "home": "Liverpool",
-        "away": "Tottenham Hotspur",
-        "start": "18:30",
-        "state": "pre",
-        "teams": "Liverpool – Tottenham Hotspur",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.91,
-            3.85,
-            3.85
-          ]
-        },
-        "weather": {
-          "city": "Liverpool",
-          "temp": 7.8,
-          "wind": 9.4,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "W",
-              "R",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 7,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.2100000000000002,
-          1.11
-        ],
-        "over": 0.4092578222150622,
-        "both": 0.4705173450992853,
-        "score": "1:1",
-        "exact": 0.13199125282521795,
-        "models": {
-          "elo": [
-            0.4729739418953457,
-            0.25231963757382875,
-            0.27470642053082556
-          ],
-          "dc": [
-            0.37314720491867887,
-            0.3029028972414914,
-            0.32394989783982986
-          ],
-          "calibrated": [
-            0.3927171085658014,
-            0.27310889879410566,
-            0.334173992640093
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.38370650514469634,
-          0.28178429678945655,
-          0.33450919806584734
-        ],
-        "ensemble": [
-          0.4134420913422478,
-          0.27164996301650474,
-          0.3149079456412475
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.5,
-          1.14
-        ]
-      },
-      "p": [
-        0.38370650514469634,
-        0.28178429678945655,
-        0.33450919806584734
       ],
-      "threshold": 0.55,
-      "shadow094": [
-        0.3523712601783347,
-        0.28598919462644895,
-        0.36163954519521635
-      ]
-    },
-    {
-      "name": "Burnley – Stoke City",
-      "league": "en.2",
-      "ctx": {
-        "home": "Burnley",
-        "away": "Stoke City",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Burnley – Stoke City",
-        "eventId": "401880086",
-        "observed": "2026-12-19T17:54:06+01:00",
-        "stats": {
-          "shots": [
-            15.0,
-            15.0
-          ],
-          "target": [
-            5.0,
-            11.0
-          ],
-          "possession": [
-            46.9,
-            53.1
-          ],
-          "corners": [
-            5.0,
-            3.0
-          ],
-          "fouls": [
-            12.0,
-            11.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          3,
-          3
+      "explanation": {
+        "support": [
+          "Różnica względem progu +10.6 p.p.",
+          "Forma domowa / wyjazdowa: przewaga"
         ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Max Weiß",
-            "Bashir Humphreys",
-            "Anel Ahmedhodzic",
-            "Lucas Pires",
-            "Connor Roberts",
-            "Josh Cullen",
-            "Reo Hatate",
-            "Josh Laurent",
-            "Andreas Hountondji",
-            "Jaydon Banel",
-            "Enock Agyei"
-          ],
-          "away": [
-            "Viktor Johansson",
-            "Luke Graham",
-            "Ben Wilmot",
-            "Luca Bombino",
-            "Ben Johnson",
-            "Jack McGlynn",
-            "Ethan Galbraith",
-            "Bosun Lawal",
-            "George Hirst",
-            "Bae Jun-Ho",
-            "Junior Tchamadeu"
-          ]
-        },
-        "weather": {
-          "city": "Burnley",
-          "temp": 7.2,
-          "wind": 5.8,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Burnley",
-      "away": "Stoke City",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Derby County – Lincoln City",
-      "league": "en.2",
-      "ctx": {
-        "home": "Derby County",
-        "away": "Lincoln City",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Derby County – Lincoln City",
-        "eventId": "401880085",
-        "observed": "2026-12-19T17:54:07+01:00",
-        "stats": {
-          "shots": [
-            13.0,
-            8.0
-          ],
-          "target": [
-            3.0,
-            3.0
-          ],
-          "possession": [
-            57.5,
-            42.5
-          ],
-          "corners": [
-            5.0,
-            7.0
-          ],
-          "fouls": [
-            8.0,
-            9.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Jacob Widell Zetterström",
-            "Shane Duffy",
-            "Matthew Clarke",
-            "Dion Sanderson",
-            "Ryan Hedges",
-            "Joe Ward",
-            "Alex Mowatt",
-            "Bobby Clark",
-            "Oscar Fraulo",
-            "Carlton Morris",
-            "Sammie Szmodics"
-          ],
-          "away": [
-            "George Wickens",
-            "Sonny Bradley",
-            "Andrei Coubis",
-            "Thomas Hamer",
-            "Tom Bayliss",
-            "Ivan Varfolomeev",
-            "Adam Reach",
-            "Daniel Oyegoke",
-            "Freddie Draper",
-            "Ben House",
-            "Recco Hackett-Fairchild"
-          ]
-        },
-        "weather": {
-          "city": "Derby",
-          "temp": 7.9,
-          "wind": 7.9,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Derby County",
-      "away": "Lincoln City",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Middlesbrough – Portsmouth",
-      "league": "en.2",
-      "ctx": {
-        "home": "Middlesbrough",
-        "away": "Portsmouth",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Middlesbrough – Portsmouth",
-        "eventId": "401880084",
-        "observed": "2026-12-19T17:54:08+01:00",
-        "stats": {
-          "shots": [
-            17.0,
-            3.0
-          ],
-          "target": [
-            3.0,
-            1.0
-          ],
-          "possession": [
-            54.5,
-            45.5
-          ],
-          "corners": [
-            6.0,
-            3.0
-          ],
-          "fouls": [
-            13.0,
-            16.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          0
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Radek Vítek",
-            "Adilson Malanda",
-            "Ashley Phillips",
-            "Max Arfsten",
-            "Sam Byram",
-            "Leo Castledine",
-            "Sebastian Berhalter",
-            "Aidan Morris",
-            "Kyle Joseph",
-            "Tommy Conway",
-            "Amario Cozier-Duberry"
-          ],
-          "away": [
-            "Nicolas Schmid",
-            "Madiodio Dia",
-            "Regan Poole",
-            "Zak Swanson",
-            "Terry Devlin",
-            "Odin Bailey",
-            "Iyad Mohamed",
-            "Ebrima Adams",
-            "Tyrese Shade",
-            "Adrian Segecic",
-            "Abu Kamara"
-          ]
-        },
-        "weather": {
-          "city": "Middlesbrough",
-          "temp": 8.0,
-          "wind": 6.8,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Middlesbrough",
-      "away": "Portsmouth",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Norwich City – Wolverhampton Wanderers",
-      "league": "en.2",
-      "ctx": {
-        "home": "Norwich City",
-        "away": "Wolverhampton Wanderers",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Norwich City – Wolverhampton Wanderers",
-        "eventId": "401880082",
-        "observed": "2026-12-19T17:54:09+01:00",
-        "stats": {
-          "shots": [
-            7.0,
-            23.0
-          ],
-          "target": [
-            4.0,
-            5.0
-          ],
-          "possession": [
-            38.1,
-            61.9
-          ],
-          "corners": [
-            3.0,
-            6.0
-          ],
-          "fouls": [
-            11.0,
-            12.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          3,
-          1
-        ],
-        "minute": 89,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Daniel Grimshaw",
-            "José Córdoba",
-            "Harry Darling",
-            "Benjamin Chrisene",
-            "Jack Stacey",
-            "Jacob Wright",
-            "Sam Field",
-            "Kenny McLean",
-            "Mathias Kvistgaarden",
-            "Anthony Musaba",
-            "Andre Brooks"
-          ],
-          "away": [
-            "José Sá",
-            "Ladislav Krejcí",
-            "Nasser Djiga",
-            "Hugo Bueno",
-            "Kieran Trippier",
-            "Fernando López",
-            "André",
-            "Tommy Doyle",
-            "Adam Armstrong",
-            "Rodrigo Gomes",
-            "Mateus Mané"
-          ]
-        },
-        "weather": {
-          "city": "Norwich",
-          "temp": 7.9,
-          "wind": 12.2,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Norwich City",
-      "away": "Wolverhampton Wanderers",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Southampton – Blackburn Rovers",
-      "league": "en.2",
-      "ctx": {
-        "home": "Southampton",
-        "away": "Blackburn Rovers",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Southampton – Blackburn Rovers",
-        "eventId": "401880081",
-        "observed": "2026-12-19T17:54:09+01:00",
-        "stats": {
-          "shots": [
-            25.0,
-            19.0
-          ],
-          "target": [
-            9.0,
-            7.0
-          ],
-          "possession": [
-            54.6,
-            45.4
-          ],
-          "corners": [
-            7.0,
-            5.0
-          ],
-          "fouls": [
-            16.0,
-            9.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          3,
-          2
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Daniel Peretz",
-            "Keven Schlotterbeck",
-            "Jack Stephens",
-            "Welington",
-            "Ryan Manning",
-            "Finn Azaz",
-            "James Ward-Prowse",
-            "Cameron Bragg",
-            "Cyle Larin",
-            "Lewis Dobbin",
-            "Kuryu Matsuki"
-          ],
-          "away": [
-            "Aynsley Pears",
-            "Sean McLoughlin",
-            "Harry Pickering",
-            "Matty Litherland",
-            "Jake Garrett",
-            "Moussa Baradji",
-            "Todd Cantwell",
-            "Yuri Ribeiro",
-            "Gady Beyuku",
-            "Yuki Ohashi",
-            "Jayden Fevrier"
-          ]
-        },
-        "weather": {
-          "city": "Southampton",
-          "temp": 9.0,
-          "wind": 16.2,
-          "rain": 0.08
-        }
-      },
-      "prices": {},
-      "home": "Southampton",
-      "away": "Blackburn Rovers",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
-    },
-    {
-      "name": "Wrexham – Queens Park Rangers",
-      "league": "en.2",
-      "ctx": {
-        "home": "Wrexham",
-        "away": "Queens Park Rangers",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Wrexham – Queens Park Rangers",
-        "eventId": "401880077",
-        "observed": "2026-12-19T17:54:10+01:00",
-        "stats": {
-          "shots": [
-            10.0,
-            15.0
-          ],
-          "target": [
-            4.0,
-            1.0
-          ],
-          "possession": [
-            38.9,
-            61.1
-          ],
-          "corners": [
-            3.0,
-            4.0
-          ],
-          "fouls": [
-            9.0,
-            11.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Anthony Patterson",
-            "Joe Worrall",
-            "Callum Doyle",
-            "Max Cleworth",
-            "Benjamin Whiteman",
-            "George Dobson",
-            "Jacques Ekomie",
-            "Issa Kaboré",
-            "Kieffer Moore",
-            "Nathan Broadhead",
-            "George Thomason"
-          ],
-          "away": [
-            "Pierce Charles",
-            "Ronnie Edwards",
-            "Liam Morrison",
-            "Boy Kemper",
-            "Tariq Lamptey",
-            "Nicolas Madsen",
-            "Jonathan Varane",
-            "Ilias Chair",
-            "Harvey Vale",
-            "Rumarn Burrell",
-            "Richard Kone"
-          ]
-        },
-        "weather": {
-          "city": "Wrexham",
-          "temp": 5.6,
-          "wind": 4.3,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Wrexham",
-      "away": "Queens Park Rangers",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut"
+        "risks": [
+          "Brak potwierdzonych składów"
+        ]
+      }
     }
   ],
   "leagues": [
     "fr.1",
-    "de.1",
+    "en.2",
     "pt.1",
+    "en.1",
+    "de.1",
     "it.1",
     "nl.1",
-    "es.1",
-    "en.1",
-    "en.2"
+    "es.1"
   ],
   "cap": 15000,
   "external": false,
@@ -3756,7 +3219,9 @@
         "both": 0.4437102122244131,
         "score": "1:0",
         "exact": 0.13912697642166091
-      }
+      },
+      "actual": 0,
+      "result": "3:0"
     },
     {
       "league": "en.1",
@@ -3776,7 +3241,9 @@
         "both": 0.5449179906282361,
         "score": "1:1",
         "exact": 0.12230787656003976
-      }
+      },
+      "actual": 0,
+      "result": "2:1"
     },
     {
       "league": "en.1",
@@ -4218,7 +3685,9 @@
         "both": 0.468989645597529,
         "score": "1:1",
         "exact": 0.13122879083038794
-      }
+      },
+      "actual": 1,
+      "result": "3:3"
     },
     {
       "league": "en.2",
@@ -4238,7 +3707,9 @@
         "both": 0.5315753280828097,
         "score": "1:1",
         "exact": 0.12368664120172264
-      }
+      },
+      "actual": 1,
+      "result": "1:1"
     },
     {
       "league": "en.2",
@@ -4258,7 +3729,9 @@
         "both": 0.44199837223141003,
         "score": "1:0",
         "exact": 0.14337014652360935
-      }
+      },
+      "actual": 0,
+      "result": "1:0"
     },
     {
       "league": "en.2",
@@ -4278,7 +3751,9 @@
         "both": 0.5503220450984383,
         "score": "1:1",
         "exact": 0.12019566780304718
-      }
+      },
+      "actual": 0,
+      "result": "3:1"
     },
     {
       "league": "en.2",
@@ -4298,7 +3773,9 @@
         "both": 0.5471115409174625,
         "score": "1:1",
         "exact": 0.1183214738691604
-      }
+      },
+      "actual": 0,
+      "result": "3:2"
     },
     {
       "league": "en.2",
@@ -4324,15 +3801,15 @@
     }
   ],
   "minimum": 10000,
-  "engine": "1.0",
+  "engine": "1.1",
   "matched": 0,
   "provider": "Betclic",
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 144,
-    "live": 75,
-    "skipped": 140,
+    "decisions": 156,
+    "live": 78,
+    "skipped": 152,
     "day": "2026-12-19"
   },
   "backtest": {
@@ -4773,16 +4250,16 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 14,
-      "misses": 7,
+      "n": 21,
+      "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.67168
+      "brier": 0.63135
     },
     "live": {
-      "n": 2,
-      "misses": 1,
-      "confidentMisses": 1,
-      "brier": 0.73073
+      "n": 9,
+      "misses": 4,
+      "confidentMisses": 3,
+      "brier": 0.59004
     },
     "minLive": 100,
     "forward": {}
@@ -4813,5 +4290,537 @@
       "calibrated": 0.15,
       "adjusted": 0.2
     }
+  },
+  "review": {
+    "groups": {
+      "pre": {
+        "n": 21,
+        "miss": 9,
+        "confidence": 0.44837226070159464
+      },
+      "skipped": {
+        "n": 3,
+        "miss": 2,
+        "confidence": 0.4072793395373644
+      },
+      "live": {
+        "n": 19,
+        "miss": 6,
+        "confidence": 0.7702501454257945
+      },
+      "ticket": {
+        "n": 18,
+        "miss": 5,
+        "confidence": 0.7314205956354449
+      },
+      "high": {
+        "n": 11,
+        "miss": 3,
+        "confidence": 0.8230759059047711
+      },
+      "leading": {
+        "n": 16,
+        "miss": 5,
+        "confidence": 0.799982661947044
+      },
+      "early": {
+        "n": 5,
+        "miss": 2,
+        "confidence": 0.7477906910515292
+      },
+      "late": {
+        "n": 14,
+        "miss": 4,
+        "confidence": 0.7782713791308894
+      }
+    },
+    "pairs": 19,
+    "better": 13,
+    "worse": 6,
+    "conflicts": 0,
+    "details": [
+      {
+        "date": "2026-12-19",
+        "home": "Sassuolo",
+        "away": "Parma",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.41331177668779473,
+          "error": 0.519408
+        },
+        "live": null,
+        "pick": null,
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Sevilla",
+        "away": "Racing Santander",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.5101479006361507,
+          "error": 0.360665
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.7419467963561736,
+          "error": 0.103152,
+          "minute": 26
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.7419467963561736,
+          "error": 0.103152
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Wrexham",
+        "away": "Queens Park Rangers",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.4038419291790639,
+          "error": 0.533341
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.9841410454608638,
+          "error": 0.00047,
+          "minute": 71
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.9841410454608638,
+          "error": 0.00047
+        },
+        "notes": [],
+        "reason": "Próg i warunki symulacji spełnione"
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Watford",
+        "away": "Bolton Wanderers",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.3944306932951107,
+          "error": 0.555613
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.8705179588149785,
+          "error": 0.026574,
+          "minute": 22
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.8705179588149785,
+          "error": 0.026574
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Swansea City",
+        "away": "Preston North End",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.44084252764186804,
+          "error": 0.859736
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.7235193895943427,
+          "error": 1.175259,
+          "minute": 41
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.7235193895943427,
+          "error": 1.175259
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Southampton",
+        "away": "Blackburn Rovers",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.4675747828491747,
+          "error": 0.425767
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.8265721623145394,
+          "error": 0.053424,
+          "minute": 69
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.8265721623145394,
+          "error": 0.053424
+        },
+        "notes": [],
+        "reason": "Próg i warunki symulacji spełnione"
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Norwich City",
+        "away": "Wolverhampton Wanderers",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.43565484899011314,
+          "error": 0.479361
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.8008286362051243,
+          "error": 0.069106,
+          "minute": 66
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.8008286362051243,
+          "error": 0.069106
+        },
+        "notes": [],
+        "reason": "Próg i warunki symulacji spełnione"
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Millwall",
+        "away": "Charlton Athletic",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.41385488455925495,
+          "error": 0.819213
+        },
+        "live": {
+          "side": 1,
+          "prob": 0.6223156202907334,
+          "error": 0.214484,
+          "minute": 71
+        },
+        "pick": {
+          "side": 1,
+          "prob": 0.6223156202907334,
+          "error": 0.214484
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Middlesbrough",
+        "away": "Portsmouth",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.501568965340561,
+          "error": 0.37348
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.864047252091627,
+          "error": 0.033727,
+          "minute": 69
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.501568965340561,
+          "error": 0.37348
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Derby County",
+        "away": "Lincoln City",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.4234422832117627,
+          "error": 0.826886
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.7830036862018728,
+          "error": 1.278774,
+          "minute": 70
+        },
+        "pick": null,
+        "notes": [],
+        "reason": "LIVE poza zakresem minut"
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Burnley",
+        "away": "Stoke City",
+        "actual": 1,
+        "pre": {
+          "side": 2,
+          "prob": 0.40815872920364404,
+          "error": 0.781718
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.940857455158683,
+          "error": 1.788981,
+          "minute": 45
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.940857455158683,
+          "error": 1.788981
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Bristol City",
+        "away": "Cardiff City",
+        "actual": 2,
+        "pre": {
+          "side": 2,
+          "prob": 0.38508395871253565,
+          "error": 0.576693
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.644020390507395,
+          "error": 0.191907,
+          "minute": 22
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.644020390507395,
+          "error": 0.191907
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Birmingham City",
+        "away": "West Ham United",
+        "actual": 2,
+        "pre": {
+          "side": 0,
+          "prob": 0.49956375547309617,
+          "error": 0.862816
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.6090287775228213,
+          "error": 0.237314,
+          "minute": 45
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.6090287775228213,
+          "error": 0.237314
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Manchester City",
+        "away": "Hull City",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.4103672342830123,
+          "error": 0.524263
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.7218258039313031,
+          "error": 0.124496,
+          "minute": 45
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.7218258039313031,
+          "error": 0.124496
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Leeds United",
+        "away": "Fulham",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.4563816202147864,
+          "error": 0.443427
+        },
+        "live": {
+          "side": 1,
+          "prob": 0.5871759233124229,
+          "error": 0.937846,
+          "minute": 65
+        },
+        "pick": {
+          "side": 1,
+          "prob": 0.5871759233124229,
+          "error": 0.937846
+        },
+        "notes": [],
+        "reason": "Próg i warunki symulacji spełnione"
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Brentford",
+        "away": "Newcastle United",
+        "actual": 2,
+        "pre": {
+          "side": 0,
+          "prob": 0.49123328995688414,
+          "error": 0.87264
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.758948919984756,
+          "error": 1.466408,
+          "minute": 22
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.758948919984756,
+          "error": 1.466408
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "AFC Bournemouth",
+        "away": "Coventry City",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.5220874511773607,
+          "error": 0.929488
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.8457875198765074,
+          "error": 1.460982,
+          "minute": 72
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.5220874511773607,
+          "error": 0.929488
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "SV Elversberg",
+        "away": "Hamburg SV",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.45447163248462913,
+          "error": 0.882437
+        },
+        "live": {
+          "side": 1,
+          "prob": 0.6255386283342357,
+          "error": 0.211447,
+          "minute": 74
+        },
+        "pick": {
+          "side": 1,
+          "prob": 0.6255386283342357,
+          "error": 0.211447
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Mainz",
+        "away": "FC Cologne",
+        "actual": 1,
+        "pre": {
+          "side": 2,
+          "prob": 0.38508395871253565,
+          "error": 0.869861
+        },
+        "live": null,
+        "pick": null,
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.4587545089346658,
+          "error": 0.443912
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.8288351280213844,
+          "error": 0.052379,
+          "minute": 75
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.8288351280213844,
+          "error": 0.052379
+        },
+        "notes": [],
+        "reason": null
+      },
+      {
+        "date": "2026-12-19",
+        "home": "Bayer Leverkusen",
+        "away": "Eintracht Frankfurt",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.5399607431894822,
+          "error": 0.317646
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.8558416691103327,
+          "error": 0.037686,
+          "minute": 74
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.8558416691103327,
+          "error": 0.037686
+        },
+        "notes": [],
+        "reason": null
+      }
+    ]
   }
 }
