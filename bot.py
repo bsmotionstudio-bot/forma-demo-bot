@@ -28,6 +28,31 @@ def offers(text,date):
   if not all(k) or k[0]==k[1] or '(' in a:continue
   result[k]=None if k in result else (num,list(map(float,od.replace(',','.').split()[:3])),t)
  return result
+def demo_threshold(rows,m,ctx,p,metrics):
+ k=p.index(max(p))
+ if k==1 or ctx.get('state')!='pre':return .55
+ rates=[]
+ for i in (0,1):
+  games=[ft(r) for r in rows if key(r)[i]==key(m)[i]][:8]
+  if len(games)<4:return .55
+  rates.append(sum(3 if g[i]>g[1-i] else int(g[i]==g[1-i]) for g in games)/len(games))
+ metrics['venuePoints']=[round(x,2) for x in rates]
+ weather=ctx.get('weather') or {}
+ if rates[k//2]-rates[1-k//2]<.5 or not ctx.get('lineups'):return .55
+ if weather.get('wind',99)>=40 or weather.get('rain',99)>=2:return .55
+ return .50
+
+def reference_odds(c):
+ for item in c.get('odds') or []:
+  try:
+   book=item['provider']['name']
+   market=item['moneyline']
+   raw=[int(market[k]['close']['odds']) for k in ('home','draw','away')]
+   if not book or not all(abs(x)>=100 for x in raw):continue
+   odds=[round(1+(x/100 if x>0 else -100/x),2) for x in raw]
+   if 1<=sum(1/x for x in odds)<1.35:return dict(book=book,odds=odds)
+  except (KeyError,ValueError,TypeError):continue
+
 def predict(rows,m,ctx,metrics=None):
  def form(team):
   z=[r for r in rows if norm(team) in key(r)][:10]
@@ -172,6 +197,7 @@ def context(code,date):
   pair=[teams[k] for k in ('home','away')]
   names=tuple(norm(t['team']['displayName']) for t in pair)
   info=dict(home=pair[0]['team']['displayName'],away=pair[1]['team']['displayName'],start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
+  if state=='pre' and start>clock():info['reference']=reference_odds(c)
   if state=='post' and c['status']['type'].get('name')=='STATUS_FINAL':info['final']=[int(t['score']) for t in pair]
   if state=='in':
    info.update(score=[int(t['score']) for t in pair],minute=int(c['status']['clock']//60))
@@ -261,7 +287,10 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
     odds=valid[0][2]
     total=sum(1/x for x in odds)
     ev['metrics']['liveEdge']=[round(prob-1/x/total,5) for prob,x in zip(p,odds)]
-   if demo and not feed and not options and ctx.get('state') in ('pre','in') and ctx.get('start') and max(p)>=.55:
+   threshold=demo_threshold(past,m,ctx,p,ev['metrics']) if demo and not feed else .55
+   ev['threshold']=threshold
+   if demo and not feed and max(p)<threshold:skip('Poniżej progu modelu');continue
+   if demo and not feed and not options and ctx.get('state') in ('pre','in') and ctx.get('start') and max(p)>=threshold:
     t=ctx['start']
     start=datetime.fromisoformat(date+'T'+t).replace(tzinfo=zone)
     if (live and start<=now) or (not live and (start-now).total_seconds()>=300):
@@ -269,14 +298,14 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
    if not valid:skip('Brak aktualnych kursów LIVE' if live else 'Brak pasującego kursu lub mniej niż 5 min do startu');continue
    k=p.index(max(p))
    if paused or (code,date,m['team1'],m['team2']) in used:continue
-   if p[k]<.55:skip('Prognoza poniżej 55%');continue
+   if p[k]<threshold:skip('Prognoza poniżej 55%');continue
    book,num,od,t,stamp=max(valid,key=lambda z:z[2][k])
    if od[k]<=1:continue
    picks.append(dict(name=ev['name'],home=m['team1'],away=m['team2'],fixture=date,date=date,at=at,kick=date+'T'+t,league=code,sts=num,book=book,quoted=stamp,side=k,p=p,od=od[k],version='Poisson 2'+(' LIVE' if live else ''),ctx=ctx))
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.1 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.2 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
