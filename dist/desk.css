@@ -103,3 +103,29 @@ section.hit,section.miss{border-color:var(--tone);box-shadow:inset 3px 0 var(--t
 .deck.shelf .ticket .duo,.deck.shelf .ticket .tile{display:block}
 .deck.shelf .ticket .tile{text-align:left}
 }
+
+.deck.shelf{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.deck.shelf>.combo{grid-column:1/-1}
+.deck.shelf .combo .slipMatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,224px),1fr));gap:10px;padding:12px 0}
+.deck.shelf .combo .slipMatches>*{background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:12px;align-content:start}
+.pickRow{gap:10px 12px}
+.pickTeams{display:grid;gap:4px}
+.pickScore{background:var(--bg);border-radius:10px;padding:6px 10px;text-align:center;min-width:72px}
+.pickMeta{line-height:1.55}
+.pickChoice{border-left:3px solid var(--tone,var(--accent))}
+.slipPreview{min-height:1.6em;color:var(--fg);font-weight:600}
+.slipCaption{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;color:var(--tone,var(--fg));padding:12px 0;border-bottom:1px solid var(--line)}
+.historyPanel [data-point]{transition:opacity .15s ease}
+.hasFocusSlip [data-point]:not(.focusSlip){opacity:.56}
+.historyPanel .focusSlip{outline:2px solid var(--tone,var(--accent));outline-offset:2px;box-shadow:0 0 18px var(--shade)}
+.historyPanel h2{font-size:17px}
+.balanceChart:focus-visible{outline:2px solid var(--accent)}
+@media(max-width:540px){
+.deck.shelf,.deck.shelf .combo .slipMatches{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.deck.shelf .combo .slipMatches>*{padding:7px}
+.deck.shelf .pickScore{padding:3px 6px}
+.deck.shelf .pickTeams b{font-size:13px}
+.deck.shelf .pickMeta{font-size:11px}
+.historyPanel .deck.shelf .pickChoice{padding:5px}
+}
+@media(max-width:359px){.deck.shelf,.deck.shelf .combo .slipMatches{grid-template-columns:1fr}}

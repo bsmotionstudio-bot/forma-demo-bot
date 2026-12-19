@@ -28,6 +28,18 @@ function outcome(b){
 function legTone(l){
  return l.actual==null?'':l.actual===l.side?' hit':' miss'
 }
+function settlementOrder(){
+ return all().filter(paid).sort((a,b)=>a.closed.localeCompare(b.closed))
+}
+function markSlip(el,i){
+ const panel=el.closest?.('.historyPanel')
+ if(!panel)return
+ const active=i?panel.querySelector('[data-point="'+i+'"]'):null
+ panel.classList.toggle('hasFocusSlip',!!active)
+ for(const card of panel.querySelectorAll('[data-point]'))card.classList.toggle('focusSlip',card===active)
+ const b=i?settlementOrder()[i-1]:null
+ panel.querySelector('.slipPreview').textContent=b?b.closed+' · '+(b.legs||[b]).map(l=>l.home+' – '+l.away).join(' • '):''
+}
 function chartRead(el,event){
  const svg=el.querySelector('svg'),r=svg.getBoundingClientRect()
  const pts=JSON.parse(el.dataset.values),last=pts.length-1
@@ -38,6 +50,7 @@ function chartRead(el,event){
   i=event.key==='Home'?0:event.key==='End'?last:i+(['ArrowRight','ArrowUp'].includes(event.key)?1:-1)
  }else i=Math.round(((event.clientX-r.left)/r.width*480-10)*last/460)
  i=Math.min(last,Math.max(0,i))
+ markSlip(el,i)
  const point=svg.querySelector('polyline').points.getItem(i)
  const dot=svg.querySelector('circle')
  dot.setAttribute('cx',point.x);dot.setAttribute('cy',point.y)
@@ -47,15 +60,15 @@ function chartRead(el,event){
 }
 function balanceChart(pts,xy){
  const i=pts.length-1
- return '<div class="balanceChart" tabindex="0" role="slider" aria-label="Kapitał po rozliczeniach" aria-valuemin="0" aria-valuemax="'+i+'" aria-valuenow="'+i+'" aria-valuetext="'+fmt(pts[i])+'" data-values="'+JSON.stringify(pts)+'" onpointerdown="chartRead(this,event)" onpointermove="chartRead(this,event)" onkeydown="chartRead(this,event)"><output>Kupon '+i+' · '+fmt(pts[i])+' ('+gain(pts[i]-pts[i-1])+')</output><svg viewBox="0 0 480 105" preserveAspectRatio="none" width="100%" aria-hidden="true"><polyline stroke="var(--accent)" stroke-width="2" fill="none" points="'+xy+'"/><circle cx="470" cy="'+xy.split(' ').pop().split(',')[1]+'" r="4" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/></svg><small>Dotknij wykresu lub przesuń kursor, aby zobaczyć saldo.</small></div>'
+ return '<div class="balanceChart" tabindex="0" role="slider" aria-label="Kapitał po rozliczeniach" aria-valuemin="0" aria-valuemax="'+i+'" aria-valuenow="'+i+'" aria-valuetext="'+fmt(pts[i])+'" data-values="'+JSON.stringify(pts)+'" onpointerdown="chartRead(this,event)" onpointermove="chartRead(this,event)" onpointerleave="if(event.pointerType===&quot;mouse&quot;)markSlip(this,0)" onblur="markSlip(this,0)" onkeydown="if(event.key===&quot;Escape&quot;)markSlip(this,0);else chartRead(this,event)"><output>Kupon '+i+' · '+fmt(pts[i])+' ('+gain(pts[i]-pts[i-1])+')</output><svg viewBox="0 0 480 105" preserveAspectRatio="none" width="100%" aria-hidden="true"><polyline stroke="var(--accent)" stroke-width="2" fill="none" points="'+xy+'"/><circle cx="470" cy="'+xy.split(' ').pop().split(',')[1]+'" r="4" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/></svg><small>Dotknij wykresu lub przesuń kursor, aby zobaczyć saldo.</small></div>'
 }
 function performanceB(){
  let z=(robot?.forecasts||[]).filter(f=>f.actual!=null),w=z.filter(f=>f.side===f.actual).length
  let pts=[100000]
- for(let b of all().filter(paid).sort((a,b)=>a.closed.localeCompare(b.closed)))pts.push(pts.at(-1)+net(b))
+ for(let b of settlementOrder())pts.push(pts.at(-1)+net(b))
  let lo=Math.min(...pts),hi=Math.max(...pts)
  let xy=pts.map((v,i)=>[10+460*i/Math.max(1,pts.length-1),90-80*(v-lo)/Math.max(1,hi-lo)].join(',')).join(' ')
- return '<h2>Wyniki prognoz przedmeczowych</h2>'+line('Trafione / rozliczone',w+' / '+z.length)+line('Trafność 1X2',z.length?pc(w/z.length):'—')+'<h2>Kapitał po rozliczeniach</h2>'+line('Start → teraz',fmt(100000)+' → '+fmt(pts.at(-1)))+(pts.length>1?balanceChart(pts,xy):'<p>Wykres pojawi się po pierwszym rozliczeniu.</p>')
+ return '<h2>Wyniki prognoz przedmeczowych</h2>'+line('Trafione / rozliczone',w+' / '+z.length)+line('Trafność 1X2',z.length?pc(w/z.length):'—')+'<h2>Kapitał po rozliczeniach</h2>'+line('Start → teraz',fmt(100000)+' → '+fmt(pts.at(-1)))+'<div class="historyPanel">'+(pts.length>1?balanceChart(pts,xy):'<p>Wykres pojawi się po pierwszym rozliczeniu.</p>')+'<div class="slipPreview"></div><h2>Dzisiejsze kupony</h2>'+layoutSwitch()+dailyBoard(true)+'</div>'
 }
 function reportsB(){
  let start=i=>new Date(Date.parse(day())-i*86400000).toISOString().slice(0,10)
@@ -249,17 +262,18 @@ function pickLabel(l){
 }
 function ticket(b){
  let done=paid(b), won=done&&b.ret>b.stake
- return '<section class="ticket'+outcome(b)+'"><div class="between"><b>'+(b.legs?'AKO · '+b.legs.length+' mecze':'Pojedynczy')+'</b><span class="pill '+(done?won?'green':b.ret===b.stake?'':'red':'amber')+'">'+(done?won?'Wygrany':b.ret===b.stake?'Zwrot':'Przegrany':'Otwarty')+'</span></div>'+
+ return '<section class="ticket'+outcome(b)+(b.legs?' combo':'')+'" ><div class="between"><b>'+(b.legs?'AKO · '+b.legs.length+' mecze':'Pojedynczy')+'</b><span class="pill '+(done?won?'green':b.ret===b.stake?'':'red':'amber')+'">'+(done?won?'Wygrany':b.ret===b.stake?'Zwrot':'Przegrany':'Otwarty')+'</span></div>'+
  '<small>Wynik po 90 minutach + czas doliczony</small>'+
- (b.legs||[b]).slice().sort((a,b)=>a.kick.localeCompare(b.kick)).map(l=>'<div class="leg'+legTone(l)+'"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><small>'+esc(divisions[l.league]||'Piłka nożna')+'</small><b>'+esc(l.home+' – '+l.away)+'</b><small style="color:var(--tone,var(--accent));font-weight:650">Typ '+pickLabel(l)+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
- slipTotal(b)+'<div class="'+(b.legs?'duo':'grid')+'">'+tile('Stawka',fmt(b.stake))+(b.legs?'':tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5})))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
+ '<div class="slipMatches">'+(b.legs||[b]).slice().sort((a,b)=>a.kick.localeCompare(b.kick)).map(l=>'<div class="leg'+legTone(l)+'"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><small>'+esc(divisions[l.league]||'Piłka nożna')+'</small><b>'+esc(l.home+' – '+l.away)+'</b><small style="color:var(--tone,var(--accent));font-weight:650">Typ '+pickLabel(l)+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
+ '</div>'+slipTotal(b)+'<div class="'+(b.legs?'duo':'grid')+'">'+tile('Stawka',fmt(b.stake))+(b.legs?'':tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5})))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
 }
 function slipTotal(b){
  const price=x=>Number(x).toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:6})
  if(!b.legs)return ''
  return '<div style="border-top:1px solid var(--line);padding:12px 0"><div class="between"><b>Łączny kurs AKO</b><strong style="color:var(--tone,var(--accent))">'+price(b.od)+'</strong></div><small>'+b.legs.map(l=>price(l.od)).join(' × ')+' = '+price(b.od)+'</small></div>'
 }
-function dailyBoard(){
+function dailyBoard(stats=false){
+ const order=stats?settlementOrder():[]
  const today=day(),events=todayEvents(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
  const groups=[[],[],[],[]]
  for(const b of all()){
@@ -280,13 +294,15 @@ function dailyBoard(){
   const html='<article class="pickRow'+legTone(l)+'"><div class="pickTeams"><b>'+esc(l.home)+'</b><b>'+esc(l.away)+'</b></div>'+
    '<div class="pickScore '+(group===0?'green':'')+'"><strong>'+esc(score)+'</strong><small>'+esc(label)+'</small></div>'+
    '<div class="pickChoice"><span>'+pickLabel(l)+'</span><b>× '+Number(l.od).toFixed(2).replace('.',',')+'</b></div>'+
-   '<small>Obstawiono o '+esc(at)+' · '+esc(tag)+ (b.legs?'':' · Singiel')+result+'</small></article>'
+   '<small class="pickMeta">Zapis o '+esc(at)+' · '+esc(tag)+ (b.legs?'':' · Singiel')+result+'</small></article>'
   rows.push({start,html,group})
   }
   rows.sort((a,b)=>a.start.localeCompare(b.start))
   const current=rows.find(x=>x.group===0)||rows.find(x=>x.group===2)||rows.find(x=>x.group===1)||rows[0]
   const header=b.legs?'<div class="between" style="padding-top:14px"><b>AKO · '+legs.length+' mecze</b><small>Stawka demo '+fmt(b.stake)+'</small></div>':''
-  groups[current.group].push({start:current.start,html:'<section class="pickGroup'+outcome(b)+'">'+header+rows.map(x=>x.html).join('')+slipTotal(b)+'</section>'})
+  const point=order.indexOf(b)+1
+  const info=stats?'<div class="slipCaption"><b>'+(point?'Kupon '+point:'Otwarty')+'</b><strong>'+(point?gain(net(b)):'Stawka '+fmt(b.stake))+'</strong></div>':''
+  groups[current.group].push({start:current.start,html:'<section '+(stats?'data-point="'+point+'" ':'')+'class="pickGroup'+outcome(b)+(b.legs?' combo':'')+'">'+info+header+'<div class="slipMatches">'+rows.map(x=>x.html).join('')+'</div>'+slipTotal(b)+'</section>'})
  }
  const stale=!scores.size&&(Date.now()-Date.parse(robot?.updated)>600000||problem)
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
