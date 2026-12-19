@@ -76,18 +76,39 @@ function personal(){
  (top?'<section class="feature"><small>'+(top.ctx.state==='in'?'Trwa mecz':'Mecz dnia')+' · '+esc(divisions[top.league])+'</small>'+matchRow(top)+'</section>':'<section>'+(robot?'Brak nowych spotkań na dziś.':'Pobieranie spotkań…')+'</section>')+
  titleRow('Pozostałe dzisiaj','Terminarz',0)+(events.length>1?'<section>'+events.slice(1).map(matchRow).join('')+'</section>':'')
 }
+function parseBetclicTriple(raw){
+ const parts=raw.trim().split(/[\s;/|]+/)
+ if(parts.length!==3||!parts.every(x=>/^\d{1,4}([.,]\d{1,3})?$/.test(x)))return null
+ const odds=parts.map(x=>Number(x.replace(',','.')))
+ return odds.every(x=>x>1)?odds:null
+}
+function importTriple(input){
+ const box=input.closest('details'),out=box.querySelector('output'),odds=parseBetclicTriple(input.value)
+ const form=box.querySelector('form')
+ if(form){
+   Array.from(form.elements.side.options).forEach((opt,i)=>opt.dataset.od=odds?odds[i]:'')
+   form.elements.price.value=odds?odds[form.elements.side.selectedIndex]:''
+ }
+ if(!odds){out.textContent=input.value.trim()?'Podaj trzy kursy powyżej 1, oddzielone spacjami.':'';return}
+ const total=odds.reduce((s,n)=>s+1/n,0)
+ out.textContent='Szanse po odjęciu marży · '+odds.map((x,i)=>['1','X','2'][i]+' '+(100/x/total).toFixed(1).replace('.',',')+'%').join(' · ')
+}
 function insight(e){
  let c=e.ctx,p=e.p
  if(!p||!c?.home)return ''
  let k=p.indexOf(Math.max(...p)),label=pickLabel({home:c.home,away:c.away,side:k})
- let valid=e.prices?.Betclic&&Date.now()-Date.parse(e.quoted)<(c.state==='in'?60000:900000)
+ let age=Date.now()-Date.parse(e.quoted)
+ let valid=age>=0&&Array.isArray(e.prices?.Betclic)&&e.prices.Betclic.length===3&&e.prices.Betclic.every(n=>Number.isFinite(Number(n))&&Number(n)>1)&&age<(c.state==='in'?60000:900000)
  let form=e.metrics?.form||[]
  let result='<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<.55?'Poniżej progu symulacji 55%':'Próg modelu osiągnięty')+'</small></div>'+
  '<details><summary>Forma drużyn</summary>'+(form.length?form.map((x,i)=>'<p><b>'+esc(i?c.away:c.home)+'</b><br>'+esc(x.last.join(' · '))+'<br>Gole '+Number(x.gf)+' : '+Number(x.ga)+' w '+Number(x.n)+' meczach</p>').join('')+'<small>Od najnowszego · W wygrana, R remis, P porażka</small>':'<p>Brak historii spotkań.</p>')+'</details>'+
  (!c.lineups?'<p>Składy niepotwierdzone.</p>':'')+(!c.weather?'<small>Brak danych pogodowych.</small>':'')+
  (valid?line('Betclic · 1 / X / 2',esc(e.prices.Betclic.join(' / '))):'<p>Brak aktualnego kursu Betclic.</p>')
- if(c.state!=='pre'||!c.start||db.paused)return result
- return result+'<details><summary>Moja symulacja · Betclic</summary><form onsubmit="manualBet(event)"><input type="hidden" name="match" value="'+esc(e.name)+'"><input type="hidden" name="league" value="'+esc(e.league)+'"><label>Wynik po 90 minutach<select name="side" onchange="this.form.elements.price.value=this.selectedOptions[0].dataset.od">'+[0,1,2].map(i=>'<option value="'+i+'" data-od="'+(valid?Number(e.prices.Betclic[i]):'')+'" '+(k===i?'selected':'')+'>'+pickLabel({home:c.home,away:c.away,side:i})+'</option>').join('')+'</select></label><div class="duo"><label>Kurs Betclic<input required name="price" inputmode="decimal" value="'+(valid?Number(e.prices.Betclic[k]):'')+'"></label><label>Stawka demo (zł)<input required type="number" step="0.01" min="1" name="amount"></label></div><small>Saldo lokalne '+fmt(balance())+' · tylko na tym urządzeniu</small><button>Zapisz typ demo</button></form></details>'
+ if(!['pre','in'].includes(c.state))return result
+ const demo=c.state==='pre'&&c.start&&!db.paused
+ result+='<details><summary>'+(demo?'Moja symulacja · Betclic':'Porównaj kursy · Betclic')+'</summary><p><a style="color:inherit" href="https://www.betclic.pl/'+(c.state==='in'?'live':'')+'" target="_blank" rel="noopener noreferrer">Otwórz Betclic ↗</a></p><label>Wklej kursy 1 / X / 2<input autocomplete="off" placeholder="1,85 3,45 4,15" maxlength="80" oninput="importTriple(this)"></label><small>1 · '+esc(c.home)+' / X · remis / 2 · '+esc(c.away)+'<br>Dane ręczne, bez automatycznych aktualizacji. Sprawdź kolejność drużyn.</small><output style="display:block;margin:12px 0" aria-live="polite"></output>'
+ if(!demo)return result+'</details>'
+ return result+'<form onsubmit="manualBet(event)"><input type="hidden" name="match" value="'+esc(e.name)+'"><input type="hidden" name="league" value="'+esc(e.league)+'"><label>Wynik po 90 minutach<select name="side" onchange="this.form.elements.price.value=this.selectedOptions[0].dataset.od">'+[0,1,2].map(i=>'<option value="'+i+'" data-od="'+(valid?Number(e.prices.Betclic[i]):'')+'" '+(k===i?'selected':'')+'>'+pickLabel({home:c.home,away:c.away,side:i})+'</option>').join('')+'</select></label><div class="duo"><label>Kurs Betclic<input required name="price" inputmode="decimal" value="'+(valid?Number(e.prices.Betclic[k]):'')+'"></label><label>Stawka demo (zł)<input required type="number" step="0.01" min="1" name="amount"></label></div><small>Saldo lokalne '+fmt(balance())+' · tylko na tym urządzeniu</small><button>Zapisz typ demo</button></form></details>'
 }
 
 function home(){
