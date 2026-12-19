@@ -459,18 +459,210 @@
         }
       },
       "stake": 10000
+    },
+    {
+      "name": "Millwall – Charlton Athletic",
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "fixture": "2026-12-19",
+      "date": "2026-12-19",
+      "at": "2026-12-19T14:59:14+01:00",
+      "kick": "2026-12-19T13:30",
+      "league": "en.2",
+      "sts": "('en.2', '2026-12-19', ('millwall', 'charlton athletic'))",
+      "book": "FORMA · kurs modelowy",
+      "quoted": "2026-12-19T14:59:14+01:00",
+      "side": 1,
+      "p": [
+        0.20489895753795154,
+        0.6223156202907334,
+        0.17278542217131534
+      ],
+      "od": 1.61,
+      "version": "Poisson 2 LIVE",
+      "ctx": {
+        "home": "Millwall",
+        "away": "Charlton Athletic",
+        "start": "13:30",
+        "state": "in",
+        "teams": "Millwall – Charlton Athletic",
+        "score": [
+          1,
+          1
+        ],
+        "minute": 71,
+        "lineups": {
+          "home": [
+            "Lukas Jensen",
+            "Jake Cooper",
+            "Caleb Taylor",
+            "Jordi Osei-Tutu",
+            "Mark Sykes",
+            "Casper de Norre",
+            "Jenson Metcalfe",
+            "Luke Cundle",
+            "Camiel Neghli",
+            "Taïryk Arconte",
+            "Lyndon Dykes"
+          ],
+          "away": [
+            "Arthur Okonkwo",
+            "Billy Koumetio",
+            "Tyler Bindon",
+            "Ivan Mesik",
+            "Dan McNamara",
+            "Sonny Carey",
+            "Conor Coventry",
+            "Joe Rankin-Costello",
+            "Matthew Godden",
+            "Karlan Grant",
+            "Tyreece Campbell"
+          ]
+        },
+        "weather": {
+          "city": "London",
+          "temp": 8.4,
+          "wind": 12.2,
+          "rain": 0.1
+        }
+      },
+      "stake": 10000
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T14:28:19+01:00",
+  "updated": "2026-12-19T14:59:14+01:00",
   "paused": false,
   "reasons": {
-    "Poniżej progu modelu": 27
+    "Poniżej progu modelu": 24
   },
   "errors": [],
   "offers": 0,
   "events": [
+    {
+      "name": "Alverca – Gil Vicente",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Alverca",
+        "away": "Gil Vicente",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Alverca – Gil Vicente",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.4,
+            3.15,
+            3.1
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "W",
+              "R",
+              "P"
+            ],
+            "gf": 17,
+            "ga": 12,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "R"
+            ],
+            "gf": 11,
+            "ga": 13,
+            "n": 10
+          }
+        ],
+        "over": 0.47905709064548513,
+        "both": 0.5107011895471932,
+        "score": "1:1",
+        "exact": 0.12130740481797371,
+        "venuePoints": [
+          1.29,
+          1.67
+        ]
+      },
+      "p": [
+        0.48625822669260077,
+        0.2551272371895034,
+        0.2586145361178956
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Arouca – Casa Pia",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Arouca",
+        "away": "Casa Pia",
+        "start": "21:30",
+        "state": "pre",
+        "teams": "Arouca – Casa Pia",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.15,
+            3.35,
+            3.45
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "P",
+              "R",
+              "P",
+              "W"
+            ],
+            "gf": 9,
+            "ga": 9,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "R",
+              "R",
+              "P"
+            ],
+            "gf": 9,
+            "ga": 13,
+            "n": 10
+          }
+        ],
+        "over": 0.3629533763552166,
+        "both": 0.42284202009959443,
+        "score": "1:0",
+        "exact": 0.1457017807377259,
+        "venuePoints": [
+          2.17,
+          1.29
+        ]
+      },
+      "p": [
+        0.4428065279626449,
+        0.28970909737115225,
+        0.2674843746662032
+      ],
+      "threshold": 0.55
+    },
     {
       "name": "Excelsior – AZ Alkmaar",
       "league": "nl.1",
@@ -490,8 +682,8 @@
         },
         "weather": {
           "city": "Rotterdam",
-          "temp": 8.9,
-          "wind": 19.4,
+          "temp": 9.8,
+          "wind": 22.7,
           "rain": 0.0
         }
       },
@@ -675,18 +867,18 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.74,
-            3.55,
-            4.5
+            1.69,
+            3.6,
+            4.6
           ]
         },
         "lineups": {
           "home": [
+            "Arijanet Muric",
             "Jay Idzes",
             "Kristian Thorstvedt",
             "Domenico Berardi",
             "Sebastiano Esposito",
-            "Arijanet Muric",
             "Ignace van der Brempt",
             "Armand Laurienté",
             "Duje Caleta-Car",
@@ -711,7 +903,7 @@
         "weather": {
           "city": "Reggio Emilia",
           "temp": 9.3,
-          "wind": 2.4,
+          "wind": 1.0,
           "rain": 0.0
         }
       },
@@ -771,9 +963,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.55,
+            2.6,
             3.4,
-            2.55
+            2.5
           ]
         }
       },
@@ -893,10 +1085,10 @@
         "state": "in",
         "teams": "Sevilla – Racing Santander",
         "score": [
-          1,
+          2,
           0
         ],
-        "minute": 26,
+        "minute": 45,
         "lineups": {
           "home": [
             "Odisseas Vlachodimos",
@@ -918,8 +1110,8 @@
             "Jeanuël Belocian",
             "Jorge Salinas",
             "Sergio Canales",
-            "Iván Martín",
             "André Almeida",
+            "Iván Martín",
             "Yassir Zabiri",
             "Iñigo Vicente",
             "Iker Luque"
@@ -954,15 +1146,15 @@
             "n": 10
           }
         ],
-        "over": 0.6567668753410764,
-        "both": 0.6004168232556455,
+        "over": 0.7940249017951166,
+        "both": 0.47533745789340676,
         "score": "2:0",
-        "exact": 0.14056303161504202
+        "exact": 0.20597509820488344
       },
       "p": [
-        0.7419467963561736,
-        0.16943187527859105,
-        0.08862132836523529
+        0.9352681057793492,
+        0.05213444787350784,
+        0.012597446347142402
       ],
       "threshold": 0.55
     },
@@ -985,8 +1177,8 @@
         },
         "weather": {
           "city": "Manises",
-          "temp": 21.6,
-          "wind": 24.2,
+          "temp": 21.7,
+          "wind": 26.7,
           "rain": 0.0
         }
       },
@@ -1159,130 +1351,6 @@
       "threshold": 0.55
     },
     {
-      "name": "Alverca – Gil Vicente",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Alverca",
-        "away": "Gil Vicente",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Alverca – Gil Vicente",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.4,
-            3.15,
-            3.1
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "W",
-              "R",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 12,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.47905709064548513,
-        "both": 0.5107011895471932,
-        "score": "1:1",
-        "exact": 0.12130740481797371,
-        "venuePoints": [
-          1.29,
-          1.67
-        ]
-      },
-      "p": [
-        0.48625822669260077,
-        0.2551272371895034,
-        0.2586145361178956
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Arouca – Casa Pia",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Arouca",
-        "away": "Casa Pia",
-        "start": "21:30",
-        "state": "pre",
-        "teams": "Arouca – Casa Pia",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.15,
-            3.35,
-            3.45
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "R",
-              "P",
-              "W"
-            ],
-            "gf": 9,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "R",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.3629533763552166,
-        "both": 0.42284202009959443,
-        "score": "1:0",
-        "exact": 0.1457017807377259,
-        "venuePoints": [
-          2.17,
-          1.29
-        ]
-      },
-      "p": [
-        0.4428065279626449,
-        0.28970909737115225,
-        0.2674843746662032
-      ],
-      "threshold": 0.55
-    },
-    {
       "name": "Bayer Leverkusen – Eintracht Frankfurt",
       "league": "de.1",
       "ctx": {
@@ -1294,9 +1362,37 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.42,
+            1.4,
             5.25,
-            5.5
+            5.75
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Mark Flekken",
+            "Edmond Tapsoba",
+            "Jarell Quansah",
+            "Miguel Gutiérrez",
+            "Facundo Medina",
+            "Ibrahim Maza",
+            "Ezequiel Fernández",
+            "Moussa Diaby",
+            "Aleix García",
+            "Afonso Moreira",
+            "Patrik Schick"
+          ],
+          "away": [
+            "Kauã Santos",
+            "Elias Baum",
+            "Jeremiaha Maluze",
+            "Ansgar Knauff",
+            "Lilian Brassier",
+            "Farès Chaïbi",
+            "Noël Aséko",
+            "Raphael Onyedika",
+            "Ritsu Doan",
+            "Can Uzun",
+            "Jonathan Burkardt"
           ]
         }
       },
@@ -1356,9 +1452,37 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.48,
-            4.7,
+            1.49,
+            4.6,
             5.25
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Finn Dahmen",
+            "Yannik Keitel",
+            "Juma Bah",
+            "Calvin Brackelmann",
+            "Alexis Claude-Maurice",
+            "Marius Wolf",
+            "Hennes Behrens",
+            "Anton Kade",
+            "Fabian Rieder",
+            "Han-Noah Massengo",
+            "Michael Gregoritsch"
+          ],
+          "away": [
+            "Nahuel Nicolas Noll",
+            "Tjark Scheller",
+            "Felix Götze",
+            "Jonah Sticker",
+            "Tom Baack",
+            "Jano Horst",
+            "Stefano Marino",
+            "Raphael Obermair",
+            "Santiago Castaneda",
+            "Deniz Zeitler",
+            "Steffen Tigges"
           ]
         }
       },
@@ -1418,9 +1542,37 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.0,
-            3.7,
-            3.2
+            2.15,
+            3.65,
+            2.95
+          ]
+        },
+        "lineups": {
+          "home": [
+            "Fabio Gruber",
+            "Lee Jae-Sung",
+            "Phillip Tietz",
+            "Phillipp Mwene",
+            "Silvan Widmer",
+            "Danny da Costa",
+            "Eric Martel",
+            "Robin Zentner",
+            "Stefan Posch",
+            "Nadiem Amiri",
+            "Sheraldo Becker"
+          ],
+          "away": [
+            "Ron-Robert Zieler",
+            "Tom Krauss",
+            "Luka Lochoshvili",
+            "Jahmai Simpson-Pusey",
+            "Borna Sosa",
+            "Sebastian Sebulonsen",
+            "Ísak Jóhannesson",
+            "Paul Okon-Engstler",
+            "Mikey Moore",
+            "Ragnar Ache",
+            "Said El Mala"
           ]
         }
       },
@@ -1485,10 +1637,38 @@
             4.4
           ]
         },
+        "lineups": {
+          "home": [
+            "Nicolas Kristof",
+            "Maximilian Rohr",
+            "Lukas Finn Pinckert",
+            "Lasse Günther",
+            "Luca Sirch",
+            "Francis-Ikechukwu Onyeka",
+            "Lukasz Poreba",
+            "Felix Keidel",
+            "Noel Futkeu",
+            "Tom Zimmerschied",
+            "Lukas Petkov"
+          ],
+          "away": [
+            "Sander Tangvik",
+            "Mario Vuskovic",
+            "Sebastiaan Bornauw",
+            "Jordan Torunarigha",
+            "Martin Adeline",
+            "Zakaria El Ouahdi",
+            "David Møller Wolfe",
+            "Albert Grønbaek",
+            "Nicolás Capaldo",
+            "Patson Daka",
+            "Alexander Røssing-Lelesiit"
+          ]
+        },
         "weather": {
           "city": "Spiesen-Elversberg",
-          "temp": 8.6,
-          "wind": 19.5,
+          "temp": 8.7,
+          "wind": 17.9,
           "rain": 0.0
         }
       },
@@ -1534,7 +1714,7 @@
         0.23768454269853165,
         0.3078438248168388
       ],
-      "threshold": 0.55
+      "threshold": 0.5
     },
     {
       "name": "RB Leipzig – Borussia Dortmund",
@@ -1609,9 +1789,9 @@
         "teams": "Brentford – Newcastle United",
         "score": [
           1,
-          1
+          4
         ],
-        "minute": 45,
+        "minute": 69,
         "lineups": {
           "home": [
             "Caoimhín Kelleher",
@@ -1669,15 +1849,15 @@
             "n": 10
           }
         ],
-        "over": 0.7125385936869373,
-        "both": 1.0000000000000002,
-        "score": "1:1",
-        "exact": 0.28746140631306283
+        "over": 1.0,
+        "both": 1.0,
+        "score": "1:4",
+        "exact": 0.5589038759450939
       },
       "p": [
-        0.3777302073823192,
-        0.4047886523638474,
-        0.2174811402538333
+        0.00038494042195044654,
+        0.004102626969341737,
+        0.995512432608708
       ],
       "threshold": 0.55
     },
@@ -1700,8 +1880,8 @@
         },
         "weather": {
           "city": "Bournemouth",
-          "temp": 9.5,
-          "wind": 24.5,
+          "temp": 8.6,
+          "wind": 20.2,
           "rain": 0.18
         }
       },
@@ -1762,8 +1942,8 @@
           "book": "DraftKings",
           "odds": [
             1.87,
-            3.5,
-            4.4
+            3.35,
+            4.7
           ]
         }
       },
@@ -1823,15 +2003,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.22,
-            7.0,
-            11.0
+            1.2,
+            7.5,
+            12.0
           ]
         },
         "weather": {
           "city": "Manchester",
           "temp": 8.4,
-          "wind": 11.2,
+          "wind": 10.4,
           "rain": 0.0
         }
       },
@@ -1952,9 +2132,9 @@
         "teams": "Birmingham City – West Ham United",
         "score": [
           0,
-          1
+          2
         ],
-        "minute": 45,
+        "minute": 69,
         "lineups": {
           "home": [
             "James Beadle",
@@ -1985,8 +2165,8 @@
         },
         "weather": {
           "city": "Birmingham",
-          "temp": 7.7,
-          "wind": 13.0,
+          "temp": 7.8,
+          "wind": 11.9,
           "rain": 0.0
         }
       },
@@ -2018,15 +2198,15 @@
             "n": 10
           }
         ],
-        "over": 0.4012430437177793,
-        "both": 0.5617650075350508,
-        "score": "0:1",
-        "exact": 0.25157855305975646
+        "over": 0.47481253293256376,
+        "both": 0.3195493637954123,
+        "score": "0:2",
+        "exact": 0.5251874670674362
       },
       "p": [
-        0.1321347317841697,
-        0.25883649069300857,
-        0.6090287775228213
+        0.005651519135014266,
+        0.040232923576264276,
+        0.9541155572887217
       ],
       "threshold": 0.55
     },
@@ -2041,9 +2221,9 @@
         "teams": "Bristol City – Cardiff City",
         "score": [
           1,
-          1
+          3
         ],
-        "minute": 45,
+        "minute": 71,
         "lineups": {
           "home": [
             "Bradley Collins",
@@ -2074,8 +2254,8 @@
         },
         "weather": {
           "city": "Bristol",
-          "temp": 9.0,
-          "wind": 14.0,
+          "temp": 8.9,
+          "wind": 11.9,
           "rain": 0.03
         }
       },
@@ -2107,15 +2287,15 @@
             "n": 10
           }
         ],
-        "over": 0.7877520261732573,
-        "both": 1.0000000000000007,
-        "score": "1:1",
-        "exact": 0.21224797382674304
+        "over": 1.0000000000000002,
+        "both": 1.0000000000000002,
+        "score": "1:3",
+        "exact": 0.5197307216863664
       },
       "p": [
-        0.3170080288701185,
-        0.3601910788575583,
-        0.3228008922723229
+        0.0033212300404029116,
+        0.02846056246623303,
+        0.968218207493364
       ],
       "threshold": 0.55
     },
@@ -2132,7 +2312,7 @@
           1,
           1
         ],
-        "minute": 45,
+        "minute": 71,
         "lineups": {
           "home": [
             "Lukas Jensen",
@@ -2140,12 +2320,12 @@
             "Caleb Taylor",
             "Jordi Osei-Tutu",
             "Mark Sykes",
-            "Luke Cundle",
-            "Jenson Metcalfe",
             "Casper de Norre",
-            "Lyndon Dykes",
+            "Jenson Metcalfe",
+            "Luke Cundle",
+            "Camiel Neghli",
             "Taïryk Arconte",
-            "Camiel Neghli"
+            "Lyndon Dykes"
           ],
           "away": [
             "Arthur Okonkwo",
@@ -2163,7 +2343,7 @@
         },
         "weather": {
           "city": "London",
-          "temp": 8.5,
+          "temp": 8.4,
           "wind": 12.2,
           "rain": 0.1
         }
@@ -2196,15 +2376,15 @@
             "n": 10
           }
         ],
-        "over": 0.7265582519066587,
-        "both": 0.9999999999999993,
+        "over": 0.4215952995230118,
+        "both": 1.0000000000000007,
         "score": "1:1",
-        "exact": 0.27344174809334065
+        "exact": 0.5784047004769882
       },
       "p": [
-        0.3297400695199458,
-        0.4002540877394329,
-        0.27000584274062134
+        0.20489895753795154,
+        0.6223156202907334,
+        0.17278542217131534
       ],
       "threshold": 0.55
     },
@@ -2219,9 +2399,9 @@
         "teams": "Swansea City – Preston North End",
         "score": [
           1,
-          0
+          1
         ],
-        "minute": 45,
+        "minute": 71,
         "lineups": {
           "home": [
             "Lawrence Vigouroux",
@@ -2252,8 +2432,8 @@
         },
         "weather": {
           "city": "Swansea",
-          "temp": 8.8,
-          "wind": 21.6,
+          "temp": 9.0,
+          "wind": 20.9,
           "rain": 0.0
         }
       },
@@ -2285,15 +2465,15 @@
             "n": 10
           }
         ],
-        "over": 0.41961945228786396,
-        "both": 0.4753374578934069,
-        "score": "1:0",
-        "exact": 0.23851255385430245
+        "over": 0.4540266888912746,
+        "both": 0.9999999999999996,
+        "score": "1:1",
+        "exact": 0.5459733111087253
       },
       "p": [
-        0.730747077420804,
-        0.19641130979393534,
-        0.07284161278526045
+        0.22499534811601124,
+        0.5965968658784526,
+        0.1784077860055364
       ],
       "threshold": 0.55
     },
@@ -2308,9 +2488,9 @@
         "teams": "Watford – Bolton Wanderers",
         "score": [
           3,
-          1
+          2
         ],
-        "minute": 45,
+        "minute": 71,
         "lineups": {
           "home": [
             "Federico Ravaglia",
@@ -2368,15 +2548,15 @@
             "n": 10
           }
         ],
-        "over": 0.9999999999999999,
-        "both": 0.9999999999999999,
-        "score": "3:1",
-        "exact": 0.24090964487220973
+        "over": 0.9999999999999996,
+        "both": 0.9999999999999996,
+        "score": "3:2",
+        "exact": 0.5482834051890423
       },
       "p": [
-        0.9145003164238235,
-        0.06765421165753632,
-        0.017845471918639902
+        0.8064890935059172,
+        0.16704676524492218,
+        0.0264641412491601
       ],
       "threshold": 0.55
     },
@@ -2392,15 +2572,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.55,
-            3.5,
-            2.7
+            2.65,
+            3.45,
+            2.65
           ]
         },
         "weather": {
           "city": "Burnley",
-          "temp": 7.8,
-          "wind": 5.8,
+          "temp": 7.7,
+          "wind": 9.0,
           "rain": 0.0
         }
       },
@@ -2460,15 +2640,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.4,
-            3.3,
-            3.0
+            2.3,
+            3.35,
+            3.15
           ]
         },
         "weather": {
           "city": "Derby",
-          "temp": 8.2,
-          "wind": 9.0,
+          "temp": 8.3,
+          "wind": 8.6,
           "rain": 0.0
         }
       },
@@ -2528,15 +2708,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.43,
-            4.8,
-            7.5
+            1.44,
+            4.7,
+            7.0
           ]
         },
         "weather": {
           "city": "Middlesbrough",
           "temp": 8.8,
-          "wind": 9.7,
+          "wind": 6.8,
           "rain": 0.0
         }
       },
@@ -2603,7 +2783,7 @@
         },
         "weather": {
           "city": "Norwich",
-          "temp": 9.8,
+          "temp": 9.6,
           "wind": 11.9,
           "rain": 0.0
         }
@@ -2664,10 +2844,16 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.57,
-            4.6,
-            5.25
+            1.5,
+            4.8,
+            5.75
           ]
+        },
+        "weather": {
+          "city": "Southampton",
+          "temp": 9.8,
+          "wind": 17.6,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -2734,7 +2920,7 @@
         "weather": {
           "city": "Wrexham",
           "temp": 7.6,
-          "wind": 13.0,
+          "wind": 11.9,
           "rain": 0.0
         }
       },
@@ -2784,11 +2970,11 @@
     }
   ],
   "leagues": [
+    "pt.1",
     "fr.1",
     "nl.1",
     "it.1",
     "es.1",
-    "pt.1",
     "de.1",
     "en.1",
     "en.2"
