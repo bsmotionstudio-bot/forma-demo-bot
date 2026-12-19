@@ -2193,251 +2193,30 @@
           ]
         }
       },
-      "stake": 10000
+      "stake": 10000,
+      "actual": 1,
+      "result": "1:1",
+      "closed": "2026-12-19",
+      "ret": 0
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T23:06:00+01:00",
+  "updated": "2026-12-19T23:34:12+01:00",
   "paused": false,
-  "reasons": {
-    "Mecz już na kuponie": 1
-  },
+  "reasons": {},
   "errors": [],
   "offers": 0,
-  "events": [
-    {
-      "name": "Arouca – Casa Pia",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Arouca",
-        "away": "Casa Pia",
-        "start": "21:30",
-        "state": "in",
-        "teams": "Arouca – Casa Pia",
-        "eventId": "401885364",
-        "observed": "2026-12-19T23:05:59+01:00",
-        "stats": {
-          "shots": [
-            18.0,
-            9.0
-          ],
-          "target": [
-            4.0,
-            4.0
-          ],
-          "possession": [
-            71.5,
-            28.5
-          ],
-          "corners": [
-            7.0,
-            3.0
-          ],
-          "fouls": [
-            10.0,
-            9.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 71,
-        "summaryState": "missing",
-        "lineups": {
-          "home": [
-            "Ignacio De Arruabarrena",
-            "José Fontán",
-            "Javi Sánchez",
-            "Orest Lebedenko",
-            "Leo Shahar",
-            "Lee Hyun-Ju",
-            "Taichi Fukui",
-            "Espen Van Ee",
-            "Barbero",
-            "Gabrijel Rukavina",
-            "Alfonso Trezza"
-          ],
-          "away": [
-            "Patrick Sequeira",
-            "David Sousa",
-            "Kaly",
-            "Pedro Rosas",
-            "André Geraldes",
-            "João Rêgo",
-            "Lawrence Ofori",
-            "Silvi Clua",
-            "Cassiano",
-            "Mohamed Salah El Boukammiri",
-            "Jeremy Livolant"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Arouca",
-      "away": "Casa Pia",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 4,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 9,
-                "ga": 9
-              },
-              {
-                "n": 14,
-                "points": 22,
-                "gf": 16,
-                "ga": 12
-              },
-              {
-                "n": 14,
-                "points": 22,
-                "gf": 16,
-                "ga": 12
-              }
-            ],
-            "venue": {
-              "n": 6,
-              "points": 13,
-              "gf": 9,
-              "ga": 3
-            },
-            "gap": 8,
-            "load": 2,
-            "opposition": 1.29,
-            "clean": 5
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 3,
-                "gf": 4,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 10,
-                "gf": 9,
-                "ga": 13
-              },
-              {
-                "n": 14,
-                "points": 10,
-                "gf": 9,
-                "ga": 24
-              },
-              {
-                "n": 14,
-                "points": 10,
-                "gf": 9,
-                "ga": 24
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 9,
-              "gf": 7,
-              "ga": 7
-            },
-            "gap": 6,
-            "load": 2,
-            "opposition": 1.4,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.124,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "R",
-              "P",
-              "W"
-            ],
-            "gf": 9,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "R",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.26318518518518524,
-          0.19000000000000003
-        ],
-        "over": 0.36439958105404313,
-        "both": 0.9999999999999998,
-        "score": "1:1",
-        "exact": 0.635600418945957
-      },
-      "p": [
-        0.19597098488718254,
-        0.6677832828038539,
-        0.1362457323089636
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "explanation": {
-        "support": [
-          "Różnica względem progu +11.8 p.p."
-        ],
-        "risks": [
-          "Brak pogody"
-        ]
-      }
-    }
-  ],
+  "events": [],
   "leagues": [
-    "it.1",
-    "de.1",
+    "pt.1",
     "nl.1",
     "es.1",
-    "en.1",
+    "de.1",
     "fr.1",
-    "en.2",
-    "pt.1"
+    "en.1",
+    "it.1",
+    "en.2"
   ],
   "cap": 15000,
   "external": false,
@@ -2658,7 +2437,9 @@
         "both": 0.42284202009959443,
         "score": "1:0",
         "exact": 0.1457017807377259
-      }
+      },
+      "actual": 1,
+      "result": "1:1"
     },
     {
       "league": "es.1",
@@ -3617,23 +3398,23 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 32,
-      "misses": 15,
+      "n": 33,
+      "misses": 16,
       "confidentMisses": 0,
-      "brier": 0.64997
+      "brier": 0.65367
     },
     "live": {
-      "n": 20,
-      "misses": 10,
+      "n": 21,
+      "misses": 11,
       "confidentMisses": 3,
-      "brier": 0.58548
+      "brier": 0.60173
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 9,
-        "base": 0.695766,
-        "candidate": 0.725698
+        "n": 10,
+        "base": 0.703403,
+        "candidate": 0.730533
       }
     }
   },
@@ -3667,39 +3448,39 @@
   "review": {
     "groups": {
       "pre": {
-        "n": 32,
-        "miss": 15,
-        "confidence": 0.45954859209583543
+        "n": 33,
+        "miss": 16,
+        "confidence": 0.4590412568190721
       },
       "live": {
-        "n": 30,
-        "miss": 12,
-        "confidence": 0.6922511559946068
+        "n": 31,
+        "miss": 13,
+        "confidence": 0.6885619355331167
       },
       "ticket": {
-        "n": 28,
+        "n": 29,
+        "miss": 10,
+        "confidence": 0.7189543265520725
+      },
+      "leading": {
+        "n": 21,
+        "miss": 7,
+        "confidence": 0.7762675402646082
+      },
+      "early": {
+        "n": 16,
         "miss": 9,
-        "confidence": 0.723992505297203
+        "confidence": 0.6113364641650304
       },
       "high": {
         "n": 16,
         "miss": 5,
         "confidence": 0.8093142456780198
       },
-      "early": {
-        "n": 15,
-        "miss": 8,
-        "confidence": 0.6135665403301382
-      },
       "skipped": {
         "n": 4,
         "miss": 3,
         "confidence": 0.42817232477666095
-      },
-      "leading": {
-        "n": 20,
-        "miss": 6,
-        "confidence": 0.7861866511934179
       },
       "late": {
         "n": 15,
@@ -3707,11 +3488,40 @@
         "confidence": 0.7709357716590755
       }
     },
-    "pairs": 30,
+    "pairs": 31,
     "better": 21,
-    "worse": 9,
+    "worse": 10,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2026-12-19",
+        "home": "Arouca",
+        "away": "Casa Pia",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.4428065279626449,
+          "error": 0.772139
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.577885321688415,
+          "error": 0.926736,
+          "minute": 12
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.577885321688415,
+          "error": 0.926736
+        },
+        "notes": [
+          "Różnica względem progu +2.8 p.p.",
+          "Typowana drużyna prowadzi",
+          "Brak pogody",
+          "Dom i wyjazd · różnica pkt/mecz -0.88"
+        ],
+        "reason": "Próg i warunki symulacji spełnione"
+      },
       {
         "date": "2026-12-19",
         "home": "Alverca",
@@ -4482,13 +4292,13 @@
   },
   "dashboard": {
     "account": {
-      "equity": 60025,
-      "held": 10000,
+      "equity": 50025,
+      "held": 0,
       "cash": 50025,
-      "reserve": 15007,
-      "available": 35018
+      "reserve": 12507,
+      "available": 37518
     },
-    "drawdown": 0.39975,
+    "drawdown": 0.49975,
     "groups": {
       "AKO": {
         "n": 4,
@@ -4515,22 +4325,22 @@
         "staked": 20000
       },
       "Single": {
-        "n": 20,
+        "n": 21,
         "won": 15,
-        "net": 25,
-        "staked": 235000
+        "net": -9975,
+        "staked": 245000
       },
       "LIVE": {
-        "n": 22,
-        "won": 15,
-        "net": -19975,
-        "staked": 255000
-      },
-      "Kurs modelowy": {
         "n": 23,
         "won": 15,
         "net": -29975,
         "staked": 265000
+      },
+      "Kurs modelowy": {
+        "n": 24,
+        "won": 15,
+        "net": -39975,
+        "staked": 275000
       },
       "Kurs < 1,30": {
         "n": 8,
@@ -4539,10 +4349,10 @@
         "staked": 100000
       },
       "Kurs 1,30–1,99": {
-        "n": 14,
+        "n": 15,
         "won": 9,
-        "net": -4075,
-        "staked": 155000
+        "net": -14075,
+        "staked": 165000
       }
     },
     "days": {
@@ -4550,14 +4360,14 @@
         "placed": 25,
         "staked": 285000,
         "won": 15,
-        "lost": 9,
+        "lost": 10,
         "refund": 0,
-        "net": -39975,
-        "turnover": 275000,
+        "net": -49975,
+        "turnover": 285000,
         "returned": 235025,
-        "forecasts": 32,
+        "forecasts": 33,
         "hits": 17,
-        "equity": 60025
+        "equity": 50025
       }
     },
     "issues": []
