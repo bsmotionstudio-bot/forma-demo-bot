@@ -123,12 +123,31 @@ function ticket(b){
  (b.legs||[b]).slice().sort((a,b)=>a.kick.localeCompare(b.kick)).map(l=>'<div class="leg"><small>'+esc(l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16))+'</small><div><small>'+esc(divisions[l.league]||'Piłka nożna')+'</small><b>'+esc(l.home+' – '+l.away)+'</b><small style="color:var(--accent);font-weight:650">Typ '+pickLabel(l)+(l.result?' · '+esc(l.result)+(l.side===l.actual?' ✓':' ✕'):'')+'</small></div><b>'+Number(l.od).toFixed(2).replace('.',',')+'</b></div>').join('')+
  '<div class="grid">'+tile('Stawka',fmt(b.stake))+tile('Kurs',Number(b.od).toLocaleString('pl-PL',{maximumFractionDigits:5}))+tile(done?'Zwrot':'Możliwy zwrot',fmt(done?b.ret:possible(b)))+'</div><small>'+esc(b.book||'STS')+' · '+esc(when(b.at))+'</small></section>'
 }
+function dailyBoard(){
+ const today=day(),events=todayEvents(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
+ const groups=[[],[],[],[]]
+ for(const b of all())for(const l of b.legs||[b]){
+  if((l.fixture||l.kick.slice(0,10))!==today)continue
+  const e=events.find(x=>x.league===l.league&&x.ctx?.home===l.home&&x.ctx?.away===l.away)
+  const c=e?.ctx,start=l.kick.slice(11,16),playing=c?.state==='in'&&Array.isArray(c.score)
+  const group=l.result?3:playing?0:start>now?1:2
+  const label=[(c?.minute??'')+'′','Start','Brak wyniku','Koniec'][group]
+  const score=l.result||(playing?c.score.join(':'):start)
+  const at=new Date(l.at||b.at).toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
+  const result=l.actual==null?'':l.actual===l.side?' · Trafiony':' · Nietrafiony'
+  const source=l.book||b.book||'Demo'
+  const tag=source.includes('modelowy')?'Kurs modelowy':source
+  const html='<article class="pickRow"><div class="pickTeams"><b>'+esc(l.home)+'</b><b>'+esc(l.away)+'</b></div>'+
+   '<div class="pickScore '+(group===0?'green':'')+'"><strong>'+esc(score)+'</strong><small>'+esc(label)+'</small></div>'+
+   '<div class="pickChoice"><span>'+pickLabel(l)+'</span><b>× '+Number(l.od).toFixed(2).replace('.',',')+'</b></div>'+
+   '<small>Obstawiono o '+esc(at)+' · '+esc(tag)+(b.legs?' · AKO':'')+result+'</small></article>'
+  groups[group].push({start,html})
+ }
+ const stale=Date.now()-Date.parse(robot?.updated)>600000||problem
+ return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2><section class="pickGroup">'+items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')+'</section>':'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
+}
 function personal(){
- let events=todayEvents().filter(e=>e.ctx.state==='in'||e.ctx.state==='pre').sort((a,b)=>Number(b.ctx.state==='in')-Number(a.ctx.state==='in')||Number(Math.max(...(b.p||[0]))>=.55)-Number(Math.max(...(a.p||[0]))>=.55)||a.ctx.start.localeCompare(b.ctx.start))
- let top=events[0]
- return '<div class="between"><h1>Twoje mecze</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+statusText()+
- (top?'<section class="feature"><small>'+(top.ctx.state==='in'?'Trwa mecz':'Mecz dnia')+' · '+esc(divisions[top.league])+'</small>'+matchRow(top)+'</section>':'<section>'+(robot?'Brak nowych spotkań na dziś.':'Pobieranie spotkań…')+'</section>')+
- titleRow('Pozostałe dzisiaj','Terminarz',0)+(events.length>1?'<section>'+events.slice(1).map(matchRow).join('')+'</section>':'')
+ return '<div class="pickBoard"><div class="between"><h1>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+statusText()+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -147,13 +166,9 @@ function insight(e){
 }
 
 function home(){
- let open=all().filter(openB),closed=all().filter(paid),profit=sumB(closed,net),ev=todayEvents(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
- let next=ev.filter(e=>e.ctx.state==='in'||e.ctx.start>now).sort((a,b)=>a.ctx.start.localeCompare(b.ctx.start)).slice(0,5)
- let forecasts=robot?.forecasts||[],settled=forecasts.filter(x=>x.actual!=null)
- return '<h1>Bot FORMA</h1>'+statusText()+(robot?.modelDemo?'<p>Symulacja FORMY · kursy modelowe bez marży. Saldo obejmuje też wcześniejsze kupony.</p>':robot&&!robot.connected?'<p>Bot analizuje mecze. Nowe kupony czekają na połączenie z Betclic.</p>':'')+'<section class="balance"><small>Wolne środki · demo</small><strong>'+(robot?fmt(cashB()):'—')+'</strong><div class="duo">'+tile('W grze',robot?fmt(sumB(open,cost)):'—')+tile('Zysk / strata',robot?gain(profit):'—')+'</div></section>'+
- '<div class="columns"><div>'+titleRow('Aktywne kupony','Wszystkie',8)+(open.slice().reverse().map(ticket).join('')||'<section>'+(robot?'Brak otwartych kuponów.':'Czekamy na dane portfela.')+'</section>')+
- titleRow('Podsumowanie','Statystyki',3)+'<section>'+line('Prognozy dzisiaj',robot?forecasts.filter(f=>f.fixture===day()).length:'—')+line('Kupony dzisiaj',robot?all().filter(b=>b.date===day()).length:'—')+line('Trafność prognoz ogółem',settled.length?pc(settled.filter(f=>f.side===f.actual).length/settled.length):'—')+'</section></div><div>'+
- titleRow('Dziś na boisku','Mecze',0)+'<section>'+(next.map(matchRow).join('')||'<p>Brak nadchodzących spotkań w ostatnim odczycie.</p>')+'</section><h2>Aktywność</h2><section>'+activity()+'</section></div></div>'
+ const open=all().filter(openB)
+ return '<div class="pickBoard"><div class="between"><h1>Portfel demo</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+statusText()+
+ '<section class="walletBrief">'+tile('Wolne środki',robot?fmt(cashB()):'—')+tile('W grze',robot?fmt(sumB(open,cost)):'—')+'</section>'+dailyBoard()+'</div>'
 }
 function activity(){
  if(!robot)return 'Brak danych'

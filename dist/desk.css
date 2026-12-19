@@ -52,3 +52,19 @@ main{padding-top:3px}.columns{display:block}section{padding:15px;border-radius:1
 .event form{display:grid;gap:12px;padding:8px 0}.event form button{color:var(--accent)}
 .event>summary small{font-weight:500}.event>summary b{display:block}
 @media(max-width:480px){h1{font-size:23px}.feature .event>summary b{font-size:16px}}
+
+.pickBoard{max-width:740px;margin:auto;padding-bottom:22px}
+.pickBoard h2{font-size:17px;margin:20px 0 8px}
+.pickBoard h2 small{display:inline;font-size:14px;font-weight:500}
+.pickGroup{padding:0 16px}
+.pickRow,.walletBrief{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 14px}
+.pickRow{padding:16px 0}
+.pickRow+.pickRow{border-top:1px solid var(--line)}
+.pickTeams b{display:block;font-size:16px;line-height:1.45}
+.pickScore{text-align:right}
+.pickScore strong{font-size:21px;line-height:1.2}
+.pickScore small,.pickRow>small{display:block;font-size:12px}
+.pickRow>small,.pickChoice{grid-column:1/-1}
+.pickChoice{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--shade);color:var(--accent);border-radius:10px;padding:8px 11px;font-size:14px;font-weight:600}
+.pickChoice b{white-space:nowrap;font-size:16px}
+.pickBoard .link{min-height:44px}
