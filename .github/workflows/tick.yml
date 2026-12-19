@@ -2,7 +2,7 @@ name: FORMA
 on:
   push:
     branches: [main]
-    paths: ['forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
+    paths: ['forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
   workflow_dispatch:
   schedule:
     - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
@@ -25,6 +25,7 @@ jobs:
           node check.cjs
           python3 test_bot.py
           python3 test_live.py
+          python3 test_learning.py
           python3 bot.py
           git config user.name "forma-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -356,7 +356,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.3 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.9.4 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -440,6 +440,13 @@ if __name__=='__main__':
   stats['available']=sum('n' in s for s in sets)
   stats['expected']=len(sets)
   d['backtest']=stats
+ from forma_learning import learn
+ try:
+  d['learning']=learn(d)
+ except (OSError,ValueError,TypeError,KeyError,EOFError) as exc:
+  print('Learning unavailable',type(exc).__name__)
+  d.pop('learning',None)
+  errors.append('Uczenie · brak pełnych danych')
  from forma_memory import archive
  d["memory"]=archive(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
