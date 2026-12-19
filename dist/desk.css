@@ -129,3 +129,23 @@ section.hit,section.miss{border-color:var(--tone);box-shadow:inset 3px 0 var(--t
 .historyPanel .deck.shelf .pickChoice{padding:5px}
 }
 @media(max-width:359px){.deck.shelf,.deck.shelf .combo .slipMatches{grid-template-columns:1fr}}
+
+.eyebrow{display:block;color:var(--accent);font-size:11px;letter-spacing:.14em;margin-bottom:5px}
+.scout{padding:14px 16px;margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere}
+.scout summary{font-weight:700;cursor:pointer;color:var(--accent);padding:4px 0}
+.scout[open] summary{margin-bottom:14px}
+.meter2{margin:18px 0 8px;font-variant-numeric:tabular-nums}
+.meter2>div:nth-last-child(2){height:7px;background:var(--line);border-radius:8px;margin:6px 0}
+.meter2 i{display:block;height:100%;border-radius:8px}
+@media(max-width:640px){
+.pickBoard h1{font-size:1.42rem;line-height:1.2}
+.pickBoard .between{gap:8px}
+.pickBoard .link{min-height:44px}
+.pickGroup,.ticket,.event{border-radius:18px;box-shadow:0 4px 14px #0001}
+.pickScore{font-size:1.15rem;font-variant-numeric:tabular-nums}
+.pickChoice{border-left:3px solid var(--accent);padding-left:9px}
+.walletBrief{background:linear-gradient(115deg,var(--shade),var(--card));border-radius:18px}
+nav button{min-height:52px}
+.scout{font-size:14px;padding:12px}
+.scout summary{padding:9px 0}
+}

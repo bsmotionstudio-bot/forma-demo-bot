@@ -276,6 +276,8 @@ def demo_group(first,remaining):
   if len(group)==(3 if live else 4):break
  return group
 
+from forma_core import profiles,pressure,risk,summarize,save_reports
+
 def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensemble=None):
  date=now.date().isoformat();at=now.isoformat(timespec='seconds')
  d.setdefault('started',at)
@@ -297,6 +299,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
    ev.update(home=m['team1'],away=m['team2'],action='skip',reason='Brak kwalifikacji')
    by_match[(code,date,m['team1'],m['team2'])]=ev
    events.append(ev)
+   ev['profile']=profiles(past,m,key,ft)
    def reject(reason):
     ev['reason']=reason
     skip(reason)
@@ -310,6 +313,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
     if ctx.get('summaryState') in ('score','minute','state','teams'):
      reject('Niespójne dane LIVE');continue
    if live and not 1<=ctx['minute']<=85:reject('LIVE poza zakresem minut');continue
+   if live:ev['pressure']=pressure(ctx)
    options=list(quotes(feed,code,m,now,ctx))
    if contexts is None and not live and market.get(key(m)):options.append(('Betclic',*market[key(m)],at))
    valid=[]
@@ -362,15 +366,15 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='1.1')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='2.0')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
    picks=[x for x in picks if (x['book'],x['sts'])!=(b['book'],b['sts'])];skip('Niejednoznaczny kurs');continue
-  cash=100000+sum(z.get('ret',0)-z['stake'] for z in bets)
+  cash=risk(bets)['available']
   if cash<10000:
-   for candidate in [b]+picks:by_match[identity(candidate)]['reason']='Wolne saldo poniżej 100 zł'
-   skip('Wolne saldo poniżej 100 zł');break
+   for candidate in [b]+picks:by_match[identity(candidate)]['reason']='Rezerwa 25% · brak 100 zł na nowy kupon'
+   skip('Rezerwa 25% · brak 100 zł na nowy kupon');break
   ctx=b['ctx']
   stake=10000
   if ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
@@ -470,4 +474,7 @@ if __name__=='__main__':
   print('Review unavailable',type(exc).__name__)
   d.pop('review',None)
   errors.append('Raport decyzji niedostępny')
+ dashboard=summarize(d)
+ save_reports(dashboard)
+ d['dashboard']={**dashboard,'days':dict(list(dashboard['days'].items())[:31])}
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

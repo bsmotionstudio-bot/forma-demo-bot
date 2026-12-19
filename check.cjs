@@ -18,6 +18,9 @@ for(let m of read('dist/index.html').matchAll(/<script([^>]*)>(.*?)<\/script>/gs
 ctx.assert=assert
 vm.runInContext(`(async()=>{
  await pull();assert(robot)
+ robot.dashboard={account:{equity:100000,reserve:25000,available:75000},days:{'2026-12-19':{placed:0,won:0,lost:0,refund:0,net:0,turnover:0,returned:0,equity:100000,forecasts:0,hits:0}},groups:{AKO:{n:1,won:0,net:-10000,staked:10000}},issues:[],drawdown:0}
+ go(3);assert($('app').innerHTML.includes('Raporty dzienne'))
+ assert(research2({profile:{teams:[null,null],h2h:[0,0,0]},ctx:{home:'A',away:'B'}}).includes('Brak historii'))
 let ev={ctx:{state:'in',home:'A',away:'B',minute:65,score:[2,1]},metrics:{liveEdge:[.03,-.02,-.01]},prices:{Betclic:[1.5,4,6]},quoted:new Date().toISOString()}
 assert(livePanel(ev).includes('+3,0 p.p.'))
 ev.quoted=new Date(Date.now()-61000).toISOString()

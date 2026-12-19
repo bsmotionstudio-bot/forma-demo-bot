@@ -73,7 +73,7 @@ for letter in 'abcdefghijkl':
 os.environ['AKO']='0'
 d={'bets':[]}
 for _ in range(2):run(d,many,prices,t)
-assert len(d['bets'])==10 and all(b['stake']==10000 for b in d['bets'])
+assert len(d['bets'])==7 and all(b['stake']==10000 for b in d['bets'])
 d={'bets':[]}
 pre={'de.1':{key(m):dict(state='pre',start='20:30',home=m['team1'],away=m['team2'])}}
 for _ in range(2):run(d,{'de.1':z},{},t,False,pre)
@@ -81,7 +81,7 @@ assert len(d['forecasts'])==1 and not d['bets']
 m.update(confirmed=True,score=[1,0])
 run(d,{'de.1':z},{},t)
 assert d['forecasts'][0]['actual']==0
-print('100 PLN, 10 singles, forecasts OK')
+print('100 PLN, 7 singles + reserve, forecasts OK')
 m.pop('score')
 ctx=pre['de.1'][key(m)]
 ctx.update(reference=[1.5,4,6],observed=t.isoformat(),event='1234')
