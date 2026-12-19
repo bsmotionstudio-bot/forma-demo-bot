@@ -119,3 +119,9 @@ for side,ret in [(0,0),(1,20125),(2,0)]:
  for _ in range(2):settle(slip,{'en.2':[row]},row['date'])
  assert slip['ret']==ret
 print('FT OK')
+
+def choice(i,state='pre',p=.86):
+ return dict(book='FORMA · kurs modelowy',league=str(i),sts=str(i),home=str(i),away='Other',fixture='2026-12-19',ctx=dict(state=state),p=[p,1-p,0])
+assert len(demo_group(choice(0),[choice(i) for i in range(1,6)]))==4
+assert len(demo_group(choice(0,'in'),[choice(i,'in') for i in range(1,6)]))==3
+assert len(demo_group(choice(0,'in'),[choice(1),choice(0,'in'),choice(2,'in',.56)]))==1

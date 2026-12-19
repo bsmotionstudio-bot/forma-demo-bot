@@ -255,6 +255,18 @@ def quotes(feed,code,m,now,ctx):
    if isinstance(odds,list) and len(odds)==3 and all(type(x) in (float,int) and 1<x<1000 for x in odds):yield r['book'],str(r['id']),odds,t,r['at']
   except (ValueError,TypeError,KeyError):continue
 
+def demo_group(first,remaining):
+ live=first['ctx'].get('state')=='in'
+ group=[first]
+ for x in remaining:
+  if x['book']!=first['book'] or (x['ctx'].get('state')=='in')!=live:continue
+  if x['league'] in {y['league'] for y in group}:continue
+  if any(identity(x)==identity(y) or x['sts']==y['sts'] for y in group):continue
+  if math.prod(max(y['p']) for y in group+[x])<.50:continue
+  group.append(x)
+  if len(group)==(3 if live else 4):break
+ return group
+
 def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  date=now.date().isoformat();at=now.isoformat(timespec='seconds')
  d.setdefault('started',at)
@@ -313,7 +325,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
  picks.sort(key=lambda b:-max(b['p']))
  forecasts(d,leagues,events,at)
  cap=15000
- d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.3 beta')
+ d.update(updated=at,paused=paused,reasons=reasons,events=events,leagues=list(leagues),cap=cap,minimum=10000,engine='0.8.4 beta')
  while picks:
   b=picks.pop(0)
   if any(x['book']==b['book'] and x['sts']==b['sts'] for x in picks):
@@ -325,7 +337,9 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False):
   if ctx.get('lineups') and ctx.get('weather') and ctx['weather']['wind']<40 and ctx['weather']['rain']<2:
    stake=min(cash,15000 if max(b['p'])>=.75 else 12500 if max(b['p'])>=.65 else 10000)
   group=[b]
-  if os.getenv('AKO')!='0' and not ctx.get('minute'):
+  if os.getenv('AKO')!='0' and demo and b['book']=='FORMA · kurs modelowy':
+   group=demo_group(b,picks)
+  if len(group)==1 and os.getenv('AKO')!='0' and not ctx.get('minute'):
    eligible=[x for x in picks if x['book']==b['book'] and not x['ctx'].get('minute')
              and identity(x)!=identity(b) and sum(y['book']==x['book'] and y['sts']==x['sts'] for y in picks)==1]
    target=2 if len(eligible)==3 else 3
