@@ -261,11 +261,79 @@
         }
       },
       "stake": 10000
+    },
+    {
+      "name": "Swansea City – Preston North End",
+      "home": "Swansea City",
+      "away": "Preston North End",
+      "fixture": "2026-12-19",
+      "date": "2026-12-19",
+      "at": "2026-12-19T14:12:09+01:00",
+      "kick": "2026-12-19T13:30",
+      "league": "en.2",
+      "sts": "('en.2', '2026-12-19', ('swansea city', 'preston north end'))",
+      "book": "FORMA · kurs modelowy",
+      "quoted": "2026-12-19T14:12:09+01:00",
+      "side": 0,
+      "p": [
+        0.7235193895943427,
+        0.1966304481023163,
+        0.07985016230334038
+      ],
+      "od": 1.38,
+      "version": "Poisson 2 LIVE",
+      "ctx": {
+        "home": "Swansea City",
+        "away": "Preston North End",
+        "start": "13:30",
+        "state": "in",
+        "teams": "Swansea City – Preston North End",
+        "score": [
+          1,
+          0
+        ],
+        "minute": 41,
+        "lineups": {
+          "home": [
+            "Lawrence Vigouroux",
+            "Stephen Welsh",
+            "Ben Cabango",
+            "Josh Tymon",
+            "Joshua Key",
+            "Marko Stamenic",
+            "Stephen Eustáquio",
+            "Elijah Just",
+            "Zan Vipotnik",
+            "Eom Ji-Sung",
+            "Melker Widell"
+          ],
+          "away": [
+            "Lee Nicholls",
+            "Lewis Gibson",
+            "Andrew Hughes",
+            "Odeluga Offiah",
+            "Jordan Thompson",
+            "Greg Docherty",
+            "Thierry Small",
+            "Stanley Mills",
+            "Delano Burgzorg",
+            "Andy Moran",
+            "Alfie Devine"
+          ]
+        },
+        "weather": {
+          "city": "Swansea",
+          "temp": 8.7,
+          "wind": 22.0,
+          "rain": 0.0
+        }
+      },
+      "stake": 12500
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T13:52:17+01:00",
+  "updated": "2026-12-19T14:12:09+01:00",
   "paused": false,
   "reasons": {
     "Poniżej progu modelu": 28
@@ -398,198 +466,6 @@
       "threshold": 0.55
     },
     {
-      "name": "Sassuolo – Parma",
-      "league": "it.1",
-      "ctx": {
-        "home": "Sassuolo",
-        "away": "Parma",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Sassuolo – Parma",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.77,
-            3.5,
-            4.3
-          ]
-        },
-        "weather": {
-          "city": "Reggio Emilia",
-          "temp": 9.1,
-          "wind": 3.6,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "R",
-              "P",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 24,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 7,
-            "ga": 19,
-            "n": 10
-          }
-        ],
-        "over": 0.5201533428467592,
-        "both": 0.5575391275880762,
-        "score": "1:1",
-        "exact": 0.12014785182883975,
-        "venuePoints": [
-          1.14,
-          0.43
-        ]
-      },
-      "p": [
-        0.41331177668779473,
-        0.2539532737223352,
-        0.3327349495898697
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "AC Milan – Como",
-      "league": "it.1",
-      "ctx": {
-        "home": "AC Milan",
-        "away": "Como",
-        "start": "18:00",
-        "state": "pre",
-        "teams": "AC Milan – Como",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.55,
-            3.4,
-            2.55
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 21,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "W",
-              "P"
-            ],
-            "gf": 16,
-            "ga": 7,
-            "n": 10
-          }
-        ],
-        "over": 0.4907359595860826,
-        "both": 0.5305394138268256,
-        "score": "1:1",
-        "exact": 0.12286480608792197,
-        "venuePoints": [
-          2.57,
-          1.62
-        ]
-      },
-      "p": [
-        0.4396342371918919,
-        0.25837867810365506,
-        0.3019870847044532
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "AS Roma – Juventus",
-      "league": "it.1",
-      "ctx": {
-        "home": "AS Roma",
-        "away": "Juventus",
-        "start": "20:45",
-        "state": "pre",
-        "teams": "AS Roma – Juventus",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.05,
-            3.4,
-            3.3
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 16,
-            "ga": 13,
-            "n": 10
-          }
-        ],
-        "over": 0.5937652157020954,
-        "both": 0.5871709570510946,
-        "score": "1:1",
-        "exact": 0.10286823298692126,
-        "venuePoints": [
-          2.71,
-          1.14
-        ]
-      },
-      "p": [
-        0.5455215776010084,
-        0.2227415901340282,
-        0.23173683226496306
-      ],
-      "threshold": 0.55
-    },
-    {
       "name": "Excelsior – AZ Alkmaar",
       "league": "nl.1",
       "ctx": {
@@ -608,8 +484,8 @@
         },
         "weather": {
           "city": "Rotterdam",
-          "temp": 8.6,
-          "wind": 20.9,
+          "temp": 8.7,
+          "wind": 20.2,
           "rain": 0.0
         }
       },
@@ -782,48 +658,237 @@
       "threshold": 0.55
     },
     {
+      "name": "Sassuolo – Parma",
+      "league": "it.1",
+      "ctx": {
+        "home": "Sassuolo",
+        "away": "Parma",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Sassuolo – Parma",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.71,
+            3.55,
+            4.6
+          ]
+        },
+        "weather": {
+          "city": "Reggio Emilia",
+          "temp": 9.2,
+          "wind": 3.1,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "R",
+              "P",
+              "P"
+            ],
+            "gf": 9,
+            "ga": 24,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 7,
+            "ga": 19,
+            "n": 10
+          }
+        ],
+        "over": 0.5201533428467592,
+        "both": 0.5575391275880762,
+        "score": "1:1",
+        "exact": 0.12014785182883975,
+        "venuePoints": [
+          1.14,
+          0.43
+        ]
+      },
+      "p": [
+        0.41331177668779473,
+        0.2539532737223352,
+        0.3327349495898697
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "AC Milan – Como",
+      "league": "it.1",
+      "ctx": {
+        "home": "AC Milan",
+        "away": "Como",
+        "start": "18:00",
+        "state": "pre",
+        "teams": "AC Milan – Como",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.55,
+            3.4,
+            2.55
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 21,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "W",
+              "P"
+            ],
+            "gf": 16,
+            "ga": 7,
+            "n": 10
+          }
+        ],
+        "over": 0.4907359595860826,
+        "both": 0.5305394138268256,
+        "score": "1:1",
+        "exact": 0.12286480608792197,
+        "venuePoints": [
+          2.57,
+          1.62
+        ]
+      },
+      "p": [
+        0.4396342371918919,
+        0.25837867810365506,
+        0.3019870847044532
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "AS Roma – Juventus",
+      "league": "it.1",
+      "ctx": {
+        "home": "AS Roma",
+        "away": "Juventus",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "AS Roma – Juventus",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.05,
+            3.4,
+            3.3
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "P",
+              "W",
+              "R"
+            ],
+            "gf": 16,
+            "ga": 13,
+            "n": 10
+          }
+        ],
+        "over": 0.5937652157020954,
+        "both": 0.5871709570510946,
+        "score": "1:1",
+        "exact": 0.10286823298692126,
+        "venuePoints": [
+          2.71,
+          1.14
+        ]
+      },
+      "p": [
+        0.5455215776010084,
+        0.2227415901340282,
+        0.23173683226496306
+      ],
+      "threshold": 0.55
+    },
+    {
       "name": "Sevilla – Racing Santander",
       "league": "es.1",
       "ctx": {
         "home": "Sevilla",
         "away": "Racing Santander",
         "start": "14:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Sevilla – Racing Santander",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.45,
-            5.0,
-            6.0
-          ]
-        },
+        "score": [
+          0,
+          0
+        ],
+        "minute": 10,
         "lineups": {
           "home": [
             "Odisseas Vlachodimos",
+            "Enrique Salas",
+            "Andrés Castrín",
             "Gabriel Suazo",
             "Juan Iglesias",
-            "Andrés Castrín",
-            "Enrique Salas",
-            "Youssouf Fofana",
             "Jon Guridi",
-            "Felix Correia",
-            "Rubén Vargas",
             "Lucien Agoumé",
-            "Robbie Ure"
+            "Youssouf Fofana",
+            "Robbie Ure",
+            "Felix Correia",
+            "Rubén Vargas"
           ],
           "away": [
             "Julen Agirrezabala",
             "Facundo González",
-            "Jorge Salinas",
             "Pedro Felipe",
             "Jeanuël Belocian",
-            "André Almeida",
-            "Iñigo Vicente",
+            "Jorge Salinas",
             "Sergio Canales",
-            "Iker Luque",
+            "André Almeida",
             "Iván Martín",
-            "Yassir Zabiri"
+            "Yassir Zabiri",
+            "Iñigo Vicente",
+            "Iker Luque"
           ]
         }
       },
@@ -855,19 +920,15 @@
             "n": 10
           }
         ],
-        "over": 0.6116856770382949,
-        "both": 0.6130312961756271,
+        "over": 0.5326625139075772,
+        "both": 0.5528610195133616,
         "score": "1:1",
-        "exact": 0.1023436152085176,
-        "venuePoints": [
-          1.75,
-          0.88
-        ]
+        "exact": 0.11487918007227352
       },
       "p": [
-        0.5101479006361507,
-        0.22578531212946798,
-        0.26406678723438076
+        0.49400928123928667,
+        0.24297643951660614,
+        0.2630142792441074
       ],
       "threshold": 0.55
     },
@@ -890,7 +951,7 @@
         },
         "weather": {
           "city": "Manises",
-          "temp": 21.2,
+          "temp": 21.4,
           "wind": 23.5,
           "rain": 0.0
         }
@@ -951,9 +1012,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.25,
-            3.7,
-            2.15
+            3.4,
+            3.65,
+            2.1
           ]
         }
       },
@@ -1064,6 +1125,322 @@
       "threshold": 0.55
     },
     {
+      "name": "Bayer Leverkusen – Eintracht Frankfurt",
+      "league": "de.1",
+      "ctx": {
+        "home": "Bayer Leverkusen",
+        "away": "Eintracht Frankfurt",
+        "start": "15:30",
+        "state": "pre",
+        "teams": "Bayer Leverkusen – Eintracht Frankfurt",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.42,
+            5.25,
+            5.5
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 24,
+            "ga": 14,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "W",
+              "R",
+              "W",
+              "R"
+            ],
+            "gf": 15,
+            "ga": 17,
+            "n": 10
+          }
+        ],
+        "over": 0.6145030696913882,
+        "both": 0.6063455072430991,
+        "score": "1:1",
+        "exact": 0.100067086566911,
+        "venuePoints": [
+          2.5,
+          1.0
+        ]
+      },
+      "p": [
+        0.5399607431894822,
+        0.22022535323522727,
+        0.23981390357529045
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "FC Augsburg – SC Paderborn 07",
+      "league": "de.1",
+      "ctx": {
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
+        "start": "15:30",
+        "state": "pre",
+        "teams": "FC Augsburg – SC Paderborn 07",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.48,
+            4.7,
+            5.25
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "W",
+              "W",
+              "P"
+            ],
+            "gf": 22,
+            "ga": 22,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "P",
+              "R"
+            ],
+            "gf": 17,
+            "ga": 17,
+            "n": 10
+          }
+        ],
+        "over": 0.6602601118038809,
+        "both": 0.662713940829188,
+        "score": "1:1",
+        "exact": 0.09548426268348892,
+        "venuePoints": [
+          1.71,
+          0.5
+        ]
+      },
+      "p": [
+        0.4587545089346658,
+        0.2232310845847049,
+        0.3180144064806293
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "Mainz – FC Cologne",
+      "league": "de.1",
+      "ctx": {
+        "home": "Mainz",
+        "away": "FC Cologne",
+        "start": "15:30",
+        "state": "pre",
+        "teams": "Mainz – FC Cologne",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.0,
+            3.7,
+            3.2
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 19,
+            "ga": 25,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "R",
+              "P"
+            ],
+            "gf": 15,
+            "ga": 11,
+            "n": 10
+          }
+        ],
+        "over": 0.598836852685368,
+        "both": 0.6205320297658153,
+        "score": "1:1",
+        "exact": 0.10822620383028328,
+        "venuePoints": [
+          0.57,
+          0.33
+        ]
+      },
+      "p": [
+        0.37641599604926096,
+        0.23850004523820276,
+        0.38508395871253565
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "SV Elversberg – Hamburg SV",
+      "league": "de.1",
+      "ctx": {
+        "home": "SV Elversberg",
+        "away": "Hamburg SV",
+        "start": "15:30",
+        "state": "pre",
+        "teams": "SV Elversberg – Hamburg SV",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.65,
+            4.1,
+            4.4
+          ]
+        },
+        "weather": {
+          "city": "Spiesen-Elversberg",
+          "temp": 8.6,
+          "wind": 20.0,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 18,
+            "ga": 20,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "R",
+              "P",
+              "W"
+            ],
+            "gf": 13,
+            "ga": 16,
+            "n": 10
+          }
+        ],
+        "over": 0.5849743842500611,
+        "both": 0.6036187292034718,
+        "score": "1:1",
+        "exact": 0.10928371597380937,
+        "venuePoints": [
+          2.0,
+          0.86
+        ]
+      },
+      "p": [
+        0.45447163248462913,
+        0.23768454269853165,
+        0.3078438248168388
+      ],
+      "threshold": 0.55
+    },
+    {
+      "name": "RB Leipzig – Borussia Dortmund",
+      "league": "de.1",
+      "ctx": {
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "start": "18:30",
+        "state": "pre",
+        "teams": "RB Leipzig – Borussia Dortmund",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.77,
+            4.3,
+            3.55
+          ]
+        }
+      },
+      "prices": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 20,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "P",
+              "W",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 9,
+            "n": 10
+          }
+        ],
+        "over": 0.6138000192566656,
+        "both": 0.6258154509269583,
+        "score": "1:1",
+        "exact": 0.10423612855719049,
+        "venuePoints": [
+          2.5,
+          2.33
+        ]
+      },
+      "p": [
+        0.4588424608949178,
+        0.2317990273472212,
+        0.3093585117578611
+      ],
+      "threshold": 0.55
+    },
+    {
       "name": "Brentford – Newcastle United",
       "league": "en.1",
       "ctx": {
@@ -1074,9 +1451,9 @@
         "teams": "Brentford – Newcastle United",
         "score": [
           1,
-          0
+          1
         ],
-        "minute": 22,
+        "minute": 41,
         "lineups": {
           "home": [
             "Caoimhín Kelleher",
@@ -1134,15 +1511,15 @@
             "n": 10
           }
         ],
-        "over": 0.5616444775374255,
-        "both": 0.5266877687902607,
-        "score": "2:0",
-        "exact": 0.17265343628483298
+        "over": 0.7426920034515475,
+        "both": 0.9999999999999999,
+        "score": "1:1",
+        "exact": 0.2573079965484524
       },
       "p": [
-        0.758948919984756,
-        0.16934359486279568,
-        0.07170748515244811
+        0.3926346401102438,
+        0.38397283328803483,
+        0.22339252660172146
       ],
       "threshold": 0.55
     },
@@ -1165,8 +1542,8 @@
         },
         "weather": {
           "city": "Bournemouth",
-          "temp": 9.9,
-          "wind": 25.2,
+          "temp": 9.8,
+          "wind": 25.6,
           "rain": 0.0
         }
       },
@@ -1407,322 +1784,6 @@
       "threshold": 0.55
     },
     {
-      "name": "Bayer Leverkusen – Eintracht Frankfurt",
-      "league": "de.1",
-      "ctx": {
-        "home": "Bayer Leverkusen",
-        "away": "Eintracht Frankfurt",
-        "start": "15:30",
-        "state": "pre",
-        "teams": "Bayer Leverkusen – Eintracht Frankfurt",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.42,
-            5.25,
-            5.5
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 24,
-            "ga": 14,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "W",
-              "R",
-              "W",
-              "R"
-            ],
-            "gf": 15,
-            "ga": 17,
-            "n": 10
-          }
-        ],
-        "over": 0.6145030696913882,
-        "both": 0.6063455072430991,
-        "score": "1:1",
-        "exact": 0.100067086566911,
-        "venuePoints": [
-          2.5,
-          1.0
-        ]
-      },
-      "p": [
-        0.5399607431894822,
-        0.22022535323522727,
-        0.23981390357529045
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "FC Augsburg – SC Paderborn 07",
-      "league": "de.1",
-      "ctx": {
-        "home": "FC Augsburg",
-        "away": "SC Paderborn 07",
-        "start": "15:30",
-        "state": "pre",
-        "teams": "FC Augsburg – SC Paderborn 07",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.48,
-            4.7,
-            5.25
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "W",
-              "W",
-              "P"
-            ],
-            "gf": 22,
-            "ga": 22,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "P",
-              "R"
-            ],
-            "gf": 17,
-            "ga": 17,
-            "n": 10
-          }
-        ],
-        "over": 0.6602601118038809,
-        "both": 0.662713940829188,
-        "score": "1:1",
-        "exact": 0.09548426268348892,
-        "venuePoints": [
-          1.71,
-          0.5
-        ]
-      },
-      "p": [
-        0.4587545089346658,
-        0.2232310845847049,
-        0.3180144064806293
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "Mainz – FC Cologne",
-      "league": "de.1",
-      "ctx": {
-        "home": "Mainz",
-        "away": "FC Cologne",
-        "start": "15:30",
-        "state": "pre",
-        "teams": "Mainz – FC Cologne",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.0,
-            3.7,
-            3.2
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 19,
-            "ga": 25,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "R",
-              "P"
-            ],
-            "gf": 15,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "over": 0.598836852685368,
-        "both": 0.6205320297658153,
-        "score": "1:1",
-        "exact": 0.10822620383028328,
-        "venuePoints": [
-          0.57,
-          0.33
-        ]
-      },
-      "p": [
-        0.37641599604926096,
-        0.23850004523820276,
-        0.38508395871253565
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "SV Elversberg – Hamburg SV",
-      "league": "de.1",
-      "ctx": {
-        "home": "SV Elversberg",
-        "away": "Hamburg SV",
-        "start": "15:30",
-        "state": "pre",
-        "teams": "SV Elversberg – Hamburg SV",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.65,
-            4.1,
-            4.4
-          ]
-        },
-        "weather": {
-          "city": "Spiesen-Elversberg",
-          "temp": 8.5,
-          "wind": 19.8,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 18,
-            "ga": 20,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "R",
-              "P",
-              "W"
-            ],
-            "gf": 13,
-            "ga": 16,
-            "n": 10
-          }
-        ],
-        "over": 0.5849743842500611,
-        "both": 0.6036187292034718,
-        "score": "1:1",
-        "exact": 0.10928371597380937,
-        "venuePoints": [
-          2.0,
-          0.86
-        ]
-      },
-      "p": [
-        0.45447163248462913,
-        0.23768454269853165,
-        0.3078438248168388
-      ],
-      "threshold": 0.55
-    },
-    {
-      "name": "RB Leipzig – Borussia Dortmund",
-      "league": "de.1",
-      "ctx": {
-        "home": "RB Leipzig",
-        "away": "Borussia Dortmund",
-        "start": "18:30",
-        "state": "pre",
-        "teams": "RB Leipzig – Borussia Dortmund",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.77,
-            4.3,
-            3.55
-          ]
-        }
-      },
-      "prices": {},
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 20,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "P",
-              "W",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "over": 0.6138000192566656,
-        "both": 0.6258154509269583,
-        "score": "1:1",
-        "exact": 0.10423612855719049,
-        "venuePoints": [
-          2.5,
-          2.33
-        ]
-      },
-      "p": [
-        0.4588424608949178,
-        0.2317990273472212,
-        0.3093585117578611
-      ],
-      "threshold": 0.55
-    },
-    {
       "name": "Birmingham City – West Ham United",
       "league": "en.2",
       "ctx": {
@@ -1735,7 +1796,7 @@
           0,
           0
         ],
-        "minute": 21,
+        "minute": 41,
         "lineups": {
           "home": [
             "James Beadle",
@@ -1766,8 +1827,8 @@
         },
         "weather": {
           "city": "Birmingham",
-          "temp": 7.5,
-          "wind": 13.0,
+          "temp": 7.6,
+          "wind": 13.3,
           "rain": 0.0
         }
       },
@@ -1799,15 +1860,15 @@
             "n": 10
           }
         ],
-        "over": 0.35468718227930424,
-        "both": 0.4112856897665999,
-        "score": "1:0",
-        "exact": 0.152448586448589
+        "over": 0.19182285683239267,
+        "both": 0.2688495005665784,
+        "score": "0:0",
+        "exact": 0.22253593903498284
       },
       "p": [
-        0.4602423487700579,
-        0.2896312940673977,
-        0.2501263571625443
+        0.4053555617977723,
+        0.36076964037595294,
+        0.23387479782627468
       ],
       "threshold": 0.55
     },
@@ -1824,7 +1885,7 @@
           0,
           1
         ],
-        "minute": 22,
+        "minute": 41,
         "lineups": {
           "home": [
             "Bradley Collins",
@@ -1856,7 +1917,7 @@
         "weather": {
           "city": "Bristol",
           "temp": 9.0,
-          "wind": 14.4,
+          "wind": 14.8,
           "rain": 0.0
         }
       },
@@ -1888,15 +1949,15 @@
             "n": 10
           }
         ],
-        "over": 0.6787662733752514,
-        "both": 0.6876264574535514,
-        "score": "1:2",
-        "exact": 0.1318147284277262
+        "over": 0.5029491928736881,
+        "both": 0.5676174042804368,
+        "score": "0:1",
+        "exact": 0.18493002332107508
       },
       "p": [
-        0.14778318316997158,
-        0.20819642632263383,
-        0.644020390507395
+        0.10872662422645563,
+        0.21721732586387812,
+        0.6740560499096665
       ],
       "threshold": 0.55
     },
@@ -1913,7 +1974,7 @@
           1,
           1
         ],
-        "minute": 22,
+        "minute": 41,
         "lineups": {
           "home": [
             "Lukas Jensen",
@@ -1977,15 +2038,15 @@
             "n": 10
           }
         ],
-        "over": 0.8590580826848844,
-        "both": 1.0000000000000002,
-        "score": "2:1",
-        "exact": 0.14837529843573544
+        "over": 0.7563264662287726,
+        "both": 0.9999999999999999,
+        "score": "1:1",
+        "exact": 0.24367353377122725
       },
       "p": [
-        0.3829445384267555,
-        0.3111853285255639,
-        0.30587013304768
+        0.3414153187912623,
+        0.38025513025972435,
+        0.2783295509490132
       ],
       "threshold": 0.55
     },
@@ -1999,10 +2060,10 @@
         "state": "in",
         "teams": "Swansea City – Preston North End",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 21,
+        "minute": 41,
         "lineups": {
           "home": [
             "Lawrence Vigouroux",
@@ -2066,15 +2127,15 @@
             "n": 10
           }
         ],
-        "over": 0.37669031525030267,
-        "both": 0.44053924224081764,
+        "over": 0.46229444934000197,
+        "both": 0.5045720444860206,
         "score": "1:0",
-        "exact": 0.13423436292275942
+        "exact": 0.20998047248799465
       },
       "p": [
-        0.41063310667378344,
-        0.2891684619104674,
-        0.3001984314157492
+        0.7235193895943427,
+        0.1966304481023163,
+        0.07985016230334038
       ],
       "threshold": 0.55
     },
@@ -2088,10 +2149,10 @@
         "state": "in",
         "teams": "Watford – Bolton Wanderers",
         "score": [
-          2,
-          0
+          3,
+          1
         ],
-        "minute": 22,
+        "minute": 41,
         "lineups": {
           "home": [
             "Federico Ravaglia",
@@ -2149,15 +2210,15 @@
             "n": 10
           }
         ],
-        "over": 0.8836107165861816,
-        "both": 0.647486608248365,
+        "over": 0.9999999999999992,
+        "both": 0.9999999999999992,
         "score": "3:1",
-        "exact": 0.13447956915149628
+        "exact": 0.21227942030032448
       },
       "p": [
-        0.8705179588149785,
-        0.09143700496017758,
-        0.03804503622484417
+        0.906063838657856,
+        0.0728337961059096,
+        0.02110236523623376
       ],
       "threshold": 0.55
     },
@@ -2181,7 +2242,7 @@
         "weather": {
           "city": "Burnley",
           "temp": 7.9,
-          "wind": 5.4,
+          "wind": 5.0,
           "rain": 0.0
         }
       },
@@ -2248,8 +2309,8 @@
         },
         "weather": {
           "city": "Derby",
-          "temp": 8.1,
-          "wind": 10.8,
+          "temp": 8.2,
+          "wind": 9.7,
           "rain": 0.0
         }
       },
@@ -2379,7 +2440,7 @@
         "weather": {
           "city": "Norwich",
           "temp": 9.8,
-          "wind": 12.2,
+          "wind": 11.9,
           "rain": 0.03
         }
       },
@@ -2446,8 +2507,8 @@
         },
         "weather": {
           "city": "Southampton",
-          "temp": 9.5,
-          "wind": 15.5,
+          "temp": 9.8,
+          "wind": 17.6,
           "rain": 0.0
         }
       },
@@ -2514,7 +2575,7 @@
         },
         "weather": {
           "city": "Wrexham",
-          "temp": 7.5,
+          "temp": 7.6,
           "wind": 13.3,
           "rain": 0.0
         }
@@ -2567,11 +2628,11 @@
   "leagues": [
     "pt.1",
     "fr.1",
-    "it.1",
     "nl.1",
+    "it.1",
     "es.1",
-    "en.1",
     "de.1",
+    "en.1",
     "en.2"
   ],
   "cap": 15000,
