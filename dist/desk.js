@@ -31,6 +31,7 @@ function legTone(l){
 function settlementOrder(){
  return all().filter(paid).sort((a,b)=>a.closed.localeCompare(b.closed))
 }
+let chartSelection=null
 function markSlip(el,i){
  const panel=el.closest?.('.historyPanel')
  if(!panel)return
@@ -38,19 +39,23 @@ function markSlip(el,i){
  panel.classList.toggle('hasFocusSlip',!!active)
  for(const card of panel.querySelectorAll('[data-point]'))card.classList.toggle('focusSlip',card===active)
  const b=i?settlementOrder()[i-1]:null
- panel.querySelector('.slipPreview').textContent=b?b.closed+' · '+(b.legs||[b]).map(l=>l.home+' – '+l.away).join(' • '):''
+ chartSelection=b?winKey(b):null
+ const preview=panel.querySelector('.slipPreview')
+ preview.innerHTML=b?'<div class="between"><b>Kupon '+i+' · '+esc(b.closed)+'</b><button class="link" onclick="markSlip(this,0)">Zamknij</button></div>'+ticket(b):''
 }
 function chartRead(el,event){
  const svg=el.querySelector('svg'),r=svg.getBoundingClientRect()
  const pts=JSON.parse(el.dataset.values),last=pts.length-1
  let i=Number(el.getAttribute('aria-valuenow'))
- if(event.key){
+ if(Number.isInteger(event.point))i=event.point
+ else if(event.key){
   if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key))return
   event.preventDefault()
   i=event.key==='Home'?0:event.key==='End'?last:i+(['ArrowRight','ArrowUp'].includes(event.key)?1:-1)
  }else i=Math.round(((event.clientX-r.left)/r.width*480-10)*last/460)
  i=Math.min(last,Math.max(0,i))
- markSlip(el,i)
+ if(el.getAttribute('data-preview')!==String(i)||!chartSelection)markSlip(el,i)
+ el.setAttribute('data-preview',i)
  const point=svg.querySelector('polyline').points.getItem(i)
  const dot=svg.querySelector('circle')
  dot.setAttribute('cx',point.x);dot.setAttribute('cy',point.y)
@@ -60,7 +65,7 @@ function chartRead(el,event){
 }
 function balanceChart(pts,xy){
  const i=pts.length-1
- return '<div class="balanceChart" tabindex="0" role="slider" aria-label="Kapitał po rozliczeniach" aria-valuemin="0" aria-valuemax="'+i+'" aria-valuenow="'+i+'" aria-valuetext="'+fmt(pts[i])+'" data-values="'+JSON.stringify(pts)+'" onpointerdown="chartRead(this,event)" onpointermove="chartRead(this,event)" onpointerleave="if(event.pointerType===&quot;mouse&quot;)markSlip(this,0)" onblur="markSlip(this,0)" onkeydown="if(event.key===&quot;Escape&quot;)markSlip(this,0);else chartRead(this,event)"><output>Kupon '+i+' · '+fmt(pts[i])+' ('+gain(pts[i]-pts[i-1])+')</output><svg viewBox="0 0 480 105" preserveAspectRatio="none" width="100%" aria-hidden="true"><polyline stroke="var(--accent)" stroke-width="2" fill="none" points="'+xy+'"/><circle cx="470" cy="'+xy.split(' ').pop().split(',')[1]+'" r="4" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/></svg><small>Dotknij wykresu lub przesuń kursor, aby zobaczyć saldo.</small></div>'
+ return '<div class="balanceChart" tabindex="0" role="slider" aria-label="Kapitał po rozliczeniach" aria-valuemin="0" aria-valuemax="'+i+'" aria-valuenow="'+i+'" aria-valuetext="'+fmt(pts[i])+'" data-values="'+JSON.stringify(pts)+'" onpointerdown="chartRead(this,event)" onpointermove="chartRead(this,event)" onkeydown="if(event.key===&quot;Escape&quot;)markSlip(this,0);else chartRead(this,event)"><output>Kupon '+i+' · '+fmt(pts[i])+' ('+gain(pts[i]-pts[i-1])+')</output><svg viewBox="0 0 480 105" preserveAspectRatio="none" width="100%" aria-hidden="true"><polyline stroke="var(--accent)" stroke-width="2" fill="none" points="'+xy+'"/><circle cx="470" cy="'+xy.split(' ').pop().split(',')[1]+'" r="4" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/></svg><small>Wskaż punkt, aby zobaczyć kupon poniżej.</small></div>'
 }
 function performanceB(){
  let z=(robot?.forecasts||[]).filter(f=>f.actual!=null),w=z.filter(f=>f.side===f.actual).length
@@ -446,6 +451,12 @@ function render(){
  $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2?1:page===8?7:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+['Start','Mecze','Bot','Statystyki'][i]+'</button>').join('')
  const expanded=[...document.querySelectorAll?.('main details[open]')||[]].map(d=>d.dataset.match||d.querySelector('summary').textContent)
  $('app').innerHTML=page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
+ if(page!==3)chartSelection=null
+ if(page===3&&chartSelection){
+  const graph=document.querySelector?.('.balanceChart')
+  const point=settlementOrder().findIndex(b=>winKey(b)===chartSelection)+1
+  if(graph&&point)chartRead(graph,{point})
+ }
  if(page===0)list()
  if(page===9){detail();refreshDetail()}
  if(expanded.length)for(let d of document.querySelectorAll('main details'))if(expanded.includes(d.dataset.match||d.querySelector('summary').textContent))d.open=true
