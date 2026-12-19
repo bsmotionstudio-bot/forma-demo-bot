@@ -2,7 +2,7 @@
   "bets": [],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T02:05:25+01:00",
+  "updated": "2026-12-19T02:57:41+01:00",
   "paused": false,
   "reasons": {
     "Mniej niż 8 meczów historii": 24,
@@ -64,6 +64,104 @@
     {
       "name": "FC Augsburg – SC Paderborn 07",
       "league": "de.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "SBV Excelsior – AZ",
+      "league": "nl.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Fortuna Sittard – Sparta Rotterdam",
+      "league": "nl.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "FC Utrecht – SC Heerenveen",
+      "league": "nl.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Leeds United FC – Fulham FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Leeds United – Fulham"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Brighton & Hove Albion FC – Ipswich Town FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Nottingham Forest FC – Everton FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Brentford FC – Newcastle United FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "13:30",
+        "state": "pre",
+        "teams": "Brentford – Newcastle United"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Manchester City FC – Hull City AFC",
+      "league": "en.1",
+      "ctx": {
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Manchester City – Hull City"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Sunderland AFC – Crystal Palace FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "AFC Bournemouth – Coventry City FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "16:00",
+        "state": "pre",
+        "teams": "AFC Bournemouth – Coventry City"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Arsenal FC – Manchester United FC",
+      "league": "en.1",
+      "ctx": {},
+      "prices": {}
+    },
+    {
+      "name": "Liverpool FC – Tottenham Hotspur FC",
+      "league": "en.1",
+      "ctx": {
+        "start": "18:30",
+        "state": "pre",
+        "teams": "Liverpool – Tottenham Hotspur"
+      },
+      "prices": {}
+    },
+    {
+      "name": "Chelsea FC – Aston Villa FC",
+      "league": "en.1",
       "ctx": {},
       "prices": {}
     },
@@ -177,115 +275,17 @@
         0.22988409654680136,
         0.24597536213742577
       ]
-    },
-    {
-      "name": "Leeds United FC – Fulham FC",
-      "league": "en.1",
-      "ctx": {
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Leeds United – Fulham"
-      },
-      "prices": {}
-    },
-    {
-      "name": "Brighton & Hove Albion FC – Ipswich Town FC",
-      "league": "en.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "Nottingham Forest FC – Everton FC",
-      "league": "en.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "Brentford FC – Newcastle United FC",
-      "league": "en.1",
-      "ctx": {
-        "start": "13:30",
-        "state": "pre",
-        "teams": "Brentford – Newcastle United"
-      },
-      "prices": {}
-    },
-    {
-      "name": "Manchester City FC – Hull City AFC",
-      "league": "en.1",
-      "ctx": {
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Manchester City – Hull City"
-      },
-      "prices": {}
-    },
-    {
-      "name": "Sunderland AFC – Crystal Palace FC",
-      "league": "en.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "AFC Bournemouth – Coventry City FC",
-      "league": "en.1",
-      "ctx": {
-        "start": "16:00",
-        "state": "pre",
-        "teams": "AFC Bournemouth – Coventry City"
-      },
-      "prices": {}
-    },
-    {
-      "name": "Arsenal FC – Manchester United FC",
-      "league": "en.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "Liverpool FC – Tottenham Hotspur FC",
-      "league": "en.1",
-      "ctx": {
-        "start": "18:30",
-        "state": "pre",
-        "teams": "Liverpool – Tottenham Hotspur"
-      },
-      "prices": {}
-    },
-    {
-      "name": "Chelsea FC – Aston Villa FC",
-      "league": "en.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "SBV Excelsior – AZ",
-      "league": "nl.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "Fortuna Sittard – Sparta Rotterdam",
-      "league": "nl.1",
-      "ctx": {},
-      "prices": {}
-    },
-    {
-      "name": "FC Utrecht – SC Heerenveen",
-      "league": "nl.1",
-      "ctx": {},
-      "prices": {}
     }
   ],
   "leagues": [
-    "fr.1",
-    "es.1",
     "it.1",
     "de.1",
-    "en.2",
-    "en.1",
+    "nl.1",
     "pt.1",
-    "nl.1"
+    "es.1",
+    "en.1",
+    "en.2",
+    "fr.1"
   ],
   "cap": 2000,
   "external": false
