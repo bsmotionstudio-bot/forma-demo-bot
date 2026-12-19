@@ -1463,88 +1463,16 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-19T17:28:36+01:00",
+  "updated": "2026-12-19T17:34:25+01:00",
   "paused": false,
   "reasons": {
     "Poniżej progu modelu": 9,
-    "Mecz już na kuponie": 7,
+    "Mecz już na kuponie": 11,
     "Wolne saldo poniżej 100 zł": 1
   },
   "errors": [],
   "offers": 0,
   "events": [
-    {
-      "name": "RB Leipzig – Borussia Dortmund",
-      "league": "de.1",
-      "ctx": {
-        "home": "RB Leipzig",
-        "away": "Borussia Dortmund",
-        "start": "18:30",
-        "state": "pre",
-        "teams": "RB Leipzig – Borussia Dortmund",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.83,
-            4.1,
-            3.4
-          ]
-        },
-        "weather": {
-          "city": "Leipzig",
-          "temp": 8.1,
-          "wind": 7.2,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 20,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "P",
-              "W",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "over": 0.6138000192566656,
-        "both": 0.6258154509269583,
-        "score": "1:1",
-        "exact": 0.10423612855719049,
-        "venuePoints": [
-          2.5,
-          2.33
-        ]
-      },
-      "p": [
-        0.4588424608949178,
-        0.2317990273472212,
-        0.3093585117578611
-      ],
-      "threshold": 0.55
-    },
     {
       "name": "AC Milan – Como",
       "league": "it.1",
@@ -1557,8 +1485,8 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.55,
-            3.35,
+            2.6,
+            3.25,
             2.55
           ]
         },
@@ -1724,8 +1652,8 @@
         },
         "weather": {
           "city": "Alverca do Ribatejo",
-          "temp": 13.5,
-          "wind": 30.4,
+          "temp": 13.4,
+          "wind": 27.5,
           "rain": 0.0
         }
       },
@@ -1844,6 +1772,78 @@
       "threshold": 0.55
     },
     {
+      "name": "RB Leipzig – Borussia Dortmund",
+      "league": "de.1",
+      "ctx": {
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "start": "18:30",
+        "state": "pre",
+        "teams": "RB Leipzig – Borussia Dortmund",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.83,
+            4.1,
+            3.4
+          ]
+        },
+        "weather": {
+          "city": "Leipzig",
+          "temp": 8.1,
+          "wind": 8.3,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 20,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "P",
+              "W",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 9,
+            "n": 10
+          }
+        ],
+        "over": 0.6138000192566656,
+        "both": 0.6258154509269583,
+        "score": "1:1",
+        "exact": 0.10423612855719049,
+        "venuePoints": [
+          2.5,
+          2.33
+        ]
+      },
+      "p": [
+        0.4588424608949178,
+        0.2317990273472212,
+        0.3093585117578611
+      ],
+      "threshold": 0.55
+    },
+    {
       "name": "Valencia – Espanyol",
       "league": "es.1",
       "ctx": {
@@ -1856,7 +1856,7 @@
           0,
           2
         ],
-        "minute": 52,
+        "minute": 57,
         "lineups": {
           "home": [
             "Stole Dimitrievski",
@@ -1887,8 +1887,8 @@
         },
         "weather": {
           "city": "Manises",
-          "temp": 20.3,
-          "wind": 19.6,
+          "temp": 20.4,
+          "wind": 16.5,
           "rain": 0.0
         }
       },
@@ -1924,15 +1924,15 @@
             "n": 10
           }
         ],
-        "over": 0.6170503849508415,
-        "both": 0.41832991244745427,
+        "over": 0.5654983581425651,
+        "both": 0.37534485876656964,
         "score": "0:2",
-        "exact": 0.38294961504915814
+        "exact": 0.43450164185743506
       },
       "p": [
-        0.01235081959994992,
-        0.060583978314479196,
-        0.9270652020855703
+        0.008884500369763784,
+        0.05090229830077811,
+        0.9402132013294582
       ],
       "threshold": 0.55
     },
@@ -1955,8 +1955,8 @@
         },
         "weather": {
           "city": "Pamplona",
-          "temp": 10.6,
-          "wind": 1.3,
+          "temp": 10.5,
+          "wind": 8.7,
           "rain": 0.0
         }
       },
@@ -2087,7 +2087,7 @@
           1,
           1
         ],
-        "minute": 45,
+        "minute": 46,
         "lineups": {
           "home": [
             "Stijn van Gassel",
@@ -2119,7 +2119,7 @@
         "weather": {
           "city": "Rotterdam",
           "temp": 9.4,
-          "wind": 19.1,
+          "wind": 17.3,
           "rain": 0.0
         }
       },
@@ -2155,15 +2155,15 @@
             "n": 10
           }
         ],
-        "over": 0.7673763420827073,
-        "both": 0.9999999999999998,
+        "over": 0.7597141267463394,
+        "both": 1.0000000000000002,
         "score": "1:1",
-        "exact": 0.23262365791729264
+        "exact": 0.24028587325366074
       },
       "p": [
-        0.2834041811338595,
-        0.37297484469887715,
-        0.3436209741672633
+        0.28126763140248595,
+        0.3780963441167608,
+        0.34063602448075314
       ],
       "threshold": 0.55
     },
@@ -2186,8 +2186,8 @@
         },
         "weather": {
           "city": "Sittard",
-          "temp": 9.9,
-          "wind": 13.0,
+          "temp": 10.0,
+          "wind": 16.9,
           "rain": 0.05
         }
       },
@@ -2318,7 +2318,7 @@
           1,
           0
         ],
-        "minute": 72,
+        "minute": 76,
         "lineups": {
           "home": [
             "Djordje Petrovic",
@@ -2350,7 +2350,7 @@
         "weather": {
           "city": "Bournemouth",
           "temp": 9.0,
-          "wind": 22.3,
+          "wind": 24.5,
           "rain": 0.73
         }
       },
@@ -2386,15 +2386,15 @@
             "n": 10
           }
         ],
-        "over": 0.12410146928525773,
-        "both": 0.21337213893344653,
+        "over": 0.08179121605782175,
+        "both": 0.17027973628380627,
         "score": "1:0",
-        "exact": 0.5451650606108355
+        "exact": 0.6238459276909616
       },
       "p": [
-        0.8457875198765074,
-        0.13668161467489504,
-        0.017530865448597763
+        0.8686401335792929,
+        0.11957847899613078,
+        0.011781387424576552
       ],
       "threshold": 0.55
     },
@@ -2411,7 +2411,7 @@
           0,
           0
         ],
-        "minute": 65,
+        "minute": 70,
         "lineups": {
           "home": [
             "James Trafford",
@@ -2444,8 +2444,8 @@
       "prices": {},
       "home": "Leeds United",
       "away": "Fulham",
-      "action": "demo",
-      "reason": "Próg i warunki symulacji spełnione",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
       "metrics": {
         "form": [
           {
@@ -2473,27 +2473,17 @@
             "n": 10
           }
         ],
-        "over": 0.025656930899025564,
-        "both": 0.06988306515246764,
+        "over": 0.014387677966970679,
+        "both": 0.04746644991089694,
         "score": "0:0",
-        "exact": 0.5352614285189903
+        "exact": 0.6065306597126334
       },
       "p": [
-        0.24778237742985176,
-        0.5871759233124229,
-        0.16504169925772544
+        0.21278023694617473,
+        0.6438609221935342,
+        0.14335884086029105
       ],
-      "threshold": 0.55,
-      "candidate": {
-        "side": 1,
-        "book": "FORMA · kurs modelowy",
-        "od": 1.7
-      },
-      "ticketAt": "2026-12-19T17:28:36+01:00",
-      "stake": 10000,
-      "combinedOdds": 1.734,
-      "legs": 2,
-      "availableBefore": 40300
+      "threshold": 0.55
     },
     {
       "name": "Manchester City – Hull City",
@@ -2508,7 +2498,7 @@
           1,
           0
         ],
-        "minute": 65,
+        "minute": 70,
         "lineups": {
           "home": [
             "Gianluigi Donnarumma",
@@ -2576,15 +2566,15 @@
             "n": 10
           }
         ],
-        "over": 0.1723748934307032,
-        "both": 0.2953119102812866,
+        "over": 0.12117017684423428,
+        "both": 0.24421625854427445,
         "score": "1:0",
-        "exact": 0.4736805061445896
+        "exact": 0.5500325736023568
       },
       "p": [
-        0.7882048804982547,
-        0.17758291298729112,
-        0.03421220651445359
+        0.8146195590184702,
+        0.16096318012433708,
+        0.02441726085719227
       ],
       "threshold": 0.55
     },
@@ -2608,7 +2598,7 @@
         "weather": {
           "city": "Liverpool",
           "temp": 7.7,
-          "wind": 10.1,
+          "wind": 9.4,
           "rain": 0.0
         }
       },
@@ -2673,7 +2663,7 @@
           2,
           3
         ],
-        "minute": 68,
+        "minute": 73,
         "lineups": {
           "home": [
             "Max Weiß",
@@ -2704,7 +2694,7 @@
         },
         "weather": {
           "city": "Burnley",
-          "temp": 7.0,
+          "temp": 6.9,
           "wind": 4.3,
           "rain": 0.0
         }
@@ -2741,15 +2731,15 @@
             "n": 10
           }
         ],
-        "over": 1.0000000000000002,
-        "both": 1.0000000000000002,
+        "over": 0.9999999999999998,
+        "both": 0.9999999999999998,
         "score": "2:3",
-        "exact": 0.5666995975755001
+        "exact": 0.6447762949684857
       },
       "p": [
-        0.02146708025229785,
-        0.15327532528441387,
-        0.8252575944632885
+        0.01414124998270521,
+        0.13262460759360498,
+        0.8532341424236898
       ],
       "threshold": 0.55
     },
@@ -2766,7 +2756,7 @@
           0,
           1
         ],
-        "minute": 70,
+        "minute": 75,
         "lineups": {
           "home": [
             "Jacob Widell Zetterström",
@@ -2797,7 +2787,7 @@
         },
         "weather": {
           "city": "Derby",
-          "temp": 7.7,
+          "temp": 7.6,
           "wind": 6.8,
           "rain": 0.0
         }
@@ -2834,21 +2824,21 @@
             "n": 10
           }
         ],
-        "over": 0.11680618532399657,
-        "both": 0.27223550411003594,
+        "over": 0.07211576195779122,
+        "both": 0.21205999935242068,
         "score": "0:1",
-        "exact": 0.5574154510577862
+        "exact": 0.6451107101104581
       },
       "p": [
-        0.03225007526068537,
-        0.18474623853744152,
-        0.7830036862018728
+        0.020179806840704802,
+        0.15744502154065754,
+        0.8223751716186376
       ],
       "threshold": 0.55,
       "candidate": {
         "side": 2,
         "book": "FORMA · kurs modelowy",
-        "od": 1.28
+        "od": 1.22
       }
     },
     {
@@ -2864,7 +2854,7 @@
           1,
           0
         ],
-        "minute": 69,
+        "minute": 74,
         "lineups": {
           "home": [
             "Radek Vítek",
@@ -2896,7 +2886,7 @@
         "weather": {
           "city": "Middlesbrough",
           "temp": 8.0,
-          "wind": 7.2,
+          "wind": 7.6,
           "rain": 0.0
         }
       },
@@ -2932,15 +2922,15 @@
             "n": 10
           }
         ],
-        "over": 0.10152023899462641,
-        "both": 0.18372175857439,
+        "over": 0.0639510596905305,
+        "both": 0.1432993032066506,
         "score": "1:0",
-        "exact": 0.5846939876390718
+        "exact": 0.6643880491155539
       },
       "p": [
-        0.864047252091627,
-        0.12275830768866829,
-        0.013194440219704751
+        0.8867262625403316,
+        0.10479218799592654,
+        0.008481549463741989
       ],
       "threshold": 0.55
     },
@@ -2957,7 +2947,7 @@
           2,
           1
         ],
-        "minute": 66,
+        "minute": 71,
         "lineups": {
           "home": [
             "Daniel Grimshaw",
@@ -2988,16 +2978,16 @@
         },
         "weather": {
           "city": "Norwich",
-          "temp": 7.9,
-          "wind": 13.3,
+          "temp": 7.8,
+          "wind": 13.0,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Norwich City",
       "away": "Wolverhampton Wanderers",
-      "action": "demo",
-      "reason": "Próg i warunki symulacji spełnione",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
       "metrics": {
         "form": [
           {
@@ -3025,27 +3015,17 @@
             "n": 10
           }
         ],
-        "over": 0.9999999999999998,
-        "both": 0.9999999999999998,
+        "over": 0.9999999999999997,
+        "both": 0.9999999999999997,
         "score": "2:1",
-        "exact": 0.4824447421085276
+        "exact": 0.5615597848334694
       },
       "p": [
-        0.8008286362051243,
-        0.1688761259846022,
-        0.030295237810273167
+        0.8268458137988135,
+        0.15190993589672264,
+        0.02124425030446354
       ],
-      "threshold": 0.55,
-      "candidate": {
-        "side": 0,
-        "book": "FORMA · kurs modelowy",
-        "od": 1.25
-      },
-      "ticketAt": "2026-12-19T17:28:36+01:00",
-      "stake": 15000,
-      "combinedOdds": 1.25,
-      "legs": 1,
-      "availableBefore": 15300
+      "threshold": 0.55
     },
     {
       "name": "Southampton – Blackburn Rovers",
@@ -3060,7 +3040,7 @@
           3,
           2
         ],
-        "minute": 69,
+        "minute": 74,
         "lineups": {
           "home": [
             "Daniel Peretz",
@@ -3091,16 +3071,16 @@
         },
         "weather": {
           "city": "Southampton",
-          "temp": 9.2,
-          "wind": 16.2,
+          "temp": 9.3,
+          "wind": 17.6,
           "rain": 0.15
         }
       },
       "prices": {},
       "home": "Southampton",
       "away": "Blackburn Rovers",
-      "action": "demo",
-      "reason": "Próg i warunki symulacji spełnione",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
       "metrics": {
         "form": [
           {
@@ -3131,24 +3111,14 @@
         "over": 1.0,
         "both": 1.0,
         "score": "3:2",
-        "exact": 0.5268239279174693
+        "exact": 0.6136710176529332
       },
       "p": [
-        0.8265721623145394,
-        0.1511671756800818,
-        0.022260662005379326
+        0.8540799875391197,
+        0.13140081786009136,
+        0.014519194600789062
       ],
-      "threshold": 0.55,
-      "candidate": {
-        "side": 0,
-        "book": "FORMA · kurs modelowy",
-        "od": 1.21
-      },
-      "ticketAt": "2026-12-19T17:28:36+01:00",
-      "stake": 15000,
-      "combinedOdds": 1.21,
-      "legs": 1,
-      "availableBefore": 30300
+      "threshold": 0.55
     },
     {
       "name": "Wrexham – Queens Park Rangers",
@@ -3163,7 +3133,7 @@
           2,
           0
         ],
-        "minute": 71,
+        "minute": 76,
         "lineups": {
           "home": [
             "Anthony Patterson",
@@ -3194,16 +3164,16 @@
         },
         "weather": {
           "city": "Wrexham",
-          "temp": 6.4,
-          "wind": 4.0,
+          "temp": 6.3,
+          "wind": 3.6,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Wrexham",
       "away": "Queens Park Rangers",
-      "action": "demo",
-      "reason": "Próg i warunki symulacji spełnione",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
       "metrics": {
         "form": [
           {
@@ -3231,34 +3201,24 @@
             "n": 10
           }
         ],
-        "over": 0.37548365559773594,
-        "both": 0.19372736216651934,
+        "over": 0.2931161334537311,
+        "both": 0.14671926151725959,
         "score": "2:0",
-        "exact": 0.6245163444022639
+        "exact": 0.7068838665462688
       },
       "p": [
-        0.9841410454608638,
-        0.014746232244594867,
-        0.0011127222945416851
+        0.9905196342772843,
+        0.008986849051830136,
+        0.0004935166708852935
       ],
-      "threshold": 0.55,
-      "candidate": {
-        "side": 0,
-        "book": "FORMA · kurs modelowy",
-        "od": 1.02
-      },
-      "ticketAt": "2026-12-19T17:28:36+01:00",
-      "stake": 10000,
-      "combinedOdds": 1.734,
-      "legs": 2,
-      "availableBefore": 40300
+      "threshold": 0.55
     }
   ],
   "leagues": [
     "fr.1",
-    "de.1",
     "it.1",
     "pt.1",
+    "de.1",
     "es.1",
     "nl.1",
     "en.1",
@@ -3953,15 +3913,219 @@
     }
   ],
   "minimum": 10000,
-  "engine": "0.9.0 beta",
+  "engine": "0.9.1 beta",
   "matched": 0,
   "provider": "Betclic",
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 21,
-    "live": 11,
-    "skipped": 17,
+    "decisions": 42,
+    "live": 22,
+    "skipped": 38,
     "day": "2026-12-19"
+  },
+  "backtest": {
+    "version": "0.9.1",
+    "at": "2026-12-19T17:33:55.126591+01:00",
+    "leagues": {
+      "de.1": {
+        "n": 1404,
+        "p": {
+          "hits": 685,
+          "brier": 0.61554,
+          "logLoss": 1.02719
+        },
+        "baseline": {
+          "hits": 620,
+          "brier": 0.65207,
+          "logLoss": 1.07824
+        }
+      },
+      "en.1": {
+        "n": 1796,
+        "p": {
+          "hits": 926,
+          "brier": 0.61169,
+          "logLoss": 1.0214
+        },
+        "baseline": {
+          "hits": 777,
+          "brier": 0.64853,
+          "logLoss": 1.07148
+        }
+      },
+      "en.2": {
+        "n": 2733,
+        "p": {
+          "hits": 1249,
+          "brier": 0.63617,
+          "logLoss": 1.05497
+        },
+        "baseline": {
+          "hits": 1191,
+          "brier": 0.65159,
+          "logLoss": 1.07647
+        }
+      },
+      "es.1": {
+        "n": 1792,
+        "p": {
+          "hits": 884,
+          "brier": 0.6156,
+          "logLoss": 1.02653
+        },
+        "baseline": {
+          "hits": 812,
+          "brier": 0.64772,
+          "logLoss": 1.07199
+        }
+      },
+      "fr.1": {
+        "n": 1599,
+        "p": {
+          "hits": 787,
+          "brier": 0.61701,
+          "logLoss": 1.02821
+        },
+        "baseline": {
+          "hits": 669,
+          "brier": 0.65261,
+          "logLoss": 1.07735
+        }
+      },
+      "it.1": {
+        "n": 1799,
+        "p": {
+          "hits": 890,
+          "brier": 0.61605,
+          "logLoss": 1.02745
+        },
+        "baseline": {
+          "hits": 726,
+          "brier": 0.66031,
+          "logLoss": 1.08928
+        }
+      },
+      "nl.1": {
+        "n": 1398,
+        "p": {
+          "hits": 725,
+          "brier": 0.60195,
+          "logLoss": 1.0083
+        },
+        "baseline": {
+          "hits": 597,
+          "brier": 0.65559,
+          "logLoss": 1.08261
+        }
+      },
+      "pt.1": {
+        "n": 1403,
+        "p": {
+          "hits": 752,
+          "brier": 0.59366,
+          "logLoss": 0.99676
+        },
+        "baseline": {
+          "hits": 597,
+          "brier": 0.65293,
+          "logLoss": 1.07778
+        }
+      }
+    },
+    "seasons": {
+      "2020/21": {
+        "n": 2348,
+        "p": {
+          "hits": 1143,
+          "brier": 0.62206,
+          "logLoss": 1.0358
+        },
+        "baseline": {
+          "hits": 947,
+          "brier": 0.65736,
+          "logLoss": 1.08443
+        }
+      },
+      "2021/22": {
+        "n": 2353,
+        "p": {
+          "hits": 1169,
+          "brier": 0.61452,
+          "logLoss": 1.0257
+        },
+        "baseline": {
+          "hits": 1019,
+          "brier": 0.65205,
+          "logLoss": 1.07705
+        }
+      },
+      "2022/23": {
+        "n": 2354,
+        "p": {
+          "hits": 1201,
+          "brier": 0.61055,
+          "logLoss": 1.01922
+        },
+        "baseline": {
+          "hits": 1074,
+          "brier": 0.64389,
+          "logLoss": 1.06536
+        }
+      },
+      "2023/24": {
+        "n": 2289,
+        "p": {
+          "hits": 1137,
+          "brier": 0.61025,
+          "logLoss": 1.01973
+        },
+        "baseline": {
+          "hits": 990,
+          "brier": 0.65354,
+          "logLoss": 1.07977
+        }
+      },
+      "2024/25": {
+        "n": 2289,
+        "p": {
+          "hits": 1122,
+          "brier": 0.61895,
+          "logLoss": 1.03114
+        },
+        "baseline": {
+          "hits": 977,
+          "brier": 0.65381,
+          "logLoss": 1.07962
+        }
+      },
+      "2025/26": {
+        "n": 2291,
+        "p": {
+          "hits": 1126,
+          "brier": 0.61828,
+          "logLoss": 1.03043
+        },
+        "baseline": {
+          "hits": 982,
+          "brier": 0.65464,
+          "logLoss": 1.08157
+        }
+      }
+    },
+    "n": 13924,
+    "p": {
+      "hits": 6898,
+      "brier": 0.61577,
+      "logLoss": 1.027
+    },
+    "baseline": {
+      "hits": 5989,
+      "brier": 0.65252,
+      "logLoss": 1.07793
+    },
+    "matches": 17718,
+    "available": 48,
+    "expected": 48
   }
 }
