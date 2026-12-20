@@ -120,10 +120,10 @@ def strategy(rows,phase,book):
     done=[r for r in rows if r['phase']==phase and r.get('book')==book and 'ret' in r]
     return len(done)>=20 and sum(r['ret']-r['stake'] for r in done[-20:])<0
 
-def wallet(rows):
-    value=100000+sum(r['ret']-r['stake'] for r in rows if 'ret' in r)
+def wallet(rows,initial=100000):
+    value=initial+sum(r['ret']-r['stake'] for r in rows if 'ret' in r)
     held=sum(r.get('stake',0) for r in rows if 'ret' not in r)
-    return dict(value=value,held=held,free=max(0,value//5-held))
+    return dict(value=value,held=held,free=max(0,(value if initial==1000000 else value//5)-held))
 
 def loss(b):
     lost=[]
@@ -137,6 +137,8 @@ def loss(b):
     return dict(at=b['at'],cost=b['stake'],legs=lost)
 
 def process(d,state,leagues,now,settle,paused=False):
+    initial=d.get('initial',100000)
+    sprint=bool(d.get('round'))
     day=now.date().isoformat()
     rows=state.setdefault('rows',[])
     if state.get('day')!=day:state.update(day=day,ticks={})
@@ -175,14 +177,16 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
+        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.5',quoted=e.get('quoted') or d['updated'])
         if paused:reason='Pauza'
+        elif sprint and p[k]<.70:reason='Prognoza poniżej 70%'
         elif not odds:reason='Bez niezależnego kursu'
-        elif key in used:reason='Mecz już w portfelu badawczym'
+        elif key in used:reason='Mecz już na kuponie'
         elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
         elif phase=='in' and (not e.get('pressure') or not w):reason='Za mało danych LIVE'
         elif e.get('evidence',{}).get('blocked') or risks:reason='Ostrzeżenie modelu'
         elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
-        elif edge<.05 or p[k]<.5:reason='Za mała przewaga modelu'
+        elif (not sprint and (edge<.05 or p[k]<.5)) or (sprint and edge<0):reason='Za mała przewaga modelu'
         else:reason='Kandydat'
         r['reason']=reason
         e['lab']=dict(players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
@@ -194,15 +198,16 @@ def process(d,state,leagues,now,settle,paused=False):
             rows.append(r);candidates.append((r,e))
         elif reason=='Kandydat':e['lab']['reason']='Prognoza zapisana'
     for r,e in sorted(candidates,key=lambda x:-x[0]['edge']):
-        a=wallet(rows);c=e['ctx']
+        a=wallet(rows,initial);c=e['ctx']
         level=1
         if c.get('lineups') and c.get('weather'):
             level=2
             if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and r['edge']>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
+        if sprint:stake=20000 if r['p'][r['side']]>=.85 and a['free']>=20000 else 10000
         if 0<stake<=a['free'] and identity(r) not in used:
-            r.update(stake=stake,od=r['odds'][r['side']],reason='Próba badawcza')
+            r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if sprint else 'Próba badawcza')
             used.add(identity(r))
         else:
             r['reason']='Limit ekspozycji'
@@ -211,7 +216,7 @@ def process(d,state,leagues,now,settle,paused=False):
     state['losses']=[loss(b) for b in d['bets'] if b.get('ret')==0]
     trials=[r for r in rows if r.get('stake')]
     failed=[loss(r) for r in trials if r.get('ret')==0]
-    report=dict(account=wallet(rows),samples=sum(not r.get('retry') for r in rows),finished=sum('actual' in r and not r.get('retry') for r in rows),
+    report=dict(account=wallet(rows,initial),samples=sum(not r.get('retry') for r in rows),finished=sum('actual' in r and not r.get('retry') for r in rows),
                 trials=len(trials),stats=stats,losses=state['losses'][-15:][::-1],failed=failed[-10:][::-1],
                 tickets=[{k:r[k] for k in ('name','phase','at','side','book','od','stake','ret') if k in r} for r in trials[-20:][::-1]],
                 reasons=dict(Counter(r['reason'] for r in rows if r['fixture']==day)))

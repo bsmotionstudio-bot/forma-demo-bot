@@ -32,15 +32,15 @@ def historic(rows):
     return [dict(model=k,band=b,n=len(v),confidence=round(c,4),hit=round(h,4),brier=round(s,4))
             for (k,b),v in sorted(groups.items()) for c,h,s in [average(v)]]
 
-def summary(rows):
+def summary(rows,initial=100000):
     paid=[r for r in rows if 'ret' in r]
-    peak=value=100000
+    peak=value=initial
     drop=0
     for r in sorted(paid,key=lambda r:r.get('settled',r['closed'])):
         value+=r['ret']-r['stake']
         peak=max(value,peak)
         drop=max(drop,1-value/peak)
-    return dict(**wallet(rows),n=len(paid),open=len(rows)-len(paid),won=sum(r['ret']>0 for r in paid),
+    return dict(**wallet(rows,initial),n=len(paid),open=len(rows)-len(paid),won=sum(r['ret']>0 for r in paid),
                 staked=sum(r['stake'] for r in paid),drawdown=drop,
                 brier=sum(score(r['p'],r['actual']) for r in paid)/len(paid) if paid else None)
 
@@ -55,6 +55,7 @@ def review(rows):
     return sorted(errors,key=lambda r:(r['closed'],r['at']),reverse=True)
 
 def compare(d,lab,state,leagues,now,settle,paused=False):
+    initial=d.get('initial',100000)
     at=d['updated'];day=at[:10]
     state.setdefault('started',at)
     wallets=state.setdefault('wallets',{k:[] for k in 'BCDEF'})
@@ -86,13 +87,14 @@ def compare(d,lab,state,leagues,now,settle,paused=False):
             if k=='E':side=max(range(3),key=lambda j:p[j]*odds[j])
             edge=p[side]*odds[side]-1
             if edge<(.10 if k=='E' else .05) or p[side]<(.35 if k=='E' else .50):continue
+            if d.get('round') and (p[side]<.70 or x['p'][side]<.70):continue
             if side!=top(e['p']):continue
             key=(day,e['league'],e['home'],e['away'])
             queue.append((edge,key,k,dict(fixture=day,league=e['league'],home=e['home'],away=e['away'],
                 name=e['name'],at=at,phase=phase,side=side,p=p,od=odds[side],book=book,missing=missing,
                 models=x['models'],minute=c.get('minute'),score=c.get('score'))))
     for edge,key,k,r in sorted(queue,key=lambda t:(-t[0],t[1],t[2])):
-        a=wallet(wallets[k]);stake=a['value']//100
+        a=wallet(wallets[k],initial);stake=10000 if d.get('round') else a['value']//100
         if key in used[k] or not 0<stake<=a['free']:continue
         r.update(stake=stake,edge=round(edge,5))
         wallets[k].append(r);used[k].add(key)
@@ -110,7 +112,7 @@ def compare(d,lab,state,leagues,now,settle,paused=False):
     state.setdefault('quality',{}).setdefault(day,{})[at]=dict(checks)
     out={}
     for k,v in allrows.items():
-        out[k]=dict(name=NAMES[k],**summary(v),errors=errors[k][:5],
+        out[k]=dict(name=NAMES[k],**summary(v,initial),errors=errors[k][:5],
                     openBets=[dict(name=r['name'],side=r['side'],stake=r['stake'],od=r['od'],book=r['book']) for r in v if 'ret' not in r])
     d['comparison']=dict(started=state['started'],bots=out,quality=dict(checks),history=state.get('history',[]))
 

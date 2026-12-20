@@ -48,10 +48,10 @@ def pressure(c):
                 direction=0 if index>=.15 else 2 if index<=-.15 else 1,
                 red=s.get('red'),recent=bool(delta))
 
-def risk(bets):
-    equity=100000+sum(b['ret']-b['stake'] for b in bets if b.get('ret') is not None)
+def risk(bets,initial=100000):
+    equity=initial+sum(b['ret']-b['stake'] for b in bets if b.get('ret') is not None)
     held=sum(b['stake'] for b in bets if b.get('ret') is None)
-    reserve=max(0,(equity+3)//4)
+    reserve=0 if initial==1000000 else max(0,(equity+3)//4)
     return dict(equity=equity,held=held,cash=equity-held,reserve=reserve,
                 available=max(0,equity-held-reserve))
 
@@ -90,12 +90,12 @@ def summarize(d):
         if f.get('actual') is None:continue
         row=days[f['fixture']]
         row['forecasts']+=1;row['hits']+=int(f['side']==f['actual'])
-    equity=peak=100000;worst=0
+    equity=peak=d.get('initial',100000);worst=0
     for day in sorted(days):
         equity+=days[day]['net'];peak=max(peak,equity)
         worst=max(worst,(peak-equity)/peak)
         days[day]['equity']=equity
-    account=risk(d['bets'])
+    account=risk(d['bets'],d.get('initial',100000))
     if account['cash']<0 or equity!=account['equity']:problems.append('Niespójne saldo')
     return dict(account=account,drawdown=worst,groups=dict(groups),days=dict(sorted(days.items(),reverse=True)),issues=sorted(set(problems)))
 

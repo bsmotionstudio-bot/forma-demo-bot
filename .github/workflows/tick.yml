@@ -2,7 +2,7 @@ name: FORMA
 on:
   push:
     branches: [main]
-    paths: ['forma_compare.py', 'test_compare.py', 'forma_lab.py', 'test_lab.py', 'forma_core.py', 'test_core.py', 'forma_review.py', 'test_review.py', 'forma_ensemble.py', 'test_ensemble.py', 'forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
+    paths: ['forma_round.py', 'test_round.py', 'forma_compare.py', 'test_compare.py', 'forma_lab.py', 'test_lab.py', 'forma_core.py', 'test_core.py', 'forma_review.py', 'test_review.py', 'forma_ensemble.py', 'test_ensemble.py', 'forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
   workflow_dispatch:
   schedule:
     - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
@@ -23,6 +23,7 @@ jobs:
         run: python3 backtest.py
       - run: |
           node check.cjs
+          python3 test_round.py
           python3 test_core.py
           python3 test_lab.py
           python3 test_compare.py
@@ -34,7 +35,7 @@ jobs:
           python3 bot.py
           git config user.name "forma-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ledger.json comparison.json research.json memory/*.jsonl reports/*.json
+          git add -A -- ledger.json comparison.json research.json memory reports
           if [ -f backtests/0.9.2.json ]; then git add backtests/0.9.2.json backtests/0.9.2.jsonl.gz; fi
           git diff --cached --quiet && exit 0
           git commit -m "Aktualizacja symulacji"

@@ -1,5 +1,5 @@
 let robot=null,problem='',view=0,period=0,newsTab=0
-const all=()=>robot?.bets||[],openB=b=>b.ret==null,paid=b=>!openB(b),sumB=(bs,f)=>bs.reduce((s,b)=>s+f(b),0),cost=b=>b.stake,net=b=>b.ret-b.stake,possible=b=>Math.round(b.stake*b.od),cashB=()=>100000+sumB(all(),b=>(b.ret||0)-b.stake),gain=n=>(n>0?'+':'')+fmt(n)
+const all=()=>robot?.bets||[],openB=b=>b.ret==null,paid=b=>!openB(b),sumB=(bs,f)=>bs.reduce((s,b)=>s+f(b),0),cost=b=>b.stake,net=b=>b.ret-b.stake,possible=b=>Math.round(b.stake*b.od),cashB=()=>(robot?.initial||100000)+sumB(all(),b=>(b.ret||0)-b.stake),gain=n=>(n>0?'+':'')+fmt(n)
 const when=s=>new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})
 function setView(i){view=i;render()}
 function setPeriod(i){period=i;render()}
@@ -69,11 +69,11 @@ function balanceChart(pts,xy){
 }
 function performanceB(){
  let z=(robot?.forecasts||[]).filter(f=>f.actual!=null),w=z.filter(f=>f.side===f.actual).length
- let pts=[100000]
+ let pts=[(robot?.initial||100000)]
  for(let b of settlementOrder())pts.push(pts.at(-1)+net(b))
  let lo=Math.min(...pts),hi=Math.max(...pts)
  let xy=pts.map((v,i)=>[10+460*i/Math.max(1,pts.length-1),90-80*(v-lo)/Math.max(1,hi-lo)].join(',')).join(' ')
- return '<h2>Wyniki prognoz przedmeczowych</h2>'+line('Trafione / rozliczone',w+' / '+z.length)+line('Trafność 1X2',z.length?pc(w/z.length):'—')+'<h2>Kapitał po rozliczeniach</h2>'+line('Start → teraz',fmt(100000)+' → '+fmt(pts.at(-1)))+'<div class="historyPanel">'+(pts.length>1?balanceChart(pts,xy):'<p>Wykres pojawi się po pierwszym rozliczeniu.</p>')+'<div class="slipPreview"></div><h2>Dzisiejsze kupony</h2>'+layoutSwitch()+dailyBoard(true)+'</div>'
+ return '<h2>Wyniki prognoz przedmeczowych</h2>'+line('Trafione / rozliczone',w+' / '+z.length)+line('Trafność 1X2',z.length?pc(w/z.length):'—')+'<h2>Kapitał po rozliczeniach</h2>'+line('Start → teraz',fmt((robot?.initial||100000))+' → '+fmt(pts.at(-1)))+'<div class="historyPanel">'+(pts.length>1?balanceChart(pts,xy):'<p>Wykres pojawi się po pierwszym rozliczeniu.</p>')+'<div class="slipPreview"></div><h2>Dzisiejsze kupony</h2>'+layoutSwitch()+dailyBoard(true)+'</div>'
 }
 const comparisonNames={p:'Poisson',elo:'Elo',dc:'Dixon-Coles',calibrated:'Poisson po kalibracji'}
 function compareModels(r){
@@ -156,7 +156,7 @@ function reportsB(){
  if(!robot)return statusText()
  let daily=''
  for(let i=0;i<7;i++){
- let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=100000+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
+ let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=(robot?.initial||100000)+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
  return comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
@@ -278,7 +278,7 @@ async function pull(manual=false){
  if(!data)throw Error()
  if(!robot||Date.parse(data.updated)>Date.parse(robot.updated))robot=data
  problem=''
- if(previous!==robot)try{localStorage.setItem('forma-last',JSON.stringify(robot))}catch{}
+ if(previous!==robot)try{localStorage.setItem('forma-last-35',JSON.stringify(robot))}catch{}
  }catch{if(id!==requestId)return;problem='Nie udało się odświeżyć dziennika.'}
  await scoreTask
  if(id!==requestId)return
@@ -291,7 +291,8 @@ async function pull(manual=false){
  notify2().catch(()=>{})
  showDemoWins()
 }
-try{let last=JSON.parse(localStorage.getItem('forma-last'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
+try{localStorage.removeItem('forma-last')}catch{}
+try{let last=JSON.parse(localStorage.getItem('forma-last-35'));if(last?.bets&&last.updated){robot=last;problem='Ostatnia kopia'}}catch{}
 let pendingView=false,lastViewMinute=-1
 function refreshView(changed){
  const minute=Math.floor(Date.now()/60000)
@@ -396,7 +397,7 @@ function dailyBoard(stats=false){
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.4 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
+ return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.5 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -497,6 +498,7 @@ function research2(e){
  line('Bezpośrednie · 1 / X / 2',p.h2h.join(' / '))+'<small>Historia ligowa · do 5 bezpośrednich spotkań. Dane porównawcze.</small></details>'
 }
 function budget2(){
+ if(robot?.round)return ''
  if(robot?.lab)return '<p>Portfel główny · tylko rozliczenia. Nowe próby znajdziesz w statystykach.</p>'
  const a=robot?.dashboard?.account
  return a?'<details class="scout"><summary>Na nowe kupony · '+fmt(a.available)+'</summary>'+line('Kapitał demo',fmt(a.equity))+line('Rezerwa 25%',fmt(a.reserve))+'<small>Wolne środki obejmują rezerwę. Minimalna stawka to 100 zł demo.</small></details>':''
@@ -541,7 +543,7 @@ async function notify2(){
 function scout3(e){
  const x=e.lab
  if(!x)return ''
- return '<details class="scout"><summary>Analiza 3.4 · '+esc(x.reason)+'</summary>'+(e.coverage?line('Braki danych',esc(e.coverage.missing.join(', ')||'Brak')):'')+
+ return '<details class="scout"><summary>Analiza 3.5 · '+esc(x.reason)+'</summary>'+(e.coverage?line('Braki danych',esc(e.coverage.missing.join(', ')||'Brak')):'')+
  line('Prognoza badawcza 1 / X / 2',x.p.map(pc).join(' / '))+
  (x.book?line(esc(x.book)+' · przewaga modelu',(100*x.edge).toFixed(1)+'%'):'<small>Brak kursu zewnętrznego</small>')+
  x.players.map(t=>'<h3>'+esc(t.team)+'</h3>'+line('Ustawienie',esc(t.shape||'—'))+
@@ -555,16 +557,16 @@ function lab3(full){
  const x=robot?.lab
  if(!x)return ''
  const a=x.account,labels=['1','X','2']
- const summary='<section class="scout"><small class="eyebrow">BADANIE · ODDZIELNE DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
- '<small>Portfel główny tylko rozlicza kupony. Badanie startuje od 1 000 zł. Kursy ESPN są referencyjne i mogą służyć do symulacji.</small>'
- if(!full)return summary+'<button class="link" onclick="go(3)">Próby i analiza strat →</button></section>'
+ const summary='<section class="scout"><small class="eyebrow">RUNDA 48 H · DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
+ '<small>'+(robot.round?(robot.finished?'Runda zakończona':'Koniec rundy · '+esc(when(robot.ends)))+' · Start 10 000 zł · próg modelu 70% · stawka 100–200 zł.':'Badanie demo')+'</small>'
+ if(!full)return summary+'<button class="link" onclick="go(3)">Wyniki i analiza strat →</button></section>'
  const losses=(list,title)=>'<details class="scout"><summary>'+title+'</summary>'+ (list.map(r=>'<h3>'+esc(when(r.at))+' · −'+fmt(r.cost)+'</h3>'+r.legs.map(l=>'<b>'+esc(l.match)+'</b>'+line('Typ / wynik',labels[l.side]+' / '+esc(l.result))+
  line('Szansa modelu',pc(l.probability))+'<p>'+esc(l.risks.join(' · ')||'Brak zapisanych ostrzeżeń')+'</p>'+
  (l.alternatives.length?'<small>Trafne modele porównawcze · '+esc(l.alternatives.join(', '))+'</small>':'')).join('')).join('')||'Brak strat')+'</details>'
  return summary+line('Rozliczone prognozy',x.finished+' / '+x.samples)+line('Próby',x.trials)+
- '<small>Stawka 1–5% · łącznie do 20% przy otwieraniu. Pierwsza prognoza każdej fazy liczy się do oceny modeli.</small>'+
+ '<small>Kursy ESPN są referencyjne. Pierwsza prognoza każdej fazy liczy się do oceny modeli.</small>'+
  x.tickets.map(t=>'<div class="reading"><b>'+esc(t.name)+'</b><small>'+esc(when(t.at))+' · '+esc(t.book)+' · '+(t.phase==='in'?'LIVE':'przed meczem')+'</small>'+line('Typ '+labels[t.side]+' · kurs '+t.od,fmt(t.stake))+line('Wynik',t.ret==null?'W grze':fmt(t.ret-t.stake))+'</div>').join('')+'</section>'+
- losses(x.losses,'Ostatnie straty · główny')+losses(x.failed,'Ostatnie straty · badanie')+
+ losses(x.failed,'Ostatnie straty')+
  '<details class="scout"><summary>Ocena modeli i decyzje</summary><small>Niższy błąd Briera jest lepszy. Waga 0 oznacza obserwację.</small>'+
  Object.entries(x.stats).map(([phase,models])=>'<h3>'+(phase==='in'?'LIVE':'Przed meczem')+'</h3>'+Object.entries(models).map(([k,m])=>line(esc(k)+' · '+m.n,m.brier+' · waga '+m.weight)).join('')).join('')+
  '<h3>Dzisiejsze zapisy</h3>'+Object.entries(x.reasons).map(([k,v])=>line(esc(k),v)).join('')+'</details>'
@@ -573,10 +575,10 @@ function lab3(full){
 function comparison34(){
  const x=robot?.comparison
  if(!x)return ''
- return '<h2>Porównanie strategii</h2><small>Od '+esc(when(x.started))+' · A zachowuje wcześniejsze próby i zmienne stawki. B–F startują z 1 000 zł i stawiają 1% kapitału demo. Te same mecze mogą się powtarzać między strategiami.</small>'+
+ return '<h2>Porównanie strategii</h2><small>Od '+esc(when(x.started))+' · A to portfel główny. B–F mają osobne salda po 10 000 zł demo. Te same mecze mogą się powtarzać między strategiami.</small>'+
  Object.entries(x.bots).map(([k,b])=>'<details class="scout"><summary>'+k+' · '+esc(b.name)+' · '+fmt(b.value)+'</summary>'+
- line('Wygrane / rozliczone',b.won+' / '+b.n)+line('Otwarte · '+b.open,fmt(b.held))+line('Wynik',fmt(b.value-100000))+
- line('ROI',b.staked?((b.value-100000)*100/b.staked).toFixed(1)+'%':'—')+line('Maks. spadek',pc(b.drawdown))+line('Błąd Briera',b.brier==null?'—':b.brier.toFixed(3))+
+ line('Wygrane / rozliczone',b.won+' / '+b.n)+line('Otwarte · '+b.open,fmt(b.held))+line('Wynik',fmt(b.value-(robot?.initial||100000)))+
+ line('ROI',b.staked?((b.value-(robot?.initial||100000))*100/b.staked).toFixed(1)+'%':'—')+line('Maks. spadek',pc(b.drawdown))+line('Błąd Briera',b.brier==null?'—':b.brier.toFixed(3))+
  b.openBets.map(t=>'<div class="reading"><b>'+esc(t.name)+'</b>'+line('Typ '+['1','X','2'][t.side]+' · '+t.od,fmt(t.stake))+'<small>'+esc(t.book)+'</small></div>').join('')+
  b.errors.map(t=>'<div class="reading"><b>'+esc(t.name)+' · '+esc(t.result)+'</b>'+line('Typ '+['1','X','2'][t.side]+' · '+pc(t.confidence),'−'+fmt(t.cost))+'<small>'+esc(when(t.at))+' · '+esc(t.book)+'</small><p>Braki w zapisie · '+esc(t.missing.join(', ')||'—')+'</p><small>Trafne modele · '+esc(t.alternatives.join(', ')||'—')+'</small></div>').join('')+'</details>').join('')+
  '<details class="scout"><summary>Jakość danych · '+(x.quality.total||0)+' meczów</summary><small>W ilu meczach zabrakło poszczególnych danych w ostatnim odczycie</small>'+

@@ -420,6 +420,8 @@ if __name__=='__main__':
  lab=json.loads(labfile.read_text()) if labfile.exists() else {}
  compare_file=Path('comparison.json')
  comparison=json.loads(compare_file.read_text()) if compare_file.exists() else {}
+ from forma_round import reset,finish_round
+ d,lab,comparison=reset(d,lab,comparison,clock())
  pending=[r for r in lab.get('rows',[]) if 'actual' not in r]
  pending.extend(r for rows in comparison.get('wallets',{}).values() for r in rows if 'actual' not in r)
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()
@@ -469,10 +471,12 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,True,contexts,feed,demo=not(api or url),ensemble=ensemble)
  from forma_lab import process
- d['engine']='3.4'
- process(d,lab,leagues,now,settle,os.getenv('PAUSE')=='1')
+ d['engine']='3.5'
+ paused=os.getenv('PAUSE')=='1' or now>=datetime.fromisoformat(d['ends'])
+ process(d,lab,leagues,now,settle,paused)
+ finish_round(d,lab,paused)
  from forma_compare import publish
- publish(d,lab,comparison,leagues,now,settle,os.getenv('PAUSE')=='1')
+ publish(d,lab,comparison,leagues,now,settle,paused)
  labfile.write_text(json.dumps(lab,ensure_ascii=False,allow_nan=False))
  d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  report=Path('backtests/0.9.2.json')
