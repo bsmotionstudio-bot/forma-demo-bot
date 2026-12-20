@@ -2243,15 +2243,114 @@
         }
       },
       "stake": 10000
+    },
+    {
+      "name": "Fiorentina – Bologna",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "fixture": "2026-12-20",
+      "date": "2026-12-20",
+      "at": "2026-12-20T13:01:54+01:00",
+      "kick": "2026-12-20T12:30",
+      "league": "it.1",
+      "sts": "('it.1', '2026-12-20', ('fiorentina', 'bologna'))",
+      "book": "FORMA · kurs modelowy",
+      "quoted": "2026-12-20T13:01:54+01:00",
+      "side": 0,
+      "p": [
+        0.6523555829107961,
+        0.22142004095333948,
+        0.12622437613586407
+      ],
+      "od": 1.53,
+      "evidence": {
+        "support": [
+          "Presja w grze +0.37",
+          "Różnica celnych strzałów +4.00"
+        ],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -0.80",
+          "Dom i wyjazd · różnica pkt/mecz -0.77"
+        ],
+        "blocked": false
+      },
+      "version": "Poisson 2 LIVE",
+      "ctx": {
+        "home": "Fiorentina",
+        "away": "Bologna",
+        "start": "12:30",
+        "state": "in",
+        "teams": "Fiorentina – Bologna",
+        "eventId": "401874836",
+        "observed": "2026-12-20T13:01:51+01:00",
+        "stats": {
+          "shots": [
+            7.0,
+            1.0
+          ],
+          "target": [
+            5.0,
+            1.0
+          ],
+          "possession": [
+            53.7,
+            46.3
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            5.0,
+            4.0
+          ]
+        },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          1,
+          0
+        ],
+        "minute": 30,
+        "summaryState": "missing",
+        "lineups": {
+          "home": [
+            "David de Gea",
+            "Viery",
+            "Radu Dragusin",
+            "Álex Jiménez",
+            "Dodô",
+            "Christ Inao Oulaï",
+            "Arthur Atta",
+            "Marco Brescianini",
+            "Mateo Pellegrino",
+            "Pedro Gonçalves",
+            "Wilfried Gnonto"
+          ],
+          "away": [
+            "Lukasz Skorupski",
+            "Nicoló Casale",
+            "Arthur Theate",
+            "Matteo Darmian",
+            "Nikola Moro",
+            "Oussama El Azzouzi",
+            "Juan Miranda",
+            "Nadir Zortea",
+            "Jens Odgaard",
+            "Nicolò Cambiaghi",
+            "Samuel Mbangula"
+          ]
+        }
+      },
+      "stake": 10000
     }
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-20T12:34:49+01:00",
+  "updated": "2026-12-20T13:01:54+01:00",
   "paused": false,
   "reasons": {
     "Mniej niż 8 meczów historii": 9,
-    "Poniżej progu modelu": 15,
+    "Poniżej progu modelu": 14,
     "Mecz już na kuponie": 1
   },
   "errors": [],
@@ -2660,7 +2759,7 @@
         "weather": {
           "city": "Freiburg im Breisgau",
           "temp": 10.4,
-          "wind": 4.3,
+          "wind": 8.0,
           "rain": 0.0
         }
       },
@@ -3179,8 +3278,8 @@
         },
         "weather": {
           "city": "Madrid",
-          "temp": 9.8,
-          "wind": 15.0,
+          "temp": 10.8,
+          "wind": 14.4,
           "rain": 0.0
         }
       },
@@ -3958,855 +4057,6 @@
       }
     },
     {
-      "name": "Brighton & Hove Albion – Ipswich Town",
-      "league": "en.1",
-      "ctx": {
-        "home": "Brighton & Hove Albion",
-        "away": "Ipswich Town",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Brighton & Hove Albion – Ipswich Town",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.29,
-            5.75,
-            10.0
-          ]
-        },
-        "weather": {
-          "city": "Falmer",
-          "temp": 6.6,
-          "wind": 23.0,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 2,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 12,
-                "ga": 6
-              },
-              {
-                "n": 15,
-                "points": 27,
-                "gf": 28,
-                "ga": 11
-              },
-              {
-                "n": 15,
-                "points": 27,
-                "gf": 28,
-                "ga": 11
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 16,
-              "gf": 17,
-              "ga": 3
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.36,
-            "clean": 6
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 1,
-                "gf": 3,
-                "ga": 11
-              },
-              {
-                "n": 10,
-                "points": 6,
-                "gf": 11,
-                "ga": 20
-              },
-              {
-                "n": 15,
-                "points": 12,
-                "gf": 18,
-                "ga": 31
-              },
-              {
-                "n": 15,
-                "points": 12,
-                "gf": 18,
-                "ga": 31
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 4,
-              "gf": 10,
-              "ga": 19
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.37,
-            "clean": 0
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "R",
-              "R",
-              "P",
-              "P"
-            ],
-            "gf": 12,
-            "ga": 6,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "P",
-              "R",
-              "P"
-            ],
-            "gf": 11,
-            "ga": 20,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.6133333333333335,
-          0.87
-        ],
-        "over": 0.45190455412144614,
-        "both": 0.46529056570076294,
-        "score": "1:0",
-        "exact": 0.13465613458525155,
-        "models": {
-          "elo": [
-            0.5478464995832646,
-            0.2391325322181468,
-            0.21302096819858868
-          ],
-          "dc": [
-            0.5396984020709688,
-            0.26747405569034854,
-            0.19282754223868276
-          ],
-          "calibrated": [
-            0.5873156701002352,
-            0.23135734430822436,
-            0.18132698559154037
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.5490704690381022,
-          0.24872992175608147,
-          0.20219960920581623
-        ],
-        "ensemble": [
-          0.5641601113020664,
-          0.2419034103492015,
-          0.19393647834873204
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.29,
-          0.5
-        ]
-      },
-      "p": [
-        0.5490704690381022,
-        0.24872992175608147,
-        0.20219960920581623
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.79"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "shadow094": [
-        0.6029687519545657,
-        0.23744950991631025,
-        0.15958173812912405
-      ],
-      "explanation": {
-        "support": [
-          "Forma domowa / wyjazdowa: przewaga",
-          "Forma z 5 meczów · różnica pkt/mecz +0.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.79"
-        ],
-        "risks": [
-          "Różnica względem progu -0.1 p.p.",
-          "Brak potwierdzonych składów"
-        ]
-      }
-    },
-    {
-      "name": "Nottingham Forest – Everton",
-      "league": "en.1",
-      "ctx": {
-        "home": "Nottingham Forest",
-        "away": "Everton",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Nottingham Forest – Everton",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.25,
-            3.25,
-            3.4
-          ]
-        },
-        "weather": {
-          "city": "Nottingham",
-          "temp": 6.8,
-          "wind": 10.1,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 6,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 10,
-                "gf": 11,
-                "ga": 15
-              },
-              {
-                "n": 15,
-                "points": 15,
-                "gf": 15,
-                "ga": 20
-              },
-              {
-                "n": 15,
-                "points": 15,
-                "gf": 15,
-                "ga": 20
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 8,
-              "gf": 6,
-              "ga": 6
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.46,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 2,
-                "gf": 5,
-                "ga": 11
-              },
-              {
-                "n": 10,
-                "points": 9,
-                "gf": 11,
-                "ga": 18
-              },
-              {
-                "n": 15,
-                "points": 18,
-                "gf": 17,
-                "ga": 21
-              },
-              {
-                "n": 15,
-                "points": 18,
-                "gf": 17,
-                "ga": 21
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 6,
-              "gf": 6,
-              "ga": 13
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.54,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "R",
-              "R",
-              "W",
-              "P"
-            ],
-            "gf": 11,
-            "ga": 15,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "R",
-              "P"
-            ],
-            "gf": 11,
-            "ga": 18,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.5033333333333334,
-          1.14
-        ],
-        "over": 0.4923938238998418,
-        "both": 0.5289171416691874,
-        "score": "1:1",
-        "exact": 0.12189195930412208,
-        "models": {
-          "elo": [
-            0.4238180127878202,
-            0.2573265759860796,
-            0.3188554112261001
-          ],
-          "dc": [
-            0.44612622101202715,
-            0.2758296312598969,
-            0.278044147728076
-          ],
-          "calibrated": [
-            0.4784624304657674,
-            0.2430337823630061,
-            0.27850378717122654
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.4558775777563568,
-          0.25632691777123734,
-          0.2877955044724057
-        ],
-        "ensemble": [
-          0.4508067323768677,
-          0.2573613977205571,
-          0.2918318699025752
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.14,
-          0.75
-        ]
-      },
-      "p": [
-        0.4558775777563568,
-        0.25632691777123734,
-        0.2877955044724057
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.80"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "shadow094": [
-        0.4825795196360912,
-        0.25971849589999535,
-        0.2577019844639134
-      ],
-      "explanation": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.80"
-        ],
-        "risks": [
-          "Różnica względem progu -9.4 p.p.",
-          "Brak potwierdzonych składów"
-        ]
-      }
-    },
-    {
-      "name": "Sunderland – Crystal Palace",
-      "league": "en.1",
-      "ctx": {
-        "home": "Sunderland",
-        "away": "Crystal Palace",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Sunderland – Crystal Palace",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.45,
-            3.2,
-            3.05
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 4,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 9,
-                "gf": 6,
-                "ga": 13
-              },
-              {
-                "n": 15,
-                "points": 13,
-                "gf": 12,
-                "ga": 23
-              },
-              {
-                "n": 15,
-                "points": 13,
-                "gf": 12,
-                "ga": 23
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 8,
-              "gf": 4,
-              "ga": 8
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.44,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 4,
-                "gf": 10,
-                "ga": 12
-              },
-              {
-                "n": 10,
-                "points": 7,
-                "gf": 14,
-                "ga": 25
-              },
-              {
-                "n": 15,
-                "points": 11,
-                "gf": 20,
-                "ga": 36
-              },
-              {
-                "n": 15,
-                "points": 11,
-                "gf": 20,
-                "ga": 36
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 5,
-              "gf": 9,
-              "ga": 19
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.37,
-            "clean": 0
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "P",
-              "P",
-              "R"
-            ],
-            "gf": 6,
-            "ga": 13,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "R",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 14,
-            "ga": 25,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.576666666666667,
-          1.17
-        ],
-        "over": 0.5177371719004332,
-        "both": 0.5471115409174625,
-        "score": "1:1",
-        "exact": 0.11832147386916038,
-        "models": {
-          "elo": [
-            0.4636718645375206,
-            0.2534946607667359,
-            0.28283347469574355
-          ],
-          "dc": [
-            0.45810906493964204,
-            0.26853522636779836,
-            0.27335570869255954
-          ],
-          "calibrated": [
-            0.4922786663890588,
-            0.23523679052738927,
-            0.2724845430835519
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.46757478284917486,
-          0.24960379054873272,
-          0.28282142660209236
-        ],
-        "ensemble": [
-          0.47419043792158316,
-          0.251532047759846,
-          0.27427751431857084
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.14,
-          0.62
-        ]
-      },
-      "p": [
-        0.46757478284917486,
-        0.24960379054873272,
-        0.28282142660209236
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.52"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "shadow094": [
-        0.4946638411343782,
-        0.2527728682747676,
-        0.25256329059085414
-      ],
-      "explanation": {
-        "support": [
-          "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +0.52"
-        ],
-        "risks": [
-          "Różnica względem progu -8.2 p.p.",
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Arsenal – Manchester United",
-      "league": "en.1",
-      "ctx": {
-        "home": "Arsenal",
-        "away": "Manchester United",
-        "start": "17:30",
-        "state": "pre",
-        "teams": "Arsenal – Manchester United",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.36,
-            5.5,
-            7.5
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 10,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 22,
-                "gf": 17,
-                "ga": 8
-              },
-              {
-                "n": 15,
-                "points": 34,
-                "gf": 25,
-                "ga": 12
-              },
-              {
-                "n": 15,
-                "points": 34,
-                "gf": 25,
-                "ga": 12
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 19,
-              "gf": 16,
-              "ga": 5
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.49,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 3,
-                "gf": 5,
-                "ga": 13
-              },
-              {
-                "n": 10,
-                "points": 6,
-                "gf": 11,
-                "ga": 24
-              },
-              {
-                "n": 15,
-                "points": 11,
-                "gf": 19,
-                "ga": 32
-              },
-              {
-                "n": 15,
-                "points": 11,
-                "gf": 19,
-                "ga": 32
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 3,
-              "gf": 6,
-              "ga": 16
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.4,
-            "clean": 0
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "R",
-              "R",
-              "R",
-              "R"
-            ],
-            "gf": 17,
-            "ga": 8,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 11,
-            "ga": 24,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.9433333333333334,
-          0.9299999999999999
-        ],
-        "over": 0.5478414388057223,
-        "both": 0.5187308003499164,
-        "score": "1:0",
-        "exact": 0.1098182423990367,
-        "models": {
-          "elo": [
-            0.593648932973285,
-            0.22786097216619242,
-            0.17849009486052253
-          ],
-          "dc": [
-            0.6023185863454102,
-            0.23152030178758704,
-            0.16616111186700275
-          ],
-          "calibrated": [
-            0.6569758253724575,
-            0.19264270278913448,
-            0.15038147183840808
-          ],
-          "temperature": 0.85,
-          "samples": 70
-        },
-        "poisson": [
-          0.6104890635798982,
-          0.21517934731861021,
-          0.17433158910149096
-        ],
-        "ensemble": [
-          0.6266391310495434,
-          0.21537383326262094,
-          0.15798703568783562
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.71,
-          0.38
-        ]
-      },
-      "p": [
-        0.6104890635798982,
-        0.21517934731861021,
-        0.17433158910149096
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.80",
-          "Dom i wyjazd · różnica pkt/mecz +2.34"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "shadow094": [
-        0.6941398294141748,
-        0.19952053350611781,
-        0.1063396370797073
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +6.0 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Forma z 5 meczów · różnica pkt/mecz +0.80",
-          "Dom i wyjazd · różnica pkt/mecz +2.34"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
       "name": "Fiorentina – Bologna",
       "league": "it.1",
       "ctx": {
@@ -4816,35 +4066,35 @@
         "state": "in",
         "teams": "Fiorentina – Bologna",
         "eventId": "401874836",
-        "observed": "2026-12-20T12:34:45+01:00",
+        "observed": "2026-12-20T13:01:51+01:00",
         "stats": {
           "shots": [
-            0.0,
-            0.0
+            7.0,
+            1.0
           ],
           "target": [
-            0.0,
-            0.0
+            5.0,
+            1.0
           ],
           "possession": [
-            90.5,
-            9.5
+            53.7,
+            46.3
           ],
           "corners": [
             0.0,
             0.0
           ],
           "fouls": [
-            0.0,
-            1.0
+            5.0,
+            4.0
           ]
         },
-        "phase": "STATUS_IN_PROGRESS",
+        "phase": "STATUS_FIRST_HALF",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 3,
+        "minute": 30,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -4878,8 +4128,8 @@
       "prices": {},
       "home": "Fiorentina",
       "away": "Bologna",
-      "action": "skip",
-      "reason": "Poniżej progu modelu",
+      "action": "demo",
+      "reason": "Próg i warunki symulacji spełnione",
       "profile": {
         "teams": [
           {
@@ -4966,9 +4216,9 @@
         ]
       },
       "pressure": {
-        "index": 0.0,
+        "index": 0.371,
         "against": false,
-        "direction": 1,
+        "direction": 0,
         "red": null,
         "recent": false
       },
@@ -5000,37 +4250,52 @@
           }
         ],
         "rates": [
-          1.3114444444444446,
-          1.363
+          0.9044444444444447,
+          0.9400000000000001
         ],
-        "over": 0.5000947198006321,
-        "both": 0.5436225745129374,
-        "score": "1:1",
-        "exact": 0.12323931880933789
+        "over": 0.5502559655090442,
+        "both": 0.6093721646414788,
+        "score": "1:0",
+        "exact": 0.1581131371257267
       },
       "p": [
-        0.35831671582725527,
-        0.2595088342528265,
-        0.38217444991991845
+        0.6523555829107961,
+        0.22142004095333948,
+        0.12622437613586407
       ],
       "evidence": {
         "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.80",
-          "Dom i wyjazd · różnica pkt/mecz +0.77"
+          "Presja w grze +0.37",
+          "Różnica celnych strzałów +4.00"
         ],
-        "risks": [],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -0.80",
+          "Dom i wyjazd · różnica pkt/mecz -0.77"
+        ],
         "blocked": false
       },
       "threshold": 0.55,
+      "candidate": {
+        "side": 0,
+        "book": "FORMA · kurs modelowy",
+        "od": 1.53
+      },
+      "ticketAt": "2026-12-20T13:01:54+01:00",
+      "stake": 10000,
+      "combinedOdds": 1.53,
+      "legs": 1,
+      "availableBefore": 27518,
       "explanation": {
         "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.80",
-          "Dom i wyjazd · różnica pkt/mecz +0.77"
+          "Różnica względem progu +10.2 p.p.",
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.37",
+          "Różnica celnych strzałów +4.00"
         ],
         "risks": [
-          "Różnica względem progu -16.8 p.p.",
-          "Dwa zbliżone typy",
-          "Brak pogody"
+          "Brak pogody",
+          "Forma z 5 meczów · różnica pkt/mecz -0.80",
+          "Dom i wyjazd · różnica pkt/mecz -0.77"
         ]
       }
     },
@@ -5053,8 +4318,8 @@
         },
         "weather": {
           "city": "Torino",
-          "temp": 13.6,
-          "wind": 17.7,
+          "temp": 13.9,
+          "wind": 21.8,
           "rain": 0.0
         }
       },
@@ -5874,6 +5139,855 @@
       }
     },
     {
+      "name": "Brighton & Hove Albion – Ipswich Town",
+      "league": "en.1",
+      "ctx": {
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Brighton & Hove Albion – Ipswich Town",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.29,
+            5.75,
+            10.0
+          ]
+        },
+        "weather": {
+          "city": "Falmer",
+          "temp": 6.6,
+          "wind": 23.0,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 2,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 12,
+                "ga": 6
+              },
+              {
+                "n": 15,
+                "points": 27,
+                "gf": 28,
+                "ga": 11
+              },
+              {
+                "n": 15,
+                "points": 27,
+                "gf": 28,
+                "ga": 11
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 16,
+              "gf": 17,
+              "ga": 3
+            },
+            "gap": 7,
+            "load": 1,
+            "opposition": 1.36,
+            "clean": 6
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 1,
+                "gf": 3,
+                "ga": 11
+              },
+              {
+                "n": 10,
+                "points": 6,
+                "gf": 11,
+                "ga": 20
+              },
+              {
+                "n": 15,
+                "points": 12,
+                "gf": 18,
+                "ga": 31
+              },
+              {
+                "n": 15,
+                "points": 12,
+                "gf": 18,
+                "ga": 31
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 4,
+              "gf": 10,
+              "ga": 19
+            },
+            "gap": 8,
+            "load": 1,
+            "opposition": 1.37,
+            "clean": 0
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "R",
+              "R",
+              "P",
+              "P"
+            ],
+            "gf": 12,
+            "ga": 6,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "P",
+              "R",
+              "P"
+            ],
+            "gf": 11,
+            "ga": 20,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.6133333333333335,
+          0.87
+        ],
+        "over": 0.45190455412144614,
+        "both": 0.46529056570076294,
+        "score": "1:0",
+        "exact": 0.13465613458525155,
+        "models": {
+          "elo": [
+            0.5478464995832646,
+            0.2391325322181468,
+            0.21302096819858868
+          ],
+          "dc": [
+            0.5396984020709688,
+            0.26747405569034854,
+            0.19282754223868276
+          ],
+          "calibrated": [
+            0.5873156701002352,
+            0.23135734430822436,
+            0.18132698559154037
+          ],
+          "temperature": 0.85,
+          "samples": 70
+        },
+        "poisson": [
+          0.5490704690381022,
+          0.24872992175608147,
+          0.20219960920581623
+        ],
+        "ensemble": [
+          0.5641601113020664,
+          0.2419034103492015,
+          0.19393647834873204
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.29,
+          0.5
+        ]
+      },
+      "p": [
+        0.5490704690381022,
+        0.24872992175608147,
+        0.20219960920581623
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +0.80",
+          "Dom i wyjazd · różnica pkt/mecz +1.79"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "shadow094": [
+        0.6029687519545657,
+        0.23744950991631025,
+        0.15958173812912405
+      ],
+      "explanation": {
+        "support": [
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +0.80",
+          "Dom i wyjazd · różnica pkt/mecz +1.79"
+        ],
+        "risks": [
+          "Różnica względem progu -0.1 p.p.",
+          "Brak potwierdzonych składów"
+        ]
+      }
+    },
+    {
+      "name": "Nottingham Forest – Everton",
+      "league": "en.1",
+      "ctx": {
+        "home": "Nottingham Forest",
+        "away": "Everton",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Nottingham Forest – Everton",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.25,
+            3.25,
+            3.4
+          ]
+        },
+        "weather": {
+          "city": "Nottingham",
+          "temp": 7.1,
+          "wind": 11.2,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 6,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 10,
+                "gf": 11,
+                "ga": 15
+              },
+              {
+                "n": 15,
+                "points": 15,
+                "gf": 15,
+                "ga": 20
+              },
+              {
+                "n": 15,
+                "points": 15,
+                "gf": 15,
+                "ga": 20
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 8,
+              "gf": 6,
+              "ga": 6
+            },
+            "gap": 7,
+            "load": 1,
+            "opposition": 1.46,
+            "clean": 1
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 2,
+                "gf": 5,
+                "ga": 11
+              },
+              {
+                "n": 10,
+                "points": 9,
+                "gf": 11,
+                "ga": 18
+              },
+              {
+                "n": 15,
+                "points": 18,
+                "gf": 17,
+                "ga": 21
+              },
+              {
+                "n": 15,
+                "points": 18,
+                "gf": 17,
+                "ga": 21
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 6,
+              "gf": 6,
+              "ga": 13
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.54,
+            "clean": 1
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "R",
+              "R",
+              "W",
+              "P"
+            ],
+            "gf": 11,
+            "ga": 15,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "P",
+              "R",
+              "P"
+            ],
+            "gf": 11,
+            "ga": 18,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.5033333333333334,
+          1.14
+        ],
+        "over": 0.4923938238998418,
+        "both": 0.5289171416691874,
+        "score": "1:1",
+        "exact": 0.12189195930412208,
+        "models": {
+          "elo": [
+            0.4238180127878202,
+            0.2573265759860796,
+            0.3188554112261001
+          ],
+          "dc": [
+            0.44612622101202715,
+            0.2758296312598969,
+            0.278044147728076
+          ],
+          "calibrated": [
+            0.4784624304657674,
+            0.2430337823630061,
+            0.27850378717122654
+          ],
+          "temperature": 0.85,
+          "samples": 70
+        },
+        "poisson": [
+          0.4558775777563568,
+          0.25632691777123734,
+          0.2877955044724057
+        ],
+        "ensemble": [
+          0.4508067323768677,
+          0.2573613977205571,
+          0.2918318699025752
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.14,
+          0.75
+        ]
+      },
+      "p": [
+        0.4558775777563568,
+        0.25632691777123734,
+        0.2877955044724057
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +0.80"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "shadow094": [
+        0.4825795196360912,
+        0.25971849589999535,
+        0.2577019844639134
+      ],
+      "explanation": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +0.80"
+        ],
+        "risks": [
+          "Różnica względem progu -9.4 p.p.",
+          "Brak potwierdzonych składów"
+        ]
+      }
+    },
+    {
+      "name": "Sunderland – Crystal Palace",
+      "league": "en.1",
+      "ctx": {
+        "home": "Sunderland",
+        "away": "Crystal Palace",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Sunderland – Crystal Palace",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.45,
+            3.2,
+            3.05
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "action": "skip",
+      "reason": "Poniżej progu modelu",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 4,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 9,
+                "gf": 6,
+                "ga": 13
+              },
+              {
+                "n": 15,
+                "points": 13,
+                "gf": 12,
+                "ga": 23
+              },
+              {
+                "n": 15,
+                "points": 13,
+                "gf": 12,
+                "ga": 23
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 8,
+              "gf": 4,
+              "ga": 8
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.44,
+            "clean": 4
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 4,
+                "gf": 10,
+                "ga": 12
+              },
+              {
+                "n": 10,
+                "points": 7,
+                "gf": 14,
+                "ga": 25
+              },
+              {
+                "n": 15,
+                "points": 11,
+                "gf": 20,
+                "ga": 36
+              },
+              {
+                "n": 15,
+                "points": 11,
+                "gf": 20,
+                "ga": 36
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 5,
+              "gf": 9,
+              "ga": 19
+            },
+            "gap": 7,
+            "load": 1,
+            "opposition": 1.37,
+            "clean": 0
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "W",
+              "P",
+              "P",
+              "R"
+            ],
+            "gf": 6,
+            "ga": 13,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "R",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 14,
+            "ga": 25,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.576666666666667,
+          1.17
+        ],
+        "over": 0.5177371719004332,
+        "both": 0.5471115409174625,
+        "score": "1:1",
+        "exact": 0.11832147386916038,
+        "models": {
+          "elo": [
+            0.4636718645375206,
+            0.2534946607667359,
+            0.28283347469574355
+          ],
+          "dc": [
+            0.45810906493964204,
+            0.26853522636779836,
+            0.27335570869255954
+          ],
+          "calibrated": [
+            0.4922786663890588,
+            0.23523679052738927,
+            0.2724845430835519
+          ],
+          "temperature": 0.85,
+          "samples": 70
+        },
+        "poisson": [
+          0.46757478284917486,
+          0.24960379054873272,
+          0.28282142660209236
+        ],
+        "ensemble": [
+          0.47419043792158316,
+          0.251532047759846,
+          0.27427751431857084
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.14,
+          0.62
+        ]
+      },
+      "p": [
+        0.46757478284917486,
+        0.24960379054873272,
+        0.28282142660209236
+      ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +0.52"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "shadow094": [
+        0.4946638411343782,
+        0.2527728682747676,
+        0.25256329059085414
+      ],
+      "explanation": {
+        "support": [
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +0.52"
+        ],
+        "risks": [
+          "Różnica względem progu -8.2 p.p.",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Arsenal – Manchester United",
+      "league": "en.1",
+      "ctx": {
+        "home": "Arsenal",
+        "away": "Manchester United",
+        "start": "17:30",
+        "state": "pre",
+        "teams": "Arsenal – Manchester United",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.36,
+            5.5,
+            7.5
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 10,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 22,
+                "gf": 17,
+                "ga": 8
+              },
+              {
+                "n": 15,
+                "points": 34,
+                "gf": 25,
+                "ga": 12
+              },
+              {
+                "n": 15,
+                "points": 34,
+                "gf": 25,
+                "ga": 12
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 19,
+              "gf": 16,
+              "ga": 5
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.49,
+            "clean": 4
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 3,
+                "gf": 5,
+                "ga": 13
+              },
+              {
+                "n": 10,
+                "points": 6,
+                "gf": 11,
+                "ga": 24
+              },
+              {
+                "n": 15,
+                "points": 11,
+                "gf": 19,
+                "ga": 32
+              },
+              {
+                "n": 15,
+                "points": 11,
+                "gf": 19,
+                "ga": 32
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 3,
+              "gf": 6,
+              "ga": 16
+            },
+            "gap": 7,
+            "load": 1,
+            "opposition": 1.4,
+            "clean": 0
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "gf": 17,
+            "ga": 8,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 11,
+            "ga": 24,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.9433333333333334,
+          0.9299999999999999
+        ],
+        "over": 0.5478414388057223,
+        "both": 0.5187308003499164,
+        "score": "1:0",
+        "exact": 0.1098182423990367,
+        "models": {
+          "elo": [
+            0.593648932973285,
+            0.22786097216619242,
+            0.17849009486052253
+          ],
+          "dc": [
+            0.6023185863454102,
+            0.23152030178758704,
+            0.16616111186700275
+          ],
+          "calibrated": [
+            0.6569758253724575,
+            0.19264270278913448,
+            0.15038147183840808
+          ],
+          "temperature": 0.85,
+          "samples": 70
+        },
+        "poisson": [
+          0.6104890635798982,
+          0.21517934731861021,
+          0.17433158910149096
+        ],
+        "ensemble": [
+          0.6266391310495434,
+          0.21537383326262094,
+          0.15798703568783562
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.71,
+          0.38
+        ]
+      },
+      "p": [
+        0.6104890635798982,
+        0.21517934731861021,
+        0.17433158910149096
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +0.80",
+          "Dom i wyjazd · różnica pkt/mecz +2.34"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "shadow094": [
+        0.6941398294141748,
+        0.19952053350611781,
+        0.1063396370797073
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +6.0 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +0.80",
+          "Dom i wyjazd · różnica pkt/mecz +2.34"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
       "name": "NEC Nijmegen – ADO Den Haag",
       "league": "nl.1",
       "ctx": {
@@ -5883,35 +5997,35 @@
         "state": "in",
         "teams": "NEC Nijmegen – ADO Den Haag",
         "eventId": "401875506",
-        "observed": "2026-12-20T12:34:45+01:00",
+        "observed": "2026-12-20T13:01:51+01:00",
         "stats": {
           "shots": [
-            0.0,
-            2.0
+            9.0,
+            3.0
           ],
           "target": [
-            0.0,
+            3.0,
             0.0
           ],
           "possession": [
-            52.7,
-            47.3
+            56.9,
+            43.1
           ],
           "corners": [
-            0.0,
+            5.0,
             1.0
           ],
           "fouls": [
-            3.0,
-            4.0
+            8.0,
+            7.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 18,
+        "minute": 45,
         "summaryState": "missing",
         "lineups": {
           "home": [
@@ -5943,8 +6057,8 @@
         },
         "weather": {
           "city": "Nijmegen",
-          "temp": 9.8,
-          "wind": 14.8,
+          "temp": 9.6,
+          "wind": 13.7,
           "rain": 0.0
         }
       },
@@ -5965,9 +6079,9 @@
         ]
       },
       "pressure": {
-        "index": -0.124,
+        "index": 0.409,
         "against": false,
-        "direction": 1,
+        "direction": 0,
         "red": null,
         "recent": false
       },
@@ -5996,9 +6110,9 @@
         },
         "weather": {
           "city": "Rotterdam",
-          "temp": 8.6,
-          "wind": 13.7,
-          "rain": 0.0
+          "temp": 8.0,
+          "wind": 15.1,
+          "rain": 0.1
         }
       },
       "prices": {},
@@ -6081,8 +6195,8 @@
         },
         "weather": {
           "city": "Leeuwarden",
-          "temp": 7.8,
-          "wind": 9.7,
+          "temp": 8.2,
+          "wind": 8.3,
           "rain": 0.0
         }
       },
@@ -6464,12 +6578,12 @@
   ],
   "leagues": [
     "pt.1",
-    "en.2",
     "fr.1",
+    "en.2",
     "de.1",
     "es.1",
-    "en.1",
     "it.1",
+    "en.1",
     "nl.1"
   ],
   "cap": 15000,
@@ -8569,9 +8683,9 @@
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 108,
-    "live": 2,
-    "skipped": 107,
+    "decisions": 116,
+    "live": 4,
+    "skipped": 114,
     "day": "2026-12-20"
   },
   "backtest": {
@@ -9907,10 +10021,10 @@
   "dashboard": {
     "account": {
       "equity": 50025,
-      "held": 10000,
-      "cash": 40025,
+      "held": 20000,
+      "cash": 30025,
       "reserve": 12507,
-      "available": 27518
+      "available": 17518
     },
     "drawdown": 0.49975,
     "groups": {
@@ -9971,8 +10085,8 @@
     },
     "days": {
       "2026-12-20": {
-        "placed": 1,
-        "staked": 10000,
+        "placed": 2,
+        "staked": 20000,
         "won": 0,
         "lost": 0,
         "refund": 0,
