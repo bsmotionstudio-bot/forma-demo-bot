@@ -313,7 +313,11 @@
       "quoted": "2026-12-20T21:31:59+01:00",
       "reason": "Kupon demo",
       "retry": true,
-      "od": 1.147
+      "od": 1.147,
+      "actual": 0,
+      "result": "1:0",
+      "closed": "2026-12-20",
+      "ret": 11470
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -333,16 +337,16 @@
       }
     },
     "forward": {
-      "n": 9,
+      "n": 11,
       "base": {
-        "brier": 0.622885,
-        "logLoss": 1.038415,
-        "hits": 4
+        "brier": 0.642166,
+        "logLoss": 1.064272,
+        "hits": 5
       },
       "ensemble": {
-        "brier": 0.59652,
-        "logLoss": 1.002466,
-        "hits": 6
+        "brier": 0.615977,
+        "logLoss": 1.028148,
+        "hits": 7
       }
     },
     "active": false,
@@ -1652,16 +1656,304 @@
           2.5,
           1.25
         ]
-      }
+      },
+      "actual": 0,
+      "result": "1:0"
     }
   ],
-  "updated": "2026-12-20T21:31:59+01:00",
+  "updated": "2026-12-20T22:21:57+01:00",
   "paused": false,
   "reasons": {
-    "Brak kursu i potwierdzenia LIVE": 1,
-    "Prognoza poniżej 70%": 2
+    "Prognoza poniżej 70%": 2,
+    "Brak kursu i potwierdzenia LIVE": 1
   },
   "events": [
+    {
+      "name": "Santa Clara – Vitória de Guimaraes",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Santa Clara",
+        "away": "Vitória de Guimaraes",
+        "start": "21:30",
+        "state": "in",
+        "teams": "Santa Clara – Vitória de Guimaraes",
+        "eventId": "401885359",
+        "observed": "2026-12-20T22:21:56+01:00",
+        "stats": {
+          "shots": [
+            7.0,
+            6.0
+          ],
+          "target": [
+            1.0,
+            2.0
+          ],
+          "possession": [
+            56.1,
+            43.9
+          ],
+          "corners": [
+            3.0,
+            1.0
+          ],
+          "fouls": [
+            5.0,
+            9.0
+          ]
+        },
+        "phase": "STATUS_HALFTIME",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 45,
+        "summaryState": "missing",
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Lucas França",
+            "Emanuel Moreira",
+            "Henrique Silva",
+            "Guilherme Romão",
+            "Tiago Duarte",
+            "João Gonçalves",
+            "Djé",
+            "Pedro Ferreira",
+            "Gonçalo Paciência",
+            "Sorriso",
+            "Brenner"
+          ],
+          "away": [
+            "Oliwier Zych",
+            "Ahmed Sidibé",
+            "Toni Borevkovic",
+            "Tomás Ferreira Rodrigues",
+            "Tony Strata",
+            "Samu",
+            "Lohann Doucet",
+            "Gonçalo Nogueira",
+            "Alioune Ndoye",
+            "Oumar Camara",
+            "Gustavo da Silva"
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Santa Clara",
+      "away": "Vitória de Guimaraes",
+      "action": "skip",
+      "reason": "Prognoza poniżej 70%",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 7,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 15,
+                "ga": 9
+              },
+              {
+                "n": 14,
+                "points": 25,
+                "gf": 20,
+                "ga": 12
+              },
+              {
+                "n": 14,
+                "points": 25,
+                "gf": 20,
+                "ga": 12
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 9,
+              "gf": 11,
+              "ga": 8
+            },
+            "gap": 8,
+            "load": 1,
+            "opposition": 1.38,
+            "clean": 5
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 4,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 11,
+                "gf": 11,
+                "ga": 9
+              },
+              {
+                "n": 14,
+                "points": 14,
+                "gf": 14,
+                "ga": 14
+              },
+              {
+                "n": 14,
+                "points": 14,
+                "gf": 14,
+                "ga": 14
+              }
+            ],
+            "venue": {
+              "n": 6,
+              "points": 2,
+              "gf": 3,
+              "ga": 8
+            },
+            "gap": 7,
+            "load": 2,
+            "opposition": 1.36,
+            "clean": 4
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pressure": {
+        "index": -0.029,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "R",
+              "W",
+              "P",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 9,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "R",
+              "R",
+              "P",
+              "R"
+            ],
+            "gf": 11,
+            "ga": 9,
+            "n": 10
+          }
+        ],
+        "rates": [
+          0.66,
+          0.48
+        ],
+        "over": 0.10776889293687558,
+        "both": 0.18418429551846366,
+        "score": "0:0",
+        "exact": 0.31981902181630384
+      },
+      "p": [
+        0.3433027,
+        0.4294503,
+        0.227247
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.7,
+      "lab": {
+        "players": [
+          {
+            "team": "Santa Clara",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Vitória de Guimaraes",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 70%",
+        "side": 1,
+        "p": [
+          0.3433027,
+          0.4294503,
+          0.227247
+        ],
+        "models": {
+          "Poisson": [
+            0.3433027192381901,
+            0.42945025072499005,
+            0.2272470300368197
+          ],
+          "Forma": [
+            0.3562969,
+            0.4271168,
+            0.2165863
+          ],
+          "Ustawienie": [
+            0.3433027,
+            0.4294503,
+            0.227247
+          ],
+          "Presja": [
+            0.34049,
+            0.4299027,
+            0.2296073
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "kurs",
+          "pogoda",
+          "dynamika"
+        ],
+        "n": 6
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -27.1 p.p.",
+          "Dwa zbliżone typy",
+          "Brak pogody"
+        ]
+      }
+    },
     {
       "name": "Deportivo – Real Madrid",
       "league": "es.1",
@@ -1672,35 +1964,35 @@
         "state": "in",
         "teams": "Deportivo – Real Madrid",
         "eventId": "401882763",
-        "observed": "2026-12-20T21:31:58+01:00",
+        "observed": "2026-12-20T22:21:56+01:00",
         "stats": {
           "shots": [
-            6.0,
-            5.0
+            10.0,
+            9.0
           ],
           "target": [
-            5.0,
-            2.0
-          ],
-          "possession": [
-            51.9,
-            48.1
-          ],
-          "corners": [
-            0.0,
-            3.0
-          ],
-          "fouls": [
             6.0,
             3.0
+          ],
+          "possession": [
+            44.6,
+            55.4
+          ],
+          "corners": [
+            3.0,
+            5.0
+          ],
+          "fouls": [
+            7.0,
+            5.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
           1
         ],
-        "minute": 32,
+        "minute": 63,
         "summaryState": "missing",
         "shape": {
           "home": "4-4-2",
@@ -1826,7 +2118,7 @@
         ]
       },
       "pressure": {
-        "index": 0.114,
+        "index": 0.12,
         "against": false,
         "direction": 1,
         "red": null,
@@ -1860,18 +2152,18 @@
           }
         ],
         "rates": [
-          0.6852592592592592,
-          1.0633333333333332
+          0.31900000000000006,
+          0.4950000000000001
         ],
-        "over": 0.5216935276658513,
-        "both": 0.4960404435448541,
-        "score": "0:2",
-        "exact": 0.18503986984198537
+        "over": 0.19624891081894746,
+        "both": 0.27312445069366187,
+        "score": "0:1",
+        "exact": 0.44308218808216776
       },
       "p": [
-        0.065017,
-        0.168302,
-        0.766681
+        0.0264584,
+        0.1528002,
+        0.8207414
       ],
       "evidence": {
         "support": [
@@ -1909,30 +2201,30 @@
         "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.065017,
-          0.168302,
-          0.766681
+          0.0264584,
+          0.1528002,
+          0.8207414
         ],
         "models": {
           "Poisson": [
-            0.06501704356195045,
-            0.16830195164123618,
-            0.7666810047968138
+            0.026458384988894006,
+            0.15280020117127943,
+            0.8207414138398265
           ],
           "Forma": [
-            0.0468199,
-            0.1464988,
-            0.8066813
+            0.0187601,
+            0.1309596,
+            0.8502803
           ],
           "Ustawienie": [
-            0.0695775,
-            0.1730449,
-            0.7573777
+            0.0284222,
+            0.1577051,
+            0.8138727
           ],
           "Presja": [
-            0.0691652,
-            0.172626,
-            0.7582088
+            0.0283411,
+            0.157507,
+            0.8141519
           ]
         }
       },
@@ -1946,7 +2238,7 @@
       },
       "explanation": {
         "support": [
-          "Różnica względem progu +6.7 p.p.",
+          "Różnica względem progu +12.1 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +1.00",
           "Dom i wyjazd · różnica pkt/mecz +0.86"
@@ -1967,35 +2259,35 @@
         "state": "in",
         "teams": "Atalanta – Napoli",
         "eventId": "401874777",
-        "observed": "2026-12-20T21:31:58+01:00",
+        "observed": "2026-12-20T22:21:56+01:00",
         "stats": {
           "shots": [
-            7.0,
-            6.0
+            9.0,
+            13.0
           ],
           "target": [
-            3.0,
-            2.0
+            4.0,
+            4.0
           ],
           "possession": [
-            54.9,
-            45.1
+            54.2,
+            45.8
           ],
           "corners": [
             0.0,
-            3.0
+            6.0
           ],
           "fouls": [
-            4.0,
-            4.0
+            6.0,
+            7.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_IN_PROGRESS",
         "score": [
-          1,
-          1
+          2,
+          2
         ],
-        "minute": 45,
+        "minute": 77,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -2031,8 +2323,8 @@
         },
         "weather": {
           "city": "Bergamo",
-          "temp": 8.3,
-          "wind": 2.6,
+          "temp": 8.8,
+          "wind": 2.9,
           "rain": 0.0
         }
       },
@@ -2127,7 +2419,7 @@
         ]
       },
       "pressure": {
-        "index": 0.019,
+        "index": -0.13,
         "against": false,
         "direction": 1,
         "red": null,
@@ -2161,18 +2453,18 @@
           }
         ],
         "rates": [
-          0.8250000000000001,
-          0.675
+          0.23833333333333342,
+          0.19500000000000006
         ],
-        "over": 0.7768698398515695,
-        "both": 0.9999999999999993,
-        "score": "1:1",
-        "exact": 0.22313016014842982
+        "over": 1.0000000000000002,
+        "both": 1.0000000000000002,
+        "score": "2:2",
+        "exact": 0.6483443410015096
       },
       "p": [
-        0.3610338,
-        0.3657929,
-        0.2731732
+        0.1784138,
+        0.6788281,
+        0.1427582
       ],
       "evidence": {
         "support": [],
@@ -2205,30 +2497,30 @@
         "reason": "Prognoza poniżej 70%",
         "side": 1,
         "p": [
-          0.3610338,
-          0.3657929,
-          0.2731732
+          0.1784138,
+          0.6788281,
+          0.1427582
         ],
         "models": {
           "Poisson": [
-            0.36103384404705313,
-            0.3657929324749091,
-            0.27317322347803813
+            0.17841379140355373,
+            0.6788280512454887,
+            0.1427581573509576
           ],
           "Forma": [
-            0.4063384,
-            0.3593807,
-            0.2342809
+            0.2027969,
+            0.6735535,
+            0.1236496
           ],
           "Ustawienie": [
-            0.3610338,
-            0.3657929,
-            0.2731732
+            0.1784138,
+            0.6788281,
+            0.1427582
           ],
           "Presja": [
-            0.3630374,
-            0.3655933,
-            0.2713692
+            0.1713506,
+            0.6796475,
+            0.1490018
           ]
         }
       },
@@ -2242,664 +2534,75 @@
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -33.4 p.p.",
-          "Dwa zbliżone typy"
-        ]
-      }
-    },
-    {
-      "name": "PSV Eindhoven – PEC Zwolle",
-      "league": "nl.1",
-      "ctx": {
-        "home": "PSV Eindhoven",
-        "away": "PEC Zwolle",
-        "start": "20:00",
-        "state": "in",
-        "teams": "PSV Eindhoven – PEC Zwolle",
-        "eventId": "401875505",
-        "observed": "2026-12-20T21:31:58+01:00",
-        "stats": {
-          "shots": [
-            22.0,
-            3.0
-          ],
-          "target": [
-            4.0,
-            1.0
-          ],
-          "possession": [
-            79.8,
-            20.2
-          ],
-          "corners": [
-            12.0,
-            1.0
-          ],
-          "fouls": [
-            6.0,
-            3.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          0
-        ],
-        "minute": 72,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-3-3",
-          "away": "5-4-1"
-        },
-        "lineups": {
-          "home": [
-            "Matej Kovár",
-            "Armando Obispo",
-            "Lutsharel Geertruida",
-            "Filip Kostic",
-            "Sergiño Dest",
-            "Kodai Sano",
-            "Paul Wanner",
-            "Guus Til",
-            "Ricardo Pepi",
-            "Ruben Van Bommel",
-            "Esmir Bajraktarevic"
-          ],
-          "away": [
-            "Jasper Schendelaar",
-            "Nick Viergever",
-            "Tijs Velthuis",
-            "Simon Graves",
-            "Sherel Floranus",
-            "Olivier Aertssen",
-            "Younes Namli",
-            "Gilles Van Der Wal",
-            "Damian Van Der Haar",
-            "Jan Bürger",
-            "Sydney van Hooijdonk"
-          ]
-        },
-        "weather": {
-          "city": "Eindhoven",
-          "temp": 8.0,
-          "wind": 5.4,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "PSV Eindhoven",
-      "away": "PEC Zwolle",
-      "action": "demo",
-      "reason": "Kupon demo",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 15,
-                "gf": 19,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 22,
-                "gf": 32,
-                "ga": 11
-              },
-              {
-                "n": 16,
-                "points": 38,
-                "gf": 54,
-                "ga": 18
-              },
-              {
-                "n": 16,
-                "points": 38,
-                "gf": 54,
-                "ga": 18
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 20,
-              "gf": 29,
-              "ga": 6
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.29,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 5,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 11,
-                "ga": 11
-              },
-              {
-                "n": 16,
-                "points": 17,
-                "gf": 17,
-                "ga": 28
-              },
-              {
-                "n": 16,
-                "points": 17,
-                "gf": 17,
-                "ga": 28
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 10,
-              "gf": 10,
-              "ga": 11
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.12,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.47,
-        "against": false,
-        "direction": 0,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 32,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "R",
-              "R",
-              "W",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.4033333333333332,
-          0.20399999999999996
-        ],
-        "over": 0.12432200587929142,
-        "both": 0.18453762881270727,
-        "score": "1:0",
-        "exact": 0.544801738357969
-      },
-      "p": [
-        0.8717462,
-        0.115775,
-        0.0124789
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.25",
-          "Presja w grze +0.47",
-          "Różnica celnych strzałów +3.00"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.7,
-      "lab": {
-        "players": [
-          {
-            "team": "PSV Eindhoven",
-            "shape": "4-3-3",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "PEC Zwolle",
-            "shape": "5-4-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "FORMA LIVE · kurs modelowy",
-        "edge": null,
-        "reason": "Kupon demo",
-        "side": 0,
-        "p": [
-          0.8717462,
-          0.115775,
-          0.0124789
-        ],
-        "models": {
-          "Poisson": [
-            0.871746165999328,
-            0.11577496881445136,
-            0.012478865186220642
-          ],
-          "Forma": [
-            0.9044351,
-            0.0885317,
-            0.0070332
-          ],
-          "Ustawienie": [
-            0.881216,
-            0.1080347,
-            0.0107493
-          ],
-          "Presja": [
-            0.8889999,
-            0.1015801,
-            0.00942
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [
-          "Różnica względem progu +17.2 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +1.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.25",
-          "Presja w grze +0.47",
-          "Różnica celnych strzałów +3.00"
-        ],
-        "risks": []
-      }
-    },
-    {
-      "name": "Santa Clara – Vitória de Guimaraes",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Santa Clara",
-        "away": "Vitória de Guimaraes",
-        "start": "21:30",
-        "state": "in",
-        "teams": "Santa Clara – Vitória de Guimaraes",
-        "eventId": "401885359",
-        "observed": "2026-12-20T21:31:59+01:00",
-        "stats": {
-          "shots": [
-            0.0,
-            0.0
-          ],
-          "target": [
-            0.0,
-            0.0
-          ],
-          "possession": [
-            54.5,
-            45.5
-          ],
-          "corners": [
-            0.0,
-            0.0
-          ],
-          "fouls": [
-            0.0,
-            0.0
-          ]
-        },
-        "phase": "STATUS_FIRST_HALF",
-        "score": [
-          0,
-          0
-        ],
-        "minute": 2,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Lucas França",
-            "Emanuel Moreira",
-            "Henrique Silva",
-            "Guilherme Romão",
-            "Tiago Duarte",
-            "João Gonçalves",
-            "Djé",
-            "Pedro Ferreira",
-            "Gonçalo Paciência",
-            "Sorriso",
-            "Brenner"
-          ],
-          "away": [
-            "Oliwier Zych",
-            "Ahmed Sidibé",
-            "Toni Borevkovic",
-            "Tomás Ferreira Rodrigues",
-            "Tony Strata",
-            "Samu",
-            "Gonçalo Nogueira",
-            "Lohann Doucet",
-            "Alioune Ndoye",
-            "Oumar Camara",
-            "Gustavo da Silva"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Santa Clara",
-      "away": "Vitória de Guimaraes",
-      "action": "skip",
-      "reason": "Prognoza poniżej 70%",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 7,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 15,
-                "ga": 9
-              },
-              {
-                "n": 14,
-                "points": 25,
-                "gf": 20,
-                "ga": 12
-              },
-              {
-                "n": 14,
-                "points": 25,
-                "gf": 20,
-                "ga": 12
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 9,
-              "gf": 11,
-              "ga": 8
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.38,
-            "clean": 5
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 4,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 11,
-                "gf": 11,
-                "ga": 9
-              },
-              {
-                "n": 14,
-                "points": 14,
-                "gf": 14,
-                "ga": 14
-              },
-              {
-                "n": 14,
-                "points": 14,
-                "gf": 14,
-                "ga": 14
-              }
-            ],
-            "venue": {
-              "n": 6,
-              "points": 2,
-              "gf": 3,
-              "ga": 8
-            },
-            "gap": 7,
-            "load": 2,
-            "opposition": 1.36,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.0,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "R",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 9,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "R",
-              "R",
-              "P",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.2906666666666666,
-          0.9386666666666666
-        ],
-        "over": 0.3851408567174059,
-        "both": 0.44136378941290183,
-        "score": "1:0",
-        "exact": 0.13887591358319762
-      },
-      "p": [
-        0.4460115,
-        0.2831782,
-        0.2708103
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.95"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.7,
-      "lab": {
-        "players": [
-          {
-            "team": "Santa Clara",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Vitória de Guimaraes",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Prognoza poniżej 70%",
-        "side": 0,
-        "p": [
-          0.4460115,
-          0.2831782,
-          0.2708103
-        ],
-        "models": {
-          "Poisson": [
-            0.4460115131747266,
-            0.28317816098512083,
-            0.27081032584015297
-          ],
-          "Forma": [
-            0.461675,
-            0.2808983,
-            0.2574267
-          ],
-          "Ustawienie": [
-            0.4460115,
-            0.2831782,
-            0.2708103
-          ],
-          "Presja": [
-            0.4460115,
-            0.2831782,
-            0.2708103
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs",
-          "pogoda",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.95"
-        ],
-        "risks": [
-          "Różnica względem progu -25.4 p.p.",
-          "Brak pogody"
+          "Różnica względem progu -2.1 p.p."
         ]
       }
     }
   ],
   "leagues": [
-    "de.1",
-    "en.1",
-    "fr.1",
-    "en.2",
-    "es.1",
-    "it.1",
     "nl.1",
-    "pt.1"
+    "de.1",
+    "fr.1",
+    "en.1",
+    "en.2",
+    "pt.1",
+    "es.1",
+    "it.1"
   ],
   "cap": 20000,
   "minimum": 10000,
   "engine": "3.5",
   "lab": {
     "account": {
-      "value": 1001450,
-      "held": 10000,
-      "free": 991450
+      "value": 1002920,
+      "held": 0,
+      "free": 1002920
     },
     "samples": 38,
-    "finished": 30,
+    "finished": 32,
     "trials": 2,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 11,
-          "brier": 0.64217,
+          "n": 12,
+          "brier": 0.60824,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 11,
-          "brier": 0.58546,
-          "gain": 0.05671,
+          "n": 12,
+          "brier": 0.56008,
+          "gain": 0.04816,
           "weight": 0
         },
         "dc": {
-          "n": 11,
-          "brier": 0.64176,
-          "gain": 0.00041,
+          "n": 12,
+          "brier": 0.60872,
+          "gain": -0.00049,
           "weight": 0
         },
         "calibrated": {
-          "n": 11,
-          "brier": 0.63686,
-          "gain": 0.0053,
+          "n": 12,
+          "brier": 0.60701,
+          "gain": 0.00122,
           "weight": 0
         },
         "Ensemble": {
-          "n": 11,
-          "brier": 0.61598,
-          "gain": 0.02619,
+          "n": 12,
+          "brier": 0.58467,
+          "gain": 0.02356,
           "weight": 0
         },
         "Rynek": {
-          "n": 11,
-          "brier": 0.55726,
-          "gain": 0.08491,
+          "n": 12,
+          "brier": 0.51341,
+          "gain": 0.09483,
           "weight": 0
         },
         "Forma": {
-          "n": 11,
-          "brier": 0.61306,
-          "gain": 0.0291,
+          "n": 12,
+          "brier": 0.57319,
+          "gain": 0.03505,
           "weight": 0
         },
         "Ustawienie": {
@@ -2911,27 +2614,27 @@
       },
       "in": {
         "Poisson": {
-          "n": 19,
-          "brier": 0.59549,
+          "n": 20,
+          "brier": 0.58109,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 19,
-          "brier": 0.55046,
-          "gain": 0.04503,
+          "n": 20,
+          "brier": 0.53241,
+          "gain": 0.04868,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 19,
-          "brier": 0.6013,
-          "gain": -0.0058,
+          "n": 20,
+          "brier": 0.58483,
+          "gain": -0.00374,
           "weight": 0
         },
         "Presja": {
-          "n": 19,
-          "brier": 0.5952,
-          "gain": 0.0003,
+          "n": 20,
+          "brier": 0.57906,
+          "gain": 0.00203,
           "weight": 0
         }
       }
@@ -2946,7 +2649,8 @@
         "side": 0,
         "book": "FORMA LIVE · kurs modelowy",
         "od": 1.147,
-        "stake": 10000
+        "stake": 10000,
+        "ret": 11470
       },
       {
         "name": "1. FC Union Berlin – TSG Hoffenheim",
@@ -2971,25 +2675,17 @@
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 1001450,
-        "held": 10000,
-        "free": 991450,
-        "n": 1,
-        "open": 1,
-        "won": 1,
-        "staked": 10000,
+        "value": 1002920,
+        "held": 0,
+        "free": 1002920,
+        "n": 2,
+        "open": 0,
+        "won": 2,
+        "staked": 20000,
         "drawdown": 0,
-        "brier": 0.02545011826629001,
+        "brier": 0.02772936452547,
         "errors": [],
-        "openBets": [
-          {
-            "name": "PSV Eindhoven – PEC Zwolle",
-            "side": 0,
-            "stake": 10000,
-            "od": 1.147,
-            "book": "FORMA LIVE · kurs modelowy"
-          }
-        ]
+        "openBets": []
       },
       "B": {
         "name": "Statystyka",
@@ -3063,10 +2759,10 @@
       }
     },
     "quality": {
-      "total": 4,
-      "kurs": 4,
+      "total": 3,
+      "kurs": 3,
       "pogoda": 2,
-      "dynamika": 4
+      "dynamika": 3
     },
     "history": [
       {
@@ -3588,43 +3284,43 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 11,
+      "n": 12,
       "misses": 6,
       "confidentMisses": 0,
-      "brier": 0.64217
+      "brier": 0.60824
     },
     "live": {
-      "n": 11,
+      "n": 12,
       "misses": 6,
       "confidentMisses": 0,
-      "brier": 0.56357
+      "brier": 0.54223
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 11,
-        "base": 0.642166,
-        "candidate": 0.642047
+        "n": 12,
+        "base": 0.608235,
+        "candidate": 0.600942
       }
     }
   },
   "memory": {
-    "decisions": 165,
-    "live": 75,
-    "skipped": 163,
+    "decisions": 168,
+    "live": 78,
+    "skipped": 166,
     "day": "2026-12-20"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 11,
+        "n": 12,
         "miss": 6,
-        "confidence": 0.4544936189139364
+        "confidence": 0.46699157925814117
       },
       "live": {
-        "n": 11,
+        "n": 12,
         "miss": 6,
-        "confidence": 0.5408353818181818
+        "confidence": 0.5415308416666668
       },
       "skipped": {
         "n": 10,
@@ -3637,24 +3333,24 @@
         "confidence": 0.72468058
       },
       "early": {
-        "n": 11,
+        "n": 12,
         "miss": 6,
-        "confidence": 0.5408353818181818
+        "confidence": 0.5415308416666668
       },
       "ticket": {
-        "n": 1,
+        "n": 2,
         "miss": 0,
-        "confidence": 0.8733114
+        "confidence": 0.8725288
       },
       "high": {
-        "n": 1,
+        "n": 2,
         "miss": 0,
-        "confidence": 0.8733114
+        "confidence": 0.8725288
       }
     },
-    "pairs": 11,
+    "pairs": 12,
     "better": 6,
-    "worse": 5,
+    "worse": 6,
     "conflicts": 0,
     "details": [
       {
@@ -3698,6 +3394,37 @@
           "Brak pogody"
         ],
         "reason": "LIVE poza zakresem minut"
+      },
+      {
+        "date": "2026-12-20",
+        "home": "PSV Eindhoven",
+        "away": "PEC Zwolle",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.6044691430443925,
+          "error": 0.235002
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.5491809,
+          "error": 0.307485,
+          "minute": 23
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.8717462,
+          "error": 0.030009
+        },
+        "notes": [
+          "Różnica względem progu +17.2 p.p.",
+          "Typowana drużyna prowadzi",
+          "Forma z 5 meczów · różnica pkt/mecz +1.80",
+          "Dom i wyjazd · różnica pkt/mecz +1.25",
+          "Presja w grze +0.47",
+          "Różnica celnych strzałów +3.00"
+        ],
+        "reason": "Kupon demo"
       },
       {
         "date": "2026-12-20",
@@ -3917,52 +3644,52 @@
   },
   "dashboard": {
     "account": {
-      "equity": 1001450,
-      "held": 10000,
-      "cash": 991450,
+      "equity": 1002920,
+      "held": 0,
+      "cash": 1002920,
       "reserve": 0,
-      "available": 991450
+      "available": 1002920
     },
     "drawdown": 0,
     "groups": {
       "Single": {
-        "n": 1,
-        "won": 1,
-        "net": 1450,
-        "staked": 10000
+        "n": 2,
+        "won": 2,
+        "net": 2920,
+        "staked": 20000
       },
       "LIVE": {
-        "n": 1,
-        "won": 1,
-        "net": 1450,
-        "staked": 10000
+        "n": 2,
+        "won": 2,
+        "net": 2920,
+        "staked": 20000
       },
       "Kurs modelowy": {
-        "n": 1,
-        "won": 1,
-        "net": 1450,
-        "staked": 10000
+        "n": 2,
+        "won": 2,
+        "net": 2920,
+        "staked": 20000
       },
       "Kurs < 1,30": {
-        "n": 1,
-        "won": 1,
-        "net": 1450,
-        "staked": 10000
+        "n": 2,
+        "won": 2,
+        "net": 2920,
+        "staked": 20000
       }
     },
     "days": {
       "2026-12-20": {
         "placed": 2,
         "staked": 20000,
-        "won": 1,
+        "won": 2,
         "lost": 0,
         "refund": 0,
-        "net": 1450,
-        "turnover": 10000,
-        "returned": 11450,
-        "forecasts": 11,
-        "hits": 5,
-        "equity": 1001450
+        "net": 2920,
+        "turnover": 20000,
+        "returned": 22920,
+        "forecasts": 12,
+        "hits": 6,
+        "equity": 1002920
       }
     },
     "issues": []
