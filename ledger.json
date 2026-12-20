@@ -2508,13 +2508,12 @@
   ],
   "started": "2026-12-18T21:17:37+01:00",
   "finished": false,
-  "updated": "2026-12-20T14:32:38+01:00",
-  "paused": false,
+  "updated": "2026-12-20T14:51:42+01:00",
+  "paused": true,
   "reasons": {
     "Mniej niż 8 meczów historii": 8,
-    "Poniżej progu modelu": 12,
-    "Niespójne dane LIVE": 1,
-    "Mecz już na kuponie": 1
+    "Poniżej progu modelu": 13,
+    "Pauza": 2
   },
   "errors": [],
   "offers": 0,
@@ -2767,9 +2766,9 @@
           0.2407960240183132
         ],
         "ensemble": [
-          0.527336986284234,
-          0.23594296691533206,
-          0.23672004680043385
+          0.52733907203146,
+          0.23594017446509122,
+          0.23672075350344873
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2791,6 +2790,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Estrela",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Maritimo",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.13406,
+        "reason": "Próba badawcza",
+        "side": 0,
+        "p": [
+          0.5274695,
+          0.2317344,
+          0.240796
+        ],
+        "models": {
+          "Poisson": [
+            0.5274695434037201,
+            0.23173443257796575,
+            0.2407960240183132
+          ],
+          "elo": [
+            0.4889102188883714,
+            0.25006521681954946,
+            0.2610245642920792
+          ],
+          "dc": [
+            0.5187782538216327,
+            0.24911701174214176,
+            0.2321047344362255
+          ],
+          "calibrated": [
+            0.5625901222995595,
+            0.21377099857648574,
+            0.22363887912395478
+          ],
+          "Ensemble": [
+            0.52733907203146,
+            0.23594017446509122,
+            0.23672075350344873
+          ],
+          "Rynek": [
+            0.4378537,
+            0.2852683,
+            0.276878
+          ],
+          "Forma": [
+            0.574656,
+            0.2221766,
+            0.2031675
+          ]
+        }
+      },
       "shadow094": [
         0.5819410461922809,
         0.22088285944944766,
@@ -2916,8 +2982,12 @@
           "odds": [
             2.05,
             3.1,
-            3.65
+            3.75
           ]
+        },
+        "shape": {
+          "home": "4-3-1-2",
+          "away": "3-5-2"
         },
         "lineups": {
           "home": [
@@ -2949,8 +3019,8 @@
         },
         "weather": {
           "city": "Torino",
-          "temp": 13.7,
-          "wind": 17.5,
+          "temp": 13.3,
+          "wind": 13.9,
           "rain": 0.0
         }
       },
@@ -3104,9 +3174,9 @@
           0.2304144644823251
         ],
         "ensemble": [
-          0.5117217027678173,
-          0.24210602630072117,
-          0.2461722709314617
+          0.5117238024809534,
+          0.2421032561245486,
+          0.24617294139449808
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -3126,6 +3196,78 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Torino",
+            "shape": "4-3-1-2",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Cagliari",
+            "shape": "3-5-2",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.08951,
+        "reason": "Próba badawcza",
+        "side": 0,
+        "p": [
+          0.5314703,
+          0.2381152,
+          0.2304145
+        ],
+        "models": {
+          "Poisson": [
+            0.5314703164270872,
+            0.2381152190905881,
+            0.2304144644823251
+          ],
+          "elo": [
+            0.44376835129248166,
+            0.25565480631884424,
+            0.3005768423886741
+          ],
+          "dc": [
+            0.5224295507884047,
+            0.25619675036795264,
+            0.2213736988436427
+          ],
+          "calibrated": [
+            0.5672361924202343,
+            0.22056582179402573,
+            0.21219798578574
+          ],
+          "Ensemble": [
+            0.5117238024809534,
+            0.2421032561245486,
+            0.24617294139449808
+          ],
+          "Rynek": [
+            0.4529074,
+            0.2995033,
+            0.2475894
+          ],
+          "Forma": [
+            0.5245446,
+            0.2394244,
+            0.2360309
+          ],
+          "Ustawienie": [
+            0.5314703,
+            0.2381152,
+            0.2304145
+          ]
+        }
+      },
       "shadow094": [
         0.58583765279011,
         0.2270975121376179,
@@ -3150,9 +3292,41 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.4,
-            3.2,
+            2.45,
+            3.1,
             2.85
+          ]
+        },
+        "shape": {
+          "home": "3-5-2",
+          "away": "3-5-1-1"
+        },
+        "lineups": {
+          "home": [
+            "Filip Stankovic",
+            "Matías Moreno",
+            "Juan Jesus",
+            "Redouane Halhal",
+            "Gianluca Busio",
+            "Toma Basic",
+            "Matteo Dagasso",
+            "Ridgeciano Haps",
+            "Antoine Hainaut",
+            "Akor Adams",
+            "Toni Fernández"
+          ],
+          "away": [
+            "Demba Thiam",
+            "Jan Ziólkowski",
+            "Andrea Carboni",
+            "Eddy Kouadio",
+            "Matteo Pessina",
+            "Ebenezer Akinsanmiro",
+            "Leonardo Colombo",
+            "Ricardo Mangas",
+            "Idrissa Touré",
+            "Gustavo Varela",
+            "Jay Robinson"
           ]
         }
       },
@@ -3306,9 +3480,9 @@
           0.3454420339103879
         ],
         "ensemble": [
-          0.3854970378714013,
-          0.26463740612608966,
-          0.349865556002509
+          0.38548093861747945,
+          0.2646326805597302,
+          0.34988638082279033
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -3330,6 +3504,78 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Venezia",
+            "shape": "3-5-2",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Monza",
+            "shape": "3-5-1-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.04951,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.3879567,
+          0.2666013,
+          0.345442
+        ],
+        "models": {
+          "Poisson": [
+            0.38795667515757737,
+            0.26660129093203444,
+            0.3454420339103879
+          ],
+          "elo": [
+            0.3963046422032892,
+            0.2587965430203435,
+            0.34489881477636736
+          ],
+          "dc": [
+            0.3778148037240197,
+            0.28688503379915004,
+            0.3353001624768302
+          ],
+          "calibrated": [
+            0.39752974682830466,
+            0.25568066672224626,
+            0.34678958644944907
+          ],
+          "Ensemble": [
+            0.38548093861747945,
+            0.2646326805597302,
+            0.34988638082279033
+          ],
+          "Rynek": [
+            0.3773625,
+            0.2982381,
+            0.3243994
+          ],
+          "Forma": [
+            0.3659244,
+            0.2669302,
+            0.3671454
+          ],
+          "Ustawienie": [
+            0.4028678,
+            0.2659927,
+            0.3311395
+          ]
+        }
+      },
       "shadow094": [
         0.3567731903293974,
         0.2704163316176784,
@@ -3343,7 +3589,6 @@
         "risks": [
           "Różnica względem progu -16.2 p.p.",
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
           "Brak pogody"
         ]
       }
@@ -3516,9 +3761,9 @@
           0.23581654538004548
         ],
         "ensemble": [
-          0.5259396099951603,
-          0.24176215097904857,
-          0.23229823902579114
+          0.5259416790135532,
+          0.2417593926400195,
+          0.23229892834642737
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -3540,6 +3785,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Genoa",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Udinese",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.14989,
+        "reason": "Próba badawcza",
+        "side": 0,
+        "p": [
+          0.5226773,
+          0.2415062,
+          0.2358165
+        ],
+        "models": {
+          "Poisson": [
+            0.5226772840237593,
+            0.24150617059619509,
+            0.23581654538004548
+          ],
+          "elo": [
+            0.4929546011575459,
+            0.24944498634727785,
+            0.2576004124951762
+          ],
+          "dc": [
+            0.5134984119728868,
+            0.25986391469794035,
+            0.22663767332917292
+          ],
+          "calibrated": [
+            0.5570246172225799,
+            0.22459364043767807,
+            0.21838174233974214
+          ],
+          "Ensemble": [
+            0.5259416790135532,
+            0.2417593926400195,
+            0.23229892834642737
+          ],
+          "Rynek": [
+            0.4217604,
+            0.309291,
+            0.2689487
+          ],
+          "Forma": [
+            0.521111,
+            0.2417959,
+            0.2370931
+          ]
+        }
+      },
       "shadow094": [
         0.577273560831476,
         0.23040017488116682,
@@ -3725,9 +4037,9 @@
           0.31422660798358715
         ],
         "ensemble": [
-          0.4509614214027013,
-          0.24348519671134147,
-          0.30555338188595726
+          0.4509536707899178,
+          0.24347760629225684,
+          0.3055687229178254
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -3750,6 +4062,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Atalanta",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Napoli",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.04743,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.4457129,
+          0.2400605,
+          0.3142266
+        ],
+        "models": {
+          "Poisson": [
+            0.44571288986164154,
+            0.24006050215477126,
+            0.31422660798358715
+          ],
+          "elo": [
+            0.4526135985368303,
+            0.2547548308318628,
+            0.2926315706313069
+          ],
+          "dc": [
+            0.4368408342784882,
+            0.25780461332107796,
+            0.3053545524004338
+          ],
+          "calibrated": [
+            0.4660471713270932,
+            0.22504618764699333,
+            0.3089066410259134
+          ],
+          "Ensemble": [
+            0.4509536707899178,
+            0.24347760629225684,
+            0.3055687229178254
+          ],
+          "Rynek": [
+            0.3925137,
+            0.2527143,
+            0.354772
+          ],
+          "Forma": [
+            0.4981637,
+            0.2342162,
+            0.26762
+          ]
+        }
+      },
       "shadow094": [
         0.44730069384513316,
         0.2301460457856962,
@@ -3778,36 +4157,40 @@
         "state": "in",
         "teams": "Rayo Vallecano – Málaga",
         "eventId": "401882759",
-        "observed": "2026-12-20T14:32:35+01:00",
+        "observed": "2026-12-20T14:51:39+01:00",
         "stats": {
           "shots": [
             7.0,
-            2.0
+            8.0
           ],
           "target": [
             2.0,
             1.0
           ],
           "possession": [
-            61.9,
-            38.1
+            55.5,
+            44.5
           ],
           "corners": [
-            2.0,
-            1.0
+            4.0,
+            2.0
           ],
           "fouls": [
-            2.0,
-            1.0
+            4.0,
+            2.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           1,
           1
         ],
-        "minute": 31,
+        "minute": 45,
         "summaryState": "missing",
+        "shape": {
+          "home": "4-3-3",
+          "away": "4-4-2"
+        },
         "lineups": {
           "home": [
             "Emil Audero",
@@ -3839,8 +4222,25 @@
         "weather": {
           "city": "Madrid",
           "temp": 12.0,
-          "wind": 17.9,
+          "wind": 17.8,
           "rain": 0.0
+        },
+        "trend": {
+          "since": 31,
+          "delta": {
+            "shots": [
+              0.0,
+              6.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              2.0,
+              1.0
+            ]
+          }
         }
       },
       "prices": {},
@@ -3934,11 +4334,11 @@
         ]
       },
       "pressure": {
-        "index": 0.212,
+        "index": -0.049,
         "against": false,
-        "direction": 0,
+        "direction": 1,
         "red": null,
-        "recent": false
+        "recent": true
       },
       "metrics": {
         "form": [
@@ -3968,37 +4368,88 @@
           }
         ],
         "rates": [
-          1.1778148148148149,
-          0.7276666666666667
+          0.8983333333333334,
+          0.555
         ],
-        "over": 0.8512489954767136,
-        "both": 0.9999999999999992,
-        "score": "2:1",
-        "exact": 0.17520113684611135
+        "over": 0.7662103111450063,
+        "both": 0.9999999999999994,
+        "score": "1:1",
+        "exact": 0.2337896888549932
       },
       "p": [
-        0.46587423142699796,
-        0.30630065015273344,
-        0.22782511842026854
+        0.4183350789968439,
+        0.3657105055321668,
+        0.21595441547098929
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +1.20",
-          "Dom i wyjazd · różnica pkt/mecz +1.38",
-          "Presja w grze +0.21"
+          "Dom i wyjazd · różnica pkt/mecz +1.38"
         ],
         "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Rayo Vallecano",
+            "shape": "4-3-3",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Málaga",
+            "shape": "4-4-2",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": null,
+        "edge": null,
+        "reason": "Bez niezależnego kursu",
+        "side": 0,
+        "p": [
+          0.4183351,
+          0.3657105,
+          0.2159544
+        ],
+        "models": {
+          "Poisson": [
+            0.4183350789968439,
+            0.3657105055321668,
+            0.21595441547098929
+          ],
+          "Forma": [
+            0.4911057,
+            0.3450946,
+            0.1637996
+          ],
+          "Ustawienie": [
+            0.431693,
+            0.3625905,
+            0.2057166
+          ],
+          "Presja": [
+            0.4131055,
+            0.3668461,
+            0.2200484
+          ]
+        }
+      },
       "explanation": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +1.20",
-          "Dom i wyjazd · różnica pkt/mecz +1.38",
-          "Presja w grze +0.21"
+          "Dom i wyjazd · różnica pkt/mecz +1.38"
         ],
         "risks": [
-          "Różnica względem progu -8.4 p.p."
+          "Różnica względem progu -13.2 p.p.",
+          "Dwa zbliżone typy"
         ]
       }
     },
@@ -4250,9 +4701,9 @@
           0.3293506283910871
         ],
         "ensemble": [
-          0.4410413655322038,
-          0.25967040321303436,
-          0.2992882312547619
+          0.44103437502206333,
+          0.2596623092160731,
+          0.2993033157618637
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -4275,6 +4726,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Alavés",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Elche",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.27838,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.4008993,
+          0.2697501,
+          0.3293506
+        ],
+        "models": {
+          "Poisson": [
+            0.400899252373499,
+            0.26975011923541403,
+            0.3293506283910871
+          ],
+          "elo": [
+            0.4979694264123851,
+            0.24864906807177523,
+            0.2533815055158396
+          ],
+          "dc": [
+            0.39065556018320324,
+            0.2902375036160055,
+            0.31910693620079134
+          ],
+          "calibrated": [
+            0.41306252112737724,
+            0.2591649467289932,
+            0.3277725321436296
+          ],
+          "Ensemble": [
+            0.44103437502206333,
+            0.2596623092160731,
+            0.2993033157618637
+          ],
+          "Rynek": [
+            0.52822,
+            0.260492,
+            0.211288
+          ],
+          "Forma": [
+            0.4878576,
+            0.2602413,
+            0.251901
+          ]
+        }
+      },
       "shadow094": [
         0.4034339120682874,
         0.2592083586555067,
@@ -4462,9 +4980,9 @@
           0.3846350192461313
         ],
         "ensemble": [
-          0.3748788605043239,
-          0.2609764376301079,
-          0.3641447018655682
+          0.3748628824321537,
+          0.2609717290282588,
+          0.36416538853958746
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -4486,6 +5004,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Getafe",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Levante",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.19237,
+        "reason": "Ostrzeżenie modelu",
+        "side": 2,
+        "p": [
+          0.3535766,
+          0.2617883,
+          0.384635
+        ],
+        "models": {
+          "Poisson": [
+            0.3535766308029534,
+            0.2617883499509153,
+            0.3846350192461313
+          ],
+          "elo": [
+            0.42441106568155895,
+            0.2572841248018667,
+            0.31830480951657436
+          ],
+          "dc": [
+            0.34361980074741455,
+            0.28170201006199297,
+            0.3746781891905925
+          ],
+          "calibrated": [
+            0.3563440290851589,
+            0.25020787332088623,
+            0.39344809759395494
+          ],
+          "Ensemble": [
+            0.3748628824321537,
+            0.2609717290282588,
+            0.36416538853958746
+          ],
+          "Rynek": [
+            0.3961661,
+            0.2971246,
+            0.3067093
+          ],
+          "Forma": [
+            0.3185394,
+            0.2600782,
+            0.4213824
+          ]
+        }
+      },
       "shadow094": [
         0.32124188550785915,
         0.2654422230527132,
@@ -4595,10 +5180,14 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.0,
-            3.5,
-            3.35
+            1.95,
+            3.6,
+            3.4
           ]
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
         },
         "lineups": {
           "home": [
@@ -4630,8 +5219,8 @@
         },
         "weather": {
           "city": "Freiburg im Breisgau",
-          "temp": 10.0,
-          "wind": 1.5,
+          "temp": 9.8,
+          "wind": 3.9,
           "rain": 0.0
         }
       },
@@ -4785,9 +5374,9 @@
           0.27796415237502603
         ],
         "ensemble": [
-          0.498854550106706,
-          0.24487379111189206,
-          0.25627165878140196
+          0.4988564749227469,
+          0.24487092516314585,
+          0.2562725999141072
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -4810,6 +5399,78 @@
         "blocked": false
       },
       "threshold": 0.5,
+      "lab": {
+        "players": [
+          {
+            "team": "SC Freiburg",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "VfB Stuttgart",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.0663,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.4788213,
+          0.2432145,
+          0.2779642
+        ],
+        "models": {
+          "Poisson": [
+            0.47882132477466194,
+            0.24321452285031184,
+            0.27796415237502603
+          ],
+          "elo": [
+            0.5074473708956792,
+            0.24706391117341978,
+            0.24548871793090093
+          ],
+          "dc": [
+            0.4696587843480876,
+            0.2615396037034607,
+            0.2688016119484517
+          ],
+          "calibrated": [
+            0.5055333841590145,
+            0.22785105339027806,
+            0.26661556245070744
+          ],
+          "Ensemble": [
+            0.4988564749227469,
+            0.24487092516314585,
+            0.2562725999141072
+          ],
+          "Rynek": [
+            0.4727694,
+            0.2560834,
+            0.2711472
+          ],
+          "Forma": [
+            0.5278237,
+            0.2355866,
+            0.2365896
+          ],
+          "Ustawienie": [
+            0.4788213,
+            0.2432145,
+            0.2779642
+          ]
+        }
+      },
       "shadow094": [
         0.5062922089480747,
         0.24615781943671697,
@@ -4845,8 +5506,8 @@
         },
         "weather": {
           "city": "Berlin",
-          "temp": 6.4,
-          "wind": 4.9,
+          "temp": 6.5,
+          "wind": 4.8,
           "rain": 0.0
         }
       },
@@ -5000,9 +5661,9 @@
           0.4001754177002463
         ],
         "ensemble": [
-          0.3436974690514455,
-          0.25252257335300615,
-          0.4037799575955483
+          0.3436887572897624,
+          0.2525231133555486,
+          0.403788129354689
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -5024,6 +5685,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "1. FC Union Berlin",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "TSG Hoffenheim",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.30369,
+        "reason": "Za mała przewaga modelu",
+        "side": 2,
+        "p": [
+          0.3454354,
+          0.2543892,
+          0.4001754
+        ],
+        "models": {
+          "Poisson": [
+            0.3454353597781633,
+            0.2543892225215899,
+            0.4001754177002463
+          ],
+          "elo": [
+            0.37310840267402584,
+            0.25925402148427823,
+            0.36763757584169593
+          ],
+          "dc": [
+            0.33581096031432306,
+            0.27363802144927085,
+            0.39055101823640603
+          ],
+          "calibrated": [
+            0.34642136224528214,
+            0.24170702512602787,
+            0.41187161262869004
+          ],
+          "Ensemble": [
+            0.3436887572897624,
+            0.2525231133555486,
+            0.403788129354689
+          ],
+          "Rynek": [
+            0.2457119,
+            0.2247365,
+            0.5295516
+          ],
+          "Forma": [
+            0.2741357,
+            0.2477161,
+            0.4781482
+          ]
+        }
+      },
       "shadow094": [
         0.2854289594260146,
         0.2352163273488377,
@@ -5142,8 +5870,43 @@
         "home": "Feyenoord Rotterdam",
         "away": "FC Twente",
         "start": "14:30",
-        "state": "pre",
+        "state": "in",
         "teams": "Feyenoord Rotterdam – FC Twente",
+        "eventId": "401875509",
+        "observed": "2026-12-20T14:51:39+01:00",
+        "stats": {
+          "shots": [
+            3.0,
+            1.0
+          ],
+          "target": [
+            1.0,
+            0.0
+          ],
+          "possession": [
+            43.7,
+            56.3
+          ],
+          "corners": [
+            1.0,
+            0.0
+          ],
+          "fouls": [
+            2.0,
+            1.0
+          ]
+        },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          1,
+          0
+        ],
+        "minute": 20,
+        "summaryState": "missing",
+        "shape": {
+          "home": "4-3-3",
+          "away": "4-2-3-1"
+        },
         "lineups": {
           "home": [
             "Florian Kastenmeier",
@@ -5155,8 +5918,8 @@
             "Oussama Targhaline",
             "Charles Vanhoutte",
             "Shaqueel Van Persie",
-            "Tobias van den Elshout",
-            "Anis Hadj Moussa"
+            "Anis Hadj Moussa",
+            "Tobias van den Elshout"
           ],
           "away": [
             "Joel Drommel",
@@ -5174,8 +5937,8 @@
         },
         "weather": {
           "city": "Rotterdam",
-          "temp": 8.4,
-          "wind": 14.8,
+          "temp": 9.1,
+          "wind": 15.8,
           "rain": 0.0
         }
       },
@@ -5232,6 +5995,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.214,
+        "against": false,
+        "direction": 0,
+        "red": null,
+        "recent": false
+      },
       "metrics": {},
       "explanation": {
         "support": [],
@@ -5248,23 +6018,27 @@
         "state": "in",
         "teams": "SC Cambuur – FC Groningen",
         "eventId": "401875504",
-        "observed": "2026-12-20T14:32:35+01:00",
+        "observed": "2026-12-20T14:51:39+01:00",
         "stats": {
           "shots": [
             0.0,
-            0.0
+            1.0
           ],
           "target": [
             0.0,
             0.0
           ],
+          "possession": [
+            50.0,
+            50.0
+          ],
           "corners": [
-            0.0,
-            0.0
+            1.0,
+            1.0
           ],
           "fouls": [
-            0.0,
-            0.0
+            1.0,
+            2.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
@@ -5272,21 +6046,25 @@
           0,
           0
         ],
-        "minute": 1,
-        "summaryState": "state",
+        "minute": 20,
+        "summaryState": "missing",
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
         "lineups": {
           "home": [
             "Thijs Jansen",
             "Billy Van Duijl",
-            "Nicky Souren",
+            "Daan Visser",
             "Morgan Costarelli",
             "Devid Eugene Bouah",
-            "Jason Ceka",
-            "Mathieu Maertens",
-            "Daan Visser",
-            "Nicolas Binder",
             "Rafik El Arguioui",
-            "Ilyes Hamache"
+            "Nicky Souren",
+            "Mathieu Maertens",
+            "Sami Bouhoudane",
+            "Ilyes Hamache",
+            "Jason Ceka"
           ],
           "away": [
             "Pelle Boevink",
@@ -5304,8 +6082,8 @@
         },
         "weather": {
           "city": "Leeuwarden",
-          "temp": 8.7,
-          "wind": 6.8,
+          "temp": 8.9,
+          "wind": 8.3,
           "rain": 0.0
         }
       },
@@ -5313,7 +6091,7 @@
       "home": "SC Cambuur",
       "away": "FC Groningen",
       "action": "skip",
-      "reason": "Niespójne dane LIVE",
+      "reason": "Poniżej progu modelu",
       "profile": {
         "teams": [
           {
@@ -5399,9 +6177,117 @@
           0
         ]
       },
+      "pressure": {
+        "index": -0.057,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "R",
+              "W",
+              "P"
+            ],
+            "gf": 23,
+            "ga": 17,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "R",
+              "R",
+              "P",
+              "P"
+            ],
+            "gf": 26,
+            "ga": 25,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.7111111111111112,
+          1.2833333333333334
+        ],
+        "over": 0.5755640903998989,
+        "both": 0.5922874383178369,
+        "score": "1:1",
+        "exact": 0.10993778625067288
+      },
+      "p": [
+        0.47483705618098704,
+        0.23729176709704541,
+        0.28787117672196727
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "SC Cambuur",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "FC Groningen",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": null,
+        "edge": null,
+        "reason": "Bez niezależnego kursu",
+        "side": 0,
+        "p": [
+          0.4748371,
+          0.2372918,
+          0.2878712
+        ],
+        "models": {
+          "Poisson": [
+            0.47483705618098704,
+            0.23729176709704541,
+            0.28787117672196727
+          ],
+          "Forma": [
+            0.4568592,
+            0.2391746,
+            0.3039662
+          ],
+          "Ustawienie": [
+            0.4748371,
+            0.2372918,
+            0.2878712
+          ],
+          "Presja": [
+            0.4677906,
+            0.2380735,
+            0.2941359
+          ]
+        }
+      },
       "explanation": {
         "support": [],
-        "risks": []
+        "risks": [
+          "Różnica względem progu -7.5 p.p."
+        ]
       }
     },
     {
@@ -5423,8 +6309,8 @@
         },
         "weather": {
           "city": "Deventer",
-          "temp": 9.9,
-          "wind": 9.4,
+          "temp": 10.1,
+          "wind": 8.6,
           "rain": 0.0
         }
       },
@@ -5616,6 +6502,10 @@
             10.0
           ]
         },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-4-2-1"
+        },
         "lineups": {
           "home": [
             "Bart Verbruggen",
@@ -5646,16 +6536,16 @@
         },
         "weather": {
           "city": "Falmer",
-          "temp": 6.5,
-          "wind": 24.8,
+          "temp": 6.6,
+          "wind": 24.5,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
-      "action": "demo",
-      "reason": "Próg i warunki symulacji spełnione",
+      "action": "skip",
+      "reason": "Pauza",
       "profile": {
         "teams": [
           {
@@ -5801,9 +6691,9 @@
           0.20219960920581623
         ],
         "ensemble": [
-          0.5641601113020664,
-          0.2419034103492015,
-          0.19393647834873204
+          0.5641622724538671,
+          0.2419006772268642,
+          0.19393705031926878
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -5826,16 +6716,78 @@
         "blocked": false
       },
       "threshold": 0.5,
-      "candidate": {
+      "lab": {
+        "players": [
+          {
+            "team": "Brighton & Hove Albion",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Ipswich Town",
+            "shape": "3-4-2-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.2917,
+        "reason": "Za mała przewaga modelu",
         "side": 0,
-        "book": "FORMA · kurs modelowy",
-        "od": 1.82
+        "p": [
+          0.5490705,
+          0.2487299,
+          0.2021996
+        ],
+        "models": {
+          "Poisson": [
+            0.5490704690381022,
+            0.24872992175608147,
+            0.20219960920581623
+          ],
+          "elo": [
+            0.5478464995832646,
+            0.2391325322181468,
+            0.21302096819858868
+          ],
+          "dc": [
+            0.5396984020709688,
+            0.26747405569034854,
+            0.19282754223868276
+          ],
+          "calibrated": [
+            0.5873156701002352,
+            0.23135734430822436,
+            0.18132698559154037
+          ],
+          "Ensemble": [
+            0.5641622724538671,
+            0.2419006772268642,
+            0.19393705031926878
+          ],
+          "Rynek": [
+            0.7389083,
+            0.1657725,
+            0.0953192
+          ],
+          "Forma": [
+            0.5952079,
+            0.2363589,
+            0.1684332
+          ],
+          "Ustawienie": [
+            0.5490705,
+            0.2487299,
+            0.2021996
+          ]
+        }
       },
-      "ticketAt": "2026-12-20T14:32:38+01:00",
-      "stake": 10000,
-      "combinedOdds": 1.82,
-      "legs": 1,
-      "availableBefore": 10018,
       "shadow094": [
         0.6029795577135686,
         0.23743584430462372,
@@ -5868,6 +6820,10 @@
             3.15
           ]
         },
+        "shape": {
+          "home": "3-4-2-1",
+          "away": "4-2-3-1"
+        },
         "lineups": {
           "home": [
             "Matz Sels",
@@ -5899,7 +6855,7 @@
         "weather": {
           "city": "Nottingham",
           "temp": 7.4,
-          "wind": 12.6,
+          "wind": 12.2,
           "rain": 0.0
         }
       },
@@ -6053,9 +7009,9 @@
           0.2877955044724057
         ],
         "ensemble": [
-          0.4508067323768677,
-          0.2573613977205571,
-          0.2918318699025752
+          0.450808567077148,
+          0.25735858327313893,
+          0.291832849649713
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -6077,6 +7033,78 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Nottingham Forest",
+            "shape": "3-4-2-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Everton",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.1169,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.4558776,
+          0.2563269,
+          0.2877955
+        ],
+        "models": {
+          "Poisson": [
+            0.4558775777563568,
+            0.25632691777123734,
+            0.2877955044724057
+          ],
+          "elo": [
+            0.4238180127878202,
+            0.2573265759860796,
+            0.3188554112261001
+          ],
+          "dc": [
+            0.44612622101202715,
+            0.2758296312598969,
+            0.278044147728076
+          ],
+          "calibrated": [
+            0.4784624304657674,
+            0.2430337823630061,
+            0.27850378717122654
+          ],
+          "Ensemble": [
+            0.450808567077148,
+            0.25735858327313893,
+            0.291832849649713
+          ],
+          "Rynek": [
+            0.3913043,
+            0.3043478,
+            0.3043478
+          ],
+          "Forma": [
+            0.5070186,
+            0.2489313,
+            0.2440501
+          ],
+          "Ustawienie": [
+            0.4558776,
+            0.2563269,
+            0.2877955
+          ]
+        }
+      },
       "shadow094": [
         0.4825886931374929,
         0.25970442366290447,
@@ -6108,32 +7136,36 @@
             2.9
           ]
         },
+        "shape": {
+          "home": "3-4-2-1",
+          "away": "3-4-2-1"
+        },
         "lineups": {
           "home": [
             "Robin Roefs",
-            "Nordi Mukiele",
-            "Luke O'Nien",
             "Kevin Danso",
-            "Reinildo Mandava",
-            "Nilson Angulo",
-            "Habib Diarra",
-            "Thomas Meunier",
-            "Trai Hume",
+            "Luke O'Nien",
+            "Nordi Mukiele",
             "Jules Ahoka",
-            "Tymur Tutierov"
+            "Habib Diarra",
+            "Reinildo Mandava",
+            "Thomas Meunier",
+            "Tymur Tutierov",
+            "Nilson Angulo",
+            "Trai Hume"
           ],
           "away": [
             "Dean Henderson",
-            "Jefferson Lerma",
-            "Chris Richards",
             "Axel Disasi",
-            "Darío Osorio",
+            "Chris Richards",
+            "Jefferson Lerma",
+            "Daichi Kamada",
+            "Adam Wharton",
             "Ben Chilwell",
             "Óscar Mingueza",
-            "Adam Wharton",
+            "Jean-Philippe Mateta",
             "Yéremy Pino",
-            "Daichi Kamada",
-            "Jean-Philippe Mateta"
+            "Darío Osorio"
           ]
         }
       },
@@ -6287,9 +7319,9 @@
           0.28282142660209236
         ],
         "ensemble": [
-          0.47419043792158316,
-          0.251532047759846,
-          0.27427751431857084
+          0.4741923185647748,
+          0.2515292069061167,
+          0.2742784745291086
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -6311,6 +7343,78 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Sunderland",
+            "shape": "3-4-2-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Crystal Palace",
+            "shape": "3-4-2-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.23907,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.4675748,
+          0.2496038,
+          0.2828214
+        ],
+        "models": {
+          "Poisson": [
+            0.46757478284917486,
+            0.24960379054873272,
+            0.28282142660209236
+          ],
+          "elo": [
+            0.4636718645375206,
+            0.2534946607667359,
+            0.28283347469574355
+          ],
+          "dc": [
+            0.45810906493964204,
+            0.26853522636779836,
+            0.27335570869255954
+          ],
+          "calibrated": [
+            0.4922786663890588,
+            0.23523679052738927,
+            0.2724845430835519
+          ],
+          "Ensemble": [
+            0.4741923185647748,
+            0.2515292069061167,
+            0.2742784745291086
+          ],
+          "Rynek": [
+            0.3611892,
+            0.3087585,
+            0.3300522
+          ],
+          "Forma": [
+            0.4729469,
+            0.2489367,
+            0.2781164
+          ],
+          "Ustawienie": [
+            0.4675748,
+            0.2496038,
+            0.2828214
+          ]
+        }
+      },
       "shadow094": [
         0.4946732443503362,
         0.25275866400612096,
@@ -6347,7 +7451,7 @@
         "weather": {
           "city": "London",
           "temp": 7.5,
-          "wind": 16.6,
+          "wind": 16.2,
           "rain": 0.05
         }
       },
@@ -6355,7 +7459,7 @@
       "home": "Arsenal",
       "away": "Manchester United",
       "action": "skip",
-      "reason": "Mecz już na kuponie",
+      "reason": "Pauza",
       "profile": {
         "teams": [
           {
@@ -6501,9 +7605,9 @@
           0.17433158910149096
         ],
         "ensemble": [
-          0.6266391310495434,
-          0.21537383326262094,
-          0.15798703568783562
+          0.6266415551577554,
+          0.21537103779005748,
+          0.15798740705218697
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -6526,6 +7630,73 @@
         "blocked": false
       },
       "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Arsenal",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Manchester United",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.15753,
+        "reason": "Za mała przewaga modelu",
+        "side": 0,
+        "p": [
+          0.6104891,
+          0.2151793,
+          0.1743316
+        ],
+        "models": {
+          "Poisson": [
+            0.6104890635798982,
+            0.21517934731861021,
+            0.17433158910149096
+          ],
+          "elo": [
+            0.593648932973285,
+            0.22786097216619242,
+            0.17849009486052253
+          ],
+          "dc": [
+            0.6023185863454102,
+            0.23152030178758704,
+            0.16616111186700275
+          ],
+          "calibrated": [
+            0.6569758253724575,
+            0.19264270278913448,
+            0.15038147183840808
+          ],
+          "Ensemble": [
+            0.6266415551577554,
+            0.21537103779005748,
+            0.15798740705218697
+          ],
+          "Rynek": [
+            0.6969083,
+            0.1748606,
+            0.1282311
+          ],
+          "Forma": [
+            0.6609537,
+            0.1999756,
+            0.1390707
+          ]
+        }
+      },
       "shadow094": [
         0.6941519499552353,
         0.19950655614330054,
@@ -8647,15 +9818,15 @@
     }
   ],
   "minimum": 10000,
-  "engine": "2.1",
+  "engine": "3.0",
   "matched": 0,
   "provider": "Betclic",
   "connected": false,
   "modelDemo": true,
   "memory": {
-    "decisions": 146,
-    "live": 8,
-    "skipped": 142,
+    "decisions": 169,
+    "live": 11,
+    "skipped": 165,
     "day": "2026-12-20"
   },
   "backtest": {
@@ -9131,7 +10302,17 @@
       }
     },
     "forward": {
-      "n": 0
+      "n": 1,
+      "base": {
+        "brier": 0.573103,
+        "logLoss": 0.954695,
+        "hits": 1
+      },
+      "ensemble": {
+        "brier": 0.556168,
+        "logLoss": 0.932838,
+        "hits": 1
+      }
     },
     "active": false,
     "minimum": 100,
@@ -10114,5 +11295,238 @@
       }
     },
     "issues": []
+  },
+  "lab": {
+    "account": {
+      "value": 100000,
+      "held": 4000,
+      "free": 16000
+    },
+    "samples": 15,
+    "finished": 0,
+    "trials": 3,
+    "stats": {
+      "pre": {},
+      "in": {}
+    },
+    "losses": [
+      {
+        "at": "2026-12-20T13:01:54+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Fiorentina – Bologna",
+            "side": 0,
+            "actual": 2,
+            "probability": 0.6523555829107961,
+            "risks": [
+              "Forma z 5 meczów · różnica pkt/mecz -0.80",
+              "Dom i wyjazd · różnica pkt/mecz -0.77"
+            ],
+            "alternatives": [],
+            "minute": 30,
+            "result": "1:3"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T21:44:09+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Arouca – Casa Pia",
+            "side": 2,
+            "actual": 1,
+            "probability": 0.577885321688415,
+            "risks": [
+              "Dom i wyjazd · różnica pkt/mecz -0.88"
+            ],
+            "alternatives": [],
+            "minute": 12,
+            "result": "1:1"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T20:49:52+01:00",
+        "cost": 15000,
+        "legs": [
+          {
+            "match": "Alverca – Gil Vicente",
+            "side": 1,
+            "actual": 2,
+            "probability": 0.8474759048775535,
+            "risks": [],
+            "alternatives": [],
+            "minute": 84,
+            "result": "0:1"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T18:43:08+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "AC Milan – Como",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.737495917003602,
+            "risks": [],
+            "alternatives": [],
+            "minute": 42,
+            "result": "1:1"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T17:28:36+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Leeds United – Fulham",
+            "side": 1,
+            "actual": 0,
+            "probability": 0.5871759233124229,
+            "risks": [],
+            "alternatives": [],
+            "minute": 65,
+            "result": "3:0"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T17:03:19+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Excelsior – AZ Alkmaar",
+            "side": 0,
+            "actual": 2,
+            "probability": 0.6245058343890025,
+            "risks": [],
+            "alternatives": [],
+            "minute": 32,
+            "result": "1:3"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T17:03:19+01:00",
+        "cost": 15000,
+        "legs": [
+          {
+            "match": "Burnley – Stoke City",
+            "side": 2,
+            "actual": 1,
+            "probability": 0.940857455158683,
+            "risks": [],
+            "alternatives": [],
+            "minute": 45,
+            "result": "3:3"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T15:25:28+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "AFC Bournemouth – Coventry City",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.5220874511773607,
+            "risks": [],
+            "alternatives": [],
+            "minute": null,
+            "result": "1:1"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T14:12:09+01:00",
+        "cost": 12500,
+        "legs": [
+          {
+            "match": "Swansea City – Preston North End",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.7235193895943427,
+            "risks": [],
+            "alternatives": [],
+            "minute": 41,
+            "result": "1:1"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T13:52:17+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Brentford – Newcastle United",
+            "side": 0,
+            "actual": 2,
+            "probability": 0.758948919984756,
+            "risks": [],
+            "alternatives": [],
+            "minute": 22,
+            "result": "1:4"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-19T07:55:50+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Fortuna Sittard – Sparta Rotterdam",
+            "side": 0,
+            "actual": 2,
+            "probability": 0.5664818868345467,
+            "risks": [],
+            "alternatives": [],
+            "minute": null,
+            "result": "1:2"
+          }
+        ]
+      }
+    ],
+    "failed": [],
+    "tickets": [
+      {
+        "name": "Estrela – Maritimo",
+        "phase": "pre",
+        "at": "2026-12-20T14:51:42+01:00",
+        "side": 0,
+        "book": "ESPN · DraftKings",
+        "od": 2.15,
+        "stake": 1000
+      },
+      {
+        "name": "Torino – Cagliari",
+        "phase": "pre",
+        "at": "2026-12-20T14:51:42+01:00",
+        "side": 0,
+        "book": "ESPN · DraftKings",
+        "od": 2.05,
+        "stake": 2000
+      },
+      {
+        "name": "Genoa – Udinese",
+        "phase": "pre",
+        "at": "2026-12-20T14:51:42+01:00",
+        "side": 0,
+        "book": "ESPN · DraftKings",
+        "od": 2.2,
+        "stake": 1000
+      }
+    ],
+    "reasons": {
+      "Za mała przewaga modelu": 9,
+      "Ostrzeżenie modelu": 1,
+      "Bez niezależnego kursu": 2,
+      "Próba badawcza": 3
+    }
   }
 }
