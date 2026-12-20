@@ -132,7 +132,15 @@ rayo vallecano|vallecano
 psg|paris sg
 sporting cp|sp lisbon
 braga|sp braga
-psv|psv eindhoven""".splitlines():
+psv|psv eindhoven
+nacional|c d nacional|nacional madeira
+vitoria de guimaraes|guimaraes|vitoria guimaraes
+celta vigo|celta
+deportivo|la coruna|deportivo la coruna|deportivo de la coruna
+borussia monchengladbach|m glabach|m gladbach|moenchengladbach|monchengladbach
+feyenoord|feyenoord rotterdam
+ajax|ajax amsterdam
+pec zwolle|zwolle""".splitlines():
  for name in group.split('|'):aliases[name]=group.split('|')[0]
 def norm(s):
  n=basic(s)

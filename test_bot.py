@@ -147,3 +147,8 @@ with TemporaryDirectory() as tmp:
 assert len(demo_group(choice(0,p=.522),[choice(1,p=.502)]))==1
 assert len(demo_group(choice(0),[dict(choice(1),evidence=dict(support=['form'],risks=['red']))]))==1
 assert len(demo_group(choice(0,'in'),[dict(choice(1,'in'),ctx={'state':'in'})]))==1
+
+for a,b in [('C.D. Nacional','Nacional'),('Vitória de Guimaraes','Guimaraes'),('Celta Vigo','Celta'),('Deportivo','La Coruna'),('Borussia Mönchengladbach',"M'gladbach"),('Feyenoord Rotterdam','Feyenoord'),('Ajax Amsterdam','Ajax'),('PEC Zwolle','Zwolle')]:
+ assert norm(a)==norm(b)
+assert norm('Deportivo')!=norm('Deportivo Alaves')
+assert norm('Borussia Mönchengladbach')!=norm('Borussia Dortmund')
