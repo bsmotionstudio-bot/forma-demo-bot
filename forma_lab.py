@@ -1,0 +1,219 @@
+"""Forward-only football laboratory. Amounts in grosze, no external transactions."""
+from collections import Counter, defaultdict
+from datetime import datetime
+from math import exp
+
+
+def roster(data, info):
+    for r in data.get('rosters') or []:
+        side=r.get('homeAway')
+        if side not in ('home','away'):continue
+        formation=r.get('formation')
+        if isinstance(formation,str):info.setdefault('shape',{})[side]=formation[:20]
+    for team in data.get('injuries') or []:
+        name=(team.get('team') or {}).get('displayName')
+        if name not in (info['home'],info['away']):continue
+        rows=[str(x['athlete']['displayName'])+' · '+str(x.get('status') or '?')
+              for x in team.get('injuries',[]) if (x.get('athlete') or {}).get('displayName')]
+        if rows:info.setdefault('injuries',{})[name]=rows[:15]
+
+def player_report(c,history,day):
+    out=[]
+    for side in ('home','away'):
+        names=c.get('lineups',{}).get(side,[])
+        name=c[side]
+        games=history.setdefault(name,{})
+        prev=[games[x] for x in sorted(games,reverse=True) if x<day][:5]
+        if len(set(names))==11:games[day]=names
+        regular=Counter(n for g in prev for n in g)
+        out.append(dict(team=name,shape=c.get('shape',{}).get(side),reports=c.get('injuries',{}).get(name,[]),
+            changed=len(set(prev[0])-set(names)) if prev and names else None,
+            missing=sorted(n for n,v in regular.items() if v>=3 and n not in names) if names else [],
+            sample=len(prev)))
+    return out
+
+def windows(c,history):
+    if not c.get('eventId') or not c.get('observed'):return {}
+    m=c['minute'];s=c.get('stats',{})
+    time=datetime.fromisoformat(c['observed']).timestamp()
+    points=history.setdefault(c['eventId'],[])
+    points[:]=[p for p in points if 0<m-p[0]<=17 and 0<time-p[1]<=1200]
+    out={}
+    for n in (5,10,15):
+        if not points:continue
+        old,t,stats=min(points,key=lambda x:abs(m-x[0]-n))
+        if abs(m-old-n)>2:continue
+        delta={}
+        for k in ('shots','target','corners','xg'):
+            if k in stats and k in s:
+                pair=[round(a-b,2) for a,b in zip(s[k],stats[k])]
+                if min(pair)>=0:delta[k]=pair
+        if delta:out[str(n)]=dict(span=m-old,delta=delta)
+    points.append([m,time,s])
+    return out
+
+def adjust(p,x):
+    v=[p[0]*exp(x),p[1],p[2]*exp(-x)]
+    return [round(a/sum(v),7) for a in v]
+
+def quote(e,now):
+    c=e['ctx'];live=c['state']=='in'
+    if e.get('prices',{}).get('Betclic') and e.get('quoted'):
+        age=(now-datetime.fromisoformat(e['quoted'])).total_seconds()
+        if 0<=age<=(60 if live else 900):return 'Betclic',e['prices']['Betclic']
+    r=c.get('reference')
+    if not live and r:return 'ESPN · '+r['book'],r['odds']
+    return None,None
+
+def variants(e,players,w,odds):
+    p=e['p'];metrics=e.get('metrics',{})
+    models={'Poisson':metrics.get('poisson',p)}
+    for k in ('elo','dc','calibrated'):
+        if k in metrics.get('models',{}):models[k]=metrics['models'][k]
+    if metrics.get('ensemble'):models['Ensemble']=metrics['ensemble']
+    if odds:models['Rynek']=adjust([1/x for x in odds],0)
+    a,b=e['profile']['teams']
+    if a and b:
+        def form(t):
+            f=t['form'][0]
+            return (f['points']+.25*(f['gf']-f['ga']))/f['n']+.25*t['opposition']-.1*t['load']
+        models['Forma']=adjust(p,max(-.35,min(.35,.12*(form(a)-form(b)))))
+    if all(r['changed'] is not None for r in players):
+        def disruption(r):return r['changed']+len(r['missing'])
+        models['Rotacja']=adjust(p,.025*(disruption(players[1])-disruption(players[0])))
+    def forwards(t):
+        parts=(t.get('shape') or '').split('-')
+        if all(v.isdigit() and len(v)==1 for v in parts) and sum(map(int,parts))==10:return int(parts[-1])
+    h,v=map(forwards,players)
+    if h and v:models['Ustawienie']=adjust(p,.04*(h-v))
+    if e.get('pressure'):
+        recent=[]
+        for entry in w.values():
+            h,v=entry['delta'].get('target',[0,0])
+            recent.append((h-v)/(h+v+2))
+        red=e['ctx']['stats'].get('red',[0,0])
+        x=.32*e['pressure']['index']+.18*sum(recent)/max(1,len(recent))+.2*(red[1]-red[0])
+        models['Presja']=adjust(p,x)
+    return models
+
+def score(p,y):return sum((a-int(i==y))**2 for i,a in enumerate(p))
+def top(p):return p.index(max(p))
+
+def training(rows):
+    results={}
+    for phase in ('pre','in'):
+        stats=defaultdict(list)
+        for r in rows:
+            if r.get('retry') or r['phase']!=phase or 'actual' not in r:continue
+            base=score(r['models']['Poisson'],r['actual'])
+            for k,p in r['models'].items():
+                stats[k].append((score(p,r['actual']),base))
+        results[phase]={}
+        for k,v in stats.items():
+            n=len(v);loss=sum(a for a,b in v)/n;diff=sum(b-a for a,b in v)/n
+            recent=sum(b-a for a,b in v[-30:])
+            weight=1 if k=='Poisson' else min(1,5*diff) if n>=100 and diff>.005 and recent>0 and k!='Rynek' else 0
+            results[phase][k]=dict(n=n,brier=round(loss,5),gain=round(diff,5),weight=round(weight,4))
+    return results
+
+def strategy(rows,phase,book):
+    done=[r for r in rows if r['phase']==phase and r.get('book')==book and 'ret' in r]
+    return len(done)>=20 and sum(r['ret']-r['stake'] for r in done[-20:])<0
+
+def wallet(rows):
+    value=100000+sum(r['ret']-r['stake'] for r in rows if 'ret' in r)
+    held=sum(r.get('stake',0) for r in rows if 'ret' not in r)
+    return dict(value=value,held=held,free=max(0,value//5-held))
+
+def loss(b):
+    lost=[]
+    for l in b.get('legs') or [b]:
+        if l.get('actual') is None or l['actual']==l['side']:continue
+        c=l.get('ctx',{})
+        lost.append(dict(match=l.get('name') or l['home']+' – '+l['away'],side=l['side'],actual=l['actual'],
+            probability=l['p'][l['side']],risks=l.get('evidence',{}).get('risks',[]),
+            alternatives=[k for k,p in l.get('models',{}).items() if top(p)==l['actual']],
+            minute=c.get('minute',l.get('minute')),result=l.get('result','')))
+    return dict(at=b['at'],cost=b['stake'],legs=lost)
+
+def process(d,state,leagues,now,settle,paused=False):
+    day=now.date().isoformat()
+    rows=state.setdefault('rows',[])
+    if state.get('day')!=day:state.update(day=day,ticks={})
+    history=state.setdefault('history',{})
+    for r in rows:
+        if 'actual' in r:continue
+        probe=dict(r,stake=0,od=1)
+        settle(probe,leagues,day)
+        if 'actual' in probe:
+            r.update(actual=probe['actual'],result=probe['result'],closed=day)
+            if r.get('stake'):r['ret']=round(r['stake']*r['od']) if r['side']==r['actual'] else 0
+    stats=training(rows)
+    def identity(r):return r['fixture'],r['league'],r['home'],r['away']
+    seen={(identity(r),r['phase']) for r in rows}
+    used={identity(r) for r in rows if r.get('stake')}
+    candidates=[]
+    for e in sorted(d['events'],key=lambda x:(x['league'],x['name'])):
+        c=e['ctx'];phase=c.get('state')
+        if phase not in ('pre','in'):continue
+        players=player_report(c,history,day)
+        if not e.get('p'):continue
+        if phase=='in' and (not c.get('eventId') or not c.get('observed') or not 0<=(now-datetime.fromisoformat(c['observed'])).total_seconds()<=120):continue
+        if phase=='pre' and c['start']<=now.strftime('%H:%M'):continue
+        w=windows(c,state['ticks']) if phase=='in' else {}
+        book,odds=quote(e,now)
+        models=variants(e,players,w,odds)
+        weights={k:stats[phase].get(k,{}).get('weight',int(k=='Poisson')) for k in models}
+        p=adjust([sum(weights[k]*v[i] for k,v in models.items()) for i in range(3)],0)
+        k=top(p)
+        risks=list(e.get('evidence',{}).get('risks',[]))
+        weather=c.get('weather') or {}
+        if weather.get('wind',0)>=40 or weather.get('rain',0)>=2:risks.append('Trudna pogoda')
+        if any(len(x['missing'])>=3 for x in players):risks.append('Duża rotacja podstawowych graczy')
+        edge=round(p[k]*odds[k]-1,5) if odds else None
+        r=dict(fixture=day,league=e['league'],home=e['home'],away=e['away'],name=e['name'],phase=phase,
+               minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
+               evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
+        key=identity(r)
+        if paused:reason='Pauza'
+        elif not odds:reason='Bez niezależnego kursu'
+        elif key in used:reason='Mecz już w portfelu badawczym'
+        elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
+        elif phase=='in' and (not e.get('pressure') or not w):reason='Za mało danych LIVE'
+        elif e.get('evidence',{}).get('blocked') or risks:reason='Ostrzeżenie modelu'
+        elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
+        elif edge<.05 or p[k]<.5:reason='Za mała przewaga modelu'
+        else:reason='Kandydat'
+        r['reason']=reason
+        e['lab']=dict(players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
+        if (key,phase) not in seen:
+            rows.append(r);seen.add((key,phase))
+            if reason=='Kandydat':candidates.append((r,e))
+        elif reason=='Kandydat' and key not in used:
+            r['retry']=True
+            rows.append(r);candidates.append((r,e))
+        elif reason=='Kandydat':e['lab']['reason']='Prognoza zapisana'
+    for r,e in sorted(candidates,key=lambda x:-x[0]['edge']):
+        a=wallet(rows);c=e['ctx']
+        level=1
+        if c.get('lineups') and c.get('weather'):
+            level=2
+            if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and r['edge']>=.1:
+                level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
+        stake=a['value']*level//100
+        if 0<stake<=a['free'] and identity(r) not in used:
+            r.update(stake=stake,od=r['odds'][r['side']],reason='Próba badawcza')
+            used.add(identity(r))
+        else:
+            r['reason']='Limit ekspozycji'
+            if r.get('retry'):rows.remove(r)
+        e['lab']['reason']=r['reason']
+    state['losses']=[loss(b) for b in d['bets'] if b.get('ret')==0]
+    trials=[r for r in rows if r.get('stake')]
+    failed=[loss(r) for r in trials if r.get('ret')==0]
+    report=dict(account=wallet(rows),samples=sum(not r.get('retry') for r in rows),finished=sum('actual' in r and not r.get('retry') for r in rows),
+                trials=len(trials),stats=stats,losses=state['losses'][-15:][::-1],failed=failed[-10:][::-1],
+                tickets=[{k:r[k] for k in ('name','phase','at','side','book','od','stake','ret') if k in r} for r in trials[-20:][::-1]],
+                reasons=dict(Counter(r['reason'] for r in rows if r['fixture']==day)))
+    d['lab']=report
+    return state

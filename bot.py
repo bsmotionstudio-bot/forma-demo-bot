@@ -221,6 +221,9 @@ def context(code,date):
     if state=='in':
      info['summaryState']=enrich(info,data,ids)
      print('LIVE',code,info['summaryState'],list(info['stats']))
+    from forma_lab import roster
+    try:roster(data,info)
+    except (AttributeError,KeyError,TypeError):pass
     lineups={r['homeAway']:[a['athlete']['displayName'] for a in r['roster'] if a.get('starter')] for r in data['rosters']}
     if all(len(lineups[k])==11 for k in ('home','away')):info['lineups']=lineups
    except Exception:pass
@@ -413,6 +416,9 @@ if __name__=='__main__':
  from concurrent.futures import ThreadPoolExecutor
  file=Path('ledger.json')
  d=json.loads(file.read_text()) if file.exists() else {'bets':[]}
+ labfile=Path('research.json')
+ lab=json.loads(labfile.read_text()) if labfile.exists() else {}
+ pending=[r for r in lab.get('rows',[]) if 'actual' not in r]
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()
  def load(c):
   rows=[];extra=[];ctx={}
@@ -423,7 +429,7 @@ if __name__=='__main__':
   if not extra or not ctx:
    try:rows=json.loads(get('https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/'+c+'.json'))['matches']
    except Exception:errors.append('OpenFootball '+c)
-  for past_date in sorted({l['fixture'] for b in d['bets'] if b.get('ret') is None for l in legs(b) if l['league']==c and l['fixture']<date and 'actual' not in l}):
+  for past_date in sorted({l['fixture'] for b in d['bets']+pending if b.get('ret') is None for l in legs(b) if l['league']==c and l['fixture']<date and 'actual' not in l}):
    try:
     for v in context(c,past_date).values():
      if 'final' in v:extra.append(dict(date=past_date,team1=v['home'],team2=v['away'],score=v['final']))
@@ -458,7 +464,11 @@ if __name__=='__main__':
   errors.append('Walidacja niedostępna')
  now=clock()
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
- run(d,leagues,market,now,os.getenv('PAUSE')=='1',contexts,feed,demo=not(api or url),ensemble=ensemble)
+ run(d,leagues,market,now,True,contexts,feed,demo=not(api or url),ensemble=ensemble)
+ from forma_lab import process
+ d['engine']='3.0'
+ process(d,lab,leagues,now,settle,os.getenv('PAUSE')=='1')
+ labfile.write_text(json.dumps(lab,ensure_ascii=False,allow_nan=False))
  d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
  report=Path('backtests/0.9.2.json')
  if report.exists():

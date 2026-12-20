@@ -159,7 +159,7 @@ function reportsB(){
  let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=100000+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
- return daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
+ return lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
 const divisions={'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
@@ -396,7 +396,7 @@ function dailyBoard(stats=false){
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 2.0 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
+ return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.0 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -404,7 +404,7 @@ function insight(e){
  let k=p.indexOf(Math.max(...p)),label=pickLabel({home:c.home,away:c.away,side:k})
  let valid=freshOdds(e)
  let form=e.metrics?.form||[]
- let result=research2(e)+'<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<(e.threshold??.55)?'Poniżej progu symulacji':'Próg modelu osiągnięty')+'</small></div>'+
+ let result=scout3(e)+research2(e)+'<div class="reading"><small>Prognoza 1X2 · 90 min + czas doliczony</small><b>'+label+' · '+pc(p[k])+'</b><small>'+(p[k]<(e.threshold??.55)?'Poniżej progu symulacji':'Próg modelu osiągnięty')+'</small></div>'+
  (e.metrics?.venuePoints?'<p>Punkty na mecz · gospodarze u siebie / goście na wyjeździe<br>'+e.metrics.venuePoints.join(' / ')+'</p>':'')+
  (e.threshold===.5?'<small>Próg demo 50% · przewaga w formie domowej lub wyjazdowej, oba składy znane, bez silnego wiatru i intensywnych opadów.</small>':'')+
  (e.metrics?.ensemble?'<div class="reading"><small>FORMA 1.0 · '+(e.metrics.blendActive?'aktywny':'test przedmeczowy')+'</small>'+line('1 / X / 2',e.metrics.ensemble.map(v=>pc(v)).join(' / '))+'</div>':'')+
@@ -497,6 +497,7 @@ function research2(e){
  line('Bezpośrednie · 1 / X / 2',p.h2h.join(' / '))+'<small>Historia ligowa · do 5 bezpośrednich spotkań. Dane porównawcze.</small></details>'
 }
 function budget2(){
+ if(robot?.lab)return '<p>Portfel główny · tylko rozliczenia. Nowe próby znajdziesz w statystykach.</p>'
  const a=robot?.dashboard?.account
  return a?'<details class="scout"><summary>Na nowe kupony · '+fmt(a.available)+'</summary>'+line('Kapitał demo',fmt(a.equity))+line('Rezerwa 25%',fmt(a.reserve))+'<small>Wolne środki obejmują rezerwę. Minimalna stawka to 100 zł demo.</small></details>':''
 }
@@ -535,4 +536,36 @@ async function notify2(){
  await reg.showNotification('FORMA · rozliczono '+fresh.length+' kuponów demo',{body:'Wynik łącznie '+fmt(sumB(fresh,net)),tag:'forma-results'})
  fresh.forEach(b=>seen.add(winKey(b)))
  localStorage.alerts2=JSON.stringify([...seen])
+}
+
+function scout3(e){
+ const x=e.lab
+ if(!x)return ''
+ return '<details class="scout"><summary>Analiza 3.0 · '+esc(x.reason)+'</summary>'+
+ line('Prognoza badawcza 1 / X / 2',x.p.map(pc).join(' / '))+
+ (x.book?line(esc(x.book)+' · przewaga modelu',(100*x.edge).toFixed(1)+'%'):'<small>Brak kursu zewnętrznego</small>')+
+ x.players.map(t=>'<h3>'+esc(t.team)+'</h3>'+line('Ustawienie',esc(t.shape||'—'))+
+ line('Zmiany w jedenastce',t.changed??'—')+line('Poprzednie składy',t.sample)+
+ (t.missing.length?'<p>Poza jedenastką · '+esc(t.missing.join(', '))+'</p>':'')+
+ '<small>'+esc(t.reports.join(', ')||'Brak raportu medycznego')+'</small>').join('')+
+ Object.values(x.windows).map(w=>'<h3>Ostatnie '+w.span+' min</h3>'+Object.entries(w.delta).map(([k,v])=>line(({shots:'Strzały',target:'Celne',corners:'Rożne',xg:'xG'})[k],v.join(' / '))).join('')).join('')+
+ '<h3>Porównanie 1 / X / 2</h3>'+Object.entries(x.models).map(([k,p])=>line(esc(k),p.map(pc).join(' / '))).join('')+'</details>'
+}
+function lab3(full){
+ const x=robot?.lab
+ if(!x)return ''
+ const a=x.account,labels=['1','X','2']
+ const summary='<section class="scout"><small class="eyebrow">BADANIE · ODDZIELNE DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
+ '<small>Portfel główny tylko rozlicza kupony. Badanie startuje od 1 000 zł. Kursy ESPN są referencyjne i mogą służyć do symulacji.</small>'
+ if(!full)return summary+'<button class="link" onclick="go(3)">Próby i analiza strat →</button></section>'
+ const losses=(list,title)=>'<details class="scout"><summary>'+title+'</summary>'+ (list.map(r=>'<h3>'+esc(when(r.at))+' · −'+fmt(r.cost)+'</h3>'+r.legs.map(l=>'<b>'+esc(l.match)+'</b>'+line('Typ / wynik',labels[l.side]+' / '+esc(l.result))+
+ line('Szansa modelu',pc(l.probability))+'<p>'+esc(l.risks.join(' · ')||'Brak zapisanych ostrzeżeń')+'</p>'+
+ (l.alternatives.length?'<small>Trafne modele porównawcze · '+esc(l.alternatives.join(', '))+'</small>':'')).join('')).join('')||'Brak strat')+'</details>'
+ return summary+line('Rozliczone prognozy',x.finished+' / '+x.samples)+line('Próby',x.trials)+
+ '<small>Stawka 1–5% · łącznie do 20% przy otwieraniu. Pierwsza prognoza każdej fazy liczy się do oceny modeli.</small>'+
+ x.tickets.map(t=>'<div class="reading"><b>'+esc(t.name)+'</b><small>'+esc(when(t.at))+' · '+esc(t.book)+' · '+(t.phase==='in'?'LIVE':'przed meczem')+'</small>'+line('Typ '+labels[t.side]+' · kurs '+t.od,fmt(t.stake))+line('Wynik',t.ret==null?'W grze':fmt(t.ret-t.stake))+'</div>').join('')+'</section>'+
+ losses(x.losses,'Ostatnie straty · główny')+losses(x.failed,'Ostatnie straty · badanie')+
+ '<details class="scout"><summary>Ocena modeli i decyzje</summary><small>Niższy błąd Briera jest lepszy. Waga 0 oznacza obserwację.</small>'+
+ Object.entries(x.stats).map(([phase,models])=>'<h3>'+(phase==='in'?'LIVE':'Przed meczem')+'</h3>'+Object.entries(models).map(([k,m])=>line(esc(k)+' · '+m.n,m.brier+' · waga '+m.weight)).join('')).join('')+
+ '<h3>Dzisiejsze zapisy</h3>'+Object.entries(x.reasons).map(([k,v])=>line(esc(k),v)).join('')+'</details>'
 }
