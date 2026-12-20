@@ -31,3 +31,17 @@ process(d,l,{'en.1':[m]},datetime.fromisoformat(d['ends']),settle,True)
 finish_round(d,l,True)
 assert d['finished'] and summarize(d)['account']['cash']==1004000
 print('48h OK')
+
+def snapshot(prob=.75,age=0,pressure=2,paused=False,prices=None):
+    ctx=dict(state='in',home='A',away='B',eventId='X',minute=52,start='14:00',
+             observed=now.replace(minute=0).isoformat(),score=[0,1],stats={'shots':[4,11],'target':[2,3]})
+    item=dict(e,ctx=ctx,p=[.1,.9-prob,prob],pressure={'direction':pressure,'index':-.21},prices=prices or {})
+    trial=dict(updated=now.isoformat(),initial=1000000,round='test',bets=[],events=[item])
+    state={}
+    for _ in range(2):process(trial,state,{},now.replace(minute=age),settle,paused)
+    return trial['lab']['tickets']
+ticket,=snapshot()
+assert ticket['od']==1.333 and ticket['stake']==10000 and 'modelowy' in ticket['book']
+assert not snapshot(.69) and not snapshot(age=3) and not snapshot(pressure=0)
+assert not snapshot(paused=True) and not snapshot(prices={'Betclic':[4,3,1.2]})
+print('LIVE fallback OK')

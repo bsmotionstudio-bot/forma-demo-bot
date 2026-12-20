@@ -136,6 +136,17 @@ def loss(b):
             minute=c.get('minute',l.get('minute')),result=l.get('result','')))
     return dict(at=b['at'],cost=b['stake'],legs=lost)
 
+MODEL_LIVE='FORMA LIVE · kurs modelowy'
+
+def snapshot_ok(e,k):
+    c=e['ctx']
+    pressure=e.get('pressure') or {}
+    target=(c.get('stats') or {}).get('target')
+    score=c.get('score')
+    if k==1 or not target or not score or pressure.get('direction')!=k:return False
+    i=k//2
+    return score[i]>score[1-i] and target[i]>target[1-i] and sum(target)>=3
+
 def process(d,state,leagues,now,settle,paused=False):
     initial=d.get('initial',100000)
     sprint=bool(d.get('round'))
@@ -172,7 +183,14 @@ def process(d,state,leagues,now,settle,paused=False):
         weather=c.get('weather') or {}
         if weather.get('wind',0)>=40 or weather.get('rain',0)>=2:risks.append('Trudna pogoda')
         if any(len(x['missing'])>=3 for x in players):risks.append('Duża rotacja podstawowych graczy')
-        edge=round(p[k]*odds[k]-1,5) if odds else None
+        single=snapshot_ok(e,k) if phase=='in' else False
+        simulated=(sprint and phase=='in' and not odds and not e.get('prices')
+                   and not e.get('quoted') and e.get('reason')!='Sprzeczne kursy LIVE'
+                   and .70<=p[k]<.995 and (w or single) and bool(e.get('pressure')))
+        if simulated:
+            book=MODEL_LIVE
+            odds=[round(1/max(.001,v),3) for v in p]
+        edge=round(p[k]*odds[k]-1,5) if odds and not simulated else None
         r=dict(fixture=day,league=e['league'],home=e['home'],away=e['away'],name=e['name'],phase=phase,
                minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
@@ -180,13 +198,13 @@ def process(d,state,leagues,now,settle,paused=False):
         if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.5',quoted=e.get('quoted') or d['updated'])
         if paused:reason='Pauza'
         elif sprint and p[k]<.70:reason='Prognoza poniżej 70%'
-        elif not odds:reason='Bez niezależnego kursu'
         elif key in used:reason='Mecz już na kuponie'
+        elif not odds:reason='Brak kursu i potwierdzenia LIVE' if phase=='in' else 'Bez niezależnego kursu'
         elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
-        elif phase=='in' and (not e.get('pressure') or not w):reason='Za mało danych LIVE'
+        elif phase=='in' and (not e.get('pressure') or not (w or (sprint and single))):reason='Za mało danych LIVE'
         elif e.get('evidence',{}).get('blocked') or risks:reason='Ostrzeżenie modelu'
         elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
-        elif (not sprint and (edge<.05 or p[k]<.5)) or (sprint and edge<0):reason='Za mała przewaga modelu'
+        elif (not sprint and (edge<.05 or p[k]<.5)) or (sprint and not simulated and edge<0):reason='Za mała przewaga modelu'
         else:reason='Kandydat'
         r['reason']=reason
         e['lab']=dict(players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
@@ -197,15 +215,15 @@ def process(d,state,leagues,now,settle,paused=False):
             r['retry']=True
             rows.append(r);candidates.append((r,e))
         elif reason=='Kandydat':e['lab']['reason']='Prognoza zapisana'
-    for r,e in sorted(candidates,key=lambda x:-x[0]['edge']):
+    for r,e in sorted(candidates,key=lambda x:(x[0]['edge'] is None,-(x[0]['edge'] or 0))):
         a=wallet(rows,initial);c=e['ctx']
         level=1
         if c.get('lineups') and c.get('weather'):
             level=2
-            if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and r['edge']>=.1:
+            if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and (r['edge'] or 0)>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
-        if sprint:stake=20000 if r['p'][r['side']]>=.85 and a['free']>=20000 else 10000
+        if sprint:stake=20000 if r['book']!=MODEL_LIVE and r['p'][r['side']]>=.85 and a['free']>=20000 else 10000
         if 0<stake<=a['free'] and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if sprint else 'Próba badawcza')
             used.add(identity(r))

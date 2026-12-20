@@ -397,7 +397,7 @@ function dailyBoard(stats=false){
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.5 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
+ return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.5.1 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -545,7 +545,7 @@ function scout3(e){
  if(!x)return ''
  return '<details class="scout"><summary>Analiza 3.5 · '+esc(x.reason)+'</summary>'+(e.coverage?line('Braki danych',esc(e.coverage.missing.join(', ')||'Brak')):'')+
  line('Prognoza badawcza 1 / X / 2',x.p.map(pc).join(' / '))+
- (x.book?line(esc(x.book)+' · przewaga modelu',(100*x.edge).toFixed(1)+'%'):'<small>Brak kursu zewnętrznego</small>')+
+ (x.book&&x.edge==null?'<small>LIVE · kurs obliczony z prognozy. Brak wyceny bukmachera.</small>':x.book?line(esc(x.book)+' · przewaga modelu',(100*x.edge).toFixed(1)+'%'):'<small>Brak kursu zewnętrznego</small>')+
  x.players.map(t=>'<h3>'+esc(t.team)+'</h3>'+line('Ustawienie',esc(t.shape||'—'))+
  line('Zmiany w jedenastce',t.changed??'—')+line('Poprzednie składy',t.sample)+
  (t.missing.length?'<p>Poza jedenastką · '+esc(t.missing.join(', '))+'</p>':'')+
@@ -559,7 +559,7 @@ function lab3(full){
  const a=x.account,labels=['1','X','2']
  const summary='<section class="scout"><small class="eyebrow">RUNDA 48 H · DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
  '<small>'+(robot.round?(robot.finished?'Runda zakończona':'Koniec rundy · '+esc(when(robot.ends)))+' · Start 10 000 zł · próg modelu 70% · stawka 100–200 zł.':'Badanie demo')+'</small>'
- if(!full)return summary+'<button class="link" onclick="go(3)">Wyniki i analiza strat →</button></section>'
+ if(!full)return summary+(all().some(b=>b.book==='FORMA LIVE · kurs modelowy')?'<small>Saldo obejmuje symulacje LIVE po kursach modelowych. To nie są kursy bukmachera.</small>':'')+'<button class="link" onclick="go(3)">Wyniki i analiza strat →</button></section>'
  const losses=(list,title)=>'<details class="scout"><summary>'+title+'</summary>'+ (list.map(r=>'<h3>'+esc(when(r.at))+' · −'+fmt(r.cost)+'</h3>'+r.legs.map(l=>'<b>'+esc(l.match)+'</b>'+line('Typ / wynik',labels[l.side]+' / '+esc(l.result))+
  line('Szansa modelu',pc(l.probability))+'<p>'+esc(l.risks.join(' · ')||'Brak zapisanych ostrzeżeń')+'</p>'+
  (l.alternatives.length?'<small>Trafne modele porównawcze · '+esc(l.alternatives.join(', '))+'</small>':'')).join('')).join('')||'Brak strat')+'</details>'
