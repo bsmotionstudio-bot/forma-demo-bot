@@ -159,7 +159,7 @@ function reportsB(){
  let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=100000+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
- return lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
+ return comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
 const divisions={'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
@@ -396,7 +396,7 @@ function dailyBoard(stats=false){
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.0 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
+ return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.4 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -541,7 +541,7 @@ async function notify2(){
 function scout3(e){
  const x=e.lab
  if(!x)return ''
- return '<details class="scout"><summary>Analiza 3.0 · '+esc(x.reason)+'</summary>'+
+ return '<details class="scout"><summary>Analiza 3.4 · '+esc(x.reason)+'</summary>'+(e.coverage?line('Braki danych',esc(e.coverage.missing.join(', ')||'Brak')):'')+
  line('Prognoza badawcza 1 / X / 2',x.p.map(pc).join(' / '))+
  (x.book?line(esc(x.book)+' · przewaga modelu',(100*x.edge).toFixed(1)+'%'):'<small>Brak kursu zewnętrznego</small>')+
  x.players.map(t=>'<h3>'+esc(t.team)+'</h3>'+line('Ustawienie',esc(t.shape||'—'))+
@@ -568,4 +568,19 @@ function lab3(full){
  '<details class="scout"><summary>Ocena modeli i decyzje</summary><small>Niższy błąd Briera jest lepszy. Waga 0 oznacza obserwację.</small>'+
  Object.entries(x.stats).map(([phase,models])=>'<h3>'+(phase==='in'?'LIVE':'Przed meczem')+'</h3>'+Object.entries(models).map(([k,m])=>line(esc(k)+' · '+m.n,m.brier+' · waga '+m.weight)).join('')).join('')+
  '<h3>Dzisiejsze zapisy</h3>'+Object.entries(x.reasons).map(([k,v])=>line(esc(k),v)).join('')+'</details>'
+}
+
+function comparison34(){
+ const x=robot?.comparison
+ if(!x)return ''
+ return '<h2>Porównanie strategii</h2><small>Od '+esc(when(x.started))+' · A zachowuje wcześniejsze próby i zmienne stawki. B–F startują z 1 000 zł i stawiają 1% kapitału demo. Te same mecze mogą się powtarzać między strategiami.</small>'+
+ Object.entries(x.bots).map(([k,b])=>'<details class="scout"><summary>'+k+' · '+esc(b.name)+' · '+fmt(b.value)+'</summary>'+
+ line('Wygrane / rozliczone',b.won+' / '+b.n)+line('Otwarte · '+b.open,fmt(b.held))+line('Wynik',fmt(b.value-100000))+
+ line('ROI',b.staked?((b.value-100000)*100/b.staked).toFixed(1)+'%':'—')+line('Maks. spadek',pc(b.drawdown))+line('Błąd Briera',b.brier==null?'—':b.brier.toFixed(3))+
+ b.openBets.map(t=>'<div class="reading"><b>'+esc(t.name)+'</b>'+line('Typ '+['1','X','2'][t.side]+' · '+t.od,fmt(t.stake))+'<small>'+esc(t.book)+'</small></div>').join('')+
+ b.errors.map(t=>'<div class="reading"><b>'+esc(t.name)+' · '+esc(t.result)+'</b>'+line('Typ '+['1','X','2'][t.side]+' · '+pc(t.confidence),'−'+fmt(t.cost))+'<small>'+esc(when(t.at))+' · '+esc(t.book)+'</small><p>Braki w zapisie · '+esc(t.missing.join(', ')||'—')+'</p><small>Trafne modele · '+esc(t.alternatives.join(', ')||'—')+'</small></div>').join('')+'</details>').join('')+
+ '<details class="scout"><summary>Jakość danych · '+(x.quality.total||0)+' meczów</summary><small>W ilu meczach zabrakło poszczególnych danych w ostatnim odczycie</small>'+
+ Object.entries(x.quality).filter(([k])=>k!=='total').map(([k,v])=>line(esc(k),v)).join('')+'</details>'+
+ '<details class="scout"><summary>Historyczna trafność prognoz</summary><small>Prognozy przedmeczowe według deklarowanej szansy. Niższy błąd Briera jest lepszy. Bez symulowania wypłat.</small>'+
+ (x.history.map(r=>'<h3>'+esc(r.model)+' · '+esc(r.band)+'</h3>'+line('Próba',r.n)+line('Prognoza / trafność',pc(r.confidence)+' / '+pc(r.hit))+line('Błąd Briera',r.brier)).join('')||'Brak archiwum')+'</details>'
 }
