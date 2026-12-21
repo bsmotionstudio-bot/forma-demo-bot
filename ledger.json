@@ -2007,290 +2007,12 @@
       }
     }
   ],
-  "updated": "2026-12-21T00:57:50+01:00",
+  "updated": "2026-12-21T01:50:09+01:00",
   "paused": false,
   "reasons": {
     "Prognoza poniżej 70%": 4
   },
   "events": [
-    {
-      "name": "Athletic Club – Real Betis",
-      "league": "es.1",
-      "ctx": {
-        "home": "Athletic Club",
-        "away": "Real Betis",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Athletic Club – Real Betis",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.91,
-            3.85,
-            3.75
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "action": "skip",
-      "reason": "Prognoza poniżej 70%",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 7,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 19,
-                "ga": 11
-              },
-              {
-                "n": 16,
-                "points": 24,
-                "gf": 26,
-                "ga": 17
-              },
-              {
-                "n": 16,
-                "points": 24,
-                "gf": 26,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 12,
-              "gf": 12,
-              "ga": 7
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.14,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 8,
-                "gf": 10,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 20,
-                "ga": 17
-              },
-              {
-                "n": 16,
-                "points": 31,
-                "gf": 28,
-                "ga": 23
-              },
-              {
-                "n": 16,
-                "points": 31,
-                "gf": 28,
-                "ga": 23
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 15,
-              "gf": 15,
-              "ga": 13
-            },
-            "gap": 9,
-            "load": 1,
-            "opposition": 1.33,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "R",
-              "W",
-              "P",
-              "R"
-            ],
-            "gf": 19,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "W",
-              "P",
-              "R",
-              "W"
-            ],
-            "gf": 20,
-            "ga": 17,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.7600000000000002,
-          1.29
-        ],
-        "over": 0.5879181591415845,
-        "both": 0.600043277478338,
-        "score": "1:1",
-        "exact": 0.10752370193764633,
-        "models": {
-          "elo": [
-            0.39682568591573214,
-            0.25877792340179123,
-            0.3443963906824765
-          ],
-          "dc": [
-            0.4762729885279296,
-            0.2509090240198444,
-            0.272817987452226
-          ],
-          "calibrated": [
-            0.51255489890802,
-            0.21719248533665023,
-            0.2702526157553299
-          ],
-          "temperature": 0.85,
-          "samples": 81
-        },
-        "poisson": [
-          0.4848748846829412,
-          0.23370523170982094,
-          0.2814198836072377
-        ],
-        "ensemble": [
-          0.45856164268630706,
-          0.24351668982715177,
-          0.29792166748654114
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.5,
-          1.88
-        ]
-      },
-      "p": [
-        0.4848749,
-        0.2337052,
-        0.2814199
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.7,
-      "lab": {
-        "players": [
-          {
-            "team": "Athletic Club",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Real Betis",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.07389,
-        "reason": "Prognoza poniżej 70%",
-        "side": 0,
-        "p": [
-          0.4848749,
-          0.2337052,
-          0.2814199
-        ],
-        "models": {
-          "Poisson": [
-            0.4848748846829412,
-            0.23370523170982094,
-            0.2814198836072377
-          ],
-          "elo": [
-            0.39682568591573214,
-            0.25877792340179123,
-            0.3443963906824765
-          ],
-          "dc": [
-            0.4762729885279296,
-            0.2509090240198444,
-            0.272817987452226
-          ],
-          "calibrated": [
-            0.51255489890802,
-            0.21719248533665023,
-            0.2702526157553299
-          ],
-          "Ensemble": [
-            0.45856164268630706,
-            0.24351668982715177,
-            0.29792166748654114
-          ],
-          "Rynek": [
-            0.4986444,
-            0.2473794,
-            0.2539762
-          ],
-          "Forma": [
-            0.459428,
-            0.2364773,
-            0.3040947
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.5129480096428853,
-        0.23639980253740078,
-        0.2506521878197139
-      ],
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -21.5 p.p.",
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
     {
       "name": "Chelsea – Aston Villa",
       "league": "en.1",
@@ -2565,6 +2287,284 @@
         "risks": [
           "Różnica względem progu -27.7 p.p.",
           "Dwa zbliżone typy",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Athletic Club – Real Betis",
+      "league": "es.1",
+      "ctx": {
+        "home": "Athletic Club",
+        "away": "Real Betis",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "Athletic Club – Real Betis",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.91,
+            3.85,
+            3.75
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "action": "skip",
+      "reason": "Prognoza poniżej 70%",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 7,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 19,
+                "ga": 11
+              },
+              {
+                "n": 16,
+                "points": 24,
+                "gf": 26,
+                "ga": 17
+              },
+              {
+                "n": 16,
+                "points": 24,
+                "gf": 26,
+                "ga": 17
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 12,
+              "gf": 12,
+              "ga": 7
+            },
+            "gap": 8,
+            "load": 1,
+            "opposition": 1.14,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 8,
+                "gf": 10,
+                "ga": 8
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 20,
+                "ga": 17
+              },
+              {
+                "n": 16,
+                "points": 31,
+                "gf": 28,
+                "ga": 23
+              },
+              {
+                "n": 16,
+                "points": 31,
+                "gf": 28,
+                "ga": 23
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 15,
+              "gf": 15,
+              "ga": 13
+            },
+            "gap": 9,
+            "load": 1,
+            "opposition": 1.33,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "R",
+              "W",
+              "P",
+              "R"
+            ],
+            "gf": 19,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "W",
+              "P",
+              "R",
+              "W"
+            ],
+            "gf": 20,
+            "ga": 17,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.7600000000000002,
+          1.29
+        ],
+        "over": 0.5879181591415845,
+        "both": 0.600043277478338,
+        "score": "1:1",
+        "exact": 0.10752370193764633,
+        "models": {
+          "elo": [
+            0.39682568591573214,
+            0.25877792340179123,
+            0.3443963906824765
+          ],
+          "dc": [
+            0.4762729885279296,
+            0.2509090240198444,
+            0.272817987452226
+          ],
+          "calibrated": [
+            0.51255489890802,
+            0.21719248533665023,
+            0.2702526157553299
+          ],
+          "temperature": 0.85,
+          "samples": 81
+        },
+        "poisson": [
+          0.4848748846829412,
+          0.23370523170982094,
+          0.2814198836072377
+        ],
+        "ensemble": [
+          0.45856164268630706,
+          0.24351668982715177,
+          0.29792166748654114
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.5,
+          1.88
+        ]
+      },
+      "p": [
+        0.4848749,
+        0.2337052,
+        0.2814199
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.7,
+      "lab": {
+        "players": [
+          {
+            "team": "Athletic Club",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Real Betis",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.07389,
+        "reason": "Prognoza poniżej 70%",
+        "side": 0,
+        "p": [
+          0.4848749,
+          0.2337052,
+          0.2814199
+        ],
+        "models": {
+          "Poisson": [
+            0.4848748846829412,
+            0.23370523170982094,
+            0.2814198836072377
+          ],
+          "elo": [
+            0.39682568591573214,
+            0.25877792340179123,
+            0.3443963906824765
+          ],
+          "dc": [
+            0.4762729885279296,
+            0.2509090240198444,
+            0.272817987452226
+          ],
+          "calibrated": [
+            0.51255489890802,
+            0.21719248533665023,
+            0.2702526157553299
+          ],
+          "Ensemble": [
+            0.45856164268630706,
+            0.24351668982715177,
+            0.29792166748654114
+          ],
+          "Rynek": [
+            0.4986444,
+            0.2473794,
+            0.2539762
+          ],
+          "Forma": [
+            0.459428,
+            0.2364773,
+            0.3040947
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.5129480096428853,
+        0.23639980253740078,
+        0.2506521878197139
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -21.5 p.p.",
           "Brak potwierdzonych składów",
           "Brak pogody"
         ]
@@ -3143,14 +3143,14 @@
     }
   ],
   "leagues": [
-    "es.1",
     "en.1",
-    "pt.1",
-    "de.1",
+    "fr.1",
+    "es.1",
+    "en.2",
     "nl.1",
     "it.1",
-    "fr.1",
-    "en.2"
+    "de.1",
+    "pt.1"
   ],
   "cap": 20000,
   "minimum": 10000,
