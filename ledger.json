@@ -887,16 +887,16 @@
       }
     },
     "forward": {
-      "n": 18,
+      "n": 19,
       "base": {
-        "brier": 0.597072,
-        "logLoss": 1.002493,
-        "hits": 9
+        "brier": 0.592315,
+        "logLoss": 0.995184,
+        "hits": 10
       },
       "ensemble": {
-        "brier": 0.586957,
-        "logLoss": 0.987869,
-        "hits": 11
+        "brier": 0.58041,
+        "logLoss": 0.978356,
+        "hits": 12
       }
     },
     "active": false,
@@ -2650,10 +2650,11 @@
       }
     }
   ],
-  "updated": "2026-12-22T00:08:36+01:00",
+  "updated": "2026-12-22T00:40:38+01:00",
   "paused": false,
   "reasons": {
-    "Mniej niż 8 meczów historii": 2
+    "Mniej niż 8 meczów historii": 2,
+    "Mecz już na kuponie": 1
   },
   "events": [
     {
@@ -2781,8 +2782,8 @@
       "prices": {},
       "home": "Sporting CP",
       "away": "Estoril",
-      "action": "demo",
-      "reason": "Kupon demo",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
       "profile": {
         "teams": [
           {
@@ -2820,7 +2821,7 @@
             },
             "gap": 10,
             "load": 1,
-            "opposition": 1.36,
+            "opposition": 1.37,
             "clean": 4
           },
           {
@@ -2920,7 +2921,7 @@
             0.15521469477306146
           ],
           "temperature": 0.85,
-          "samples": 55
+          "samples": 60
         },
         "poisson": [
           0.5928189677392506,
@@ -2928,9 +2929,9 @@
           0.1785077066835798
         ],
         "ensemble": [
-          0.6106227615850222,
-          0.22635403944830937,
-          0.16302319896666834
+          0.6106250434371434,
+          0.2263513577357757,
+          0.16302359882708078
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -2975,7 +2976,7 @@
         "windows": {},
         "book": "ESPN · DraftKings",
         "edge": -0.30047,
-        "reason": "Kupon demo",
+        "reason": "Mecz już na kuponie",
         "side": 0,
         "p": [
           0.592819,
@@ -3004,9 +3005,9 @@
             0.15521469477306146
           ],
           "Ensemble": [
-            0.6106227615850222,
-            0.22635403944830937,
-            0.16302319896666834
+            0.6106250434371434,
+            0.2263513577357757,
+            0.16302359882708078
           ],
           "Rynek": [
             0.8026756,
@@ -3014,9 +3015,9 @@
             0.0789298
           ],
           "Forma": [
-            0.6779638,
-            0.2012,
-            0.1208363
+            0.6780538,
+            0.2011663,
+            0.1207798
           ]
         }
       },
@@ -3075,27 +3076,27 @@
             "form": [
               {
                 "n": 5,
-                "points": 12,
-                "gf": 11,
-                "ga": 4
+                "points": 9,
+                "gf": 8,
+                "ga": 5
               },
               {
                 "n": 10,
                 "points": 16,
                 "gf": 14,
-                "ga": 9
+                "ga": 8
               },
               {
-                "n": 17,
+                "n": 18,
                 "points": 26,
                 "gf": 27,
-                "ga": 18
+                "ga": 19
               },
               {
-                "n": 17,
+                "n": 18,
                 "points": 26,
                 "gf": 27,
-                "ga": 18
+                "ga": 19
               }
             ],
             "venue": {
@@ -3104,9 +3105,9 @@
               "gf": 11,
               "ga": 6
             },
-            "gap": 10,
-            "load": 1,
-            "opposition": 1.38,
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.42,
             "clean": 3
           }
         ],
@@ -3136,33 +3137,33 @@
     }
   ],
   "leagues": [
-    "es.1",
-    "nl.1",
-    "de.1",
+    "pt.1",
     "en.1",
+    "en.2",
+    "es.1",
     "it.1",
     "fr.1",
     "de.2",
-    "es.2",
-    "be.1",
-    "sc.1",
-    "en.4",
+    "nl.1",
+    "de.1",
     "it.2",
     "fr.2",
-    "pt.1",
+    "sc.1",
+    "be.1",
+    "en.4",
     "gr.1",
-    "en.2",
     "tr.1",
+    "es.2",
+    "sc.2",
     "en.5",
-    "sc.4",
     "at.1",
-    "sc.3",
-    "dk.1",
-    "br.1",
+    "sc.4",
     "ch.1",
     "us.1",
+    "dk.1",
     "mx.1",
-    "sc.2",
+    "sc.3",
+    "br.1",
     "ar.1",
     "en.3",
     "pl.1"
@@ -4052,9 +4053,9 @@
     }
   },
   "memory": {
-    "decisions": 3,
+    "decisions": 5,
     "live": 0,
-    "skipped": 2,
+    "skipped": 4,
     "day": "2026-12-22"
   },
   "review": {
