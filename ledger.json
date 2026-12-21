@@ -2441,11 +2441,11 @@
       }
     }
   ],
-  "updated": "2026-12-21T22:21:50+01:00",
+  "updated": "2026-12-21T22:58:17+01:00",
   "paused": true,
   "reasons": {
-    "Pauza": 3,
-    "LIVE poza zakresem minut": 1
+    "LIVE poza zakresem minut": 2,
+    "Pauza": 1
   },
   "events": [
     {
@@ -2458,35 +2458,35 @@
         "state": "in",
         "teams": "Athletic Club – Real Betis",
         "eventId": "401882765",
-        "observed": "2026-12-21T22:21:47+01:00",
+        "observed": "2026-12-21T22:58:14+01:00",
         "stats": {
           "shots": [
-            14.0,
-            4.0
+            18.0,
+            9.0
           ],
           "target": [
-            3.0,
-            2.0
+            4.0,
+            3.0
           ],
           "possession": [
-            54.4,
-            45.6
+            49.7,
+            50.3
           ],
           "corners": [
-            4.0,
-            0.0
+            5.0,
+            3.0
           ],
           "fouls": [
-            6.0,
-            4.0
+            7.0,
+            7.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
         "score": [
-          1,
+          2,
           1
         ],
-        "minute": 58,
+        "minute": 90,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -2525,7 +2525,7 @@
       "home": "Athletic Club",
       "away": "Real Betis",
       "action": "skip",
-      "reason": "Pauza",
+      "reason": "LIVE poza zakresem minut",
       "profile": {
         "teams": [
           {
@@ -2611,116 +2611,13 @@
           0
         ]
       },
-      "pressure": {
-        "index": 0.265,
-        "against": false,
-        "direction": 0,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "R",
-              "W",
-              "P",
-              "R"
-            ],
-            "gf": 19,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "W",
-              "P",
-              "R",
-              "W"
-            ],
-            "gf": 20,
-            "ga": 17,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.6257777777777778,
-          0.4586666666666666
-        ],
-        "over": 0.6619104387359058,
-        "both": 0.9999999999999998,
-        "score": "1:1",
-        "exact": 0.33808956126409423
-      },
-      "p": [
-        0.3336129,
-        0.4423184,
-        0.2240686
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [],
-        "blocked": false
-      },
       "threshold": 0.55,
-      "lab": {
-        "players": [
-          {
-            "team": "Athletic Club",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Real Betis",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Pauza",
-        "side": 1,
-        "p": [
-          0.3336129,
-          0.4423184,
-          0.2240686
-        ],
-        "models": {
-          "Poisson": [
-            0.33361294852093143,
-            0.44231843487963174,
-            0.2240686165994368
-          ],
-          "Forma": [
-            0.3142842,
-            0.4449876,
-            0.2407282
-          ],
-          "Ustawienie": [
-            0.3336129,
-            0.4423184,
-            0.2240686
-          ],
-          "Presja": [
-            0.3590774,
-            0.4373731,
-            0.2035494
-          ]
-        }
-      },
       "coverage": {
         "missing": [
+          "prognoza",
           "kurs",
           "pogoda",
+          "presja",
           "dynamika"
         ],
         "n": 6
@@ -2728,9 +2625,192 @@
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -10.8 p.p.",
           "Brak pogody"
         ]
+      }
+    },
+    {
+      "name": "Chelsea – Aston Villa",
+      "league": "en.1",
+      "ctx": {
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "start": "21:00",
+        "state": "in",
+        "teams": "Chelsea – Aston Villa",
+        "eventId": "401879202",
+        "observed": "2026-12-21T22:58:14+01:00",
+        "stats": {
+          "shots": [
+            19.0,
+            8.0
+          ],
+          "target": [
+            5.0,
+            3.0
+          ],
+          "possession": [
+            68.2,
+            31.8
+          ],
+          "corners": [
+            8.0,
+            0.0
+          ],
+          "fouls": [
+            12.0,
+            24.0
+          ]
+        },
+        "phase": "STATUS_SECOND_HALF",
+        "score": [
+          0,
+          2
+        ],
+        "minute": 90,
+        "summaryState": "missing",
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Emiliano Martínez",
+            "Levi Colwill",
+            "Josh Acheampong",
+            "Pep Chavarría",
+            "Malo Gusto",
+            "Morgan Rogers",
+            "Romeo Lavia",
+            "Moisés Caicedo",
+            "Danny Welbeck",
+            "Pedro Neto",
+            "Estêvão"
+          ],
+          "away": [
+            "Zion Suzuki",
+            "Pau Torres",
+            "Taylor Harwood-Bellis",
+            "Ian Maatsen",
+            "Matty Cash",
+            "John McGinn",
+            "João Gomes",
+            "Boubacar Kamara",
+            "Nicolas Jackson",
+            "Johan Manzambi",
+            "Alysson"
+          ]
+        },
+        "weather": {
+          "city": "London",
+          "temp": 8.2,
+          "wind": 15.1,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "action": "skip",
+      "reason": "LIVE poza zakresem minut",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 11,
+                "ga": 11
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 20,
+                "ga": 15
+              },
+              {
+                "n": 15,
+                "points": 23,
+                "gf": 30,
+                "ga": 27
+              },
+              {
+                "n": 15,
+                "points": 23,
+                "gf": 30,
+                "ga": 27
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 16,
+              "gf": 19,
+              "ga": 13
+            },
+            "gap": 9,
+            "load": 1,
+            "opposition": 1.25,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 13,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 18,
+                "gf": 23,
+                "ga": 14
+              },
+              {
+                "n": 15,
+                "points": 22,
+                "gf": 27,
+                "ga": 23
+              },
+              {
+                "n": 15,
+                "points": 22,
+                "gf": 27,
+                "ga": 23
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 12,
+              "gf": 16,
+              "ga": 12
+            },
+            "gap": 8,
+            "load": 1,
+            "opposition": 1.12,
+            "clean": 3
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "threshold": 0.55,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "kurs",
+          "presja",
+          "dynamika"
+        ],
+        "n": 6
+      },
+      "explanation": {
+        "support": [],
+        "risks": []
       }
     },
     {
@@ -2743,35 +2823,35 @@
         "state": "in",
         "teams": "FC Famalicao – FC Porto",
         "eventId": "401885362",
-        "observed": "2026-12-21T22:21:47+01:00",
+        "observed": "2026-12-21T22:58:14+01:00",
         "stats": {
           "shots": [
             1.0,
-            5.0
+            8.0
           ],
           "target": [
             1.0,
-            4.0
+            7.0
           ],
           "possession": [
-            35.9,
-            64.1
+            39.7,
+            60.3
           ],
           "corners": [
             0.0,
-            4.0
+            7.0
           ],
           "fouls": [
-            2.0,
-            5.0
+            4.0,
+            8.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
-          2
+          3
         ],
-        "minute": 33,
+        "minute": 50,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -2807,9 +2887,9 @@
         },
         "weather": {
           "city": "Vila Nova de Famalicão",
-          "temp": 13.2,
-          "wind": 9.7,
-          "rain": 0.08
+          "temp": 13.4,
+          "wind": 14.6,
+          "rain": 0.2
         }
       },
       "prices": {},
@@ -2903,7 +2983,7 @@
         ]
       },
       "pressure": {
-        "index": -0.376,
+        "index": -0.53,
         "against": false,
         "direction": 2,
         "red": null,
@@ -2937,25 +3017,25 @@
           }
         ],
         "rates": [
-          0.9056666666666667,
-          1.0260000000000002
+          0.6355555555555555,
+          0.7200000000000001
         ],
-        "over": 1.0,
-        "both": 1.0,
+        "over": 1.0000000000000004,
+        "both": 1.0000000000000004,
         "score": "1:3",
-        "exact": 0.14867405494611263
+        "exact": 0.2578040301986631
       },
       "p": [
-        0.1085085,
-        0.2024198,
-        0.6890718
+        0.014539,
+        0.0604779,
+        0.924983
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +1.20",
           "Dom i wyjazd · różnica pkt/mecz +1.38",
-          "Presja w grze +0.38",
-          "Różnica celnych strzałów +3.00"
+          "Presja w grze +0.53",
+          "Różnica celnych strzałów +6.00"
         ],
         "risks": [],
         "blocked": false
@@ -2986,30 +3066,30 @@
         "reason": "Pauza",
         "side": 2,
         "p": [
-          0.1085085,
-          0.2024198,
-          0.6890718
+          0.014539,
+          0.0604779,
+          0.924983
         ],
         "models": {
           "Poisson": [
-            0.10850846794215079,
-            0.20241977088514987,
-            0.6890717611726992
+            0.014539009713453038,
+            0.06047794256754683,
+            0.9249830477190003
           ],
           "Forma": [
-            0.0770449,
-            0.1774172,
-            0.7455379
+            0.0097013,
+            0.0498141,
+            0.9404846
           ],
           "Ustawienie": [
-            0.0954827,
-            0.1929556,
-            0.7115617
+            0.0124741,
+            0.0562104,
+            0.9313155
           ],
           "Presja": [
-            0.0894287,
-            0.188157,
-            0.7224143
+            0.0104997,
+            0.0517482,
+            0.9377521
           ]
         }
       },
@@ -3022,481 +3102,47 @@
       },
       "explanation": {
         "support": [
-          "Różnica względem progu +13.9 p.p.",
+          "Różnica względem progu +37.5 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +1.20",
           "Dom i wyjazd · różnica pkt/mecz +1.38",
-          "Presja w grze +0.38",
-          "Różnica celnych strzałów +3.00"
+          "Presja w grze +0.53",
+          "Różnica celnych strzałów +6.00"
         ],
         "risks": []
-      }
-    },
-    {
-      "name": "Chelsea – Aston Villa",
-      "league": "en.1",
-      "ctx": {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "start": "21:00",
-        "state": "in",
-        "teams": "Chelsea – Aston Villa",
-        "eventId": "401879202",
-        "observed": "2026-12-21T22:21:47+01:00",
-        "stats": {
-          "shots": [
-            8.0,
-            7.0
-          ],
-          "target": [
-            2.0,
-            3.0
-          ],
-          "possession": [
-            64.3,
-            35.7
-          ],
-          "corners": [
-            5.0,
-            0.0
-          ],
-          "fouls": [
-            7.0,
-            16.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          0,
-          2
-        ],
-        "minute": 63,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Emiliano Martínez",
-            "Levi Colwill",
-            "Josh Acheampong",
-            "Pep Chavarría",
-            "Malo Gusto",
-            "Morgan Rogers",
-            "Romeo Lavia",
-            "Moisés Caicedo",
-            "Danny Welbeck",
-            "Pedro Neto",
-            "Estêvão"
-          ],
-          "away": [
-            "Zion Suzuki",
-            "Pau Torres",
-            "Taylor Harwood-Bellis",
-            "Ian Maatsen",
-            "Matty Cash",
-            "John McGinn",
-            "João Gomes",
-            "Boubacar Kamara",
-            "Nicolas Jackson",
-            "Johan Manzambi",
-            "Alysson"
-          ]
-        },
-        "weather": {
-          "city": "London",
-          "temp": 8.3,
-          "wind": 13.7,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "action": "skip",
-      "reason": "Pauza",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 11,
-                "ga": 11
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 20,
-                "ga": 15
-              },
-              {
-                "n": 15,
-                "points": 23,
-                "gf": 30,
-                "ga": 27
-              },
-              {
-                "n": 15,
-                "points": 23,
-                "gf": 30,
-                "ga": 27
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 16,
-              "gf": 19,
-              "ga": 13
-            },
-            "gap": 9,
-            "load": 1,
-            "opposition": 1.25,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 13,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 18,
-                "gf": 23,
-                "ga": 14
-              },
-              {
-                "n": 15,
-                "points": 22,
-                "gf": 27,
-                "ga": 23
-              },
-              {
-                "n": 15,
-                "points": 22,
-                "gf": 27,
-                "ga": 23
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 12,
-              "gf": 16,
-              "ga": 12
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.12,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.031,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 20,
-            "ga": 15,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "R",
-              "W",
-              "R",
-              "R"
-            ],
-            "gf": 23,
-            "ga": 14,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.5060000000000001,
-          0.45000000000000007
-        ],
-        "over": 0.615572475249621,
-        "both": 0.39709762849615815,
-        "score": "0:2",
-        "exact": 0.38442752475037845
-      },
-      "p": [
-        0.0100032,
-        0.0530569,
-        0.9369399
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "players": [
-          {
-            "team": "Chelsea",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Aston Villa",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Pauza",
-        "side": 2,
-        "p": [
-          0.0100032,
-          0.0530569,
-          0.9369399
-        ],
-        "models": {
-          "Poisson": [
-            0.010003220763886753,
-            0.053056904069080785,
-            0.9369398751670324
-          ],
-          "Forma": [
-            0.0084713,
-            0.0489717,
-            0.942557
-          ],
-          "Ustawienie": [
-            0.0100032,
-            0.0530569,
-            0.9369399
-          ],
-          "Presja": [
-            0.0101962,
-            0.0535468,
-            0.936257
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [
-          "Różnica względem progu +38.7 p.p.",
-          "Typowana drużyna prowadzi"
-        ],
-        "risks": []
-      }
-    },
-    {
-      "name": "RC Celta Fortuna – Eldense",
-      "league": "es.2",
-      "ctx": {
-        "home": "RC Celta Fortuna",
-        "away": "Eldense",
-        "start": "20:30",
-        "state": "in",
-        "teams": "RC Celta Fortuna – Eldense",
-        "eventId": "401883300",
-        "observed": "2026-12-21T22:21:47+01:00",
-        "stats": {
-          "shots": [
-            12.0,
-            14.0
-          ],
-          "target": [
-            3.0,
-            4.0
-          ],
-          "possession": [
-            49.9,
-            50.1
-          ],
-          "corners": [
-            4.0,
-            4.0
-          ],
-          "fouls": [
-            8.0,
-            18.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          3
-        ],
-        "minute": 88,
-        "summaryState": "missing",
-        "shape": {
-          "home": "3-4-2-1",
-          "away": "4-4-2"
-        },
-        "lineups": {
-          "home": [
-            "Coke Carrillo",
-            "Pablo Meixús",
-            "Joel Lopez Salguero",
-            "Enrique Ribes",
-            "Mateo Sobral",
-            "Stefan Bajcetic",
-            "Jan Oliveras",
-            "Frank Germain Jonathan Miller",
-            "Alvaro Marin",
-            "Óscar Marcos",
-            "Hugo Cuenca"
-          ],
-          "away": [
-            "Ramon Vila",
-            "Iker Ortega",
-            "Floris Smand",
-            "David Ruiz Montero",
-            "Álex Ibarrondo",
-            "Justin Smith",
-            "Marcos Bustillo",
-            "Jordi Martín",
-            "Fidel",
-            "Roberto López",
-            "Jorge Rastrojo"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "RC Celta Fortuna",
-      "away": "Eldense",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut",
-      "profile": {
-        "teams": [
-          null,
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 7,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 12,
-                "ga": 16
-              },
-              {
-                "n": 18,
-                "points": 21,
-                "gf": 20,
-                "ga": 26
-              },
-              {
-                "n": 18,
-                "points": 21,
-                "gf": 20,
-                "ga": 26
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 7,
-              "gf": 5,
-              "ga": 14
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.5,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "threshold": 0.55,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "kurs",
-          "pogoda",
-          "presja",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak pogody"
-        ]
       }
     }
   ],
   "leagues": [
     "fr.1",
-    "en.2",
+    "de.1",
     "de.2",
     "nl.1",
-    "fr.2",
-    "de.1",
-    "it.1",
-    "en.3",
-    "sc.1",
-    "en.4",
-    "be.1",
     "it.2",
-    "gr.1",
-    "sc.2",
+    "fr.2",
+    "it.1",
+    "en.4",
+    "en.3",
+    "en.2",
+    "sc.1",
+    "be.1",
     "en.5",
+    "sc.2",
+    "gr.1",
     "sc.3",
     "sc.4",
-    "ch.1",
     "at.1",
+    "ch.1",
+    "dk.1",
     "us.1",
     "br.1",
     "mx.1",
     "ar.1",
-    "dk.1",
     "es.1",
-    "pt.1",
-    "tr.1",
     "en.1",
+    "pt.1",
     "es.2",
+    "tr.1",
     "pl.1"
   ],
   "cap": 50000,
@@ -3790,12 +3436,12 @@
       }
     },
     "quality": {
-      "total": 4,
-      "kurs": 4,
-      "pogoda": 2,
-      "dynamika": 4,
-      "prognoza": 1,
-      "presja": 1
+      "total": 3,
+      "prognoza": 2,
+      "kurs": 3,
+      "pogoda": 1,
+      "presja": 2,
+      "dynamika": 3
     },
     "history": [
       {
@@ -4340,9 +3986,9 @@
     }
   },
   "memory": {
-    "decisions": 60,
-    "live": 19,
-    "skipped": 56,
+    "decisions": 63,
+    "live": 22,
+    "skipped": 59,
     "day": "2026-12-21"
   },
   "review": {
