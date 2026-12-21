@@ -646,7 +646,11 @@
       "quoted": "2026-12-21T07:57:52+01:00",
       "reason": "Kupon demo",
       "retry": true,
-      "od": 1.41
+      "od": 1.41,
+      "actual": 2,
+      "result": "3:4",
+      "closed": "2026-12-22",
+      "ret": 1410
     },
     {
       "fixture": "2026-12-21",
@@ -758,6 +762,112 @@
       "result": "2:5",
       "closed": "2026-12-21",
       "ret": 1110
+    },
+    {
+      "fixture": "2026-12-22",
+      "league": "pt.1",
+      "home": "Sporting CP",
+      "away": "Estoril",
+      "name": "Sporting CP – Estoril",
+      "phase": "pre",
+      "minute": null,
+      "at": "2026-12-22T00:08:36+01:00",
+      "p": [
+        0.592819,
+        0.2286733,
+        0.1785077
+      ],
+      "side": 0,
+      "models": {
+        "Poisson": [
+          0.5928189677392506,
+          0.22867332557716866,
+          0.1785077066835798
+        ],
+        "elo": [
+          0.5887913475028096,
+          0.22917090381857327,
+          0.18203774867861708
+        ],
+        "dc": [
+          0.5841302011307422,
+          0.24605085879418667,
+          0.16981894007507106
+        ],
+        "calibrated": [
+          0.6370681860905583,
+          0.20771711913638036,
+          0.15521469477306146
+        ],
+        "Ensemble": [
+          0.6106227615850222,
+          0.22635403944830937,
+          0.16302319896666834
+        ],
+        "Rynek": [
+          0.8026756,
+          0.1183946,
+          0.0789298
+        ],
+        "Forma": [
+          0.6779638,
+          0.2012,
+          0.1208363
+        ]
+      },
+      "book": "ESPN · DraftKings",
+      "odds": [
+        1.18,
+        8.0,
+        12.0
+      ],
+      "evidence": {
+        "risks": []
+      },
+      "edge": -0.30047,
+      "stake": 10000,
+      "score": null,
+      "windows": {},
+      "players": [
+        {
+          "team": "Sporting CP",
+          "shape": null,
+          "reports": [],
+          "changed": null,
+          "missing": [],
+          "sample": 0
+        },
+        {
+          "team": "Estoril",
+          "shape": null,
+          "reports": [],
+          "changed": null,
+          "missing": [],
+          "sample": 0
+        }
+      ],
+      "date": "2026-12-22",
+      "kick": "2026-12-22T21:45",
+      "ctx": {
+        "home": "Sporting CP",
+        "away": "Estoril",
+        "start": "21:45",
+        "state": "pre",
+        "teams": "Sporting CP – Estoril",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.18,
+            8.0,
+            12.0
+          ]
+        }
+      },
+      "version": "3.8",
+      "control": true,
+      "quoted": "2026-12-22T00:08:36+01:00",
+      "reason": "Kupon demo",
+      "od": 1.18
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -777,16 +887,16 @@
       }
     },
     "forward": {
-      "n": 16,
+      "n": 18,
       "base": {
-        "brier": 0.605199,
-        "logLoss": 1.015726,
-        "hits": 8
+        "brier": 0.597072,
+        "logLoss": 1.002493,
+        "hits": 9
       },
       "ensemble": {
-        "brier": 0.590387,
-        "logLoss": 0.994477,
-        "hits": 10
+        "brier": 0.586957,
+        "logLoss": 0.987869,
+        "hits": 11
       }
     },
     "active": false,
@@ -2276,7 +2386,9 @@
           1.33,
           2.71
         ]
-      }
+      },
+      "actual": 2,
+      "result": "3:4"
     },
     {
       "league": "es.1",
@@ -2451,174 +2563,302 @@
       },
       "actual": 2,
       "result": "0:2"
+    },
+    {
+      "league": "pt.1",
+      "fixture": "2026-12-22",
+      "at": "2026-12-22T00:08:36+01:00",
+      "home": "Sporting CP",
+      "away": "Estoril",
+      "side": 0,
+      "p": [
+        0.5928189677392506,
+        0.22867332557716866,
+        0.1785077066835798
+      ],
+      "kick": "21:45",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "P",
+              "W",
+              "W"
+            ],
+            "gf": 19,
+            "ga": 10,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "R",
+              "P",
+              "P",
+              "P"
+            ],
+            "gf": 7,
+            "ga": 18,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.7966666666666669,
+          0.87
+        ],
+        "over": 0.4981750745019888,
+        "both": 0.48468109811113275,
+        "score": "1:0",
+        "exact": 0.12483860069696676,
+        "models": {
+          "elo": [
+            0.5887913475028096,
+            0.22917090381857327,
+            0.18203774867861708
+          ],
+          "dc": [
+            0.5841302011307422,
+            0.24605085879418667,
+            0.16981894007507106
+          ],
+          "calibrated": [
+            0.6370681860905583,
+            0.20771711913638036,
+            0.15521469477306146
+          ],
+          "temperature": 0.85,
+          "samples": 55
+        },
+        "poisson": [
+          0.5928189677392506,
+          0.22867332557716866,
+          0.1785077066835798
+        ],
+        "ensemble": [
+          0.6106227615850222,
+          0.22635403944830937,
+          0.16302319896666834
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.29,
+          0.0
+        ]
+      }
     }
   ],
-  "updated": "2026-12-21T23:30:13+01:00",
-  "paused": true,
+  "updated": "2026-12-22T00:08:36+01:00",
+  "paused": false,
   "reasons": {
-    "Pauza": 1
+    "Mniej niż 8 meczów historii": 2
   },
   "events": [
     {
-      "name": "FC Famalicao – FC Porto",
+      "name": "Braga – Académico de Viseu",
       "league": "pt.1",
       "ctx": {
-        "home": "FC Famalicao",
-        "away": "FC Porto",
-        "start": "21:45",
-        "state": "in",
-        "teams": "FC Famalicao – FC Porto",
-        "eventId": "401885362",
-        "observed": "2026-12-21T23:30:10+01:00",
-        "stats": {
-          "shots": [
-            6.0,
-            10.0
-          ],
-          "target": [
-            3.0,
-            8.0
-          ],
-          "possession": [
-            43.8,
-            56.2
-          ],
-          "corners": [
-            0.0,
-            10.0
-          ],
-          "fouls": [
-            7.0,
-            12.0
+        "home": "Braga",
+        "away": "Académico de Viseu",
+        "start": "19:45",
+        "state": "pre",
+        "teams": "Braga – Académico de Viseu",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.39,
+            4.8,
+            7.5
           ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          3,
-          4
-        ],
-        "minute": 82,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-3-3"
-        },
-        "lineups": {
-          "home": [
-            "Lazar Carevic",
-            "Léo Realpe",
-            "Víctor Rofino",
-            "Pedro Bondo",
-            "Rodrigo Pinheiro",
-            "Pedro Santos",
-            "Mathias De Amorim",
-            "Tom van de Looi",
-            "Georgios Koutsias",
-            "Óscar Aranda",
-            "Gil Dias"
-          ],
-          "away": [
-            "Diogo Costa",
-            "Jakub Kiwior",
-            "Jan Bednarek",
-            "Zaidu Sanusi",
-            "Alberto Costa",
-            "Pablo Rosario",
-            "Gabri Veiga",
-            "Victor Froholdt",
-            "Samu Aghehowa",
-            "Borja Sainz",
-            "Pepê"
-          ]
-        },
-        "weather": {
-          "city": "Vila Nova de Famalicão",
-          "temp": 13.6,
-          "wind": 14.8,
-          "rain": 0.15
         }
       },
       "prices": {},
-      "home": "FC Famalicao",
-      "away": "FC Porto",
+      "home": "Braga",
+      "away": "Académico de Viseu",
       "action": "skip",
-      "reason": "Pauza",
+      "reason": "Mniej niż 8 meczów historii",
       "profile": {
         "teams": [
           {
             "form": [
               {
                 "n": 5,
-                "points": 7,
-                "gf": 6,
-                "ga": 10
+                "points": 10,
+                "gf": 10,
+                "ga": 6
               },
               {
                 "n": 10,
-                "points": 15,
-                "gf": 18,
+                "points": 14,
+                "gf": 13,
+                "ga": 12
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 19,
                 "ga": 17
               },
               {
                 "n": 14,
-                "points": 17,
-                "gf": 20,
-                "ga": 21
-              },
-              {
-                "n": 14,
-                "points": 17,
-                "gf": 20,
-                "ga": 21
+                "points": 21,
+                "gf": 19,
+                "ga": 17
               }
             ],
             "venue": {
               "n": 6,
-              "points": 8,
-              "gf": 7,
-              "ga": 8
+              "points": 12,
+              "gf": 10,
+              "ga": 7
             },
             "gap": 8,
             "load": 1,
-            "opposition": 1.47,
-            "clean": 3
+            "opposition": 1.39,
+            "clean": 4
+          },
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 13,
+            "ga": 12,
+            "n": 10
+          }
+        ]
+      },
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Sporting CP – Estoril",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Sporting CP",
+        "away": "Estoril",
+        "start": "21:45",
+        "state": "pre",
+        "teams": "Sporting CP – Estoril",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.18,
+            8.0,
+            12.0
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Sporting CP",
+      "away": "Estoril",
+      "action": "demo",
+      "reason": "Kupon demo",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 12,
+                "gf": 10,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 20,
+                "gf": 19,
+                "ga": 10
+              },
+              {
+                "n": 14,
+                "points": 30,
+                "gf": 31,
+                "ga": 15
+              },
+              {
+                "n": 14,
+                "points": 30,
+                "gf": 31,
+                "ga": 15
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 16,
+              "gf": 15,
+              "ga": 9
+            },
+            "gap": 10,
+            "load": 1,
+            "opposition": 1.36,
+            "clean": 4
           },
           {
             "form": [
               {
                 "n": 5,
-                "points": 13,
-                "gf": 13,
-                "ga": 5
+                "points": 4,
+                "gf": 4,
+                "ga": 11
               },
               {
                 "n": 10,
-                "points": 28,
-                "gf": 25,
-                "ga": 9
+                "points": 5,
+                "gf": 7,
+                "ga": 18
               },
               {
-                "n": 14,
-                "points": 40,
-                "gf": 34,
-                "ga": 9
+                "n": 13,
+                "points": 6,
+                "gf": 8,
+                "ga": 23
               },
               {
-                "n": 14,
-                "points": 40,
-                "gf": 34,
-                "ga": 9
+                "n": 13,
+                "points": 6,
+                "gf": 8,
+                "ga": 23
               }
             ],
             "venue": {
-              "n": 7,
-              "points": 19,
-              "gf": 16,
-              "ga": 5
+              "n": 6,
+              "points": 0,
+              "gf": 3,
+              "ga": 15
             },
-            "gap": 8,
+            "gap": 10,
             "load": 1,
-            "opposition": 1.29,
+            "opposition": 1.62,
             "clean": 3
           }
         ],
@@ -2628,78 +2868,104 @@
           0
         ]
       },
-      "pressure": {
-        "index": -0.35,
-        "against": false,
-        "direction": 2,
-        "red": null,
-        "recent": false
-      },
       "metrics": {
         "form": [
           {
             "last": [
-              "R",
+              "W",
               "W",
               "P",
               "W",
-              "P"
+              "W"
             ],
-            "gf": 18,
-            "ga": 17,
+            "gf": 19,
+            "ga": 10,
             "n": 10
           },
           {
             "last": [
               "W",
               "R",
-              "W",
-              "W",
-              "W"
+              "P",
+              "P",
+              "P"
             ],
-            "gf": 25,
-            "ga": 9,
+            "gf": 7,
+            "ga": 18,
             "n": 10
           }
         ],
         "rates": [
-          0.12711111111111115,
-          0.14400000000000004
+          1.7966666666666669,
+          0.87
         ],
-        "over": 0.9999999999999998,
-        "both": 0.9999999999999998,
-        "score": "3:4",
-        "exact": 0.7625317659461329
+        "over": 0.4981750745019888,
+        "both": 0.48468109811113275,
+        "score": "1:0",
+        "exact": 0.12483860069696676,
+        "models": {
+          "elo": [
+            0.5887913475028096,
+            0.22917090381857327,
+            0.18203774867861708
+          ],
+          "dc": [
+            0.5841302011307422,
+            0.24605085879418667,
+            0.16981894007507106
+          ],
+          "calibrated": [
+            0.6370681860905583,
+            0.20771711913638036,
+            0.15521469477306146
+          ],
+          "temperature": 0.85,
+          "samples": 55
+        },
+        "poisson": [
+          0.5928189677392506,
+          0.22867332557716866,
+          0.1785077066835798
+        ],
+        "ensemble": [
+          0.6106227615850222,
+          0.22635403944830937,
+          0.16302319896666834
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.29,
+          0.0
+        ]
       },
       "p": [
-        0.0064686,
-        0.097816,
-        0.8957153
+        0.592819,
+        0.2286733,
+        0.1785077
       ],
       "evidence": {
         "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.20",
-          "Dom i wyjazd · różnica pkt/mecz +1.38",
-          "Presja w grze +0.35",
-          "Różnica celnych strzałów +5.00"
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +2.29"
         ],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.55,
+      "threshold": 0.4,
       "lab": {
         "players": [
           {
-            "team": "FC Famalicao",
-            "shape": "4-2-3-1",
+            "team": "Sporting CP",
+            "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
             "sample": 0
           },
           {
-            "team": "FC Porto",
-            "shape": "4-3-3",
+            "team": "Estoril",
+            "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
@@ -2707,88 +2973,198 @@
           }
         ],
         "windows": {},
-        "book": "FORMA LIVE · kurs modelowy",
-        "edge": null,
-        "reason": "Pauza",
-        "side": 2,
+        "book": "ESPN · DraftKings",
+        "edge": -0.30047,
+        "reason": "Kupon demo",
+        "side": 0,
         "p": [
-          0.0064686,
-          0.097816,
-          0.8957153
+          0.592819,
+          0.2286733,
+          0.1785077
         ],
         "models": {
           "Poisson": [
-            0.006468621270932915,
-            0.09781603944249273,
-            0.8957153392865742
+            0.5928189677392506,
+            0.22867332557716866,
+            0.1785077066835798
+          ],
+          "elo": [
+            0.5887913475028096,
+            0.22917090381857327,
+            0.18203774867861708
+          ],
+          "dc": [
+            0.5841302011307422,
+            0.24605085879418667,
+            0.16981894007507106
+          ],
+          "calibrated": [
+            0.6370681860905583,
+            0.20771711913638036,
+            0.15521469477306146
+          ],
+          "Ensemble": [
+            0.6106227615850222,
+            0.22635403944830937,
+            0.16302319896666834
+          ],
+          "Rynek": [
+            0.8026756,
+            0.1183946,
+            0.0789298
           ],
           "Forma": [
-            0.0043353,
-            0.0809237,
-            0.914741
-          ],
-          "Ustawienie": [
-            0.0055593,
-            0.0910676,
-            0.9033731
-          ],
-          "Presja": [
-            0.0052315,
-            0.0884838,
-            0.9062847
+            0.6779638,
+            0.2012,
+            0.1208363
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs",
-          "dynamika"
+          "składy",
+          "pogoda"
         ],
-        "n": 6
+        "n": 4
       },
+      "shadow094": [
+        0.6610620562423698,
+        0.22309671810947676,
+        0.11584122564815331
+      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +34.6 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +1.20",
-          "Dom i wyjazd · różnica pkt/mecz +1.38",
-          "Presja w grze +0.35",
-          "Różnica celnych strzałów +5.00"
+          "Różnica względem progu +19.3 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +2.29"
         ],
-        "risks": []
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Mansfield Town – Leyton Orient",
+      "league": "en.3",
+      "ctx": {
+        "home": "Mansfield Town",
+        "away": "Leyton Orient",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "Mansfield Town – Leyton Orient",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.05,
+            3.7,
+            3.35
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 12,
+                "gf": 11,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 14,
+                "ga": 9
+              },
+              {
+                "n": 17,
+                "points": 26,
+                "gf": 27,
+                "ga": 18
+              },
+              {
+                "n": 17,
+                "points": 26,
+                "gf": 27,
+                "ga": 18
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 11,
+              "gf": 11,
+              "ga": 6
+            },
+            "gap": 10,
+            "load": 1,
+            "opposition": 1.38,
+            "clean": 3
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
       }
     }
   ],
   "leagues": [
-    "en.1",
-    "de.1",
-    "fr.1",
     "es.1",
-    "de.2",
-    "fr.2",
+    "nl.1",
+    "de.1",
+    "en.1",
     "it.1",
-    "it.2",
-    "sc.1",
+    "fr.1",
+    "de.2",
+    "es.2",
     "be.1",
-    "gr.1",
-    "en.3",
+    "sc.1",
     "en.4",
+    "it.2",
+    "fr.2",
+    "pt.1",
+    "gr.1",
+    "en.2",
+    "tr.1",
     "en.5",
-    "sc.2",
-    "sc.3",
     "sc.4",
     "at.1",
+    "sc.3",
     "dk.1",
+    "br.1",
     "ch.1",
     "us.1",
-    "br.1",
-    "ar.1",
     "mx.1",
-    "nl.1",
-    "en.2",
-    "pt.1",
-    "tr.1",
-    "es.2",
+    "sc.2",
+    "ar.1",
+    "en.3",
     "pl.1"
   ],
   "cap": 50000,
@@ -2796,55 +3172,55 @@
   "engine": "3.8",
   "lab": {
     "account": {
-      "value": 1002940,
-      "held": 1000,
-      "free": 1001940
+      "value": 1003350,
+      "held": 10000,
+      "free": 993350
     },
-    "samples": 46,
-    "finished": 44,
-    "trials": 6,
+    "samples": 47,
+    "finished": 46,
+    "trials": 7,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 18,
-          "brier": 0.59707,
+          "n": 19,
+          "brier": 0.59231,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 18,
-          "brier": 0.59015,
-          "gain": 0.00692,
+          "n": 19,
+          "brier": 0.58389,
+          "gain": 0.00843,
           "weight": 0
         },
         "dc": {
-          "n": 18,
-          "brier": 0.59559,
-          "gain": 0.00148,
+          "n": 19,
+          "brier": 0.5916,
+          "gain": 0.00072,
           "weight": 0
         },
         "calibrated": {
-          "n": 18,
-          "brier": 0.59293,
-          "gain": 0.00414,
+          "n": 19,
+          "brier": 0.58707,
+          "gain": 0.00525,
           "weight": 0
         },
         "Ensemble": {
-          "n": 18,
-          "brier": 0.58696,
-          "gain": 0.01012,
+          "n": 19,
+          "brier": 0.58041,
+          "gain": 0.0119,
           "weight": 0
         },
         "Rynek": {
-          "n": 18,
-          "brier": 0.49932,
-          "gain": 0.09775,
+          "n": 19,
+          "brier": 0.48168,
+          "gain": 0.11063,
           "weight": 0
         },
         "Forma": {
-          "n": 18,
-          "brier": 0.56118,
-          "gain": 0.03589,
+          "n": 19,
+          "brier": 0.55117,
+          "gain": 0.04115,
           "weight": 0
         },
         "Ustawienie": {
@@ -2856,27 +3232,27 @@
       },
       "in": {
         "Poisson": {
-          "n": 26,
-          "brier": 0.5575,
+          "n": 27,
+          "brier": 0.5558,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 26,
-          "brier": 0.51814,
-          "gain": 0.03937,
+          "n": 27,
+          "brier": 0.51287,
+          "gain": 0.04293,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 26,
-          "brier": 0.56064,
-          "gain": -0.00313,
+          "n": 27,
+          "brier": 0.5568,
+          "gain": -0.001,
           "weight": 0
         },
         "Presja": {
-          "n": 26,
-          "brier": 0.55517,
-          "gain": 0.00234,
+          "n": 27,
+          "brier": 0.55331,
+          "gain": 0.00249,
           "weight": 0
         }
       }
@@ -2919,6 +3295,15 @@
     ],
     "tickets": [
       {
+        "name": "Sporting CP – Estoril",
+        "phase": "pre",
+        "at": "2026-12-22T00:08:36+01:00",
+        "side": 0,
+        "book": "ESPN · DraftKings",
+        "od": 1.18,
+        "stake": 10000
+      },
+      {
         "name": "Rio Ave – Benfica",
         "phase": "pre",
         "at": "2026-12-21T07:57:52+01:00",
@@ -2935,7 +3320,8 @@
         "side": 2,
         "book": "ESPN · DraftKings",
         "od": 1.41,
-        "stake": 1000
+        "stake": 1000,
+        "ret": 1410
       },
       {
         "name": "Athletic Club – Real Betis",
@@ -2979,18 +3365,14 @@
       }
     ],
     "reasons": {
-      "Prognoza poniżej 70%": 4,
-      "Kupon demo": 4,
-      "Mecz już na kuponie": 1,
-      "Prognoza poniżej 55%": 2,
-      "Pauza": 1
+      "Kupon demo": 1
     },
     "segments": [
       {
         "label": "Kontrolne",
-        "n": 4,
-        "closed": 3,
-        "net": 20
+        "n": 5,
+        "closed": 4,
+        "net": 430
       },
       {
         "label": "Modelowe LIVE",
@@ -3012,15 +3394,15 @@
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 1002940,
-        "held": 1000,
-        "free": 1001940,
-        "n": 5,
+        "value": 1003350,
+        "held": 10000,
+        "free": 993350,
+        "n": 6,
         "open": 1,
-        "won": 4,
-        "staked": 23000,
+        "won": 5,
+        "staked": 24000,
         "drawdown": 0.0009970885015754272,
-        "brier": 0.29494107247683,
+        "brier": 0.33023166164408835,
         "errors": [
           {
             "name": "Chelsea – Aston Villa",
@@ -3042,10 +3424,10 @@
         ],
         "openBets": [
           {
-            "name": "FC Famalicao – FC Porto",
-            "side": 2,
-            "stake": 1000,
-            "od": 1.41,
+            "name": "Sporting CP – Estoril",
+            "side": 0,
+            "stake": 10000,
+            "od": 1.18,
             "book": "ESPN · DraftKings"
           }
         ]
@@ -3122,9 +3504,10 @@
       }
     },
     "quality": {
-      "total": 1,
-      "kurs": 1,
-      "dynamika": 1
+      "total": 3,
+      "prognoza": 2,
+      "składy": 3,
+      "pogoda": 3
     },
     "history": [
       {
@@ -3648,48 +4031,48 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 18,
+      "n": 19,
       "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.59707
+      "brier": 0.59231
     },
     "live": {
-      "n": 18,
+      "n": 19,
       "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.52111
+      "brier": 0.52061
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 18,
-        "base": 0.597072,
-        "candidate": 0.578317
+        "n": 19,
+        "base": 0.592315,
+        "candidate": 0.567736
       }
     }
   },
   "memory": {
-    "decisions": 64,
-    "live": 23,
-    "skipped": 60,
-    "day": "2026-12-21"
+    "decisions": 3,
+    "live": 0,
+    "skipped": 2,
+    "day": "2026-12-22"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 18,
+        "n": 19,
         "miss": 9,
-        "confidence": 0.4683747878759299
+        "confidence": 0.46591473768662867
       },
       "live": {
-        "n": 18,
+        "n": 19,
         "miss": 9,
-        "confidence": 0.5444977888888889
+        "confidence": 0.5378666105263159
       },
       "ticket": {
-        "n": 5,
+        "n": 6,
         "miss": 1,
-        "confidence": 0.6332998
+        "confidence": 0.5980221333333333
       },
       "leading": {
         "n": 7,
@@ -3697,9 +4080,9 @@
         "confidence": 0.7368161714285714
       },
       "early": {
-        "n": 18,
+        "n": 19,
         "miss": 9,
-        "confidence": 0.5444977888888889
+        "confidence": 0.5378666105263159
       },
       "skipped": {
         "n": 13,
@@ -3712,9 +4095,9 @@
         "confidence": 0.8725288
       }
     },
-    "pairs": 18,
+    "pairs": 19,
     "better": 10,
-    "worse": 8,
+    "worse": 9,
     "conflicts": 0,
     "details": [
       {
@@ -3743,6 +4126,38 @@
           "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +2.00",
           "Dom i wyjazd · różnica pkt/mecz +1.86",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ],
+        "reason": "Kupon demo"
+      },
+      {
+        "date": "2026-12-21",
+        "home": "FC Famalicao",
+        "away": "FC Porto",
+        "actual": 2,
+        "pre": {
+          "side": 2,
+          "prob": 0.4216338342792072,
+          "error": 0.506685
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.4185054,
+          "error": 0.51152,
+          "minute": 3
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.4216338,
+          "error": 0.506685
+        },
+        "notes": [
+          "Różnica względem progu +2.2 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +1.20",
+          "Dom i wyjazd · różnica pkt/mecz +1.38",
+          "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
         ],
@@ -4170,19 +4585,19 @@
   },
   "dashboard": {
     "account": {
-      "equity": 1002940,
-      "held": 1000,
-      "cash": 1001940,
+      "equity": 1003350,
+      "held": 10000,
+      "cash": 993350,
       "reserve": 0,
-      "available": 1001940
+      "available": 993350
     },
     "drawdown": 0,
     "groups": {
       "Single": {
-        "n": 5,
-        "won": 4,
-        "net": 2940,
-        "staked": 23000
+        "n": 6,
+        "won": 5,
+        "net": 3350,
+        "staked": 24000
       },
       "LIVE": {
         "n": 2,
@@ -4203,16 +4618,16 @@
         "staked": 21000
       },
       "Przed meczem": {
-        "n": 3,
-        "won": 2,
-        "net": 20,
-        "staked": 3000
+        "n": 4,
+        "won": 3,
+        "net": 430,
+        "staked": 4000
       },
       "Pozostałe kursy": {
-        "n": 3,
-        "won": 2,
-        "net": 20,
-        "staked": 3000
+        "n": 4,
+        "won": 3,
+        "net": 430,
+        "staked": 4000
       },
       "Kurs ≥ 2,00": {
         "n": 1,
@@ -4221,13 +4636,26 @@
         "staked": 1000
       },
       "Kurs 1,30–1,99": {
-        "n": 1,
-        "won": 1,
-        "net": 910,
-        "staked": 1000
+        "n": 2,
+        "won": 2,
+        "net": 1320,
+        "staked": 2000
       }
     },
     "days": {
+      "2026-12-22": {
+        "placed": 1,
+        "staked": 10000,
+        "won": 1,
+        "lost": 0,
+        "refund": 0,
+        "net": 410,
+        "turnover": 1000,
+        "returned": 1410,
+        "forecasts": 0,
+        "hits": 0,
+        "equity": 1003350
+      },
       "2026-12-21": {
         "placed": 4,
         "staked": 4000,
@@ -4237,8 +4665,8 @@
         "net": 20,
         "turnover": 3000,
         "returned": 3020,
-        "forecasts": 3,
-        "hits": 2,
+        "forecasts": 4,
+        "hits": 3,
         "equity": 1002940
       },
       "2026-12-20": {
@@ -4257,8 +4685,8 @@
     },
     "issues": []
   },
-  "awaitingResults": 2,
-  "todayCount": 4,
+  "awaitingResults": 0,
+  "todayCount": 1,
   "experimentStart": "2026-12-21T23:45:00+01:00",
   "target": [
     20,
@@ -4266,7 +4694,7 @@
   ],
   "periods": [
     {
-      "n": 0,
+      "n": 1,
       "net": 0,
       "closed": 0,
       "stake": 0
@@ -4284,5 +4712,6 @@
       "stake": 0
     }
   ],
-  "period": 0
+  "period": 1,
+  "continuousFrom": "2026-12-22T00:08:36+01:00"
 }
