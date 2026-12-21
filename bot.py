@@ -455,7 +455,13 @@ if __name__=='__main__':
   rows=[];extra=[];ctx={}
   if c in extended:
    try:ctx=context(c,date)
-   except Exception:errors.append('ESPN '+c)
+   except Exception:
+    import time
+    time.sleep(2)
+    try:ctx=context(c,date)
+    except Exception as exc:
+     errors.append('ESPN '+c)
+     print('Schedule unavailable',c,type(exc).__name__,getattr(exc,'code',None))
    if not ctx and not any(l['league']==c for l in pending):
     contexts[c]={};leagues[c]=[];return
   try:
