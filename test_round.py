@@ -78,3 +78,22 @@ assert stake37(dict(r,p=[.60,.20,.20]))==15000
 assert calibration([r])==[]
 assert calibration([dict(r,actual=2,ret=0)])[0]['net']==-20000
 print('Continuous demo OK')
+
+from forma_round import window,progress,START,END,timedelta
+from forma_lab import stake38
+from bot import world_history
+gate.pop('continuousFrom')
+for stamp,expected in [(START-timedelta(seconds=1),False),(START,True),(END-timedelta(seconds=1),True),(END,False)]:
+    gate['updated']=stamp.isoformat()
+    assert window(gate)==expected
+sample38=dict(updated=END.isoformat(),bets=[dict(at=(START+timedelta(days=i)).isoformat(),version='3.8',stake=10000,ret=12000) for i in range(-1,4)])
+progress(sample38)
+assert [v['net'] for v in sample38['periods']]==[2000]*3
+strong=[.86,.08,.06]
+best=dict(r,p=strong,edge=.075,odds=[1.25,8,12],phase='pre',players=[{},{}],
+          models={k:strong for k in ('Poisson','elo','dc')},ctx=dict(weather={'wind':5},lineups={k:list(range(11)) for k in ('home','away')}))
+assert stake38(best)==50000
+for attr in [dict(phase='in'),dict(control=True),dict(ctx={}),dict(players=[{'reports':['injury']}]),dict(edge=.01),dict(book='FORMA LIVE · kurs modelowy')]:
+    assert stake38(dict(best,**attr))<50000
+assert len(world_history(b'Date,Home,Away,HG,AG\n20/12/2026,A,B,1,0\n21/12/2026,B,C,0,1','2026-12-21'))==1
+print('72h OK')

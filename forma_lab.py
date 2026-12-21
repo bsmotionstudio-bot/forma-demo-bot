@@ -162,10 +162,21 @@ def stake37(r):
     if len(votes)<2 or not all(votes):return 10000
     return 20000 if r['p'][r['side']]>=.70 and r['edge']>=.05 else 15000
 
-def calibration(trials):
+def stake38(r):
+    base=stake37(r)
+    c=r['ctx']
+    # Unpriced, control and disputed trials remain at base size.
+    if base!=20000 or r['p'][r['side']]<.85 or r['phase']!='pre':return base
+    if not c.get('weather') or not all(len(set(c.get('lineups',{}).get(side,[])))==11 for side in ('home','away')):return base
+    if any(t.get('missing') or t.get('reports') for t in r['players']):return base
+    if not all(r['models'].get(k,[0,0,0])[r['side']]>=.70 for k in ('Poisson','elo','dc')):return base
+    if not r['odds'] or 1/r['odds'][r['side']]<.70:return base
+    return 50000
+
+def calibration(trials,version='3.7'):
     groups=defaultdict(list)
     for r in trials:
-        if 'ret' not in r or r.get('version')!='3.7':continue
+        if 'ret' not in r or r.get('version')!=version:continue
         p=r['p'][r['side']]
         band='< 55%' if p<.55 else '55–69%' if p<.70 else '70%+'
         groups[r['phase'],r['book'],band].append((p,int(r['actual']==r['side']),r['ret']-r['stake']))
@@ -176,6 +187,9 @@ def process(d,state,leagues,now,settle,paused=False):
     initial=d.get('initial',100000)
     sprint=bool(d.get('round'))
     active=bool(d.get('continuousFrom'))
+    experiment=bool(d.get('experimentStart'))
+    if experiment:
+        paused=paused or not active or not datetime.fromisoformat(d['experimentStart'])<=now<datetime.fromisoformat(d['ends'])
     day=now.date().isoformat()
     rows=state.setdefault('rows',[])
     if state.get('day')!=day:state.update(day=day,ticks={})
@@ -221,7 +235,7 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
-        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.7' if active else '3.6',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
+        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.8' if experiment else '3.7' if active else '3.6',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
         if active and top(e['p'])!=k:risks.append('Rozbieżność kierunku prognoz')
         if paused:reason='Pauza'
         elif sprint and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'
@@ -250,7 +264,7 @@ def process(d,state,leagues,now,settle,paused=False):
             if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and (r['edge'] or 0)>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
-        if sprint:stake=stake37(r) if active else trial_stake(r)
+        if sprint:stake=stake38(r) if experiment else stake37(r) if active else trial_stake(r)
         if 0<stake<=a['free'] and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if sprint else 'Próba badawcza')
             used.add(identity(r))
@@ -271,6 +285,6 @@ def process(d,state,leagues,now,settle,paused=False):
                         ('Pozostałe',[t for t in trials if not t.get('control') and t['book']!=MODEL_LIVE])]:
         done=[t for t in group if 'ret' in t]
         report['segments'].append(dict(label=label,n=len(group),closed=len(done),net=sum(t['ret']-t['stake'] for t in done)))
-    report['calibration']=calibration(trials)
+    report['calibration']=calibration(trials,'3.8' if experiment else '3.7')
     d['lab']=report
     return state

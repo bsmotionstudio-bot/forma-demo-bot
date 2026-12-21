@@ -146,6 +146,18 @@ def norm(s):
  n=basic(s)
  return aliases.get(n,n)
 
+def world_history(raw,today):
+ out=[]
+ cutoff=datetime.fromisoformat(today).date()
+ for r in csv.DictReader(io.StringIO(raw.decode('utf-8-sig',errors='replace'))):
+  try:
+   stamp=datetime.strptime(r['Date'],'%d/%m/%Y').date()
+   if 0<(cutoff-stamp).days<=365 and r['Home'] and r['Away']:
+    out.append(dict(date=stamp.isoformat(),team1=r['Home'],team2=r['Away'],score=[int(r['HG']),int(r['AG'])]))
+  except (KeyError,ValueError,TypeError):continue
+ if not out:raise ValueError('CSV')
+ return out
+
 def history(c,raw):
  out=[]
  for r in csv.DictReader(io.StringIO(raw.decode('utf-8-sig',errors='replace'))):
@@ -202,6 +214,7 @@ def is_final(status):
 
 from forma_live import enrich,extract,trend
 
+additional={}
 def context(code,date):
  base='https://site.api.espn.com/apis/site/v2/sports/soccer/'+codes[code]+'/'
  result={}
@@ -239,7 +252,7 @@ def context(code,date):
     from urllib.parse import quote
     city=c['venue']['address']['city']
     places=json.loads(get('https://geocoding-api.open-meteo.com/v1/search?count=10&name='+quote(city)))['results']
-    country={'de':'DE','en':'GB','it':'IT','nl':'NL','pt':'PT','es':'ES','fr':'FR','sc':'GB','be':'BE','tr':'TR','gr':'GR'}[code[:2]]
+    country=additional[code][3] if code in additional else {'de':'DE','en':'GB','it':'IT','nl':'NL','pt':'PT','es':'ES','fr':'FR','sc':'GB','be':'BE','tr':'TR','gr':'GR'}[code[:2]]
     loc,=[p for p in places if p['country_code']==country and norm(p['name'])==norm(city)]
     weather=json.loads(get('https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&current=temperature_2m,wind_speed_10m,precipitation'%(loc['latitude'],loc['longitude'])))['current']
     info['weather']=dict(city=city,temp=weather['temperature_2m'],wind=weather['wind_speed_10m'],rain=weather['precipitation'])
@@ -423,6 +436,8 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
 if __name__=='__main__':
  from concurrent.futures import ThreadPoolExecutor
  extended={"de.2":["ger.2","D2","2. Bundesliga"],"es.2":["esp.2","SP2","Segunda División"],"fr.2":["fra.2","F2","Ligue 2"],"it.2":["ita.2","I2","Serie B"],"en.3":["eng.3","E2","League One"],"en.4":["eng.4","E3","League Two"],"sc.1":["sco.1","SC0","Scottish Premiership"],"be.1":["bel.1","B1","Pro League"],"tr.1":["tur.1","T1","Süper Lig"],"gr.1":["gre.1","G1","Super League Grecji"]}
+ additional={"en.5":["eng.5","EC","National League","GB"],"sc.2":["sco.2","SC1","Scottish Championship","GB"],"sc.3":["sco.3","SC2","Scottish League One","GB"],"sc.4":["sco.4","SC3","Scottish League Two","GB"],"pl.1":["pol.1","POL","Ekstraklasa","PL"],"at.1":["aut.1","AUT","Bundesliga Austrii","AT"],"ch.1":["sui.1","SWZ","Super League Szwajcarii","CH"],"dk.1":["den.1","DNK","Superliga Danii","DK"],"us.1":["usa.1","USA","MLS","US"],"br.1":["bra.1","BRA","Brasileirão","BR"],"mx.1":["mex.1","MEX","Liga MX","MX"],"ar.1":["arg.1","ARG","Liga Argentyny","AR"]}
+ extended.update(additional)
  codes.update({k:v[0] for k,v in extended.items()})
  divs.update({k:v[1] for k,v in extended.items()})
  file=Path('ledger.json')
@@ -443,7 +458,10 @@ if __name__=='__main__':
    except Exception:errors.append('ESPN '+c)
    if not ctx and not any(l['league']==c for l in pending):
     contexts[c]={};leagues[c]=[];return
-  try:extra=history(c,get('https://www.football-data.co.uk/mmz4281/2627/'+divs[c]+'.csv'))
+  try:
+   if c in additional and c[:2] not in ('en','sc'):
+    extra=world_history(get('https://www.football-data.co.uk/new/'+divs[c]+'.csv'),date)
+   else:extra=history(c,get('https://www.football-data.co.uk/mmz4281/2627/'+divs[c]+'.csv'))
   except Exception:errors.append('Football-Data '+c)
   if c not in extended:
    try:ctx=context(c,date)
@@ -488,10 +506,10 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,True,contexts,feed,demo=not(api or url),ensemble=ensemble)
  from forma_lab import process
- from forma_round import activate
- active=activate(d)
- d['engine']='3.7'
- paused=os.getenv('PAUSE')=='1' or (not active and now>=datetime.fromisoformat(d['ends']))
+ from forma_round import window
+ active=window(d)
+ d['engine']='3.8'
+ paused=os.getenv('PAUSE')=='1' or not active
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)
  from forma_compare import publish
