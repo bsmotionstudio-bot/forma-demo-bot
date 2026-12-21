@@ -745,7 +745,11 @@
       "quoted": "2026-12-21T07:57:52+01:00",
       "reason": "Kupon demo",
       "retry": true,
-      "od": 1.11
+      "od": 1.11,
+      "actual": 2,
+      "result": "2:5",
+      "closed": "2026-12-21",
+      "ret": 1110
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -2177,7 +2181,9 @@
           0.71,
           2.57
         ]
-      }
+      },
+      "actual": 2,
+      "result": "2:5"
     },
     {
       "league": "pt.1",
@@ -2435,11 +2441,12 @@
       }
     }
   ],
-  "updated": "2026-12-21T21:08:10+01:00",
+  "updated": "2026-12-21T21:45:03+01:00",
   "paused": false,
   "reasons": {
-    "Prognoza poniżej 55%": 2,
-    "Mecz już na kuponie": 2
+    "Mecz już na kuponie": 2,
+    "Poniżej progu modelu": 1,
+    "Mniej niż 8 meczów historii": 1
   },
   "events": [
     {
@@ -2452,35 +2459,35 @@
         "state": "in",
         "teams": "Athletic Club – Real Betis",
         "eventId": "401882765",
-        "observed": "2026-12-21T21:08:08+01:00",
+        "observed": "2026-12-21T21:45:00+01:00",
         "stats": {
           "shots": [
-            1.0,
-            0.0
+            9.0,
+            2.0
           ],
           "target": [
-            0.0,
-            0.0
+            1.0,
+            2.0
           ],
           "possession": [
-            32.3,
-            67.7
+            55.0,
+            45.0
           ],
           "corners": [
-            0.0,
+            3.0,
             0.0
           ],
           "fouls": [
-            0.0,
-            0.0
+            4.0,
+            2.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
         "score": [
           0,
-          0
+          1
         ],
-        "minute": 6,
+        "minute": 43,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -2519,7 +2526,7 @@
       "home": "Athletic Club",
       "away": "Real Betis",
       "action": "skip",
-      "reason": "Prognoza poniżej 55%",
+      "reason": "Mecz już na kuponie",
       "profile": {
         "teams": [
           {
@@ -2606,7 +2613,7 @@
         ]
       },
       "pressure": {
-        "index": 0.057,
+        "index": 0.113,
         "against": false,
         "direction": 1,
         "red": null,
@@ -2640,18 +2647,18 @@
           }
         ],
         "rates": [
-          1.642666666666667,
-          1.204
+          0.9191111111111111,
+          0.6736666666666666
         ],
-        "over": 0.5415956599695333,
-        "both": 0.564582164311465,
-        "score": "1:1",
-        "exact": 0.11478478000760421
+        "over": 0.4727328725797254,
+        "both": 0.6011265622815737,
+        "score": "0:1",
+        "exact": 0.20335993772369698
       },
       "p": [
-        0.4761296,
-        0.2437193,
-        0.2801512
+        0.1439846,
+        0.2510647,
+        0.6049507
       ],
       "evidence": {
         "support": [],
@@ -2681,609 +2688,33 @@
         "windows": {},
         "book": null,
         "edge": null,
-        "reason": "Prognoza poniżej 55%",
-        "side": 0,
-        "p": [
-          0.4761296,
-          0.2437193,
-          0.2801512
-        ],
-        "models": {
-          "Poisson": [
-            0.47612958372740344,
-            0.24371926507915728,
-            0.28015115119343875
-          ],
-          "Forma": [
-            0.4509273,
-            0.2464929,
-            0.3025799
-          ],
-          "Ustawienie": [
-            0.4761296,
-            0.2437193,
-            0.2801512
-          ],
-          "Presja": [
-            0.4831061,
-            0.2428207,
-            0.2740733
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs",
-          "pogoda",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -7.4 p.p.",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Chelsea – Aston Villa",
-      "league": "en.1",
-      "ctx": {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "start": "21:00",
-        "state": "in",
-        "teams": "Chelsea – Aston Villa",
-        "eventId": "401879202",
-        "observed": "2026-12-21T21:08:08+01:00",
-        "stats": {
-          "shots": [
-            0.0,
-            1.0
-          ],
-          "target": [
-            0.0,
-            0.0
-          ],
-          "possession": [
-            55.4,
-            44.6
-          ],
-          "corners": [
-            0.0,
-            0.0
-          ],
-          "fouls": [
-            1.0,
-            2.0
-          ]
-        },
-        "phase": "STATUS_FIRST_HALF",
-        "score": [
-          0,
-          0
-        ],
-        "minute": 8,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Emiliano Martínez",
-            "Levi Colwill",
-            "Josh Acheampong",
-            "Pep Chavarría",
-            "Malo Gusto",
-            "Morgan Rogers",
-            "Moisés Caicedo",
-            "Romeo Lavia",
-            "Danny Welbeck",
-            "Pedro Neto",
-            "Estêvão"
-          ],
-          "away": [
-            "Zion Suzuki",
-            "Pau Torres",
-            "Taylor Harwood-Bellis",
-            "Ian Maatsen",
-            "Matty Cash",
-            "John McGinn",
-            "João Gomes",
-            "Boubacar Kamara",
-            "Nicolas Jackson",
-            "Johan Manzambi",
-            "Alysson"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "action": "skip",
-      "reason": "Prognoza poniżej 55%",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 11,
-                "ga": 11
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 20,
-                "ga": 15
-              },
-              {
-                "n": 15,
-                "points": 23,
-                "gf": 30,
-                "ga": 27
-              },
-              {
-                "n": 15,
-                "points": 23,
-                "gf": 30,
-                "ga": 27
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 16,
-              "gf": 19,
-              "ga": 13
-            },
-            "gap": 9,
-            "load": 1,
-            "opposition": 1.25,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 13,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 18,
-                "gf": 23,
-                "ga": 14
-              },
-              {
-                "n": 15,
-                "points": 22,
-                "gf": 27,
-                "ga": 23
-              },
-              {
-                "n": 15,
-                "points": 22,
-                "gf": 27,
-                "ga": 23
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 12,
-              "gf": 16,
-              "ga": 12
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.12,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": -0.057,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "W",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 20,
-            "ga": 15,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "R",
-              "W",
-              "R",
-              "R"
-            ],
-            "gf": 23,
-            "ga": 14,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.5367407407407407,
-          1.3666666666666667
-        ],
-        "over": 0.5548247652309246,
-        "both": 0.5847996916457466,
-        "score": "1:1",
-        "exact": 0.11516735463321834
-      },
-      "p": [
-        0.4146081,
-        0.2466006,
-        0.3387914
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "players": [
-          {
-            "team": "Chelsea",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Aston Villa",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Prognoza poniżej 55%",
-        "side": 0,
-        "p": [
-          0.4146081,
-          0.2466006,
-          0.3387914
-        ],
-        "models": {
-          "Poisson": [
-            0.41460806395087507,
-            0.2466005569395551,
-            0.3387913791095696
-          ],
-          "Forma": [
-            0.3818326,
-            0.2475267,
-            0.3706407
-          ],
-          "Ustawienie": [
-            0.4146081,
-            0.2466006,
-            0.3387914
-          ],
-          "Presja": [
-            0.4076268,
-            0.2469111,
-            0.3454621
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs",
-          "pogoda",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -13.5 p.p.",
-          "Dwa zbliżone typy",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Rio Ave – Benfica",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Rio Ave",
-        "away": "Benfica",
-        "start": "19:45",
-        "state": "in",
-        "teams": "Rio Ave – Benfica",
-        "eventId": "401885360",
-        "observed": "2026-12-21T21:08:08+01:00",
-        "stats": {
-          "shots": [
-            7.0,
-            11.0
-          ],
-          "target": [
-            2.0,
-            6.0
-          ],
-          "possession": [
-            45.3,
-            54.7
-          ],
-          "corners": [
-            4.0,
-            4.0
-          ],
-          "fouls": [
-            8.0,
-            5.0
-          ]
-        },
-        "phase": "STATUS_IN_PROGRESS",
-        "score": [
-          1,
-          3
-        ],
-        "minute": 63,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-1-4-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Ennio van der Gouw",
-            "Gustavo Mancha",
-            "Andreas Ntoi",
-            "Georgios Liavas",
-            "Nelson Abbey",
-            "João Tomé",
-            "Diogo Nascimento",
-            "Brandon Aguilera",
-            "Diogo Bezerra",
-            "Sebastian Clemmensen",
-            "Tamble"
-          ],
-          "away": [
-            "Anatoliy Trubin",
-            "Clément Lenglet",
-            "Tomás Araújo",
-            "Samuel Dahl",
-            "Alexander Bah",
-            "Claudio Echeverri",
-            "João Palhinha",
-            "Fredrik Aursnes",
-            "Vangelis Pavlidis",
-            "Gianluca Prestianni",
-            "Andreas Schjelderup"
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Rio Ave",
-      "away": "Benfica",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 5,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 9,
-                "gf": 11,
-                "ga": 20
-              },
-              {
-                "n": 14,
-                "points": 12,
-                "gf": 13,
-                "ga": 27
-              },
-              {
-                "n": 14,
-                "points": 12,
-                "gf": 13,
-                "ga": 27
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 5,
-              "gf": 8,
-              "ga": 18
-            },
-            "gap": 9,
-            "load": 1,
-            "opposition": 1.23,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 15,
-                "gf": 15,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 27,
-                "gf": 27,
-                "ga": 9
-              },
-              {
-                "n": 14,
-                "points": 37,
-                "gf": 41,
-                "ga": 12
-              },
-              {
-                "n": 14,
-                "points": 37,
-                "gf": 41,
-                "ga": 12
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 18,
-              "gf": 24,
-              "ga": 6
-            },
-            "gap": 7,
-            "load": 1,
-            "opposition": 1.44,
-            "clean": 5
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": -0.242,
-        "against": false,
-        "direction": 2,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "R",
-              "R",
-              "P",
-              "P"
-            ],
-            "gf": 11,
-            "ga": 20,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 27,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.35200000000000004,
-          0.5310000000000001
-        ],
-        "over": 0.9999999999999994,
-        "both": 0.9999999999999994,
-        "score": "1:3",
-        "exact": 0.4135404276045151
-      },
-      "p": [
-        0.0034441,
-        0.0272536,
-        0.9693022
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +2.00",
-          "Dom i wyjazd · różnica pkt/mecz +1.86",
-          "Presja w grze +0.24",
-          "Różnica celnych strzałów +4.00"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "players": [
-          {
-            "team": "Rio Ave",
-            "shape": "4-1-4-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Benfica",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "FORMA LIVE · kurs modelowy",
-        "edge": null,
         "reason": "Mecz już na kuponie",
         "side": 2,
         "p": [
-          0.0034441,
-          0.0272536,
-          0.9693022
+          0.1439846,
+          0.2510647,
+          0.6049507
         ],
         "models": {
           "Poisson": [
-            0.003444126417615739,
-            0.027253625785168524,
-            0.9693022477972153
+            0.1439845961045569,
+            0.25106473140968943,
+            0.6049506724857526
           ],
           "Forma": [
-            0.0018389,
-            0.0200049,
-            0.9781562
+            0.1306577,
+            0.2432976,
+            0.6260446
           ],
           "Ustawienie": [
-            0.0034441,
-            0.0272536,
-            0.9693022
+            0.1439846,
+            0.2510647,
+            0.6049507
           ],
           "Presja": [
-            0.0029574,
-            0.0252866,
-            0.971756
+            0.1517419,
+            0.2551944,
+            0.5930637
           ]
         }
       },
@@ -3297,12 +2728,8 @@
       },
       "explanation": {
         "support": [
-          "Różnica względem progu +41.9 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +2.00",
-          "Dom i wyjazd · różnica pkt/mecz +1.86",
-          "Presja w grze +0.24",
-          "Różnica celnych strzałów +4.00"
+          "Różnica względem progu +5.5 p.p.",
+          "Typowana drużyna prowadzi"
         ],
         "risks": [
           "Brak pogody"
@@ -3318,14 +2745,6 @@
         "start": "21:45",
         "state": "pre",
         "teams": "FC Famalicao – FC Porto",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            8.0,
-            5.25,
-            1.34
-          ]
-        },
         "shape": {
           "home": "4-2-3-1",
           "away": "4-3-3"
@@ -3357,13 +2776,19 @@
             "Borja Sainz",
             "Pepê"
           ]
+        },
+        "weather": {
+          "city": "Vila Nova de Famalicão",
+          "temp": 13.1,
+          "wind": 9.4,
+          "rain": 0.03
         }
       },
       "prices": {},
       "home": "FC Famalicao",
       "away": "FC Porto",
       "action": "skip",
-      "reason": "Mecz już na kuponie",
+      "reason": "Poniżej progu modelu",
       "profile": {
         "teams": [
           {
@@ -3521,9 +2946,9 @@
         ]
       },
       "p": [
-        0.3387987,
-        0.2395675,
-        0.4216338
+        0.3387987100776891,
+        0.2395674556431037,
+        0.4216338342792072
       ],
       "evidence": {
         "support": [
@@ -3534,88 +2959,17 @@
         "blocked": false
       },
       "threshold": 0.4,
-      "lab": {
-        "players": [
-          {
-            "team": "FC Famalicao",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "FC Porto",
-            "shape": "4-3-3",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.43501,
-        "reason": "Mecz już na kuponie",
-        "side": 2,
-        "p": [
-          0.3387987,
-          0.2395675,
-          0.4216338
-        ],
-        "models": {
-          "Poisson": [
-            0.3387987100776891,
-            0.2395674556431037,
-            0.4216338342792072
-          ],
-          "elo": [
-            0.3037335927316377,
-            0.2559827664250316,
-            0.44028364084333066
-          ],
-          "dc": [
-            0.3300217753381277,
-            0.2571213251222264,
-            0.4128568995396458
-          ],
-          "calibrated": [
-            0.3379941877676369,
-            0.22481952350132364,
-            0.4371862887310395
-          ],
-          "Ensemble": [
-            0.3118559988702839,
-            0.2420029127490634,
-            0.4461410883806527
-          ],
-          "Rynek": [
-            0.1177307,
-            0.1793992,
-            0.7028701
-          ],
-          "Forma": [
-            0.265307,
-            0.231578,
-            0.503115
-          ],
-          "Ustawienie": [
-            0.3099399,
-            0.2374144,
-            0.4526456
-          ]
-        }
-      },
       "coverage": {
         "missing": [
-          "pogoda"
+          "prognoza",
+          "kurs"
         ],
         "n": 4
       },
       "shadow094": [
-        0.27920724783508577,
-        0.22119813397582008,
-        0.4995946181890942
+        0.2792116972329835,
+        0.22118572312541293,
+        0.4996025796416035
       ],
       "explanation": {
         "support": [
@@ -3625,7 +2979,447 @@
           "Dom i wyjazd · różnica pkt/mecz +1.38"
         ],
         "risks": [
-          "Dwa zbliżone typy",
+          "Dwa zbliżone typy"
+        ]
+      }
+    },
+    {
+      "name": "Chelsea – Aston Villa",
+      "league": "en.1",
+      "ctx": {
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "start": "21:00",
+        "state": "in",
+        "teams": "Chelsea – Aston Villa",
+        "eventId": "401879202",
+        "observed": "2026-12-21T21:45:00+01:00",
+        "stats": {
+          "shots": [
+            7.0,
+            4.0
+          ],
+          "target": [
+            2.0,
+            2.0
+          ],
+          "possession": [
+            64.4,
+            35.6
+          ],
+          "corners": [
+            5.0,
+            0.0
+          ],
+          "fouls": [
+            4.0,
+            12.0
+          ]
+        },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          2
+        ],
+        "minute": 45,
+        "summaryState": "missing",
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Emiliano Martínez",
+            "Levi Colwill",
+            "Josh Acheampong",
+            "Pep Chavarría",
+            "Malo Gusto",
+            "Morgan Rogers",
+            "Romeo Lavia",
+            "Moisés Caicedo",
+            "Danny Welbeck",
+            "Pedro Neto",
+            "Estêvão"
+          ],
+          "away": [
+            "Zion Suzuki",
+            "Pau Torres",
+            "Taylor Harwood-Bellis",
+            "Ian Maatsen",
+            "Matty Cash",
+            "John McGinn",
+            "João Gomes",
+            "Boubacar Kamara",
+            "Nicolas Jackson",
+            "Johan Manzambi",
+            "Alysson"
+          ]
+        },
+        "weather": {
+          "city": "London",
+          "temp": 8.4,
+          "wind": 14.0,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "action": "skip",
+      "reason": "Mecz już na kuponie",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 11,
+                "ga": 11
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 20,
+                "ga": 15
+              },
+              {
+                "n": 15,
+                "points": 23,
+                "gf": 30,
+                "ga": 27
+              },
+              {
+                "n": 15,
+                "points": 23,
+                "gf": 30,
+                "ga": 27
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 16,
+              "gf": 19,
+              "ga": 13
+            },
+            "gap": 9,
+            "load": 1,
+            "opposition": 1.25,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 13,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 18,
+                "gf": 23,
+                "ga": 14
+              },
+              {
+                "n": 15,
+                "points": 22,
+                "gf": 27,
+                "ga": 23
+              },
+              {
+                "n": 15,
+                "points": 22,
+                "gf": 27,
+                "ga": 23
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 12,
+              "gf": 16,
+              "ga": 12
+            },
+            "gap": 8,
+            "load": 1,
+            "opposition": 1.12,
+            "clean": 3
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pressure": {
+        "index": 0.137,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "W",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 20,
+            "ga": 15,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "R",
+              "W",
+              "R",
+              "R"
+            ],
+            "gf": 23,
+            "ga": 14,
+            "n": 10
+          }
+        ],
+        "rates": [
+          0.8433333333333334,
+          0.75
+        ],
+        "over": 0.796753008642587,
+        "both": 0.5697261159198808,
+        "score": "0:2",
+        "exact": 0.2032469913574128
+      },
+      "p": [
+        0.0295237,
+        0.0887708,
+        0.8817055
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "lab": {
+        "players": [
+          {
+            "team": "Chelsea",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Aston Villa",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": null,
+        "edge": null,
+        "reason": "Mecz już na kuponie",
+        "side": 2,
+        "p": [
+          0.0295237,
+          0.0887708,
+          0.8817055
+        ],
+        "models": {
+          "Poisson": [
+            0.029523719108369883,
+            0.08877082818157765,
+            0.8817054527100522
+          ],
+          "Forma": [
+            0.0251551,
+            0.0824362,
+            0.8924087
+          ],
+          "Ustawienie": [
+            0.0295237,
+            0.0887708,
+            0.8817055
+          ],
+          "Presja": [
+            0.0320153,
+            0.0921333,
+            0.8758514
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
+      },
+      "explanation": {
+        "support": [
+          "Różnica względem progu +33.2 p.p.",
+          "Typowana drużyna prowadzi"
+        ],
+        "risks": []
+      }
+    },
+    {
+      "name": "RC Celta Fortuna – Eldense",
+      "league": "es.2",
+      "ctx": {
+        "home": "RC Celta Fortuna",
+        "away": "Eldense",
+        "start": "20:30",
+        "state": "in",
+        "teams": "RC Celta Fortuna – Eldense",
+        "eventId": "401883300",
+        "observed": "2026-12-21T21:45:00+01:00",
+        "stats": {
+          "shots": [
+            5.0,
+            11.0
+          ],
+          "target": [
+            1.0,
+            4.0
+          ],
+          "possession": [
+            40.2,
+            59.8
+          ],
+          "corners": [
+            2.0,
+            3.0
+          ],
+          "fouls": [
+            4.0,
+            5.0
+          ]
+        },
+        "phase": "STATUS_SECOND_HALF",
+        "score": [
+          1,
+          3
+        ],
+        "minute": 51,
+        "summaryState": "missing",
+        "shape": {
+          "home": "3-4-2-1",
+          "away": "4-4-2"
+        },
+        "lineups": {
+          "home": [
+            "Coke Carrillo",
+            "Pablo Meixús",
+            "Joel Lopez Salguero",
+            "Enrique Ribes",
+            "Mateo Sobral",
+            "Stefan Bajcetic",
+            "Jan Oliveras",
+            "Frank Germain Jonathan Miller",
+            "Alvaro Marin",
+            "Óscar Marcos",
+            "Hugo Cuenca"
+          ],
+          "away": [
+            "Ramon Vila",
+            "Iker Ortega",
+            "Floris Smand",
+            "David Ruiz Montero",
+            "Álex Ibarrondo",
+            "Justin Smith",
+            "Marcos Bustillo",
+            "Jordi Martín",
+            "Fidel",
+            "Roberto López",
+            "Jorge Rastrojo"
+          ]
+        }
+      },
+      "prices": {},
+      "home": "RC Celta Fortuna",
+      "away": "Eldense",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 7,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 13,
+                "gf": 12,
+                "ga": 16
+              },
+              {
+                "n": 18,
+                "points": 21,
+                "gf": 20,
+                "ga": 26
+              },
+              {
+                "n": 18,
+                "points": 21,
+                "gf": 20,
+                "ga": 26
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 7,
+              "gf": 5,
+              "ga": 14
+            },
+            "gap": 7,
+            "load": 1,
+            "opposition": 1.5,
+            "clean": 1
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pressure": {
+        "index": -0.292,
+        "against": false,
+        "direction": 2,
+        "red": null,
+        "recent": false
+      },
+      "metrics": {},
+      "threshold": 0.55,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "kurs",
+          "pogoda",
+          "dynamika"
+        ],
+        "n": 6
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
           "Brak pogody"
         ]
       }
@@ -3633,68 +3427,78 @@
   ],
   "leagues": [
     "de.1",
+    "de.2",
     "fr.1",
     "nl.1",
-    "it.1",
     "en.2",
+    "it.1",
+    "it.2",
+    "fr.2",
+    "en.4",
+    "en.3",
+    "sc.1",
+    "gr.1",
+    "be.1",
     "es.1",
+    "pt.1",
     "en.1",
-    "pt.1"
+    "tr.1",
+    "es.2"
   ],
   "cap": 10000,
   "minimum": 1000,
-  "engine": "3.6",
+  "engine": "3.7",
   "lab": {
     "account": {
-      "value": 1002920,
-      "held": 4000,
-      "free": 998920
+      "value": 1003030,
+      "held": 3000,
+      "free": 1000030
     },
     "samples": 45,
-    "finished": 38,
+    "finished": 40,
     "trials": 6,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 15,
-          "brier": 0.62187,
+          "n": 16,
+          "brier": 0.6052,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 15,
-          "brier": 0.59737,
-          "gain": 0.0245,
+          "n": 16,
+          "brier": 0.58588,
+          "gain": 0.01931,
           "weight": 0
         },
         "dc": {
-          "n": 15,
-          "brier": 0.6176,
-          "gain": 0.00427,
+          "n": 16,
+          "brier": 0.60199,
+          "gain": 0.00321,
           "weight": 0
         },
         "calibrated": {
-          "n": 15,
-          "brier": 0.62229,
-          "gain": -0.00042,
+          "n": 16,
+          "brier": 0.6027,
+          "gain": 0.0025,
           "weight": 0
         },
         "Ensemble": {
-          "n": 15,
-          "brier": 0.6066,
-          "gain": 0.01527,
+          "n": 16,
+          "brier": 0.59039,
+          "gain": 0.01481,
           "weight": 0
         },
         "Rynek": {
-          "n": 15,
-          "brier": 0.51954,
-          "gain": 0.10233,
+          "n": 16,
+          "brier": 0.4893,
+          "gain": 0.1159,
           "weight": 0
         },
         "Forma": {
-          "n": 15,
-          "brier": 0.59037,
-          "gain": 0.0315,
+          "n": 16,
+          "brier": 0.56649,
+          "gain": 0.03871,
           "weight": 0
         },
         "Ustawienie": {
@@ -3706,27 +3510,27 @@
       },
       "in": {
         "Poisson": {
-          "n": 23,
-          "brier": 0.57937,
+          "n": 24,
+          "brier": 0.55887,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 23,
-          "brier": 0.53766,
-          "gain": 0.04171,
+          "n": 24,
+          "brier": 0.51727,
+          "gain": 0.04159,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 23,
-          "brier": 0.58291,
-          "gain": -0.00354,
+          "n": 24,
+          "brier": 0.56226,
+          "gain": -0.00339,
           "weight": 0
         },
         "Presja": {
-          "n": 23,
-          "brier": 0.57833,
-          "gain": 0.00104,
+          "n": 24,
+          "brier": 0.5574,
+          "gain": 0.00147,
           "weight": 0
         }
       }
@@ -3741,7 +3545,8 @@
         "side": 2,
         "book": "ESPN · DraftKings",
         "od": 1.11,
-        "stake": 1000
+        "stake": 1000,
+        "ret": 1110
       },
       {
         "name": "FC Famalicao – FC Porto",
@@ -3801,8 +3606,8 @@
       {
         "label": "Kontrolne",
         "n": 4,
-        "closed": 0,
-        "net": 0
+        "closed": 1,
+        "net": 110
       },
       {
         "label": "Modelowe LIVE",
@@ -3816,22 +3621,23 @@
         "closed": 0,
         "net": 0
       }
-    ]
+    ],
+    "calibration": []
   },
   "comparison": {
     "started": "2026-12-20T15:03:33+01:00",
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 1002920,
-        "held": 4000,
-        "free": 998920,
-        "n": 2,
-        "open": 4,
-        "won": 2,
-        "staked": 20000,
+        "value": 1003030,
+        "held": 3000,
+        "free": 1000030,
+        "n": 3,
+        "open": 3,
+        "won": 3,
+        "staked": 21000,
         "drawdown": 0,
-        "brier": 0.02772936452547,
+        "brier": 0.13686096888022667,
         "errors": [],
         "openBets": [
           {
@@ -3853,13 +3659,6 @@
             "side": 2,
             "stake": 1000,
             "od": 1.41,
-            "book": "ESPN · DraftKings"
-          },
-          {
-            "name": "Rio Ave – Benfica",
-            "side": 2,
-            "stake": 1000,
-            "od": 1.11,
             "book": "ESPN · DraftKings"
           }
         ]
@@ -3937,9 +3736,10 @@
     },
     "quality": {
       "total": 4,
-      "kurs": 3,
-      "pogoda": 4,
-      "dynamika": 3
+      "kurs": 4,
+      "pogoda": 2,
+      "dynamika": 3,
+      "prognoza": 2
     },
     "history": [
       {
@@ -4461,63 +4261,63 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 15,
+      "n": 16,
       "misses": 8,
       "confidentMisses": 0,
-      "brier": 0.62187
+      "brier": 0.6052
     },
     "live": {
-      "n": 15,
+      "n": 16,
       "misses": 8,
       "confidentMisses": 0,
-      "brier": 0.54736
+      "brier": 0.51861
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 15,
-        "base": 0.62187,
-        "candidate": 0.61047
+        "n": 16,
+        "base": 0.605199,
+        "candidate": 0.587627
       }
     }
   },
   "memory": {
-    "decisions": 44,
-    "live": 4,
-    "skipped": 40,
+    "decisions": 48,
+    "live": 7,
+    "skipped": 44,
     "day": "2026-12-21"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 15,
+        "n": 16,
         "miss": 8,
-        "confidence": 0.46728698511974137
+        "confidence": 0.47017844076275284
       },
       "live": {
-        "n": 15,
+        "n": 16,
         "miss": 8,
-        "confidence": 0.5428395466666666
+        "confidence": 0.55688890625
+      },
+      "ticket": {
+        "n": 3,
+        "miss": 0,
+        "confidence": 0.7528693
+      },
+      "leading": {
+        "n": 7,
+        "miss": 2,
+        "confidence": 0.7368161714285714
+      },
+      "early": {
+        "n": 16,
+        "miss": 8,
+        "confidence": 0.55688890625
       },
       "skipped": {
         "n": 13,
         "miss": 8,
         "confidence": 0.4618969396962679
-      },
-      "early": {
-        "n": 15,
-        "miss": 8,
-        "confidence": 0.5428395466666666
-      },
-      "leading": {
-        "n": 6,
-        "miss": 2,
-        "confidence": 0.73168065
-      },
-      "ticket": {
-        "n": 2,
-        "miss": 0,
-        "confidence": 0.8725288
       },
       "high": {
         "n": 2,
@@ -4525,11 +4325,42 @@
         "confidence": 0.8725288
       }
     },
-    "pairs": 15,
-    "better": 9,
+    "pairs": 16,
+    "better": 10,
     "worse": 6,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2026-12-21",
+        "home": "Rio Ave",
+        "away": "Benfica",
+        "actual": 2,
+        "pre": {
+          "side": 2,
+          "prob": 0.5135502754079243,
+          "error": 0.355124
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.7676293,
+          "error": 0.087393,
+          "minute": 43
+        },
+        "pick": {
+          "side": 2,
+          "prob": 0.5135503,
+          "error": 0.355124
+        },
+        "notes": [
+          "Różnica względem progu +11.4 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +2.00",
+          "Dom i wyjazd · różnica pkt/mecz +1.86",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ],
+        "reason": "Kupon demo"
+      },
       {
         "date": "2026-12-20",
         "home": "Santa Clara",
@@ -4895,19 +4726,19 @@
   },
   "dashboard": {
     "account": {
-      "equity": 1002920,
-      "held": 4000,
-      "cash": 998920,
+      "equity": 1003030,
+      "held": 3000,
+      "cash": 1000030,
       "reserve": 0,
-      "available": 998920
+      "available": 1000030
     },
     "drawdown": 0,
     "groups": {
       "Single": {
-        "n": 2,
-        "won": 2,
-        "net": 2920,
-        "staked": 20000
+        "n": 3,
+        "won": 3,
+        "net": 3030,
+        "staked": 21000
       },
       "LIVE": {
         "n": 2,
@@ -4922,25 +4753,37 @@
         "staked": 20000
       },
       "Kurs < 1,30": {
-        "n": 2,
-        "won": 2,
-        "net": 2920,
-        "staked": 20000
+        "n": 3,
+        "won": 3,
+        "net": 3030,
+        "staked": 21000
+      },
+      "Przed meczem": {
+        "n": 1,
+        "won": 1,
+        "net": 110,
+        "staked": 1000
+      },
+      "Pozostałe kursy": {
+        "n": 1,
+        "won": 1,
+        "net": 110,
+        "staked": 1000
       }
     },
     "days": {
       "2026-12-21": {
         "placed": 4,
         "staked": 4000,
-        "won": 0,
+        "won": 1,
         "lost": 0,
         "refund": 0,
-        "net": 0,
-        "turnover": 0,
-        "returned": 0,
-        "forecasts": 0,
-        "hits": 0,
-        "equity": 1002920
+        "net": 110,
+        "turnover": 1000,
+        "returned": 1110,
+        "forecasts": 1,
+        "hits": 1,
+        "equity": 1003030
       },
       "2026-12-20": {
         "placed": 2,
@@ -4957,5 +4800,7 @@
       }
     },
     "issues": []
-  }
+  },
+  "awaitingResults": 2,
+  "todayCount": 4
 }
