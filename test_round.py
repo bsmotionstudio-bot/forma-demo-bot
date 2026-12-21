@@ -42,6 +42,16 @@ def snapshot(prob=.75,age=0,pressure=2,paused=False,prices=None):
     return trial['lab']['tickets']
 ticket,=snapshot()
 assert ticket['od']==1.333 and ticket['stake']==10000 and 'modelowy' in ticket['book']
-assert not snapshot(.69) and not snapshot(age=3) and not snapshot(pressure=0)
+assert snapshot(.55)[0]["stake"]==5000 and not snapshot(.549) and not snapshot(age=3) and not snapshot(pressure=0)
 assert not snapshot(paused=True) and not snapshot(prices={'Betclic':[4,3,1.2]})
 print('LIVE fallback OK')
+
+for prob,count in [(.40,1),(.399,0)]:
+    example=dict(e,p=[prob,.31,.69-prob],ctx=c)
+    sample=dict(updated=now.isoformat(),initial=1000000,round='test',bets=[],events=[example])
+    state={}
+    for _ in range(2):process(sample,state,{},now,settle)
+    assert sample['lab']['trials']==count
+    if count:
+        assert state['rows'][0]['control'] and state['rows'][0]['stake']==1000
+        assert sample['lab']['segments'][0]['n']==1

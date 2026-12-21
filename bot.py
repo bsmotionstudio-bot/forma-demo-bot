@@ -479,7 +479,7 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,True,contexts,feed,demo=not(api or url),ensemble=ensemble)
  from forma_lab import process
- d['engine']='3.5'
+ d['engine']='3.6'
  paused=os.getenv('PAUSE')=='1' or now>=datetime.fromisoformat(d['ends'])
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)

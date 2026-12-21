@@ -1,6 +1,7 @@
 from datetime import timedelta
 from pathlib import Path
 from collections import Counter
+from forma_lab import threshold
 
 ID='football-48h-20261220'
 
@@ -14,10 +15,10 @@ def reset(d,lab,comparison,now,root=Path('.')):
                  ends=(now+timedelta(hours=48)).isoformat(timespec='seconds')),dict(round=ID),dict(round=ID))
 
 def finish_round(d,lab,paused):
-    d.update(paused=paused,finished=d['updated']>=d['ends'],minimum=10000,cap=20000)
+    d.update(paused=paused,finished=d['updated']>=d['ends'],minimum=1000,cap=10000)
     d['bets']=[dict(r) for r in lab['rows'] if r.get('stake')]
     for e in d['events']:
-        e['threshold']=.70
+        e['threshold']=threshold(e['ctx'].get('state'))
         if 'lab' in e:
             e['reason']=e['lab']['reason']
             e['p']=e['lab']['p']

@@ -147,6 +147,14 @@ def snapshot_ok(e,k):
     i=k//2
     return score[i]>score[1-i] and target[i]>target[1-i] and sum(target)>=3
 
+def threshold(phase):
+    return .55 if phase=='in' else .40
+
+def trial_stake(r):
+    p=r['p'][r['side']]
+    if r['control']:return 1000
+    return 10000 if p>=.70 else 5000 if p>=.55 else 2500
+
 def process(d,state,leagues,now,settle,paused=False):
     initial=d.get('initial',100000)
     sprint=bool(d.get('round'))
@@ -186,7 +194,7 @@ def process(d,state,leagues,now,settle,paused=False):
         single=snapshot_ok(e,k) if phase=='in' else False
         simulated=(sprint and phase=='in' and not odds and not e.get('prices')
                    and not e.get('quoted') and e.get('reason')!='Sprzeczne kursy LIVE'
-                   and .70<=p[k]<.995 and (w or single) and bool(e.get('pressure')))
+                   and threshold(phase)<=p[k]<.995 and (w or single) and bool(e.get('pressure')))
         if simulated:
             book=MODEL_LIVE
             odds=[round(1/max(.001,v),3) for v in p]
@@ -195,16 +203,16 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
-        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.5',quoted=e.get('quoted') or d['updated'])
+        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.6',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
         if paused:reason='Pauza'
-        elif sprint and p[k]<.70:reason='Prognoza poniżej 70%'
+        elif sprint and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'
         elif key in used:reason='Mecz już na kuponie'
         elif not odds:reason='Brak kursu i potwierdzenia LIVE' if phase=='in' else 'Bez niezależnego kursu'
         elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
         elif phase=='in' and (not e.get('pressure') or not (w or (sprint and single))):reason='Za mało danych LIVE'
         elif e.get('evidence',{}).get('blocked') or risks:reason='Ostrzeżenie modelu'
         elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
-        elif (not sprint and (edge<.05 or p[k]<.5)) or (sprint and not simulated and edge<0):reason='Za mała przewaga modelu'
+        elif not sprint and (edge<.05 or p[k]<.5):reason='Za mała przewaga modelu'
         else:reason='Kandydat'
         r['reason']=reason
         e['lab']=dict(players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
@@ -223,7 +231,7 @@ def process(d,state,leagues,now,settle,paused=False):
             if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and (r['edge'] or 0)>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
-        if sprint:stake=20000 if r['book']!=MODEL_LIVE and r['p'][r['side']]>=.85 and a['free']>=20000 else 10000
+        if sprint:stake=trial_stake(r)
         if 0<stake<=a['free'] and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if sprint else 'Próba badawcza')
             used.add(identity(r))
@@ -238,5 +246,11 @@ def process(d,state,leagues,now,settle,paused=False):
                 trials=len(trials),stats=stats,losses=state['losses'][-15:][::-1],failed=failed[-10:][::-1],
                 tickets=[{k:r[k] for k in ('name','phase','at','side','book','od','stake','ret') if k in r} for r in trials[-20:][::-1]],
                 reasons=dict(Counter(r['reason'] for r in rows if r['fixture']==day)))
+    report['segments']=[]
+    for label,group in [('Kontrolne',[t for t in trials if t.get('control')]),
+                        ('Modelowe LIVE',[t for t in trials if t['book']==MODEL_LIVE]),
+                        ('Pozostałe',[t for t in trials if not t.get('control') and t['book']!=MODEL_LIVE])]:
+        done=[t for t in group if 'ret' in t]
+        report['segments'].append(dict(label=label,n=len(group),closed=len(done),net=sum(t['ret']-t['stake'] for t in done)))
     d['lab']=report
     return state
