@@ -14,9 +14,19 @@ def reset(d,lab,comparison,now,root=Path('.')):
     return (dict(round=ID,initial=1000000,bets=[],started=now.isoformat(timespec='seconds'),
                  ends=(now+timedelta(hours=48)).isoformat(timespec='seconds')),dict(round=ID),dict(round=ID))
 
+def activate(d):
+    required={('en.1','Chelsea','Aston Villa'),('es.1','Athletic Club','Real Betis'),('pt.1','Rio Ave','Benfica')}
+    settled={(r['league'],r['home'],r['away']) for r in d['bets']
+             if r['fixture']=='2026-12-21' and r.get('ret') is not None and r.get('actual') in (0,1,2)}
+    if required<=settled:d.setdefault('continuousFrom',d['updated'])
+    d['awaitingResults']=0 if d.get('continuousFrom') else len(required-settled)
+    return bool(d.get('continuousFrom'))
+
 def finish_round(d,lab,paused):
     d.update(paused=paused,finished=d['updated']>=d['ends'],minimum=1000,cap=10000)
+    if d.get('continuousFrom'):d.update(finished=False,minimum=10000,cap=20000)
     d['bets']=[dict(r) for r in lab['rows'] if r.get('stake')]
+    d['todayCount']=sum(r['fixture']==d['updated'][:10] for r in d['bets'])
     for e in d['events']:
         e['threshold']=threshold(e['ctx'].get('state'))
         if 'lab' in e:

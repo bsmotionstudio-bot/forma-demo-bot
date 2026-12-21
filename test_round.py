@@ -55,3 +55,26 @@ for prob,count in [(.40,1),(.399,0)]:
     if count:
         assert state['rows'][0]['control'] and state['rows'][0]['stake']==1000
         assert sample['lab']['segments'][0]['n']==1
+
+from forma_round import activate
+from forma_lab import calibration,stake37
+gate=dict(updated=now.isoformat(),bets=[])
+for league,home,away in [('en.1','Chelsea','Aston Villa'),('es.1','Athletic Club','Real Betis'),('pt.1','Rio Ave','Benfica')]:
+    assert not activate(gate)
+    gate['bets'].append(dict(league=league,home=home,away=away,fixture='2026-12-21',actual=2,ret=0))
+assert activate(gate)
+gate['updated']='2026-12-23T12:00:00+01:00'
+assert activate(gate) and gate['continuousFrom']==now.isoformat()
+item=dict(e,ctx=c,p=[.75,.15,.1],metrics={'models':{'elo':[.76,.14,.10]}})
+sample=dict(updated=now.isoformat(),round='test',initial=1000000,continuousFrom=now.isoformat(),events=[item],bets=[],ends='2026-12-19')
+state={}
+for _ in range(2):
+    process(sample,state,{},now,settle)
+    finish_round(sample,state,False)
+assert not sample['finished'] and sample['todayCount']==1
+r,=sample['bets']
+assert r['stake']==20000 and stake37(dict(r,control=True))==10000
+assert stake37(dict(r,p=[.60,.20,.20]))==15000
+assert calibration([r])==[]
+assert calibration([dict(r,actual=2,ret=0)])[0]['net']==-20000
+print('Continuous demo OK')

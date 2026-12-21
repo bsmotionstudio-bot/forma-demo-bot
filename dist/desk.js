@@ -161,7 +161,7 @@ function reportsB(){
  }
  return comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
-const divisions={'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
+const divisions={"de.2":"2. Bundesliga","es.2":"Segunda División","fr.2":"Ligue 2","it.2":"Serie B","en.3":"League One","en.4":"League Two","sc.1":"Scottish Premiership","be.1":"Pro League","tr.1":"Süper Lig","gr.1":"Super League Grecji",'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
 let filter=0,kind=0,busy=false
 const todayEvents=()=>robot?.updated?.slice(0,10)===day()?robot.events||[]:[]
@@ -169,7 +169,7 @@ const dateNext=()=>new Date(Date.parse(day())+86400000).toISOString().slice(0,10
 const titleRow=(a,b,i)=>'<div class="between"><h2>'+a+'</h2><button class="link" onclick="go('+i+')">'+b+' →</button></div>'
 let checked='',scoreIssue=false,scores=new Map(),requestId=0
 const scoreKey=l=>JSON.stringify([l.fixture||l.kick.slice(0,10),l.league,l.home,l.away])
-const espnCodes={'de.1':'ger.1','en.1':'eng.1','en.2':'eng.2','es.1':'esp.1','fr.1':'fra.1','it.1':'ita.1','nl.1':'ned.1','pt.1':'por.1'}
+const espnCodes={"de.2":"ger.2","es.2":"esp.2","fr.2":"fra.2","it.2":"ita.2","en.3":"eng.3","en.4":"eng.4","sc.1":"sco.1","be.1":"bel.1","tr.1":"tur.1","gr.1":"gre.1",'de.1':'ger.1','en.1':'eng.1','en.2':'eng.2','es.1':'esp.1','fr.1':'fra.1','it.1':'ita.1','nl.1':'ned.1','pt.1':'por.1'}
 async function readScores(){
  const date=day(),now=new Date().toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'})
  const legs=all().flatMap(b=>b.legs||[b]).filter(l=>!l.result&&l.fixture===date&&l.kick.slice(11,16)<=now&&espnCodes[l.league])
@@ -397,7 +397,7 @@ function dailyBoard(stats=false){
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.5.1 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
+ return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.7 · DEMO</small>Dzisiejsze typy</h1><button class="link" onclick="go(2)">Moje typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -557,13 +557,14 @@ function lab3(full){
  const x=robot?.lab
  if(!x)return ''
  const a=x.account,labels=['1','X','2']
- const summary='<section class="scout"><small class="eyebrow">RUNDA 48 H · DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
- '<small>'+(robot.round?(robot.finished?'Runda zakończona':'Koniec rundy · '+esc(when(robot.ends)))+' · Start 10 000 zł · próg 40% przed meczem i 55% LIVE · 10–100 zł demo. Próby kontrolne mają ujemny oczekiwany zwrot według modelu.':'Badanie demo')+'</small>'
+ const summary='<section class="scout"><small class="eyebrow">'+(robot.continuousFrom?'TRYB CIĄGŁY':'RUNDA 48 H')+' · DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
+ line('Kupony dziś · cel 20+',robot.todayCount??0)+
+ '<small>'+(robot.continuousFrom?'Nowe stawki od '+esc(when(robot.continuousFrom))+' · 100–200 zł demo':'Do zmiany stawek pozostało rozliczeń · '+(robot.awaitingResults??'—'))+' · Próby kontrolne mają ujemny oczekiwany zwrot według modelu.</small>'
  if(!full)return summary+(all().some(b=>b.book==='FORMA LIVE · kurs modelowy')?'<small>Saldo obejmuje symulacje LIVE po kursach modelowych. To nie są kursy bukmachera.</small>':'')+'<button class="link" onclick="go(3)">Wyniki i analiza strat →</button></section>'
  const losses=(list,title)=>'<details class="scout"><summary>'+title+'</summary>'+ (list.map(r=>'<h3>'+esc(when(r.at))+' · −'+fmt(r.cost)+'</h3>'+r.legs.map(l=>'<b>'+esc(l.match)+'</b>'+line('Typ / wynik',labels[l.side]+' / '+esc(l.result))+
  line('Szansa modelu',pc(l.probability))+'<p>'+esc(l.risks.join(' · ')||'Brak zapisanych ostrzeżeń')+'</p>'+
  (l.alternatives.length?'<small>Trafne modele porównawcze · '+esc(l.alternatives.join(', '))+'</small>':'')).join('')).join('')||'Brak strat')+'</details>'
- return summary+(x.segments||[]).map(g=>line(esc(g.label)+' · rozliczone '+g.closed+' / '+g.n,fmt(g.net))).join('')+line('Rozliczone prognozy',x.finished+' / '+x.samples)+line('Próby',x.trials)+
+ return summary+'<details><summary>Kalibracja od wersji 3.7</summary><small>Prognoza / trafność / wynik</small>'+((x.calibration||[]).map(g=>line((g.phase==='in'?'LIVE':'Przed meczem')+' · '+esc(g.book)+' · '+esc(g.band)+' ('+g.n+')',pc(g.prob)+' / '+pc(g.hit)+' / '+fmt(g.net))).join('')||'<p>Czekamy na rozliczenia nowych kuponów.</p>')+'</details>'+(x.segments||[]).map(g=>line(esc(g.label)+' · rozliczone '+g.closed+' / '+g.n,fmt(g.net))).join('')+line('Rozliczone prognozy',x.finished+' / '+x.samples)+line('Próby',x.trials)+
  '<small>Kursy ESPN są referencyjne. Pierwsza prognoza każdej fazy liczy się do oceny modeli.</small>'+
  x.tickets.map(t=>'<div class="reading"><b>'+esc(t.name)+'</b><small>'+esc(when(t.at))+' · '+esc(t.book)+' · '+(t.phase==='in'?'LIVE':'przed meczem')+'</small>'+line('Typ '+labels[t.side]+' · kurs '+t.od,fmt(t.stake))+line('Wynik',t.ret==null?'W grze':fmt(t.ret-t.stake))+'</div>').join('')+'</section>'+
  losses(x.failed,'Ostatnie straty')+

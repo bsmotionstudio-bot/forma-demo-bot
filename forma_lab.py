@@ -155,9 +155,27 @@ def trial_stake(r):
     if r['control']:return 1000
     return 10000 if p>=.70 else 5000 if p>=.55 else 2500
 
+def stake37(r):
+    # Control, model-only and disputed forecasts stay at the base stake.
+    if r['control'] or r['book']==MODEL_LIVE or r['evidence']['risks']:return 10000
+    votes=[top(v)==r['side'] for k,v in r['models'].items() if k in ('elo','dc','Poisson','Forma','Presja')]
+    if len(votes)<2 or not all(votes):return 10000
+    return 20000 if r['p'][r['side']]>=.70 and r['edge']>=.05 else 15000
+
+def calibration(trials):
+    groups=defaultdict(list)
+    for r in trials:
+        if 'ret' not in r or r.get('version')!='3.7':continue
+        p=r['p'][r['side']]
+        band='< 55%' if p<.55 else '55–69%' if p<.70 else '70%+'
+        groups[r['phase'],r['book'],band].append((p,int(r['actual']==r['side']),r['ret']-r['stake']))
+    return [dict(phase=k[0],book=k[1],band=k[2],n=len(v),prob=sum(p for p,h,z in v)/len(v),
+                 hit=sum(h for p,h,z in v)/len(v),net=sum(z for p,h,z in v)) for k,v in sorted(groups.items())]
+
 def process(d,state,leagues,now,settle,paused=False):
     initial=d.get('initial',100000)
     sprint=bool(d.get('round'))
+    active=bool(d.get('continuousFrom'))
     day=now.date().isoformat()
     rows=state.setdefault('rows',[])
     if state.get('day')!=day:state.update(day=day,ticks={})
@@ -203,14 +221,15 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
-        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.6',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
+        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.7' if active else '3.6',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
+        if active and top(e['p'])!=k:risks.append('Rozbieżność kierunku prognoz')
         if paused:reason='Pauza'
         elif sprint and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'
         elif key in used:reason='Mecz już na kuponie'
         elif not odds:reason='Brak kursu i potwierdzenia LIVE' if phase=='in' else 'Bez niezależnego kursu'
         elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
         elif phase=='in' and (not e.get('pressure') or not (w or (sprint and single))):reason='Za mało danych LIVE'
-        elif e.get('evidence',{}).get('blocked') or risks:reason='Ostrzeżenie modelu'
+        elif e.get('evidence',{}).get('blocked') or (risks and (not active or len(risks)>1 or risks[0] in ('Trudna pogoda','Duża rotacja podstawowych graczy','Rozbieżność kierunku prognoz'))):reason='Ostrzeżenie modelu'
         elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
         elif not sprint and (edge<.05 or p[k]<.5):reason='Za mała przewaga modelu'
         else:reason='Kandydat'
@@ -231,7 +250,7 @@ def process(d,state,leagues,now,settle,paused=False):
             if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and (r['edge'] or 0)>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
-        if sprint:stake=trial_stake(r)
+        if sprint:stake=stake37(r) if active else trial_stake(r)
         if 0<stake<=a['free'] and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if sprint else 'Próba badawcza')
             used.add(identity(r))
@@ -252,5 +271,6 @@ def process(d,state,leagues,now,settle,paused=False):
                         ('Pozostałe',[t for t in trials if not t.get('control') and t['book']!=MODEL_LIVE])]:
         done=[t for t in group if 'ret' in t]
         report['segments'].append(dict(label=label,n=len(group),closed=len(done),net=sum(t['ret']-t['stake'] for t in done)))
+    report['calibration']=calibration(trials)
     d['lab']=report
     return state
