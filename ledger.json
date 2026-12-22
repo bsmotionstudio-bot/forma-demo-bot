@@ -867,7 +867,11 @@
       "control": true,
       "quoted": "2026-12-22T00:08:36+01:00",
       "reason": "Kupon demo",
-      "od": 1.18
+      "od": 1.18,
+      "actual": 0,
+      "result": "3:1",
+      "closed": "2026-12-23",
+      "ret": 11800
     },
     {
       "fixture": "2026-12-22",
@@ -2919,7 +2923,9 @@
           2.29,
           0.0
         ]
-      }
+      },
+      "actual": 0,
+      "result": "3:1"
     },
     {
       "league": "pt.1",
@@ -3096,172 +3102,76 @@
       "result": "1:1"
     }
   ],
-  "updated": "2026-12-22T23:36:43+01:00",
+  "updated": "2026-12-23T00:10:11+01:00",
   "paused": false,
-  "reasons": {},
+  "reasons": {
+    "Mniej niż 8 meczów historii": 3
+  },
   "events": [
     {
-      "name": "Sporting CP – Estoril",
-      "league": "pt.1",
+      "name": "Arbroath – Inverness Caledonian Thistle",
+      "league": "sc.2",
       "ctx": {
-        "home": "Sporting CP",
-        "away": "Estoril",
-        "start": "21:45",
-        "state": "in",
-        "teams": "Sporting CP – Estoril",
-        "eventId": "401885358",
-        "observed": "2026-12-22T23:36:41+01:00",
-        "stats": {
-          "shots": [
-            15.0,
-            6.0
-          ],
-          "target": [
-            7.0,
-            3.0
-          ],
-          "possession": [
-            70.9,
-            29.1
-          ],
-          "corners": [
-            6.0,
-            4.0
-          ],
-          "fouls": [
-            12.0,
-            4.0
+        "home": "Arbroath",
+        "away": "Inverness Caledonian Thistle",
+        "start": "20:30",
+        "state": "pre",
+        "teams": "Arbroath – Inverness Caledonian Thistle",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            4.1,
+            3.65,
+            1.83
           ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          3,
-          1
-        ],
-        "minute": 80,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "5-4-1"
-        },
-        "lineups": {
-          "home": [
-            "Kaique",
-            "Gonçalo Inácio",
-            "Eduardo Felicíssimo",
-            "Salvador Blopa",
-            "Iván Fresneda",
-            "Rodrigo Zalazar",
-            "Silas Andersen",
-            "Sergi Altimira",
-            "Luis Suárez",
-            "Flávio Gonçalves",
-            "Luis Guilherme"
-          ],
-          "away": [
-            "Martin Turk",
-            "Ferro",
-            "Samuel Amissah",
-            "Stelios Andreou",
-            "Axel Camblan",
-            "Ricard Sánchez",
-            "Antef Tsoungui",
-            "Jordan Holsgrove",
-            "João Carvalho",
-            "Rafik Guitane",
-            "Yanis Begraoui"
-          ]
-        },
-        "weather": {
-          "city": "Lisbon",
-          "temp": 12.4,
-          "wind": 10.5,
-          "rain": 0.0
         }
       },
       "prices": {},
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "action": "held",
-      "reason": "Kupon demo",
+      "home": "Arbroath",
+      "away": "Inverness Caledonian Thistle",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
       "profile": {
         "teams": [
           {
             "form": [
               {
                 "n": 5,
-                "points": 12,
-                "gf": 10,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 20,
-                "gf": 19,
-                "ga": 10
-              },
-              {
-                "n": 14,
-                "points": 30,
-                "gf": 31,
-                "ga": 15
-              },
-              {
-                "n": 14,
-                "points": 30,
-                "gf": 31,
-                "ga": 15
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 16,
-              "gf": 15,
-              "ga": 9
-            },
-            "gap": 10,
-            "load": 1,
-            "opposition": 1.37,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 4,
-                "gf": 4,
-                "ga": 11
-              },
-              {
-                "n": 10,
-                "points": 5,
+                "points": 9,
                 "gf": 7,
-                "ga": 18
+                "ga": 7
               },
               {
-                "n": 13,
-                "points": 6,
-                "gf": 8,
-                "ga": 23
+                "n": 10,
+                "points": 12,
+                "gf": 12,
+                "ga": 17
               },
               {
-                "n": 13,
-                "points": 6,
-                "gf": 8,
-                "ga": 23
+                "n": 19,
+                "points": 23,
+                "gf": 18,
+                "ga": 30
+              },
+              {
+                "n": 19,
+                "points": 23,
+                "gf": 18,
+                "ga": 30
               }
             ],
             "venue": {
-              "n": 6,
-              "points": 0,
-              "gf": 3,
-              "ga": 15
+              "n": 9,
+              "points": 14,
+              "gf": 12,
+              "ga": 14
             },
-            "gap": 10,
-            "load": 1,
-            "opposition": 1.62,
-            "clean": 3
-          }
+            "gap": 4,
+            "load": 2,
+            "opposition": 1.36,
+            "clean": 1
+          },
+          null
         ],
         "h2h": [
           0,
@@ -3269,224 +3179,229 @@
           0
         ]
       },
-      "pressure": {
-        "index": 0.287,
-        "against": false,
-        "direction": 0,
-        "red": null,
-        "recent": false
-      },
       "metrics": {
         "form": [
           {
             "last": [
               "W",
-              "W",
               "P",
               "W",
+              "P",
               "W"
             ],
-            "gf": 19,
-            "ga": 10,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "R",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 7,
-            "ga": 18,
+            "gf": 12,
+            "ga": 17,
             "n": 10
           }
-        ],
-        "rates": [
-          0.19962962962962974,
-          0.0966666666666667
-        ],
-        "over": 0.9999999999999997,
-        "both": 0.9999999999999997,
-        "score": "3:1",
-        "exact": 0.7435670792059061
+        ]
       },
-      "p": [
-        0.9963882,
-        0.0034965,
-        0.0001153
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +2.29",
-          "Presja w grze +0.29",
-          "Różnica celnych strzałów +4.00"
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
         ],
-        "risks": [],
-        "blocked": false
+        "n": 4
       },
-      "threshold": 0.55,
-      "lab": {
-        "players": [
-          {
-            "team": "Sporting CP",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Estoril",
-            "shape": "5-4-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Kupon demo",
-        "side": 0,
-        "p": [
-          0.9963882,
-          0.0034965,
-          0.0001153
-        ],
-        "models": {
-          "Poisson": [
-            0.9963882343859992,
-            0.0034965118588104827,
-            0.00011525375519007828
-          ],
-          "Forma": [
-            0.9972402,
-            0.0026916,
-            6.82e-05
-          ],
-          "Ustawienie": [
-            0.9963882,
-            0.0034965,
-            0.0001153
-          ],
-          "Presja": [
-            0.9967133,
-            0.0031907,
-            9.59e-05
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Ayr United – Greenock Morton",
+      "league": "sc.2",
+      "ctx": {
+        "home": "Ayr United",
+        "away": "Greenock Morton",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "Ayr United – Greenock Morton",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.69,
+            3.85,
+            4.9
           ]
         }
       },
-      "ticketAt": "2026-12-22T00:08:36+01:00",
-      "stake": 10000,
+      "prices": {},
+      "home": "Ayr United",
+      "away": "Greenock Morton",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
       "coverage": {
         "missing": [
-          "kurs",
-          "dynamika"
+          "prognoza",
+          "składy",
+          "pogoda"
         ],
-        "n": 6
+        "n": 4
       },
       "explanation": {
-        "support": [
-          "Różnica względem progu +44.6 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +2.29",
-          "Presja w grze +0.29",
-          "Różnica celnych strzałów +4.00"
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Olympiacos – AEK Athens",
+      "league": "gr.1",
+      "ctx": {
+        "home": "Olympiacos",
+        "away": "AEK Athens",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Olympiacos – AEK Athens",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.87,
+            3.7,
+            3.95
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Olympiacos",
+      "away": "AEK Athens",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
         ],
-        "risks": []
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
       }
     }
   ],
   "leagues": [
-    "fr.1",
     "it.1",
-    "de.2",
     "de.1",
+    "en.1",
+    "fr.1",
+    "de.2",
+    "fr.2",
+    "pt.1",
     "es.1",
+    "en.2",
+    "en.3",
+    "en.4",
+    "it.2",
     "nl.1",
     "es.2",
-    "it.2",
-    "fr.2",
-    "en.4",
-    "en.1",
     "be.1",
-    "tr.1",
-    "gr.1",
     "sc.1",
-    "en.5",
-    "en.2",
+    "tr.1",
     "sc.4",
-    "sc.2",
+    "dk.1",
+    "at.1",
+    "us.1",
+    "en.5",
     "sc.3",
     "ch.1",
-    "dk.1",
-    "us.1",
-    "at.1",
-    "mx.1",
     "br.1",
     "ar.1",
-    "pt.1",
-    "en.3"
+    "mx.1",
+    "sc.2",
+    "gr.1"
   ],
   "cap": 50000,
   "minimum": 10000,
   "engine": "3.8",
   "lab": {
     "account": {
-      "value": 997350,
-      "held": 10000,
-      "free": 987350
+      "value": 999150,
+      "held": 0,
+      "free": 999150
     },
     "samples": 52,
-    "finished": 50,
+    "finished": 52,
     "trials": 9,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 21,
-          "brier": 0.59729,
+          "n": 22,
+          "brier": 0.5815,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 21,
-          "brier": 0.58999,
-          "gain": 0.0073,
+          "n": 22,
+          "brier": 0.57475,
+          "gain": 0.00675,
           "weight": 0
         },
         "dc": {
-          "n": 21,
-          "brier": 0.59533,
-          "gain": 0.00196,
+          "n": 22,
+          "brier": 0.58019,
+          "gain": 0.00131,
           "weight": 0
         },
         "calibrated": {
-          "n": 21,
-          "brier": 0.59143,
-          "gain": 0.00586,
+          "n": 22,
+          "brier": 0.57359,
+          "gain": 0.00791,
           "weight": 0
         },
         "Ensemble": {
-          "n": 21,
-          "brier": 0.58615,
-          "gain": 0.01114,
+          "n": 22,
+          "brier": 0.56994,
+          "gain": 0.01156,
           "weight": 0
         },
         "Rynek": {
-          "n": 21,
-          "brier": 0.48373,
-          "gain": 0.11356,
+          "n": 22,
+          "brier": 0.46443,
+          "gain": 0.11707,
           "weight": 0
         },
         "Forma": {
-          "n": 21,
-          "brier": 0.55512,
-          "gain": 0.04217,
+          "n": 22,
+          "brier": 0.5371,
+          "gain": 0.0444,
           "weight": 0
         },
         "Ustawienie": {
@@ -3498,27 +3413,27 @@
       },
       "in": {
         "Poisson": {
-          "n": 29,
-          "brier": 0.54185,
+          "n": 30,
+          "brier": 0.53269,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 29,
-          "brier": 0.5013,
-          "gain": 0.04055,
+          "n": 30,
+          "brier": 0.49033,
+          "gain": 0.04237,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 29,
-          "brier": 0.54282,
-          "gain": -0.00097,
+          "n": 30,
+          "brier": 0.53363,
+          "gain": -0.00094,
           "weight": 0
         },
         "Presja": {
-          "n": 29,
-          "brier": 0.53898,
-          "gain": 0.00287,
+          "n": 30,
+          "brier": 0.52992,
+          "gain": 0.00278,
           "weight": 0
         }
       }
@@ -3623,7 +3538,8 @@
         "side": 0,
         "book": "ESPN · DraftKings",
         "od": 1.18,
-        "stake": 10000
+        "stake": 10000,
+        "ret": 11800
       },
       {
         "name": "Rio Ave – Benfica",
@@ -3686,18 +3602,13 @@
         "ret": 11450
       }
     ],
-    "reasons": {
-      "Kupon demo": 3,
-      "Prognoza poniżej 40%": 1,
-      "Mecz już na kuponie": 2,
-      "Prognoza poniżej 55%": 1
-    },
+    "reasons": {},
     "segments": [
       {
         "label": "Kontrolne",
         "n": 6,
-        "closed": 5,
-        "net": 4430
+        "closed": 6,
+        "net": 6230
       },
       {
         "label": "Modelowe LIVE",
@@ -3725,6 +3636,15 @@
       {
         "phase": "pre",
         "book": "ESPN · DraftKings",
+        "band": "55–69%",
+        "n": 1,
+        "prob": 0.592819,
+        "hit": 1.0,
+        "net": 1800
+      },
+      {
+        "phase": "pre",
+        "book": "ESPN · DraftKings",
         "band": "< 55%",
         "n": 1,
         "prob": 0.407507,
@@ -3738,15 +3658,15 @@
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 997350,
-        "held": 10000,
-        "free": 987350,
-        "n": 8,
-        "open": 1,
-        "won": 6,
-        "staked": 44000,
+        "value": 999150,
+        "held": 0,
+        "free": 999150,
+        "n": 9,
+        "open": 0,
+        "won": 7,
+        "staked": 54000,
         "drawdown": 0.009927036283317592,
-        "brier": 0.4654381740271012,
+        "brier": 0.4414953595633322,
         "errors": [
           {
             "name": "Mansfield Town – Leyton Orient",
@@ -3783,15 +3703,7 @@
             "alternatives": []
           }
         ],
-        "openBets": [
-          {
-            "name": "Sporting CP – Estoril",
-            "side": 0,
-            "stake": 10000,
-            "od": 1.18,
-            "book": "ESPN · DraftKings"
-          }
-        ]
+        "openBets": []
       },
       "B": {
         "name": "Statystyka",
@@ -3865,9 +3777,10 @@
       }
     },
     "quality": {
-      "total": 1,
-      "kurs": 1,
-      "dynamika": 1
+      "total": 3,
+      "prognoza": 3,
+      "składy": 3,
+      "pogoda": 3
     },
     "history": [
       {
@@ -4389,48 +4302,53 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 21,
+      "n": 22,
       "misses": 10,
       "confidentMisses": 0,
-      "brier": 0.59729
+      "brier": 0.5815
     },
     "live": {
-      "n": 21,
+      "n": 22,
       "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.5047
+      "brier": 0.4939
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 21,
-        "base": 0.597288,
-        "candidate": 0.574522
+        "n": 22,
+        "base": 0.5815,
+        "candidate": 0.556501
       }
     }
   },
   "memory": {
-    "decisions": 42,
-    "live": 9,
-    "skipped": 13,
-    "day": "2026-12-22"
+    "decisions": 3,
+    "live": 0,
+    "skipped": 3,
+    "day": "2026-12-23"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 21,
+        "n": 22,
         "miss": 10,
-        "confidence": 0.45822443492298925
+        "confidence": 0.4643423682328194
       },
       "live": {
-        "n": 21,
+        "n": 22,
         "miss": 9,
-        "confidence": 0.5393242428571429
+        "confidence": 0.5411499272727273
       },
       "ticket": {
-        "n": 8,
+        "n": 9,
         "miss": 2,
-        "confidence": 0.5937175625
+        "confidence": 0.5936177222222222
+      },
+      "early": {
+        "n": 21,
+        "miss": 9,
+        "confidence": 0.5319264904761906
       },
       "leading": {
         "n": 8,
@@ -4447,22 +4365,48 @@
         "miss": 1,
         "confidence": 0.8330527666666666
       },
-      "early": {
-        "n": 20,
-        "miss": 9,
-        "confidence": 0.52954835
-      },
       "skipped": {
         "n": 13,
         "miss": 8,
         "confidence": 0.4618969396962679
       }
     },
-    "pairs": 21,
+    "pairs": 22,
     "better": 12,
-    "worse": 9,
+    "worse": 10,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2026-12-22",
+        "home": "Sporting CP",
+        "away": "Estoril",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.5928189677392506,
+          "error": 0.249953
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.5794893,
+          "error": 0.267114,
+          "minute": 6
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.592819,
+          "error": 0.249953
+        },
+        "notes": [
+          "Różnica względem progu +19.3 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +2.29",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ],
+        "reason": "Kupon demo"
+      },
       {
         "date": "2026-12-22",
         "home": "Braga",
@@ -5008,19 +4952,19 @@
   },
   "dashboard": {
     "account": {
-      "equity": 997350,
-      "held": 10000,
-      "cash": 987350,
+      "equity": 999150,
+      "held": 0,
+      "cash": 999150,
       "reserve": 0,
-      "available": 987350
+      "available": 999150
     },
     "drawdown": 0.005573613576086306,
     "groups": {
       "Single": {
-        "n": 8,
-        "won": 6,
-        "net": -2650,
-        "staked": 44000
+        "n": 9,
+        "won": 7,
+        "net": -850,
+        "staked": 54000
       },
       "LIVE": {
         "n": 3,
@@ -5035,22 +4979,22 @@
         "staked": 30000
       },
       "Kurs < 1,30": {
-        "n": 3,
-        "won": 3,
-        "net": 3030,
-        "staked": 21000
+        "n": 4,
+        "won": 4,
+        "net": 4830,
+        "staked": 31000
       },
       "Przed meczem": {
-        "n": 5,
-        "won": 4,
-        "net": 4430,
-        "staked": 14000
+        "n": 6,
+        "won": 5,
+        "net": 6230,
+        "staked": 24000
       },
       "Pozostałe kursy": {
-        "n": 5,
-        "won": 4,
-        "net": 4430,
-        "staked": 14000
+        "n": 6,
+        "won": 5,
+        "net": 6230,
+        "staked": 24000
       },
       "Kurs ≥ 2,00": {
         "n": 1,
@@ -5066,6 +5010,19 @@
       }
     },
     "days": {
+      "2026-12-23": {
+        "placed": 0,
+        "staked": 0,
+        "won": 1,
+        "lost": 0,
+        "refund": 0,
+        "net": 1800,
+        "turnover": 10000,
+        "returned": 11800,
+        "forecasts": 0,
+        "hits": 0,
+        "equity": 999150
+      },
       "2026-12-22": {
         "placed": 3,
         "staked": 30000,
@@ -5075,8 +5032,8 @@
         "net": -5590,
         "turnover": 21000,
         "returned": 15410,
-        "forecasts": 2,
-        "hits": 1,
+        "forecasts": 3,
+        "hits": 2,
         "equity": 997350
       },
       "2026-12-21": {
@@ -5109,7 +5066,7 @@
     "issues": []
   },
   "awaitingResults": 0,
-  "todayCount": 3,
+  "todayCount": 0,
   "experimentStart": "2026-12-21T23:45:00+01:00",
   "target": [
     20,
@@ -5118,9 +5075,9 @@
   "periods": [
     {
       "n": 3,
-      "net": -6000,
-      "closed": 2,
-      "stake": 20000
+      "net": -4200,
+      "closed": 3,
+      "stake": 30000
     },
     {
       "n": 0,
@@ -5135,6 +5092,6 @@
       "stake": 0
     }
   ],
-  "period": 1,
+  "period": 2,
   "continuousFrom": "2026-12-22T00:08:36+01:00"
 }
