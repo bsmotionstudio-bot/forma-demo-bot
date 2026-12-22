@@ -2926,7 +2926,7 @@
       }
     }
   ],
-  "updated": "2026-12-22T18:59:35+01:00",
+  "updated": "2026-12-22T19:40:37+01:00",
   "paused": false,
   "reasons": {
     "Prognoza poniżej 40%": 1
@@ -2944,15 +2944,47 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.45,
-            4.7,
+            1.43,
+            4.8,
             6.5
+          ]
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Bernardo",
+            "Adrian Bajrami",
+            "Sergio Barcia",
+            "Diogo Travassos",
+            "Víctor Gómez",
+            "Ricardo Horta",
+            "Gorby",
+            "João Moutinho",
+            "Fran Navarro",
+            "Gabriel Silva",
+            "Pau Víctor"
+          ],
+          "away": [
+            "Ewerton",
+            "Anthony Correia",
+            "Niklaos Michelis",
+            "Gu Costa",
+            "Tomás Domingos",
+            "Cihan Kahraman",
+            "Soufiane Messeguem",
+            "André Ceitil",
+            "André Clóvis",
+            "Álvaro Zamora",
+            "João Guilherme"
           ]
         },
         "weather": {
           "city": "Braga",
-          "temp": 10.4,
-          "wind": 3.9,
+          "temp": 9.9,
+          "wind": 2.9,
           "rain": 0.0
         }
       },
@@ -3134,7 +3166,7 @@
         "players": [
           {
             "team": "Braga",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -3142,7 +3174,7 @@
           },
           {
             "team": "Académico de Viseu",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -3151,7 +3183,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.40911,
+        "edge": -0.41726,
         "reason": "Kupon demo",
         "side": 0,
         "p": [
@@ -3186,23 +3218,26 @@
             0.31383263804214506
           ],
           "Rynek": [
-            0.6529173,
-            0.2014319,
-            0.1456508
+            0.6587977,
+            0.1962668,
+            0.1449355
           ],
           "Forma": [
             0.4792058,
             0.2633388,
             0.2574554
+          ],
+          "Ustawienie": [
+            0.407507,
+            0.2712577,
+            0.3212354
           ]
         }
       },
       "ticketAt": "2026-12-22T08:18:17+01:00",
       "stake": 10000,
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
@@ -3216,8 +3251,7 @@
           "Forma z 5 meczów · różnica pkt/mecz +1.20"
         ],
         "risks": [
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów"
+          "Dwa zbliżone typy"
         ]
       }
     },
@@ -3233,15 +3267,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.18,
-            7.5,
-            12.0
+            1.17,
+            8.0,
+            13.0
           ]
         },
         "weather": {
           "city": "Lisbon",
-          "temp": 14.0,
-          "wind": 14.1,
+          "temp": 13.3,
+          "wind": 11.3,
           "rain": 0.0
         }
       },
@@ -3441,7 +3475,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.30047,
+        "edge": -0.3064,
         "reason": "Kupon demo",
         "side": 0,
         "p": [
@@ -3476,9 +3510,9 @@
             0.16302359882708078
           ],
           "Rynek": [
-            0.7963897,
-            0.1252986,
-            0.0783117
+            0.8088979,
+            0.1183013,
+            0.0728008
           ],
           "Forma": [
             0.6780538,
@@ -3531,8 +3565,8 @@
         },
         "weather": {
           "city": "Mansfield",
-          "temp": 4.7,
-          "wind": 8.6,
+          "temp": 4.8,
+          "wind": 10.4,
           "rain": 0.0
         }
       },
@@ -3800,33 +3834,33 @@
     }
   ],
   "leagues": [
-    "es.1",
-    "en.1",
     "nl.1",
-    "de.1",
     "fr.1",
-    "en.2",
-    "de.2",
     "it.1",
+    "en.1",
+    "en.2",
+    "de.1",
     "es.2",
     "fr.2",
-    "sc.1",
-    "be.1",
     "it.2",
+    "es.1",
     "en.4",
-    "tr.1",
+    "de.2",
     "gr.1",
+    "be.1",
+    "sc.1",
+    "tr.1",
     "en.5",
+    "sc.4",
+    "at.1",
     "sc.2",
     "ch.1",
-    "us.1",
     "dk.1",
-    "at.1",
+    "us.1",
     "sc.3",
     "br.1",
     "mx.1",
     "ar.1",
-    "sc.4",
     "pt.1",
     "en.3"
   ],
@@ -4185,7 +4219,7 @@
     },
     "quality": {
       "total": 3,
-      "składy": 3
+      "składy": 2
     },
     "history": [
       {
@@ -4728,9 +4762,9 @@
     }
   },
   "memory": {
-    "decisions": 27,
+    "decisions": 30,
     "live": 0,
-    "skipped": 10,
+    "skipped": 11,
     "day": "2026-12-22"
   },
   "review": {
