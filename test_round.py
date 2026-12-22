@@ -97,3 +97,7 @@ for attr in [dict(phase='in'),dict(control=True),dict(ctx={}),dict(players=[{'re
     assert stake38(dict(best,**attr))<50000
 assert len(world_history(b'Date,Home,Away,HG,AG\n20/12/2026,A,B,1,0\n21/12/2026,B,C,0,1','2026-12-21'))==1
 print('72h OK')
+assert item['action']=='demo' and not sample['reasons'] and item['ticketAt']==r['at']
+sample['updated']='2026-12-20T15:05:00+01:00'
+finish_round(sample,state,False)
+assert item['action']=='held' and not sample['reasons'] and len(sample['bets'])==1

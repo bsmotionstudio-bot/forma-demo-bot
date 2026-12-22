@@ -132,6 +132,8 @@ rayo vallecano|vallecano
 psg|paris sg
 sporting cp|sp lisbon
 braga|sp braga
+academico de viseu|academico viseu|academico v|ac viseu|viseu
+mansfield town|mansfield
 psv|psv eindhoven
 nacional|c d nacional|nacional madeira
 vitoria de guimaraes|guimaraes|vitoria guimaraes
@@ -436,7 +438,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
 if __name__=='__main__':
  from concurrent.futures import ThreadPoolExecutor
  extended={"de.2":["ger.2","D2","2. Bundesliga"],"es.2":["esp.2","SP2","Segunda División"],"fr.2":["fra.2","F2","Ligue 2"],"it.2":["ita.2","I2","Serie B"],"en.3":["eng.3","E2","League One"],"en.4":["eng.4","E3","League Two"],"sc.1":["sco.1","SC0","Scottish Premiership"],"be.1":["bel.1","B1","Pro League"],"tr.1":["tur.1","T1","Süper Lig"],"gr.1":["gre.1","G1","Super League Grecji"]}
- additional={"en.5":["eng.5","EC","National League","GB"],"sc.2":["sco.2","SC1","Scottish Championship","GB"],"sc.3":["sco.3","SC2","Scottish League One","GB"],"sc.4":["sco.4","SC3","Scottish League Two","GB"],"pl.1":["pol.1","POL","Ekstraklasa","PL"],"at.1":["aut.1","AUT","Bundesliga Austrii","AT"],"ch.1":["sui.1","SWZ","Super League Szwajcarii","CH"],"dk.1":["den.1","DNK","Superliga Danii","DK"],"us.1":["usa.1","USA","MLS","US"],"br.1":["bra.1","BRA","Brasileirão","BR"],"mx.1":["mex.1","MEX","Liga MX","MX"],"ar.1":["arg.1","ARG","Liga Argentyny","AR"]}
+ additional={"en.5":["eng.5","EC","National League","GB"],"sc.2":["sco.2","SC1","Scottish Championship","GB"],"sc.3":["sco.3","SC2","Scottish League One","GB"],"sc.4":["sco.4","SC3","Scottish League Two","GB"],"at.1":["aut.1","AUT","Bundesliga Austrii","AT"],"ch.1":["sui.1","SWZ","Super League Szwajcarii","CH"],"dk.1":["den.1","DNK","Superliga Danii","DK"],"us.1":["usa.1","USA","MLS","US"],"br.1":["bra.1","BRA","Brasileirão","BR"],"mx.1":["mex.1","MEX","Liga MX","MX"],"ar.1":["arg.1","ARG","Liga Argentyny","AR"]}
  extended.update(additional)
  codes.update({k:v[0] for k,v in extended.items()})
  divs.update({k:v[1] for k,v in extended.items()})

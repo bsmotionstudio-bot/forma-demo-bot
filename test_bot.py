@@ -152,3 +152,7 @@ for a,b in [('C.D. Nacional','Nacional'),('Vitória de Guimaraes','Guimaraes'),(
  assert norm(a)==norm(b)
 assert norm('Deportivo')!=norm('Deportivo Alaves')
 assert norm('Borussia Mönchengladbach')!=norm('Borussia Dortmund')
+
+assert norm('Mansfield Town')==norm('Mansfield')
+assert norm('Académico de Viseu')==norm('Academico Viseu')==norm('Viseu')
+assert norm('Académico de Viseu')!=norm('Académica Coimbra')

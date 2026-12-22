@@ -55,10 +55,18 @@ def finish_round(d,lab,paused):
     if d.get('experimentStart'):
         progress(d)
         d.update(minimum=10000,cap=50000,finished=datetime.fromisoformat(d['updated'])>=END)
+    def match_key(row):
+        return row['league'],row['home'],row['away']
+    tickets={match_key(b):b for b in d['bets'] if b['fixture']==d['updated'][:10]}
     for e in d['events']:
         e['threshold']=threshold(e['ctx'].get('state'))
         if 'lab' in e:
             e['reason']=e['lab']['reason']
             e['p']=e['lab']['p']
-        if e['reason']=='Kupon demo':e['action']='demo'
+        ticket=tickets.get(match_key(e))
+        if ticket:
+            e.update(action='demo' if ticket['at']==d['updated'] else 'held',ticketAt=ticket['at'],stake=ticket['stake'])
+            if e['reason'] in ('Kupon demo','Mecz już na kuponie'):
+                e['reason']='Kupon demo'
+                if 'lab' in e:e['lab']['reason']=e['reason']
     d['reasons']=dict(Counter(e['reason'] for e in d['events'] if e['action']=='skip'))
