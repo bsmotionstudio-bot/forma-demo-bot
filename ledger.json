@@ -1135,7 +1135,11 @@
       "quoted": "2026-12-22T21:56:17+01:00",
       "reason": "Kupon demo",
       "retry": true,
-      "od": 1.326
+      "od": 1.326,
+      "actual": 1,
+      "result": "1:1",
+      "closed": "2026-12-22",
+      "ret": 0
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -3087,10 +3091,12 @@
           1.12,
           1.38
         ]
-      }
+      },
+      "actual": 1,
+      "result": "1:1"
     }
   ],
-  "updated": "2026-12-22T22:25:07+01:00",
+  "updated": "2026-12-22T23:00:36+01:00",
   "paused": false,
   "reasons": {},
   "events": [
@@ -3104,35 +3110,35 @@
         "state": "in",
         "teams": "Sporting CP – Estoril",
         "eventId": "401885358",
-        "observed": "2026-12-22T22:25:05+01:00",
+        "observed": "2026-12-22T23:00:34+01:00",
         "stats": {
           "shots": [
-            3.0,
-            4.0
+            5.0,
+            5.0
           ],
           "target": [
             1.0,
-            2.0
+            3.0
           ],
           "possession": [
-            79.2,
-            20.8
+            77.7,
+            22.3
           ],
           "corners": [
-            2.0,
+            4.0,
             2.0
           ],
           "fouls": [
-            5.0,
-            2.0
+            8.0,
+            3.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
-          0
+          1
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -3169,7 +3175,7 @@
         "weather": {
           "city": "Lisbon",
           "temp": 12.2,
-          "wind": 6.5,
+          "wind": 7.6,
           "rain": 0.0
         }
       },
@@ -3264,7 +3270,7 @@
         ]
       },
       "pressure": {
-        "index": -0.108,
+        "index": -0.114,
         "against": false,
         "direction": 1,
         "red": null,
@@ -3298,25 +3304,25 @@
           }
         ],
         "rates": [
-          1.0979629629629633,
-          0.5316666666666667
+          0.8983333333333334,
+          0.435
         ],
-        "over": 0.22432618037238738,
-        "both": 0.2748275301063621,
-        "score": "1:0",
-        "exact": 0.21520310583613017
+        "over": 0.3849400110633043,
+        "both": 0.5927521591659082,
+        "score": "0:1",
+        "exact": 0.26359713811572677
       },
       "p": [
-        0.494043,
-        0.3282396,
-        0.1777174
+        0.1653304,
+        0.2861789,
+        0.5484907
       ],
       "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +2.29"
+        "support": [],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -1.60",
+          "Dom i wyjazd · różnica pkt/mecz -2.29"
         ],
-        "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
@@ -3343,32 +3349,32 @@
         "book": null,
         "edge": null,
         "reason": "Prognoza poniżej 55%",
-        "side": 0,
+        "side": 2,
         "p": [
-          0.494043,
-          0.3282396,
-          0.1777174
+          0.1653304,
+          0.2861789,
+          0.5484907
         ],
         "models": {
           "Poisson": [
-            0.4940429939728939,
-            0.3282395917174327,
-            0.17771741430967358
+            0.16533040291745305,
+            0.28617891130886886,
+            0.5484906857736783
           ],
           "Forma": [
-            0.5801143,
-            0.2964405,
-            0.1234452
+            0.2328923,
+            0.3100542,
+            0.4570535
           ],
           "Ustawienie": [
-            0.494043,
-            0.3282396,
-            0.1777174
+            0.1653304,
+            0.2861789,
+            0.5484907
           ],
           "Presja": [
-            0.4823411,
-            0.3317338,
-            0.1859251
+            0.1571363,
+            0.2821009,
+            0.5607628
           ]
         }
       },
@@ -3383,334 +3389,44 @@
       },
       "explanation": {
         "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +2.29"
+          "Typowana drużyna prowadzi"
         ],
         "risks": [
-          "Różnica względem progu -5.6 p.p."
+          "Różnica względem progu -0.2 p.p.",
+          "Forma z 5 meczów · różnica pkt/mecz -1.60",
+          "Dom i wyjazd · różnica pkt/mecz -2.29"
         ]
-      }
-    },
-    {
-      "name": "Mansfield Town – Leyton Orient",
-      "league": "en.3",
-      "ctx": {
-        "home": "Mansfield Town",
-        "away": "Leyton Orient",
-        "start": "20:45",
-        "state": "in",
-        "teams": "Mansfield Town – Leyton Orient",
-        "eventId": "401880833",
-        "observed": "2026-12-22T22:25:05+01:00",
-        "stats": {
-          "shots": [
-            11.0,
-            14.0
-          ],
-          "target": [
-            5.0,
-            5.0
-          ],
-          "possession": [
-            42.3,
-            57.7
-          ],
-          "corners": [
-            7.0,
-            8.0
-          ],
-          "fouls": [
-            14.0,
-            7.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 84,
-        "summaryState": "missing",
-        "shape": {
-          "home": "3-1-4-2",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Liam Roberts",
-            "Ryan Sweeney",
-            "Baily Cargill",
-            "Deji Oshilaja",
-            "Louis Reed",
-            "George Abbott",
-            "Jonathan Russell",
-            "Stephen McLaughlin",
-            "Nathan Moriah-Welsh",
-            "Michael Smith",
-            "Lucas Akins"
-          ],
-          "away": [
-            "Nathan Baxter",
-            "William Forrester",
-            "Alfie Gilchrist",
-            "Somtochukwu Boniface",
-            "Fin Stevens",
-            "Armando Dobra",
-            "Idris El Mizouni",
-            "Alex Gilbert",
-            "Jaze Kabia",
-            "Yusuf Akhamrich",
-            "Aaron Connolly"
-          ]
-        },
-        "weather": {
-          "city": "Mansfield",
-          "temp": 4.8,
-          "wind": 9.0,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Mansfield Town",
-      "away": "Leyton Orient",
-      "action": "held",
-      "reason": "Kupon demo",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 2,
-                "gf": 3,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 10,
-                "gf": 11,
-                "ga": 11
-              },
-              {
-                "n": 18,
-                "points": 21,
-                "gf": 23,
-                "ga": 25
-              },
-              {
-                "n": 18,
-                "points": 21,
-                "gf": 23,
-                "ga": 25
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 12,
-              "gf": 11,
-              "ga": 11
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.38,
-            "clean": 2
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 8,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 14,
-                "ga": 8
-              },
-              {
-                "n": 18,
-                "points": 26,
-                "gf": 27,
-                "ga": 19
-              },
-              {
-                "n": 18,
-                "points": 26,
-                "gf": 27,
-                "ga": 19
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 11,
-              "gf": 11,
-              "ga": 6
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.42,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": -0.037,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "P",
-              "P",
-              "R"
-            ],
-            "gf": 11,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 8,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.07577777777777776,
-          0.074
-        ],
-        "over": 0.13910073388211344,
-        "both": 0.9999999999999999,
-        "score": "1:1",
-        "exact": 0.8608992661178866
-      },
-      "p": [
-        0.0679602,
-        0.8657336,
-        0.0663062
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "players": [
-          {
-            "team": "Mansfield Town",
-            "shape": "3-1-4-2",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Leyton Orient",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Kupon demo",
-        "side": 1,
-        "p": [
-          0.0679602,
-          0.8657336,
-          0.0663062
-        ],
-        "models": {
-          "Poisson": [
-            0.06796022122823019,
-            0.8657335784738722,
-            0.06630620029789759
-          ],
-          "Forma": [
-            0.0548758,
-            0.8634422,
-            0.081682
-          ],
-          "Ustawienie": [
-            0.0707215,
-            0.8655833,
-            0.0636952
-          ],
-          "Presja": [
-            0.067161,
-            0.8657424,
-            0.0670966
-          ]
-        }
-      },
-      "ticketAt": "2026-12-22T21:56:17+01:00",
-      "stake": 10000,
-      "coverage": {
-        "missing": [
-          "kurs",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [
-          "Różnica względem progu +31.6 p.p."
-        ],
-        "risks": []
       }
     }
   ],
   "leagues": [
+    "de.1",
     "it.1",
     "fr.1",
-    "es.1",
-    "es.2",
-    "de.2",
     "en.1",
+    "es.1",
     "fr.2",
-    "it.2",
-    "en.2",
-    "de.1",
-    "be.1",
-    "en.4",
-    "sc.1",
     "nl.1",
-    "tr.1",
+    "it.2",
+    "de.2",
+    "en.4",
+    "be.1",
+    "sc.1",
     "gr.1",
-    "ch.1",
-    "sc.2",
-    "en.5",
-    "sc.4",
-    "dk.1",
-    "at.1",
-    "us.1",
-    "mx.1",
-    "br.1",
+    "es.2",
+    "tr.1",
     "sc.3",
+    "sc.4",
+    "sc.2",
+    "en.2",
+    "en.5",
+    "ch.1",
+    "br.1",
+    "us.1",
+    "dk.1",
     "ar.1",
+    "mx.1",
+    "at.1",
     "pt.1",
     "en.3"
   ],
@@ -3719,55 +3435,55 @@
   "engine": "3.8",
   "lab": {
     "account": {
-      "value": 1007350,
-      "held": 20000,
+      "value": 997350,
+      "held": 10000,
       "free": 987350
     },
     "samples": 52,
-    "finished": 48,
+    "finished": 50,
     "trials": 9,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 20,
-          "brier": 0.58909,
+          "n": 21,
+          "brier": 0.59729,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 20,
-          "brier": 0.5781,
-          "gain": 0.01099,
+          "n": 21,
+          "brier": 0.58999,
+          "gain": 0.0073,
           "weight": 0
         },
         "dc": {
-          "n": 20,
-          "brier": 0.58928,
-          "gain": -0.00019,
+          "n": 21,
+          "brier": 0.59533,
+          "gain": 0.00196,
           "weight": 0
         },
         "calibrated": {
-          "n": 20,
-          "brier": 0.58294,
-          "gain": 0.00615,
+          "n": 21,
+          "brier": 0.59143,
+          "gain": 0.00586,
           "weight": 0
         },
         "Ensemble": {
-          "n": 20,
-          "brier": 0.57644,
-          "gain": 0.01265,
+          "n": 21,
+          "brier": 0.58615,
+          "gain": 0.01114,
           "weight": 0
         },
         "Rynek": {
-          "n": 20,
-          "brier": 0.46558,
-          "gain": 0.12352,
+          "n": 21,
+          "brier": 0.48373,
+          "gain": 0.11356,
           "weight": 0
         },
         "Forma": {
-          "n": 20,
-          "brier": 0.54395,
-          "gain": 0.04514,
+          "n": 21,
+          "brier": 0.55512,
+          "gain": 0.04217,
           "weight": 0
         },
         "Ustawienie": {
@@ -3779,32 +3495,50 @@
       },
       "in": {
         "Poisson": {
-          "n": 28,
-          "brier": 0.54004,
+          "n": 29,
+          "brier": 0.54185,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 28,
-          "brier": 0.49748,
-          "gain": 0.04256,
+          "n": 29,
+          "brier": 0.5013,
+          "gain": 0.04055,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 28,
-          "brier": 0.541,
-          "gain": -0.00096,
+          "n": 29,
+          "brier": 0.54282,
+          "gain": -0.00097,
           "weight": 0
         },
         "Presja": {
-          "n": 28,
-          "brier": 0.53661,
-          "gain": 0.00343,
+          "n": 29,
+          "brier": 0.53898,
+          "gain": 0.00287,
           "weight": 0
         }
       }
     },
     "losses": [
+      {
+        "at": "2026-12-22T21:56:17+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Mansfield Town – Leyton Orient",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.7541007,
+            "risks": [
+              "Forma z 5 meczów · różnica pkt/mecz -1.40"
+            ],
+            "alternatives": [],
+            "minute": 55,
+            "result": "1:1"
+          }
+        ]
+      },
       {
         "at": "2026-12-21T07:57:52+01:00",
         "cost": 1000,
@@ -3823,6 +3557,24 @@
       }
     ],
     "failed": [
+      {
+        "at": "2026-12-22T21:56:17+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Mansfield Town – Leyton Orient",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.7541007,
+            "risks": [
+              "Forma z 5 meczów · różnica pkt/mecz -1.40"
+            ],
+            "alternatives": [],
+            "minute": 55,
+            "result": "1:1"
+          }
+        ]
+      },
       {
         "at": "2026-12-21T07:57:52+01:00",
         "cost": 1000,
@@ -3848,7 +3600,8 @@
         "side": 0,
         "book": "FORMA LIVE · kurs modelowy",
         "od": 1.326,
-        "stake": 10000
+        "stake": 10000,
+        "ret": 0
       },
       {
         "name": "Braga – Académico de Viseu",
@@ -3946,8 +3699,8 @@
       {
         "label": "Modelowe LIVE",
         "n": 3,
-        "closed": 2,
-        "net": 2920
+        "closed": 3,
+        "net": -7080
       },
       {
         "label": "Pozostałe",
@@ -3957,6 +3710,15 @@
       }
     ],
     "calibration": [
+      {
+        "phase": "in",
+        "book": "FORMA LIVE · kurs modelowy",
+        "band": "70%+",
+        "n": 1,
+        "prob": 0.7541007,
+        "hit": 0.0,
+        "net": -10000
+      },
       {
         "phase": "pre",
         "book": "ESPN · DraftKings",
@@ -3973,16 +3735,33 @@
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 1007350,
-        "held": 20000,
+        "value": 997350,
+        "held": 10000,
         "free": 987350,
-        "n": 7,
-        "open": 2,
+        "n": 8,
+        "open": 1,
         "won": 6,
-        "staked": 34000,
-        "drawdown": 0.0009970885015754272,
-        "brier": 0.3584586924194257,
+        "staked": 44000,
+        "drawdown": 0.009927036283317592,
+        "brier": 0.4654381740271012,
         "errors": [
+          {
+            "name": "Mansfield Town – Leyton Orient",
+            "at": "2026-12-22T21:56:17+01:00",
+            "closed": "2026-12-22",
+            "phase": "in",
+            "result": "1:1",
+            "side": 0,
+            "book": "FORMA LIVE · kurs modelowy",
+            "cost": 10000,
+            "confidence": 0.7541007,
+            "brier": 1.2143,
+            "missing": [
+              "kurs",
+              "dynamika"
+            ],
+            "alternatives": []
+          },
           {
             "name": "Chelsea – Aston Villa",
             "at": "2026-12-21T07:57:52+01:00",
@@ -4008,13 +3787,6 @@
             "stake": 10000,
             "od": 1.18,
             "book": "ESPN · DraftKings"
-          },
-          {
-            "name": "Mansfield Town – Leyton Orient",
-            "side": 0,
-            "stake": 10000,
-            "od": 1.326,
-            "book": "FORMA LIVE · kurs modelowy"
           }
         ]
       },
@@ -4090,9 +3862,9 @@
       }
     },
     "quality": {
-      "total": 2,
-      "kurs": 2,
-      "dynamika": 2
+      "total": 1,
+      "kurs": 1,
+      "dynamika": 1
     },
     "history": [
       {
@@ -4614,48 +4386,48 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 20,
-      "misses": 9,
+      "n": 21,
+      "misses": 10,
       "confidentMisses": 0,
-      "brier": 0.58909
+      "brier": 0.59729
     },
     "live": {
-      "n": 20,
+      "n": 21,
       "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.5003
+      "brier": 0.5047
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 20,
-        "base": 0.58909,
-        "candidate": 0.565592
+        "n": 21,
+        "base": 0.597288,
+        "candidate": 0.574522
       }
     }
   },
   "memory": {
-    "decisions": 40,
-    "live": 7,
+    "decisions": 41,
+    "live": 8,
     "skipped": 13,
     "day": "2026-12-22"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 20,
-        "miss": 9,
-        "confidence": 0.4629943484566417
+        "n": 21,
+        "miss": 10,
+        "confidence": 0.45822443492298925
       },
       "live": {
-        "n": 20,
+        "n": 21,
         "miss": 9,
-        "confidence": 0.547715385
+        "confidence": 0.5393242428571429
       },
       "ticket": {
-        "n": 7,
-        "miss": 1,
-        "confidence": 0.5708056857142857
+        "n": 8,
+        "miss": 2,
+        "confidence": 0.5937175625
       },
       "leading": {
         "n": 8,
@@ -4667,24 +4439,24 @@
         "miss": 0,
         "confidence": 0.7348421
       },
+      "high": {
+        "n": 3,
+        "miss": 1,
+        "confidence": 0.8330527666666666
+      },
       "early": {
-        "n": 19,
+        "n": 20,
         "miss": 9,
-        "confidence": 0.5378666105263159
+        "confidence": 0.52954835
       },
       "skipped": {
         "n": 13,
         "miss": 8,
         "confidence": 0.4618969396962679
-      },
-      "high": {
-        "n": 2,
-        "miss": 0,
-        "confidence": 0.8725288
       }
     },
-    "pairs": 20,
-    "better": 11,
+    "pairs": 21,
+    "better": 12,
     "worse": 9,
     "conflicts": 0,
     "details": [
@@ -4715,6 +4487,36 @@
           "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
+        ],
+        "reason": "Kupon demo"
+      },
+      {
+        "date": "2026-12-22",
+        "home": "Mansfield Town",
+        "away": "Leyton Orient",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.3628261642499402,
+          "error": 0.761246
+        },
+        "live": {
+          "side": 1,
+          "prob": 0.3715014,
+          "error": 0.592569,
+          "minute": 31
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.7541007,
+          "error": 1.214295
+        },
+        "notes": [
+          "Różnica względem progu +20.4 p.p.",
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.38",
+          "Różnica celnych strzałów +5.00",
+          "Forma z 5 meczów · różnica pkt/mecz -1.40"
         ],
         "reason": "Kupon demo"
       },
@@ -5203,31 +5005,31 @@
   },
   "dashboard": {
     "account": {
-      "equity": 1007350,
-      "held": 20000,
+      "equity": 997350,
+      "held": 10000,
       "cash": 987350,
       "reserve": 0,
       "available": 987350
     },
-    "drawdown": 0,
+    "drawdown": 0.005573613576086306,
     "groups": {
       "Single": {
-        "n": 7,
+        "n": 8,
         "won": 6,
-        "net": 7350,
-        "staked": 34000
+        "net": -2650,
+        "staked": 44000
       },
       "LIVE": {
-        "n": 2,
+        "n": 3,
         "won": 2,
-        "net": 2920,
-        "staked": 20000
+        "net": -7080,
+        "staked": 30000
       },
       "Kurs modelowy": {
-        "n": 2,
+        "n": 3,
         "won": 2,
-        "net": 2920,
-        "staked": 20000
+        "net": -7080,
+        "staked": 30000
       },
       "Kurs < 1,30": {
         "n": 3,
@@ -5254,10 +5056,10 @@
         "staked": 1000
       },
       "Kurs 1,30–1,99": {
-        "n": 3,
+        "n": 4,
         "won": 3,
-        "net": 5320,
-        "staked": 12000
+        "net": -4680,
+        "staked": 22000
       }
     },
     "days": {
@@ -5265,14 +5067,14 @@
         "placed": 3,
         "staked": 30000,
         "won": 2,
-        "lost": 0,
+        "lost": 1,
         "refund": 0,
-        "net": 4410,
-        "turnover": 11000,
+        "net": -5590,
+        "turnover": 21000,
         "returned": 15410,
-        "forecasts": 1,
+        "forecasts": 2,
         "hits": 1,
-        "equity": 1007350
+        "equity": 997350
       },
       "2026-12-21": {
         "placed": 4,
@@ -5313,9 +5115,9 @@
   "periods": [
     {
       "n": 3,
-      "net": 4000,
-      "closed": 1,
-      "stake": 10000
+      "net": -6000,
+      "closed": 2,
+      "stake": 20000
     },
     {
       "n": 0,
