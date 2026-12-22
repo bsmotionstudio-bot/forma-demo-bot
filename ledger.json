@@ -2926,7 +2926,7 @@
       }
     }
   ],
-  "updated": "2026-12-22T16:09:24+01:00",
+  "updated": "2026-12-22T16:53:17+01:00",
   "paused": false,
   "reasons": {
     "Prognoza poniżej 40%": 1
@@ -2948,6 +2948,12 @@
             4.7,
             6.5
           ]
+        },
+        "weather": {
+          "city": "Braga",
+          "temp": 11.9,
+          "wind": 8.2,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -3195,8 +3201,7 @@
       "stake": 10000,
       "coverage": {
         "missing": [
-          "składy",
-          "pogoda"
+          "składy"
         ],
         "n": 4
       },
@@ -3212,8 +3217,7 @@
         ],
         "risks": [
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
-          "Brak pogody"
+          "Brak potwierdzonych składów"
         ]
       }
     },
@@ -3788,34 +3792,34 @@
     }
   ],
   "leagues": [
-    "pt.1",
     "de.1",
-    "fr.1",
-    "nl.1",
-    "es.1",
     "en.1",
     "it.1",
-    "es.2",
-    "en.4",
-    "de.2",
-    "fr.2",
-    "sc.1",
-    "it.2",
+    "nl.1",
+    "fr.1",
+    "es.1",
     "en.2",
+    "fr.2",
+    "es.2",
+    "sc.1",
+    "de.2",
+    "it.2",
     "be.1",
+    "en.4",
     "tr.1",
     "gr.1",
-    "en.5",
     "sc.2",
-    "sc.3",
+    "en.5",
+    "sc.4",
     "ch.1",
     "at.1",
-    "dk.1",
+    "sc.3",
     "us.1",
-    "br.1",
-    "sc.4",
     "mx.1",
+    "dk.1",
+    "br.1",
     "ar.1",
+    "pt.1",
     "en.3"
   ],
   "cap": 50000,
@@ -4174,7 +4178,7 @@
     "quality": {
       "total": 3,
       "składy": 3,
-      "pogoda": 3
+      "pogoda": 2
     },
     "history": [
       {
@@ -4717,7 +4721,7 @@
     }
   },
   "memory": {
-    "decisions": 18,
+    "decisions": 19,
     "live": 0,
     "skipped": 8,
     "day": "2026-12-22"
