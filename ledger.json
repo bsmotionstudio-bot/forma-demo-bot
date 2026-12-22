@@ -2926,7 +2926,7 @@
       }
     }
   ],
-  "updated": "2026-12-22T19:40:37+01:00",
+  "updated": "2026-12-22T20:30:26+01:00",
   "paused": false,
   "reasons": {
     "Prognoza poniżej 40%": 1
@@ -2939,16 +2939,39 @@
         "home": "Braga",
         "away": "Académico de Viseu",
         "start": "19:45",
-        "state": "pre",
+        "state": "in",
         "teams": "Braga – Académico de Viseu",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.43,
-            4.8,
-            6.5
+        "eventId": "401885363",
+        "observed": "2026-12-22T20:30:24+01:00",
+        "stats": {
+          "shots": [
+            10.0,
+            2.0
+          ],
+          "target": [
+            4.0,
+            0.0
+          ],
+          "possession": [
+            63.6,
+            36.4
+          ],
+          "corners": [
+            7.0,
+            0.0
+          ],
+          "fouls": [
+            4.0,
+            3.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          1,
+          0
+        ],
+        "minute": 45,
+        "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
           "away": "4-2-3-1"
@@ -2964,18 +2987,18 @@
             "Gorby",
             "João Moutinho",
             "Fran Navarro",
-            "Gabriel Silva",
-            "Pau Víctor"
+            "Pau Víctor",
+            "Gabriel Silva"
           ],
           "away": [
             "Ewerton",
-            "Anthony Correia",
             "Niklaos Michelis",
+            "Anthony Correia",
             "Gu Costa",
             "Tomás Domingos",
-            "Cihan Kahraman",
             "Soufiane Messeguem",
             "André Ceitil",
+            "Cihan Kahraman",
             "André Clóvis",
             "Álvaro Zamora",
             "João Guilherme"
@@ -2983,8 +3006,8 @@
         },
         "weather": {
           "city": "Braga",
-          "temp": 9.9,
-          "wind": 2.9,
+          "temp": 9.6,
+          "wind": 2.6,
           "rain": 0.0
         }
       },
@@ -3078,6 +3101,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.519,
+        "against": false,
+        "direction": 0,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -3106,62 +3136,29 @@
           }
         ],
         "rates": [
-          1.32,
-          1.14
+          0.66,
+          0.57
         ],
-        "over": 0.4458859950161483,
-        "both": 0.49848062718516734,
-        "score": "1:1",
-        "exact": 0.12856251421562498,
-        "models": {
-          "elo": [
-            0.44199713188892953,
-            0.25582338975679697,
-            0.30217947835427356
-          ],
-          "dc": [
-            0.39722195194963905,
-            0.29182765333075755,
-            0.31095039471960345
-          ],
-          "calibrated": [
-            0.42098049720494385,
-            0.2608057965053139,
-            0.31821370628974227
-          ],
-          "temperature": 0.85,
-          "samples": 60
-        },
-        "poisson": [
-          0.40750695308688917,
-          0.2712576510562576,
-          0.3212353958568535
-        ],
-        "ensemble": [
-          0.4227608857450954,
-          0.26340647621275964,
-          0.31383263804214506
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.0,
-          1.57
-        ]
+        "over": 0.34818755177168303,
+        "both": 0.4344745613004623,
+        "score": "1:0",
+        "exact": 0.29229257768085937
       },
       "p": [
-        0.407507,
-        0.2712577,
-        0.3212354
+        0.7348421,
+        0.1999732,
+        0.0651847
       ],
       "evidence": {
         "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.20"
+          "Forma z 5 meczów · różnica pkt/mecz +1.20",
+          "Presja w grze +0.52",
+          "Różnica celnych strzałów +4.00"
         ],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
         "players": [
           {
@@ -3182,77 +3179,56 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.41726,
+        "book": "FORMA LIVE · kurs modelowy",
+        "edge": null,
         "reason": "Kupon demo",
         "side": 0,
         "p": [
-          0.407507,
-          0.2712577,
-          0.3212354
+          0.7348421,
+          0.1999732,
+          0.0651847
         ],
         "models": {
           "Poisson": [
-            0.40750695308688917,
-            0.2712576510562576,
-            0.3212353958568535
-          ],
-          "elo": [
-            0.44199713188892953,
-            0.25582338975679697,
-            0.30217947835427356
-          ],
-          "dc": [
-            0.39722195194963905,
-            0.29182765333075755,
-            0.31095039471960345
-          ],
-          "calibrated": [
-            0.42098049720494385,
-            0.2608057965053139,
-            0.31821370628974227
-          ],
-          "Ensemble": [
-            0.4227608857450954,
-            0.26340647621275964,
-            0.31383263804214506
-          ],
-          "Rynek": [
-            0.6587977,
-            0.1962668,
-            0.1449355
+            0.7348421272340661,
+            0.19997321535448223,
+            0.0651846574114517
           ],
           "Forma": [
-            0.4792058,
-            0.2633388,
-            0.2574554
+            0.7781403,
+            0.1748161,
+            0.0470436
           ],
           "Ustawienie": [
-            0.407507,
-            0.2712577,
-            0.3212354
+            0.7348421,
+            0.1999732,
+            0.0651847
+          ],
+          "Presja": [
+            0.7727235,
+            0.1781042,
+            0.0491723
           ]
         }
       },
       "ticketAt": "2026-12-22T08:18:17+01:00",
       "stake": 10000,
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.4098336012539235,
-        0.2604241892136468,
-        0.32974220953242955
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +0.8 p.p.",
-          "Forma z 5 meczów · różnica pkt/mecz +1.20"
+          "Różnica względem progu +18.5 p.p.",
+          "Typowana drużyna prowadzi",
+          "Forma z 5 meczów · różnica pkt/mecz +1.20",
+          "Presja w grze +0.52",
+          "Różnica celnych strzałów +4.00"
         ],
-        "risks": [
-          "Dwa zbliżone typy"
-        ]
+        "risks": []
       }
     },
     {
@@ -3274,8 +3250,8 @@
         },
         "weather": {
           "city": "Lisbon",
-          "temp": 13.3,
-          "wind": 11.3,
+          "temp": 12.6,
+          "wind": 6.6,
           "rain": 0.0
         }
       },
@@ -3559,14 +3535,46 @@
           "book": "DraftKings",
           "odds": [
             2.05,
-            3.6,
+            3.5,
             3.45
+          ]
+        },
+        "shape": {
+          "home": "3-1-4-2",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Liam Roberts",
+            "Ryan Sweeney",
+            "Baily Cargill",
+            "Deji Oshilaja",
+            "Stephen McLaughlin",
+            "George Abbott",
+            "Louis Reed",
+            "Jonathan Russell",
+            "Nathan Moriah-Welsh",
+            "Michael Smith",
+            "Lucas Akins"
+          ],
+          "away": [
+            "Nathan Baxter",
+            "Somtochukwu Boniface",
+            "William Forrester",
+            "Alfie Gilchrist",
+            "Armando Dobra",
+            "Aaron Connolly",
+            "Alex Gilbert",
+            "Idris El Mizouni",
+            "Yusuf Akhamrich",
+            "Fin Stevens",
+            "Jaze Kabia"
           ]
         },
         "weather": {
           "city": "Mansfield",
           "temp": 4.8,
-          "wind": 10.4,
+          "wind": 8.6,
           "rain": 0.0
         }
       },
@@ -3748,7 +3756,7 @@
         "players": [
           {
             "team": "Mansfield Town",
-            "shape": null,
+            "shape": "3-1-4-2",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -3756,7 +3764,7 @@
           },
           {
             "team": "Leyton Orient",
-            "shape": null,
+            "shape": "3-4-2-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -3800,21 +3808,24 @@
             0.3478381536326102
           ],
           "Rynek": [
-            0.4621825,
-            0.2631873,
-            0.2746302
+            0.458733,
+            0.2686865,
+            0.2725805
           ],
           "Forma": [
             0.2899457,
             0.283929,
             0.4261253
+          ],
+          "Ustawienie": [
+            0.3772176,
+            0.2873361,
+            0.3354463
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
@@ -3827,40 +3838,39 @@
         "risks": [
           "Różnica względem progu -3.7 p.p.",
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
           "Forma z 5 meczów · różnica pkt/mecz -1.40"
         ]
       }
     }
   ],
   "leagues": [
-    "nl.1",
+    "de.1",
+    "es.1",
+    "en.1",
     "fr.1",
     "it.1",
-    "en.1",
-    "en.2",
-    "de.1",
-    "es.2",
-    "fr.2",
-    "it.2",
-    "es.1",
-    "en.4",
     "de.2",
-    "gr.1",
-    "be.1",
+    "nl.1",
+    "es.2",
+    "it.2",
+    "fr.2",
     "sc.1",
+    "en.2",
+    "be.1",
+    "en.4",
     "tr.1",
+    "at.1",
+    "sc.3",
+    "sc.2",
+    "gr.1",
     "en.5",
     "sc.4",
-    "at.1",
-    "sc.2",
     "ch.1",
-    "dk.1",
     "us.1",
-    "sc.3",
+    "dk.1",
+    "ar.1",
     "br.1",
     "mx.1",
-    "ar.1",
     "pt.1",
     "en.3"
   ],
@@ -3873,7 +3883,7 @@
       "held": 20000,
       "free": 983350
     },
-    "samples": 49,
+    "samples": 50,
     "finished": 46,
     "trials": 8,
     "stats": {
@@ -4072,7 +4082,8 @@
     ],
     "reasons": {
       "Kupon demo": 2,
-      "Prognoza poniżej 40%": 1
+      "Prognoza poniżej 40%": 1,
+      "Mecz już na kuponie": 1
     },
     "segments": [
       {
@@ -4219,7 +4230,9 @@
     },
     "quality": {
       "total": 3,
-      "składy": 2
+      "kurs": 1,
+      "dynamika": 1,
+      "składy": 1
     },
     "history": [
       {
@@ -4762,9 +4775,9 @@
     }
   },
   "memory": {
-    "decisions": 30,
-    "live": 0,
-    "skipped": 11,
+    "decisions": 33,
+    "live": 1,
+    "skipped": 12,
     "day": "2026-12-22"
   },
   "review": {
