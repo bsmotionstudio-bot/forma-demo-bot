@@ -868,6 +868,112 @@
       "quoted": "2026-12-22T00:08:36+01:00",
       "reason": "Kupon demo",
       "od": 1.18
+    },
+    {
+      "fixture": "2026-12-22",
+      "league": "pt.1",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "name": "Braga – Académico de Viseu",
+      "phase": "pre",
+      "minute": null,
+      "at": "2026-12-22T08:18:17+01:00",
+      "p": [
+        0.407507,
+        0.2712577,
+        0.3212354
+      ],
+      "side": 0,
+      "models": {
+        "Poisson": [
+          0.40750695308688917,
+          0.2712576510562576,
+          0.3212353958568535
+        ],
+        "elo": [
+          0.44199713188892953,
+          0.25582338975679697,
+          0.30217947835427356
+        ],
+        "dc": [
+          0.39722195194963905,
+          0.29182765333075755,
+          0.31095039471960345
+        ],
+        "calibrated": [
+          0.42098049720494385,
+          0.2608057965053139,
+          0.31821370628974227
+        ],
+        "Ensemble": [
+          0.4227608857450954,
+          0.26340647621275964,
+          0.31383263804214506
+        ],
+        "Rynek": [
+          0.6764374,
+          0.1972943,
+          0.1262683
+        ],
+        "Forma": [
+          0.4792058,
+          0.2633388,
+          0.2574554
+        ]
+      },
+      "book": "ESPN · DraftKings",
+      "odds": [
+        1.4,
+        4.8,
+        7.5
+      ],
+      "evidence": {
+        "risks": []
+      },
+      "edge": -0.42949,
+      "stake": 10000,
+      "score": null,
+      "windows": {},
+      "players": [
+        {
+          "team": "Braga",
+          "shape": null,
+          "reports": [],
+          "changed": null,
+          "missing": [],
+          "sample": 0
+        },
+        {
+          "team": "Académico de Viseu",
+          "shape": null,
+          "reports": [],
+          "changed": null,
+          "missing": [],
+          "sample": 0
+        }
+      ],
+      "date": "2026-12-22",
+      "kick": "2026-12-22T19:45",
+      "ctx": {
+        "home": "Braga",
+        "away": "Académico de Viseu",
+        "start": "19:45",
+        "state": "pre",
+        "teams": "Braga – Académico de Viseu",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.4,
+            4.8,
+            7.5
+          ]
+        }
+      },
+      "version": "3.8",
+      "control": true,
+      "quoted": "2026-12-22T08:18:17+01:00",
+      "reason": "Kupon demo",
+      "od": 1.4
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -2648,13 +2754,182 @@
           0.0
         ]
       }
+    },
+    {
+      "league": "pt.1",
+      "fixture": "2026-12-22",
+      "at": "2026-12-22T08:18:17+01:00",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "side": 0,
+      "p": [
+        0.40750695308688917,
+        0.2712576510562576,
+        0.3212353958568535
+      ],
+      "kick": "19:45",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 13,
+            "ga": 12,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "P",
+              "P",
+              "P",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 11,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.32,
+          1.14
+        ],
+        "over": 0.4458859950161483,
+        "both": 0.49848062718516734,
+        "score": "1:1",
+        "exact": 0.12856251421562498,
+        "models": {
+          "elo": [
+            0.44199713188892953,
+            0.25582338975679697,
+            0.30217947835427356
+          ],
+          "dc": [
+            0.39722195194963905,
+            0.29182765333075755,
+            0.31095039471960345
+          ],
+          "calibrated": [
+            0.42098049720494385,
+            0.2608057965053139,
+            0.31821370628974227
+          ],
+          "temperature": 0.85,
+          "samples": 60
+        },
+        "poisson": [
+          0.40750695308688917,
+          0.2712576510562576,
+          0.3212353958568535
+        ],
+        "ensemble": [
+          0.4227608857450954,
+          0.26340647621275964,
+          0.31383263804214506
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.0,
+          1.57
+        ]
+      }
+    },
+    {
+      "league": "en.3",
+      "fixture": "2026-12-22",
+      "at": "2026-12-22T08:18:17+01:00",
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
+      "side": 0,
+      "p": [
+        0.3628261642499402,
+        0.28765288068331324,
+        0.34952095506674646
+      ],
+      "kick": "20:45",
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "P",
+              "P",
+              "P",
+              "R"
+            ],
+            "gf": 11,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 8,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.1366666666666667,
+          1.11
+        ],
+        "over": 0.3897712629891343,
+        "both": 0.4553053164670777,
+        "score": "1:1",
+        "exact": 0.13342621524670795,
+        "models": {
+          "elo": [
+            0.40765796833126805,
+            0.25830950500563854,
+            0.3340325266630933
+          ],
+          "dc": [
+            0.3521520670302036,
+            0.3090010751227865,
+            0.33884685784700985
+          ],
+          "calibrated": [
+            0.36282616424994024,
+            0.2876528806833133,
+            0.3495209550667465
+          ],
+          "temperature": 1.0,
+          "samples": 130
+        },
+        "poisson": [
+          0.3628261642499402,
+          0.28765288068331324,
+          0.34952095506674646
+        ],
+        "ensemble": [
+          0.3732542074851378,
+          0.2789076388822519,
+          0.3478381536326102
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.12,
+          1.38
+        ]
+      }
     }
   ],
-  "updated": "2026-12-22T07:59:40+01:00",
+  "updated": "2026-12-22T08:18:17+01:00",
   "paused": false,
   "reasons": {
-    "Mniej niż 8 meczów historii": 2,
-    "Mecz już na kuponie": 1
+    "Prognoza poniżej 40%": 1
   },
   "events": [
     {
@@ -2678,8 +2953,8 @@
       "prices": {},
       "home": "Braga",
       "away": "Académico de Viseu",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
+      "action": "demo",
+      "reason": "Kupon demo",
       "profile": {
         "teams": [
           {
@@ -2720,7 +2995,44 @@
             "opposition": 1.39,
             "clean": 4
           },
-          null
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 4,
+                "gf": 5,
+                "ga": 8
+              },
+              {
+                "n": 10,
+                "points": 19,
+                "gf": 14,
+                "ga": 11
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 18,
+                "ga": 19
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 18,
+                "ga": 19
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 11,
+              "gf": 10,
+              "ga": 9
+            },
+            "gap": 11,
+            "load": 1,
+            "opposition": 1.2,
+            "clean": 2
+          }
         ],
         "h2h": [
           0,
@@ -2741,21 +3053,165 @@
             "gf": 13,
             "ga": 12,
             "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "P",
+              "P",
+              "P",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 11,
+            "n": 10
           }
+        ],
+        "rates": [
+          1.32,
+          1.14
+        ],
+        "over": 0.4458859950161483,
+        "both": 0.49848062718516734,
+        "score": "1:1",
+        "exact": 0.12856251421562498,
+        "models": {
+          "elo": [
+            0.44199713188892953,
+            0.25582338975679697,
+            0.30217947835427356
+          ],
+          "dc": [
+            0.39722195194963905,
+            0.29182765333075755,
+            0.31095039471960345
+          ],
+          "calibrated": [
+            0.42098049720494385,
+            0.2608057965053139,
+            0.31821370628974227
+          ],
+          "temperature": 0.85,
+          "samples": 60
+        },
+        "poisson": [
+          0.40750695308688917,
+          0.2712576510562576,
+          0.3212353958568535
+        ],
+        "ensemble": [
+          0.4227608857450954,
+          0.26340647621275964,
+          0.31383263804214506
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.0,
+          1.57
         ]
       },
+      "p": [
+        0.407507,
+        0.2712577,
+        0.3212354
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +1.20"
+        ],
+        "risks": [],
+        "blocked": false
+      },
       "threshold": 0.4,
+      "lab": {
+        "players": [
+          {
+            "team": "Braga",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Académico de Viseu",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.42949,
+        "reason": "Kupon demo",
+        "side": 0,
+        "p": [
+          0.407507,
+          0.2712577,
+          0.3212354
+        ],
+        "models": {
+          "Poisson": [
+            0.40750695308688917,
+            0.2712576510562576,
+            0.3212353958568535
+          ],
+          "elo": [
+            0.44199713188892953,
+            0.25582338975679697,
+            0.30217947835427356
+          ],
+          "dc": [
+            0.39722195194963905,
+            0.29182765333075755,
+            0.31095039471960345
+          ],
+          "calibrated": [
+            0.42098049720494385,
+            0.2608057965053139,
+            0.31821370628974227
+          ],
+          "Ensemble": [
+            0.4227608857450954,
+            0.26340647621275964,
+            0.31383263804214506
+          ],
+          "Rynek": [
+            0.6764374,
+            0.1972943,
+            0.1262683
+          ],
+          "Forma": [
+            0.4792058,
+            0.2633388,
+            0.2574554
+          ]
+        }
+      },
+      "ticketAt": "2026-12-22T08:18:17+01:00",
+      "stake": 10000,
       "coverage": {
         "missing": [
-          "prognoza",
           "składy",
           "pogoda"
         ],
         "n": 4
       },
+      "shadow094": [
+        0.4098336012539235,
+        0.2604241892136468,
+        0.32974220953242955
+      ],
       "explanation": {
-        "support": [],
+        "support": [
+          "Różnica względem progu +0.8 p.p.",
+          "Forma z 5 meczów · różnica pkt/mecz +1.20"
+        ],
         "risks": [
+          "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
         ]
@@ -2782,8 +3238,8 @@
       "prices": {},
       "home": "Sporting CP",
       "away": "Estoril",
-      "action": "skip",
-      "reason": "Mecz już na kuponie",
+      "action": "held",
+      "reason": "Kupon demo",
       "profile": {
         "teams": [
           {
@@ -2976,7 +3432,7 @@
         "windows": {},
         "book": "ESPN · DraftKings",
         "edge": -0.30047,
-        "reason": "Mecz już na kuponie",
+        "reason": "Kupon demo",
         "side": 0,
         "p": [
           0.592819,
@@ -3021,6 +3477,8 @@
           ]
         }
       },
+      "ticketAt": "2026-12-22T00:08:36+01:00",
+      "stake": 10000,
       "coverage": {
         "missing": [
           "składy",
@@ -3068,10 +3526,47 @@
       "home": "Mansfield Town",
       "away": "Leyton Orient",
       "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
+      "reason": "Prognoza poniżej 40%",
       "profile": {
         "teams": [
-          null,
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 2,
+                "gf": 3,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 10,
+                "gf": 11,
+                "ga": 11
+              },
+              {
+                "n": 18,
+                "points": 21,
+                "gf": 23,
+                "ga": 25
+              },
+              {
+                "n": 18,
+                "points": 21,
+                "gf": 23,
+                "ga": 25
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 12,
+              "gf": 11,
+              "ga": 11
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.38,
+            "clean": 2
+          },
           {
             "form": [
               {
@@ -3117,56 +3612,211 @@
           0
         ]
       },
-      "metrics": {},
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "P",
+              "P",
+              "P",
+              "R"
+            ],
+            "gf": 11,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 8,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.1366666666666667,
+          1.11
+        ],
+        "over": 0.3897712629891343,
+        "both": 0.4553053164670777,
+        "score": "1:1",
+        "exact": 0.13342621524670795,
+        "models": {
+          "elo": [
+            0.40765796833126805,
+            0.25830950500563854,
+            0.3340325266630933
+          ],
+          "dc": [
+            0.3521520670302036,
+            0.3090010751227865,
+            0.33884685784700985
+          ],
+          "calibrated": [
+            0.36282616424994024,
+            0.2876528806833133,
+            0.3495209550667465
+          ],
+          "temperature": 1.0,
+          "samples": 130
+        },
+        "poisson": [
+          0.3628261642499402,
+          0.28765288068331324,
+          0.34952095506674646
+        ],
+        "ensemble": [
+          0.3732542074851378,
+          0.2789076388822519,
+          0.3478381536326102
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.12,
+          1.38
+        ]
+      },
+      "p": [
+        0.3628262,
+        0.2876529,
+        0.349521
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -1.40"
+        ],
+        "blocked": false
+      },
       "threshold": 0.4,
+      "lab": {
+        "players": [
+          {
+            "team": "Mansfield Town",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Leyton Orient",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.25621,
+        "reason": "Prognoza poniżej 40%",
+        "side": 0,
+        "p": [
+          0.3628262,
+          0.2876529,
+          0.349521
+        ],
+        "models": {
+          "Poisson": [
+            0.3628261642499402,
+            0.28765288068331324,
+            0.34952095506674646
+          ],
+          "elo": [
+            0.40765796833126805,
+            0.25830950500563854,
+            0.3340325266630933
+          ],
+          "dc": [
+            0.3521520670302036,
+            0.3090010751227865,
+            0.33884685784700985
+          ],
+          "calibrated": [
+            0.36282616424994024,
+            0.2876528806833133,
+            0.3495209550667465
+          ],
+          "Ensemble": [
+            0.3732542074851378,
+            0.2789076388822519,
+            0.3478381536326102
+          ],
+          "Rynek": [
+            0.4616817,
+            0.2557966,
+            0.2825217
+          ],
+          "Forma": [
+            0.2899457,
+            0.283929,
+            0.4261253
+          ]
+        }
+      },
       "coverage": {
         "missing": [
-          "prognoza",
           "składy",
           "pogoda"
         ],
         "n": 4
       },
+      "shadow094": [
+        0.3306398208731408,
+        0.29193932581361925,
+        0.3774208533132399
+      ],
       "explanation": {
         "support": [],
         "risks": [
+          "Różnica względem progu -3.7 p.p.",
+          "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
-          "Brak pogody"
+          "Brak pogody",
+          "Forma z 5 meczów · różnica pkt/mecz -1.40"
         ]
       }
     }
   ],
   "leagues": [
-    "pt.1",
-    "de.1",
     "fr.1",
+    "de.1",
+    "pt.1",
     "de.2",
-    "it.1",
     "es.2",
-    "en.1",
     "nl.1",
     "it.2",
-    "en.4",
     "sc.1",
+    "en.4",
+    "tr.1",
     "fr.2",
     "be.1",
-    "tr.1",
-    "gr.1",
-    "sc.2",
-    "sc.3",
-    "en.2",
-    "en.5",
     "es.1",
+    "en.1",
+    "it.1",
+    "en.5",
     "at.1",
-    "sc.4",
     "dk.1",
-    "us.1",
-    "br.1",
-    "mx.1",
-    "ar.1",
+    "sc.2",
+    "gr.1",
     "ch.1",
-    "en.3",
-    "pl.1"
+    "br.1",
+    "sc.3",
+    "us.1",
+    "ar.1",
+    "sc.4",
+    "mx.1",
+    "en.2",
+    "en.3"
   ],
   "cap": 50000,
   "minimum": 10000,
@@ -3174,12 +3824,12 @@
   "lab": {
     "account": {
       "value": 1003350,
-      "held": 10000,
-      "free": 993350
+      "held": 20000,
+      "free": 983350
     },
-    "samples": 47,
+    "samples": 49,
     "finished": 46,
-    "trials": 7,
+    "trials": 8,
     "stats": {
       "pre": {
         "Poisson": {
@@ -3296,6 +3946,15 @@
     ],
     "tickets": [
       {
+        "name": "Braga – Académico de Viseu",
+        "phase": "pre",
+        "at": "2026-12-22T08:18:17+01:00",
+        "side": 0,
+        "book": "ESPN · DraftKings",
+        "od": 1.4,
+        "stake": 10000
+      },
+      {
         "name": "Sporting CP – Estoril",
         "phase": "pre",
         "at": "2026-12-22T00:08:36+01:00",
@@ -3366,12 +4025,13 @@
       }
     ],
     "reasons": {
-      "Kupon demo": 1
+      "Kupon demo": 2,
+      "Prognoza poniżej 40%": 1
     },
     "segments": [
       {
         "label": "Kontrolne",
-        "n": 5,
+        "n": 6,
         "closed": 4,
         "net": 430
       },
@@ -3396,10 +4056,10 @@
       "A": {
         "name": "FORMA 3.0",
         "value": 1003350,
-        "held": 10000,
-        "free": 993350,
+        "held": 20000,
+        "free": 983350,
         "n": 6,
-        "open": 1,
+        "open": 2,
         "won": 5,
         "staked": 24000,
         "drawdown": 0.0009970885015754272,
@@ -3429,6 +4089,13 @@
             "side": 0,
             "stake": 10000,
             "od": 1.18,
+            "book": "ESPN · DraftKings"
+          },
+          {
+            "name": "Braga – Académico de Viseu",
+            "side": 0,
+            "stake": 10000,
+            "od": 1.4,
             "book": "ESPN · DraftKings"
           }
         ]
@@ -3506,7 +4173,6 @@
     },
     "quality": {
       "total": 3,
-      "prognoza": 2,
       "składy": 3,
       "pogoda": 3
     },
@@ -3586,9 +4252,7 @@
     ]
   },
   "modelDemo": true,
-  "errors": [
-    "ESPN pl.1"
-  ],
+  "errors": [],
   "provider": "Betclic",
   "connected": false,
   "offers": 0,
@@ -4053,9 +4717,9 @@
     }
   },
   "memory": {
-    "decisions": 6,
+    "decisions": 9,
     "live": 0,
-    "skipped": 5,
+    "skipped": 6,
     "day": "2026-12-22"
   },
   "review": {
@@ -4587,10 +5251,10 @@
   "dashboard": {
     "account": {
       "equity": 1003350,
-      "held": 10000,
-      "cash": 993350,
+      "held": 20000,
+      "cash": 983350,
       "reserve": 0,
-      "available": 993350
+      "available": 983350
     },
     "drawdown": 0,
     "groups": {
@@ -4645,8 +5309,8 @@
     },
     "days": {
       "2026-12-22": {
-        "placed": 1,
-        "staked": 10000,
+        "placed": 2,
+        "staked": 20000,
         "won": 1,
         "lost": 0,
         "refund": 0,
@@ -4687,7 +5351,7 @@
     "issues": []
   },
   "awaitingResults": 0,
-  "todayCount": 1,
+  "todayCount": 2,
   "experimentStart": "2026-12-21T23:45:00+01:00",
   "target": [
     20,
@@ -4695,7 +5359,7 @@
   ],
   "periods": [
     {
-      "n": 1,
+      "n": 2,
       "net": 0,
       "closed": 0,
       "stake": 0
