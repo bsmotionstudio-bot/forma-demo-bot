@@ -1163,16 +1163,16 @@
       }
     },
     "forward": {
-      "n": 21,
+      "n": 22,
       "base": {
-        "brier": 0.597288,
-        "logLoss": 1.002485,
-        "hits": 11
+        "brier": 0.5815,
+        "logLoss": 0.980685,
+        "hits": 12
       },
       "ensemble": {
-        "brier": 0.58615,
-        "logLoss": 0.98698,
-        "hits": 13
+        "brier": 0.569936,
+        "logLoss": 0.964539,
+        "hits": 14
       }
     },
     "active": false,
@@ -3102,12 +3102,64 @@
       "result": "1:1"
     }
   ],
-  "updated": "2026-12-23T00:10:11+01:00",
+  "updated": "2026-12-23T00:42:36+01:00",
   "paused": false,
   "reasons": {
     "Mniej niż 8 meczów historii": 3
   },
   "events": [
+    {
+      "name": "Olympiacos – AEK Athens",
+      "league": "gr.1",
+      "ctx": {
+        "home": "Olympiacos",
+        "away": "AEK Athens",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Olympiacos – AEK Athens",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.87,
+            3.7,
+            3.95
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Olympiacos",
+      "away": "AEK Athens",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
     {
       "name": "Arbroath – Inverness Caledonian Thistle",
       "league": "sc.2",
@@ -3263,90 +3315,38 @@
           "Brak pogody"
         ]
       }
-    },
-    {
-      "name": "Olympiacos – AEK Athens",
-      "league": "gr.1",
-      "ctx": {
-        "home": "Olympiacos",
-        "away": "AEK Athens",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Olympiacos – AEK Athens",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.87,
-            3.7,
-            3.95
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Olympiacos",
-      "away": "AEK Athens",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
     }
   ],
   "leagues": [
-    "it.1",
     "de.1",
     "en.1",
-    "fr.1",
-    "de.2",
-    "fr.2",
-    "pt.1",
     "es.1",
+    "fr.1",
+    "it.1",
+    "pt.1",
     "en.2",
-    "en.3",
-    "en.4",
-    "it.2",
+    "de.2",
     "nl.1",
+    "fr.2",
     "es.2",
+    "en.3",
     "be.1",
-    "sc.1",
     "tr.1",
-    "sc.4",
-    "dk.1",
-    "at.1",
-    "us.1",
+    "it.2",
+    "sc.1",
+    "en.4",
     "en.5",
-    "sc.3",
+    "sc.4",
     "ch.1",
+    "dk.1",
+    "us.1",
+    "at.1",
+    "sc.3",
     "br.1",
     "ar.1",
     "mx.1",
-    "sc.2",
-    "gr.1"
+    "gr.1",
+    "sc.2"
   ],
   "cap": 50000,
   "minimum": 10000,
