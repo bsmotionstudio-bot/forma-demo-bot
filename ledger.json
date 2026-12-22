@@ -1155,16 +1155,16 @@
       }
     },
     "forward": {
-      "n": 19,
+      "n": 20,
       "base": {
-        "brier": 0.592315,
-        "logLoss": 0.995184,
-        "hits": 10
+        "brier": 0.58909,
+        "logLoss": 0.99031,
+        "hits": 11
       },
       "ensemble": {
-        "brier": 0.58041,
-        "logLoss": 0.978356,
-        "hits": 12
+        "brier": 0.576444,
+        "logLoss": 0.972486,
+        "hits": 13
       }
     },
     "active": false,
@@ -3090,7 +3090,7 @@
       }
     }
   ],
-  "updated": "2026-12-22T21:56:17+01:00",
+  "updated": "2026-12-22T22:25:07+01:00",
   "paused": false,
   "reasons": {},
   "events": [
@@ -3104,27 +3104,27 @@
         "state": "in",
         "teams": "Sporting CP – Estoril",
         "eventId": "401885358",
-        "observed": "2026-12-22T21:56:14+01:00",
+        "observed": "2026-12-22T22:25:05+01:00",
         "stats": {
           "shots": [
-            0.0,
-            0.0
+            3.0,
+            4.0
           ],
           "target": [
-            0.0,
-            0.0
+            1.0,
+            2.0
           ],
           "possession": [
-            88.2,
-            11.8
+            79.2,
+            20.8
           ],
           "corners": [
-            0.0,
-            0.0
+            2.0,
+            2.0
           ],
           "fouls": [
-            0.0,
-            0.0
+            5.0,
+            2.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
@@ -3132,7 +3132,7 @@
           0,
           0
         ],
-        "minute": 6,
+        "minute": 35,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -3146,8 +3146,8 @@
             "Salvador Blopa",
             "Iván Fresneda",
             "Rodrigo Zalazar",
-            "Sergi Altimira",
             "Silas Andersen",
+            "Sergi Altimira",
             "Luis Suárez",
             "Flávio Gonçalves",
             "Luis Guilherme"
@@ -3168,8 +3168,8 @@
         },
         "weather": {
           "city": "Lisbon",
-          "temp": 12.3,
-          "wind": 6.2,
+          "temp": 12.2,
+          "wind": 6.5,
           "rain": 0.0
         }
       },
@@ -3177,7 +3177,7 @@
       "home": "Sporting CP",
       "away": "Estoril",
       "action": "held",
-      "reason": "Kupon demo",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -3264,7 +3264,7 @@
         ]
       },
       "pressure": {
-        "index": 0.0,
+        "index": -0.108,
         "against": false,
         "direction": 1,
         "red": null,
@@ -3298,18 +3298,18 @@
           }
         ],
         "rates": [
-          1.676888888888889,
-          0.812
+          1.0979629629629633,
+          0.5316666666666667
         ],
-        "over": 0.45333356018635806,
-        "both": 0.452078191663241,
+        "over": 0.22432618037238738,
+        "both": 0.2748275301063621,
         "score": "1:0",
-        "exact": 0.1391853662499201
+        "exact": 0.21520310583613017
       },
       "p": [
-        0.5794893,
-        0.2408371,
-        0.1796736
+        0.494043,
+        0.3282396,
+        0.1777174
       ],
       "evidence": {
         "support": [
@@ -3342,33 +3342,33 @@
         "windows": {},
         "book": null,
         "edge": null,
-        "reason": "Kupon demo",
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.5794893,
-          0.2408371,
-          0.1796736
+          0.494043,
+          0.3282396,
+          0.1777174
         ],
         "models": {
           "Poisson": [
-            0.579489335023781,
-            0.24083708871406165,
-            0.17967357626215774
+            0.4940429939728939,
+            0.3282395917174327,
+            0.17771741430967358
           ],
           "Forma": [
-            0.6653071,
-            0.2126658,
-            0.1220271
+            0.5801143,
+            0.2964405,
+            0.1234452
           ],
           "Ustawienie": [
-            0.5794893,
-            0.2408371,
-            0.1796736
+            0.494043,
+            0.3282396,
+            0.1777174
           ],
           "Presja": [
-            0.5794893,
-            0.2408371,
-            0.1796736
+            0.4823411,
+            0.3317338,
+            0.1859251
           ]
         }
       },
@@ -3383,11 +3383,12 @@
       },
       "explanation": {
         "support": [
-          "Różnica względem progu +2.9 p.p.",
           "Forma z 5 meczów · różnica pkt/mecz +1.60",
           "Dom i wyjazd · różnica pkt/mecz +2.29"
         ],
-        "risks": []
+        "risks": [
+          "Różnica względem progu -5.6 p.p."
+        ]
       }
     },
     {
@@ -3400,35 +3401,35 @@
         "state": "in",
         "teams": "Mansfield Town – Leyton Orient",
         "eventId": "401880833",
-        "observed": "2026-12-22T21:56:14+01:00",
+        "observed": "2026-12-22T22:25:05+01:00",
         "stats": {
           "shots": [
-            8.0,
-            5.0
+            11.0,
+            14.0
           ],
           "target": [
             5.0,
-            0.0
-          ],
-          "possession": [
-            47.3,
-            52.7
-          ],
-          "corners": [
-            6.0,
             5.0
           ],
-          "fouls": [
+          "possession": [
+            42.3,
+            57.7
+          ],
+          "corners": [
             7.0,
-            6.0
+            8.0
+          ],
+          "fouls": [
+            14.0,
+            7.0
           ]
         },
         "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
-          0
+          1
         ],
-        "minute": 55,
+        "minute": 84,
         "summaryState": "missing",
         "shape": {
           "home": "3-1-4-2",
@@ -3464,15 +3465,15 @@
         },
         "weather": {
           "city": "Mansfield",
-          "temp": 4.9,
-          "wind": 8.3,
+          "temp": 4.8,
+          "wind": 9.0,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Mansfield Town",
       "away": "Leyton Orient",
-      "action": "demo",
+      "action": "held",
       "reason": "Kupon demo",
       "profile": {
         "teams": [
@@ -3560,9 +3561,9 @@
         ]
       },
       "pressure": {
-        "index": 0.377,
+        "index": -0.037,
         "against": false,
-        "direction": 0,
+        "direction": 1,
         "red": null,
         "recent": false
       },
@@ -3594,27 +3595,22 @@
           }
         ],
         "rates": [
-          0.442037037037037,
-          0.43166666666666664
+          0.07577777777777776,
+          0.074
         ],
-        "over": 0.21791092744802362,
-        "both": 0.35057418411809516,
-        "score": "1:0",
-        "exact": 0.4174027467662257
+        "over": 0.13910073388211344,
+        "both": 0.9999999999999999,
+        "score": "1:1",
+        "exact": 0.8608992661178866
       },
       "p": [
-        0.7541007,
-        0.1979245,
-        0.0479747
+        0.0679602,
+        0.8657336,
+        0.0663062
       ],
       "evidence": {
-        "support": [
-          "Presja w grze +0.38",
-          "Różnica celnych strzałów +5.00"
-        ],
-        "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -1.40"
-        ],
+        "support": [],
+        "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
@@ -3638,35 +3634,35 @@
           }
         ],
         "windows": {},
-        "book": "FORMA LIVE · kurs modelowy",
+        "book": null,
         "edge": null,
         "reason": "Kupon demo",
-        "side": 0,
+        "side": 1,
         "p": [
-          0.7541007,
-          0.1979245,
-          0.0479747
+          0.0679602,
+          0.8657336,
+          0.0663062
         ],
         "models": {
           "Poisson": [
-            0.7541007387273457,
-            0.197924515913335,
-            0.047974745359319136
+            0.06796022122823019,
+            0.8657335784738722,
+            0.06630620029789759
           ],
           "Forma": [
-            0.7036096,
-            0.2280998,
-            0.0682906
+            0.0548758,
+            0.8634422,
+            0.081682
           ],
           "Ustawienie": [
-            0.7628346,
-            0.1923662,
-            0.0447992
+            0.0707215,
+            0.8655833,
+            0.0636952
           ],
           "Presja": [
-            0.7796565,
-            0.1813762,
-            0.0389673
+            0.067161,
+            0.8657424,
+            0.0670966
           ]
         }
       },
@@ -3681,44 +3677,39 @@
       },
       "explanation": {
         "support": [
-          "Różnica względem progu +20.4 p.p.",
-          "Typowana drużyna prowadzi",
-          "Presja w grze +0.38",
-          "Różnica celnych strzałów +5.00"
+          "Różnica względem progu +31.6 p.p."
         ],
-        "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -1.40"
-        ]
+        "risks": []
       }
     }
   ],
   "leagues": [
-    "nl.1",
-    "de.1",
-    "en.1",
-    "es.1",
     "it.1",
-    "es.2",
     "fr.1",
-    "en.2",
+    "es.1",
+    "es.2",
     "de.2",
+    "en.1",
     "fr.2",
-    "sc.1",
     "it.2",
-    "tr.1",
-    "en.4",
+    "en.2",
+    "de.1",
     "be.1",
+    "en.4",
+    "sc.1",
+    "nl.1",
+    "tr.1",
     "gr.1",
-    "en.5",
-    "sc.2",
-    "sc.3",
     "ch.1",
-    "dk.1",
+    "sc.2",
+    "en.5",
     "sc.4",
-    "us.1",
+    "dk.1",
     "at.1",
-    "br.1",
+    "us.1",
     "mx.1",
+    "br.1",
+    "sc.3",
     "ar.1",
     "pt.1",
     "en.3"
@@ -4644,8 +4635,8 @@
     }
   },
   "memory": {
-    "decisions": 38,
-    "live": 5,
+    "decisions": 40,
+    "live": 7,
     "skipped": 13,
     "day": "2026-12-22"
   },
