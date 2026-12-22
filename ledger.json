@@ -973,7 +973,169 @@
       "control": true,
       "quoted": "2026-12-22T08:18:17+01:00",
       "reason": "Kupon demo",
-      "od": 1.4
+      "od": 1.4,
+      "actual": 0,
+      "result": "3:2",
+      "closed": "2026-12-22",
+      "ret": 14000
+    },
+    {
+      "fixture": "2026-12-22",
+      "league": "en.3",
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
+      "name": "Mansfield Town – Leyton Orient",
+      "phase": "in",
+      "minute": 55,
+      "at": "2026-12-22T21:56:17+01:00",
+      "p": [
+        0.7541007,
+        0.1979245,
+        0.0479747
+      ],
+      "side": 0,
+      "models": {
+        "Poisson": [
+          0.7541007387273457,
+          0.197924515913335,
+          0.047974745359319136
+        ],
+        "Forma": [
+          0.7036096,
+          0.2280998,
+          0.0682906
+        ],
+        "Ustawienie": [
+          0.7628346,
+          0.1923662,
+          0.0447992
+        ],
+        "Presja": [
+          0.7796565,
+          0.1813762,
+          0.0389673
+        ]
+      },
+      "book": "FORMA LIVE · kurs modelowy",
+      "odds": [
+        1.326,
+        5.052,
+        20.844
+      ],
+      "evidence": {
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -1.40"
+        ]
+      },
+      "edge": null,
+      "stake": 10000,
+      "score": [
+        1,
+        0
+      ],
+      "windows": {},
+      "players": [
+        {
+          "team": "Mansfield Town",
+          "shape": "3-1-4-2",
+          "reports": [],
+          "changed": null,
+          "missing": [],
+          "sample": 0
+        },
+        {
+          "team": "Leyton Orient",
+          "shape": "4-2-3-1",
+          "reports": [],
+          "changed": null,
+          "missing": [],
+          "sample": 0
+        }
+      ],
+      "date": "2026-12-22",
+      "kick": "2026-12-22T20:45",
+      "ctx": {
+        "home": "Mansfield Town",
+        "away": "Leyton Orient",
+        "start": "20:45",
+        "state": "in",
+        "teams": "Mansfield Town – Leyton Orient",
+        "eventId": "401880833",
+        "observed": "2026-12-22T21:56:14+01:00",
+        "stats": {
+          "shots": [
+            8.0,
+            5.0
+          ],
+          "target": [
+            5.0,
+            0.0
+          ],
+          "possession": [
+            47.3,
+            52.7
+          ],
+          "corners": [
+            6.0,
+            5.0
+          ],
+          "fouls": [
+            7.0,
+            6.0
+          ]
+        },
+        "phase": "STATUS_SECOND_HALF",
+        "score": [
+          1,
+          0
+        ],
+        "minute": 55,
+        "summaryState": "missing",
+        "shape": {
+          "home": "3-1-4-2",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Liam Roberts",
+            "Ryan Sweeney",
+            "Baily Cargill",
+            "Deji Oshilaja",
+            "Louis Reed",
+            "George Abbott",
+            "Jonathan Russell",
+            "Stephen McLaughlin",
+            "Nathan Moriah-Welsh",
+            "Michael Smith",
+            "Lucas Akins"
+          ],
+          "away": [
+            "Nathan Baxter",
+            "William Forrester",
+            "Alfie Gilchrist",
+            "Somtochukwu Boniface",
+            "Fin Stevens",
+            "Armando Dobra",
+            "Idris El Mizouni",
+            "Alex Gilbert",
+            "Jaze Kabia",
+            "Yusuf Akhamrich",
+            "Aaron Connolly"
+          ]
+        },
+        "weather": {
+          "city": "Mansfield",
+          "temp": 4.9,
+          "wind": 8.3,
+          "rain": 0.0
+        }
+      },
+      "version": "3.8",
+      "control": false,
+      "quoted": "2026-12-22T21:56:17+01:00",
+      "reason": "Kupon demo",
+      "retry": true,
+      "od": 1.326
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -2838,7 +3000,9 @@
           2.0,
           1.57
         ]
-      }
+      },
+      "actual": 0,
+      "result": "3:2"
     },
     {
       "league": "en.3",
@@ -2926,307 +3090,10 @@
       }
     }
   ],
-  "updated": "2026-12-22T21:15:40+01:00",
+  "updated": "2026-12-22T21:56:17+01:00",
   "paused": false,
-  "reasons": {
-    "Prognoza poniżej 55%": 1
-  },
+  "reasons": {},
   "events": [
-    {
-      "name": "Braga – Académico de Viseu",
-      "league": "pt.1",
-      "ctx": {
-        "home": "Braga",
-        "away": "Académico de Viseu",
-        "start": "19:45",
-        "state": "in",
-        "teams": "Braga – Académico de Viseu",
-        "eventId": "401885363",
-        "observed": "2026-12-22T21:15:38+01:00",
-        "stats": {
-          "shots": [
-            16.0,
-            5.0
-          ],
-          "target": [
-            6.0,
-            2.0
-          ],
-          "possession": [
-            59.1,
-            40.9
-          ],
-          "corners": [
-            10.0,
-            1.0
-          ],
-          "fouls": [
-            9.0,
-            5.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          1
-        ],
-        "minute": 73,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Bernardo",
-            "Adrian Bajrami",
-            "Sergio Barcia",
-            "Diogo Travassos",
-            "Víctor Gómez",
-            "Ricardo Horta",
-            "Gorby",
-            "João Moutinho",
-            "Fran Navarro",
-            "Pau Víctor",
-            "Gabriel Silva"
-          ],
-          "away": [
-            "Ewerton",
-            "Niklaos Michelis",
-            "Anthony Correia",
-            "Gu Costa",
-            "Tomás Domingos",
-            "Soufiane Messeguem",
-            "André Ceitil",
-            "Cihan Kahraman",
-            "André Clóvis",
-            "Álvaro Zamora",
-            "João Guilherme"
-          ]
-        },
-        "weather": {
-          "city": "Braga",
-          "temp": 9.2,
-          "wind": 2.3,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "action": "held",
-      "reason": "Kupon demo",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 10,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 14,
-                "gf": 13,
-                "ga": 12
-              },
-              {
-                "n": 14,
-                "points": 21,
-                "gf": 19,
-                "ga": 17
-              },
-              {
-                "n": 14,
-                "points": 21,
-                "gf": 19,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 6,
-              "points": 12,
-              "gf": 10,
-              "ga": 7
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.39,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 4,
-                "gf": 5,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 19,
-                "gf": 14,
-                "ga": 11
-              },
-              {
-                "n": 14,
-                "points": 21,
-                "gf": 18,
-                "ga": 19
-              },
-              {
-                "n": 14,
-                "points": 21,
-                "gf": 18,
-                "ga": 19
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 11,
-              "gf": 10,
-              "ga": 9
-            },
-            "gap": 11,
-            "load": 1,
-            "opposition": 1.2,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.402,
-        "against": false,
-        "direction": 0,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 13,
-            "ga": 12,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "P",
-              "P",
-              "P",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.24933333333333335,
-          0.21533333333333332
-        ],
-        "over": 0.3716554815416901,
-        "both": 0.9999999999999999,
-        "score": "1:1",
-        "exact": 0.6283445184583099
-      },
-      "p": [
-        0.1825466,
-        0.6625357,
-        0.1549177
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [
-          "Jednostronna presja przy typie na remis"
-        ],
-        "blocked": true
-      },
-      "lab": {
-        "players": [
-          {
-            "team": "Braga",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Académico de Viseu",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Kupon demo",
-        "side": 1,
-        "p": [
-          0.1825466,
-          0.6625357,
-          0.1549177
-        ],
-        "models": {
-          "Poisson": [
-            0.18254657631090296,
-            0.6625357216474679,
-            0.15491770204162933
-          ],
-          "Forma": [
-            0.2185955,
-            0.6549717,
-            0.1264329
-          ],
-          "Ustawienie": [
-            0.1825466,
-            0.6625357,
-            0.1549177
-          ],
-          "Presja": [
-            0.2062946,
-            0.6583486,
-            0.1353568
-          ]
-        }
-      },
-      "threshold": 0.55,
-      "ticketAt": "2026-12-22T08:18:17+01:00",
-      "stake": 10000,
-      "coverage": {
-        "missing": [
-          "kurs",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [
-          "Różnica względem progu +11.3 p.p."
-        ],
-        "risks": [
-          "Jednostronna presja przy typie na remis"
-        ]
-      }
-    },
     {
       "name": "Sporting CP – Estoril",
       "league": "pt.1",
@@ -3234,25 +3101,48 @@
         "home": "Sporting CP",
         "away": "Estoril",
         "start": "21:45",
-        "state": "pre",
+        "state": "in",
         "teams": "Sporting CP – Estoril",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.18,
-            7.5,
-            13.0
+        "eventId": "401885358",
+        "observed": "2026-12-22T21:56:14+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            88.2,
+            11.8
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 6,
+        "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
-          "away": "3-5-2"
+          "away": "5-4-1"
         },
         "lineups": {
           "home": [
             "Kaique",
-            "Eduardo Felicíssimo",
             "Gonçalo Inácio",
+            "Eduardo Felicíssimo",
             "Salvador Blopa",
             "Iván Fresneda",
             "Rodrigo Zalazar",
@@ -3267,11 +3157,11 @@
             "Ferro",
             "Samuel Amissah",
             "Stelios Andreou",
+            "Axel Camblan",
+            "Ricard Sánchez",
             "Antef Tsoungui",
             "Jordan Holsgrove",
             "João Carvalho",
-            "Axel Camblan",
-            "Ricard Sánchez",
             "Rafik Guitane",
             "Yanis Begraoui"
           ]
@@ -3279,7 +3169,7 @@
         "weather": {
           "city": "Lisbon",
           "temp": 12.3,
-          "wind": 6.3,
+          "wind": 6.2,
           "rain": 0.0
         }
       },
@@ -3373,6 +3263,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.0,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -3401,53 +3298,18 @@
           }
         ],
         "rates": [
-          1.7966666666666669,
-          0.87
+          1.676888888888889,
+          0.812
         ],
-        "over": 0.4981750745019888,
-        "both": 0.48468109811113275,
+        "over": 0.45333356018635806,
+        "both": 0.452078191663241,
         "score": "1:0",
-        "exact": 0.12483860069696676,
-        "models": {
-          "elo": [
-            0.5887913475028096,
-            0.22917090381857327,
-            0.18203774867861708
-          ],
-          "dc": [
-            0.5841302011307422,
-            0.24605085879418667,
-            0.16981894007507106
-          ],
-          "calibrated": [
-            0.6370681860905583,
-            0.20771711913638036,
-            0.15521469477306146
-          ],
-          "temperature": 0.85,
-          "samples": 60
-        },
-        "poisson": [
-          0.5928189677392506,
-          0.22867332557716866,
-          0.1785077066835798
-        ],
-        "ensemble": [
-          0.6106250434371434,
-          0.2263513577357757,
-          0.16302359882708078
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.29,
-          0.0
-        ]
+        "exact": 0.1391853662499201
       },
       "p": [
-        0.592819,
-        0.2286733,
-        0.1785077
+        0.5794893,
+        0.2408371,
+        0.1796736
       ],
       "evidence": {
         "support": [
@@ -3457,7 +3319,7 @@
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
         "players": [
           {
@@ -3470,7 +3332,7 @@
           },
           {
             "team": "Estoril",
-            "shape": "3-5-2",
+            "shape": "5-4-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -3478,73 +3340,50 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.30047,
+        "book": null,
+        "edge": null,
         "reason": "Kupon demo",
         "side": 0,
         "p": [
-          0.592819,
-          0.2286733,
-          0.1785077
+          0.5794893,
+          0.2408371,
+          0.1796736
         ],
         "models": {
           "Poisson": [
-            0.5928189677392506,
-            0.22867332557716866,
-            0.1785077066835798
-          ],
-          "elo": [
-            0.5887913475028096,
-            0.22917090381857327,
-            0.18203774867861708
-          ],
-          "dc": [
-            0.5841302011307422,
-            0.24605085879418667,
-            0.16981894007507106
-          ],
-          "calibrated": [
-            0.6370681860905583,
-            0.20771711913638036,
-            0.15521469477306146
-          ],
-          "Ensemble": [
-            0.6106250434371434,
-            0.2263513577357757,
-            0.16302359882708078
-          ],
-          "Rynek": [
-            0.8012162,
-            0.126058,
-            0.0727258
+            0.579489335023781,
+            0.24083708871406165,
+            0.17967357626215774
           ],
           "Forma": [
-            0.6780538,
-            0.2011663,
-            0.1207798
+            0.6653071,
+            0.2126658,
+            0.1220271
           ],
           "Ustawienie": [
-            0.5788119,
-            0.2323821,
-            0.188806
+            0.5794893,
+            0.2408371,
+            0.1796736
+          ],
+          "Presja": [
+            0.5794893,
+            0.2408371,
+            0.1796736
           ]
         }
       },
       "ticketAt": "2026-12-22T00:08:36+01:00",
       "stake": 10000,
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.6610620562423698,
-        0.22309671810947676,
-        0.11584122564815331
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +19.3 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
+          "Różnica względem progu +2.9 p.p.",
           "Forma z 5 meczów · różnica pkt/mecz +1.60",
           "Dom i wyjazd · różnica pkt/mecz +2.29"
         ],
@@ -3561,35 +3400,35 @@
         "state": "in",
         "teams": "Mansfield Town – Leyton Orient",
         "eventId": "401880833",
-        "observed": "2026-12-22T21:15:38+01:00",
+        "observed": "2026-12-22T21:56:14+01:00",
         "stats": {
           "shots": [
             8.0,
-            2.0
+            5.0
           ],
           "target": [
             5.0,
             0.0
           ],
           "possession": [
-            53.3,
-            46.7
+            47.3,
+            52.7
           ],
           "corners": [
-            5.0,
-            1.0
+            6.0,
+            5.0
           ],
           "fouls": [
-            3.0,
-            3.0
+            7.0,
+            6.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 31,
+        "minute": 55,
         "summaryState": "missing",
         "shape": {
           "home": "3-1-4-2",
@@ -3625,16 +3464,16 @@
         },
         "weather": {
           "city": "Mansfield",
-          "temp": 4.7,
-          "wind": 8.6,
+          "temp": 4.9,
+          "wind": 8.3,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Mansfield Town",
       "away": "Leyton Orient",
-      "action": "skip",
-      "reason": "Prognoza poniżej 55%",
+      "action": "demo",
+      "reason": "Kupon demo",
       "profile": {
         "teams": [
           {
@@ -3721,7 +3560,7 @@
         ]
       },
       "pressure": {
-        "index": 0.497,
+        "index": 0.377,
         "against": false,
         "direction": 0,
         "red": null,
@@ -3755,26 +3594,30 @@
           }
         ],
         "rates": [
-          0.7451481481481482,
-          0.7276666666666667
+          0.442037037037037,
+          0.43166666666666664
         ],
-        "over": 0.18436067992801497,
-        "both": 0.2715804661147873,
-        "score": "0:0",
-        "exact": 0.2292791975414572
+        "over": 0.21791092744802362,
+        "both": 0.35057418411809516,
+        "score": "1:0",
+        "exact": 0.4174027467662257
       },
       "p": [
-        0.3194104,
-        0.3715014,
-        0.3090882
+        0.7541007,
+        0.1979245,
+        0.0479747
       ],
       "evidence": {
-        "support": [],
-        "risks": [
-          "Jednostronna presja przy typie na remis"
+        "support": [
+          "Presja w grze +0.38",
+          "Różnica celnych strzałów +5.00"
         ],
-        "blocked": true
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -1.40"
+        ],
+        "blocked": false
       },
+      "threshold": 0.55,
       "lab": {
         "players": [
           {
@@ -3795,39 +3638,40 @@
           }
         ],
         "windows": {},
-        "book": null,
+        "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
-        "reason": "Prognoza poniżej 55%",
-        "side": 1,
+        "reason": "Kupon demo",
+        "side": 0,
         "p": [
-          0.3194104,
-          0.3715014,
-          0.3090882
+          0.7541007,
+          0.1979245,
+          0.0479747
         ],
         "models": {
           "Poisson": [
-            0.31941041869215625,
-            0.3715014233770664,
-            0.3090881579307767
+            0.7541007387273457,
+            0.197924515913335,
+            0.047974745359319136
           ],
           "Forma": [
-            0.2555642,
-            0.3671423,
-            0.3772935
+            0.7036096,
+            0.2280998,
+            0.0682906
           ],
           "Ustawienie": [
-            0.3321416,
-            0.3711615,
-            0.2966969
+            0.7628346,
+            0.1923662,
+            0.0447992
           ],
           "Presja": [
-            0.3709061,
-            0.3679639,
-            0.2611301
+            0.7796565,
+            0.1813762,
+            0.0389673
           ]
         }
       },
-      "threshold": 0.55,
+      "ticketAt": "2026-12-22T21:56:17+01:00",
+      "stake": 10000,
       "coverage": {
         "missing": [
           "kurs",
@@ -3836,43 +3680,46 @@
         "n": 6
       },
       "explanation": {
-        "support": [],
+        "support": [
+          "Różnica względem progu +20.4 p.p.",
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.38",
+          "Różnica celnych strzałów +5.00"
+        ],
         "risks": [
-          "Różnica względem progu -17.8 p.p.",
-          "Dwa zbliżone typy",
-          "Jednostronna presja przy typie na remis"
+          "Forma z 5 meczów · różnica pkt/mecz -1.40"
         ]
       }
     }
   ],
   "leagues": [
-    "it.1",
-    "de.1",
-    "es.1",
-    "de.2",
-    "en.1",
-    "fr.1",
-    "es.2",
-    "en.2",
     "nl.1",
-    "sc.1",
-    "tr.1",
-    "be.1",
+    "de.1",
+    "en.1",
+    "es.1",
+    "it.1",
+    "es.2",
+    "fr.1",
+    "en.2",
+    "de.2",
     "fr.2",
+    "sc.1",
     "it.2",
+    "tr.1",
+    "en.4",
+    "be.1",
     "gr.1",
     "en.5",
     "sc.2",
-    "at.1",
-    "us.1",
     "sc.3",
     "ch.1",
-    "sc.4",
     "dk.1",
+    "sc.4",
+    "us.1",
+    "at.1",
     "br.1",
-    "ar.1",
     "mx.1",
-    "en.4",
+    "ar.1",
     "pt.1",
     "en.3"
   ],
@@ -3881,55 +3728,55 @@
   "engine": "3.8",
   "lab": {
     "account": {
-      "value": 1003350,
+      "value": 1007350,
       "held": 20000,
-      "free": 983350
+      "free": 987350
     },
-    "samples": 51,
-    "finished": 46,
-    "trials": 8,
+    "samples": 52,
+    "finished": 48,
+    "trials": 9,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 19,
-          "brier": 0.59231,
+          "n": 20,
+          "brier": 0.58909,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 19,
-          "brier": 0.58389,
-          "gain": 0.00843,
+          "n": 20,
+          "brier": 0.5781,
+          "gain": 0.01099,
           "weight": 0
         },
         "dc": {
-          "n": 19,
-          "brier": 0.5916,
-          "gain": 0.00072,
+          "n": 20,
+          "brier": 0.58928,
+          "gain": -0.00019,
           "weight": 0
         },
         "calibrated": {
-          "n": 19,
-          "brier": 0.58707,
-          "gain": 0.00525,
+          "n": 20,
+          "brier": 0.58294,
+          "gain": 0.00615,
           "weight": 0
         },
         "Ensemble": {
-          "n": 19,
-          "brier": 0.58041,
-          "gain": 0.0119,
+          "n": 20,
+          "brier": 0.57644,
+          "gain": 0.01265,
           "weight": 0
         },
         "Rynek": {
-          "n": 19,
-          "brier": 0.48168,
-          "gain": 0.11063,
+          "n": 20,
+          "brier": 0.46558,
+          "gain": 0.12352,
           "weight": 0
         },
         "Forma": {
-          "n": 19,
-          "brier": 0.55117,
-          "gain": 0.04115,
+          "n": 20,
+          "brier": 0.54395,
+          "gain": 0.04514,
           "weight": 0
         },
         "Ustawienie": {
@@ -3941,27 +3788,27 @@
       },
       "in": {
         "Poisson": {
-          "n": 27,
-          "brier": 0.5558,
+          "n": 28,
+          "brier": 0.54004,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 27,
-          "brier": 0.51287,
-          "gain": 0.04293,
+          "n": 28,
+          "brier": 0.49748,
+          "gain": 0.04256,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 27,
-          "brier": 0.5568,
-          "gain": -0.001,
+          "n": 28,
+          "brier": 0.541,
+          "gain": -0.00096,
           "weight": 0
         },
         "Presja": {
-          "n": 27,
-          "brier": 0.55331,
-          "gain": 0.00249,
+          "n": 28,
+          "brier": 0.53661,
+          "gain": 0.00343,
           "weight": 0
         }
       }
@@ -4004,13 +3851,23 @@
     ],
     "tickets": [
       {
+        "name": "Mansfield Town – Leyton Orient",
+        "phase": "in",
+        "at": "2026-12-22T21:56:17+01:00",
+        "side": 0,
+        "book": "FORMA LIVE · kurs modelowy",
+        "od": 1.326,
+        "stake": 10000
+      },
+      {
         "name": "Braga – Académico de Viseu",
         "phase": "pre",
         "at": "2026-12-22T08:18:17+01:00",
         "side": 0,
         "book": "ESPN · DraftKings",
         "od": 1.4,
-        "stake": 10000
+        "stake": 10000,
+        "ret": 14000
       },
       {
         "name": "Sporting CP – Estoril",
@@ -4083,21 +3940,21 @@
       }
     ],
     "reasons": {
-      "Kupon demo": 2,
+      "Kupon demo": 3,
       "Prognoza poniżej 40%": 1,
-      "Mecz już na kuponie": 1,
+      "Mecz już na kuponie": 2,
       "Prognoza poniżej 55%": 1
     },
     "segments": [
       {
         "label": "Kontrolne",
         "n": 6,
-        "closed": 4,
-        "net": 430
+        "closed": 5,
+        "net": 4430
       },
       {
         "label": "Modelowe LIVE",
-        "n": 2,
+        "n": 3,
         "closed": 2,
         "net": 2920
       },
@@ -4108,22 +3965,32 @@
         "net": 0
       }
     ],
-    "calibration": []
+    "calibration": [
+      {
+        "phase": "pre",
+        "book": "ESPN · DraftKings",
+        "band": "< 55%",
+        "n": 1,
+        "prob": 0.407507,
+        "hit": 1.0,
+        "net": 4000
+      }
+    ]
   },
   "comparison": {
     "started": "2026-12-20T15:03:33+01:00",
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 1003350,
+        "value": 1007350,
         "held": 20000,
-        "free": 983350,
-        "n": 6,
+        "free": 987350,
+        "n": 7,
         "open": 2,
-        "won": 5,
-        "staked": 24000,
+        "won": 6,
+        "staked": 34000,
         "drawdown": 0.0009970885015754272,
-        "brier": 0.33023166164408835,
+        "brier": 0.3584586924194257,
         "errors": [
           {
             "name": "Chelsea – Aston Villa",
@@ -4152,11 +4019,11 @@
             "book": "ESPN · DraftKings"
           },
           {
-            "name": "Braga – Académico de Viseu",
+            "name": "Mansfield Town – Leyton Orient",
             "side": 0,
             "stake": 10000,
-            "od": 1.4,
-            "book": "ESPN · DraftKings"
+            "od": 1.326,
+            "book": "FORMA LIVE · kurs modelowy"
           }
         ]
       },
@@ -4232,7 +4099,7 @@
       }
     },
     "quality": {
-      "total": 3,
+      "total": 2,
       "kurs": 2,
       "dynamika": 2
     },
@@ -4756,53 +4623,58 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 19,
+      "n": 20,
       "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.59231
+      "brier": 0.58909
     },
     "live": {
-      "n": 19,
+      "n": 20,
       "misses": 9,
       "confidentMisses": 0,
-      "brier": 0.52061
+      "brier": 0.5003
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 19,
-        "base": 0.592315,
-        "candidate": 0.567736
+        "n": 20,
+        "base": 0.58909,
+        "candidate": 0.565592
       }
     }
   },
   "memory": {
-    "decisions": 36,
-    "live": 3,
+    "decisions": 38,
+    "live": 5,
     "skipped": 13,
     "day": "2026-12-22"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 19,
+        "n": 20,
         "miss": 9,
-        "confidence": 0.46591473768662867
+        "confidence": 0.4629943484566417
       },
       "live": {
-        "n": 19,
+        "n": 20,
         "miss": 9,
-        "confidence": 0.5378666105263159
+        "confidence": 0.547715385
       },
       "ticket": {
-        "n": 6,
+        "n": 7,
         "miss": 1,
-        "confidence": 0.5980221333333333
+        "confidence": 0.5708056857142857
       },
       "leading": {
-        "n": 7,
+        "n": 8,
         "miss": 2,
-        "confidence": 0.7368161714285714
+        "confidence": 0.7365694125
+      },
+      "late": {
+        "n": 1,
+        "miss": 0,
+        "confidence": 0.7348421
       },
       "early": {
         "n": 19,
@@ -4820,11 +4692,41 @@
         "confidence": 0.8725288
       }
     },
-    "pairs": 19,
-    "better": 10,
+    "pairs": 20,
+    "better": 11,
     "worse": 9,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2026-12-22",
+        "home": "Braga",
+        "away": "Académico de Viseu",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.40750695308688917,
+          "error": 0.527821
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.7348421,
+          "error": 0.114547,
+          "minute": 45
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.407507,
+          "error": 0.527821
+        },
+        "notes": [
+          "Różnica względem progu +0.8 p.p.",
+          "Forma z 5 meczów · różnica pkt/mecz +1.20",
+          "Dwa zbliżone typy",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ],
+        "reason": "Kupon demo"
+      },
       {
         "date": "2026-12-21",
         "home": "Rio Ave",
@@ -5310,19 +5212,19 @@
   },
   "dashboard": {
     "account": {
-      "equity": 1003350,
+      "equity": 1007350,
       "held": 20000,
-      "cash": 983350,
+      "cash": 987350,
       "reserve": 0,
-      "available": 983350
+      "available": 987350
     },
     "drawdown": 0,
     "groups": {
       "Single": {
-        "n": 6,
-        "won": 5,
-        "net": 3350,
-        "staked": 24000
+        "n": 7,
+        "won": 6,
+        "net": 7350,
+        "staked": 34000
       },
       "LIVE": {
         "n": 2,
@@ -5343,16 +5245,16 @@
         "staked": 21000
       },
       "Przed meczem": {
-        "n": 4,
-        "won": 3,
-        "net": 430,
-        "staked": 4000
+        "n": 5,
+        "won": 4,
+        "net": 4430,
+        "staked": 14000
       },
       "Pozostałe kursy": {
-        "n": 4,
-        "won": 3,
-        "net": 430,
-        "staked": 4000
+        "n": 5,
+        "won": 4,
+        "net": 4430,
+        "staked": 14000
       },
       "Kurs ≥ 2,00": {
         "n": 1,
@@ -5361,25 +5263,25 @@
         "staked": 1000
       },
       "Kurs 1,30–1,99": {
-        "n": 2,
-        "won": 2,
-        "net": 1320,
-        "staked": 2000
+        "n": 3,
+        "won": 3,
+        "net": 5320,
+        "staked": 12000
       }
     },
     "days": {
       "2026-12-22": {
-        "placed": 2,
-        "staked": 20000,
-        "won": 1,
+        "placed": 3,
+        "staked": 30000,
+        "won": 2,
         "lost": 0,
         "refund": 0,
-        "net": 410,
-        "turnover": 1000,
-        "returned": 1410,
-        "forecasts": 0,
-        "hits": 0,
-        "equity": 1003350
+        "net": 4410,
+        "turnover": 11000,
+        "returned": 15410,
+        "forecasts": 1,
+        "hits": 1,
+        "equity": 1007350
       },
       "2026-12-21": {
         "placed": 4,
@@ -5411,7 +5313,7 @@
     "issues": []
   },
   "awaitingResults": 0,
-  "todayCount": 2,
+  "todayCount": 3,
   "experimentStart": "2026-12-21T23:45:00+01:00",
   "target": [
     20,
@@ -5419,10 +5321,10 @@
   ],
   "periods": [
     {
-      "n": 2,
-      "net": 0,
-      "closed": 0,
-      "stake": 0
+      "n": 3,
+      "net": 4000,
+      "closed": 1,
+      "stake": 10000
     },
     {
       "n": 0,
