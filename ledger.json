@@ -159,7 +159,8 @@
       "result": "1:5",
       "closed": "2026-12-20",
       "ret": 11450,
-      "settledAt": "2026-12-20T19:45:17+01:00"
+      "settledAt": "2026-12-20T19:45:17+01:00",
+      "category": "Modelowa"
     },
     {
       "fixture": "2026-12-20",
@@ -319,7 +320,8 @@
       "result": "1:0",
       "closed": "2026-12-20",
       "ret": 11470,
-      "settledAt": "2026-12-20T22:21:57+01:00"
+      "settledAt": "2026-12-20T22:21:57+01:00",
+      "category": "Modelowa"
     },
     {
       "fixture": "2026-12-21",
@@ -431,7 +433,8 @@
       "result": "0:2",
       "closed": "2026-12-21",
       "ret": 0,
-      "settledAt": "2026-12-21T23:30:13+01:00"
+      "settledAt": "2026-12-21T23:30:13+01:00",
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-21",
@@ -543,7 +546,8 @@
       "result": "2:1",
       "closed": "2026-12-21",
       "ret": 1910,
-      "settledAt": "2026-12-21T23:30:13+01:00"
+      "settledAt": "2026-12-21T23:30:13+01:00",
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-21",
@@ -655,7 +659,8 @@
       "result": "3:4",
       "closed": "2026-12-22",
       "ret": 1410,
-      "settledAt": "2026-12-22T00:08:36+01:00"
+      "settledAt": "2026-12-22T00:08:36+01:00",
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-21",
@@ -767,7 +772,8 @@
       "result": "2:5",
       "closed": "2026-12-21",
       "ret": 1110,
-      "settledAt": "2026-12-21T21:45:03+01:00"
+      "settledAt": "2026-12-21T21:45:03+01:00",
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-22",
@@ -878,7 +884,8 @@
       "result": "3:1",
       "closed": "2026-12-23",
       "ret": 11800,
-      "settledAt": "2026-12-23T00:10:11+01:00"
+      "settledAt": "2026-12-23T00:10:11+01:00",
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-22",
@@ -989,7 +996,8 @@
       "result": "3:2",
       "closed": "2026-12-22",
       "ret": 14000,
-      "settledAt": "2026-12-22T21:56:17+01:00"
+      "settledAt": "2026-12-22T21:56:17+01:00",
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-22",
@@ -1152,7 +1160,8 @@
       "result": "1:1",
       "closed": "2026-12-22",
       "ret": 0,
-      "settledAt": "2026-12-22T23:00:36+01:00"
+      "settledAt": "2026-12-22T23:00:36+01:00",
+      "category": "Modelowa"
     },
     {
       "fixture": "2026-12-23",
@@ -1258,7 +1267,8 @@
       "control": true,
       "quoted": "2026-12-23T09:44:11+01:00",
       "reason": "Kupon demo",
-      "od": 1.87
+      "od": 1.87,
+      "category": "Kontrolna"
     },
     {
       "fixture": "2026-12-23",
@@ -1364,7 +1374,8 @@
       "control": true,
       "quoted": "2026-12-23T09:44:11+01:00",
       "reason": "Kupon demo",
-      "od": 1.69
+      "od": 1.69,
+      "category": "Kontrolna"
     }
   ],
   "started": "2026-12-20T15:03:30+01:00",
@@ -3490,299 +3501,99 @@
           1.25
         ]
       }
-    }
-  ],
-  "updated": "2026-12-23T09:44:11+01:00",
-  "paused": false,
-  "reasons": {
-    "Mniej niż 8 meczów historii": 1
-  },
-  "events": [
+    },
     {
-      "name": "Olympiacos – AEK Athens",
-      "league": "gr.1",
-      "ctx": {
-        "home": "Olympiacos",
-        "away": "AEK Athens",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Olympiacos – AEK Athens",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.87,
-            3.65,
-            4.0
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Olympiacos",
-      "away": "AEK Athens",
-      "action": "demo",
-      "reason": "Kupon demo",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 13,
-                "gf": 15,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 28,
-                "gf": 27,
-                "ga": 6
-              },
-              {
-                "n": 14,
-                "points": 35,
-                "gf": 30,
-                "ga": 8
-              },
-              {
-                "n": 14,
-                "points": 35,
-                "gf": 30,
-                "ga": 8
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 16,
-              "gf": 18,
-              "ga": 4
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.31,
-            "clean": 6
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 13,
-                "gf": 11,
-                "ga": 2
-              },
-              {
-                "n": 10,
-                "points": 25,
-                "gf": 23,
-                "ga": 6
-              },
-              {
-                "n": 14,
-                "points": 33,
-                "gf": 34,
-                "ga": 8
-              },
-              {
-                "n": 14,
-                "points": 33,
-                "gf": 34,
-                "ga": 8
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 12,
-              "gf": 8,
-              "ga": 5
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.22,
-            "clean": 6
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
+      "league": "sc.2",
+      "fixture": "2026-12-23",
+      "at": "2026-12-23T09:48:34+01:00",
+      "home": "Arbroath",
+      "away": "Inverness Caledonian Thistle",
+      "side": 0,
+      "p": [
+        0.3882370570013716,
+        0.2572429909644531,
+        0.35451995203417447
+      ],
+      "kick": "20:30",
       "metrics": {
         "form": [
           {
             "last": [
               "W",
+              "P",
               "W",
-              "W",
-              "W",
-              "R"
+              "P",
+              "W"
             ],
-            "gf": 27,
-            "ga": 6,
+            "gf": 12,
+            "ga": 17,
             "n": 10
           },
           {
             "last": [
+              "P",
+              "W",
+              "W",
               "R",
-              "W",
-              "W",
-              "W",
-              "W"
+              "P"
             ],
-            "gf": 23,
-            "ga": 6,
+            "gf": 15,
+            "ga": 14,
             "n": 10
           }
         ],
         "rates": [
-          1.6500000000000001,
-          1.23
+          1.3933333333333333,
+          1.32
         ],
-        "over": 0.5493950317778419,
-        "both": 0.5717922765325203,
+        "over": 0.5096360316656197,
+        "both": 0.5509336488002964,
         "score": "1:1",
-        "exact": 0.11392550117187439,
+        "exact": 0.12196725903076082,
         "models": {
           "elo": [
-            0.4498114447901103,
-            0.25505038393391166,
-            0.29513817127597797
+            0.39798711320857416,
+            0.258735120170177,
+            0.3432777666212488
           ],
           "dc": [
-            0.4629398039933889,
-            0.2609213234091228,
-            0.27613887259748826
+            0.37847967627891105,
+            0.27675775240937506,
+            0.3447625713117139
           ],
           "calibrated": [
-            0.4974991841740377,
-            0.2274417523008364,
-            0.27505906352512594
+            0.39764567744638707,
+            0.24501806526414918,
+            0.3573362572894637
           ],
           "temperature": 0.85,
-          "samples": 47
+          "samples": 53
         },
         "poisson": [
-          0.47205384408713896,
-          0.24269324322162295,
-          0.28525291269123826
+          0.3882370570013716,
+          0.2572429909644531,
+          0.35451995203417447
         ],
         "ensemble": [
-          0.47161237099348097,
-          0.24775893016062175,
-          0.2806286988458973
+          0.3863016398976298,
+          0.25862714603052656,
+          0.35507121407184355
         ],
         "blendVersion": "1.0",
         "blendActive": false,
         "venuePoints": [
-          2.29,
-          1.71
-        ]
-      },
-      "p": [
-        0.4720538,
-        0.2426932,
-        0.2852529
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.57"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "players": [
-          {
-            "team": "Olympiacos",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "AEK Athens",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.11726,
-        "reason": "Kupon demo",
-        "side": 0,
-        "p": [
-          0.4720538,
-          0.2426932,
-          0.2852529
-        ],
-        "models": {
-          "Poisson": [
-            0.47205384408713896,
-            0.24269324322162295,
-            0.28525291269123826
-          ],
-          "elo": [
-            0.4498114447901103,
-            0.25505038393391166,
-            0.29513817127597797
-          ],
-          "dc": [
-            0.4629398039933889,
-            0.2609213234091228,
-            0.27613887259748826
-          ],
-          "calibrated": [
-            0.4974991841740377,
-            0.2274417523008364,
-            0.27505906352512594
-          ],
-          "Ensemble": [
-            0.47161237099348097,
-            0.24775893016062175,
-            0.2806286988458973
-          ],
-          "Rynek": [
-            0.5050942,
-            0.2587743,
-            0.2361315
-          ],
-          "Forma": [
-            0.4822915,
-            0.2414238,
-            0.2762847
-          ]
-        }
-      },
-      "ticketAt": "2026-12-23T09:44:11+01:00",
-      "stake": 10000,
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.49980429219460704,
-        0.2456319745888796,
-        0.2545637332165134
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +7.2 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +0.57"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
+          1.62,
+          1.25
         ]
       }
-    },
+    }
+  ],
+  "updated": "2026-12-23T09:48:34+01:00",
+  "paused": false,
+  "reasons": {
+    "Prognoza poniżej 40%": 1
+  },
+  "events": [
     {
       "name": "Arbroath – Inverness Caledonian Thistle",
       "league": "sc.2",
@@ -3805,7 +3616,7 @@
       "home": "Arbroath",
       "away": "Inverness Caledonian Thistle",
       "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
+      "reason": "Prognoza poniżej 40%",
       "profile": {
         "teams": [
           {
@@ -3846,12 +3657,49 @@
             "opposition": 1.36,
             "clean": 1
           },
-          null
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 8,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 14,
+                "gf": 15,
+                "ga": 14
+              },
+              {
+                "n": 19,
+                "points": 27,
+                "gf": 26,
+                "ga": 23
+              },
+              {
+                "n": 19,
+                "points": 27,
+                "gf": 26,
+                "ga": 23
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 11,
+              "gf": 15,
+              "ga": 19
+            },
+            "gap": 4,
+            "load": 2,
+            "opposition": 1.3,
+            "clean": 4
+          }
         ],
         "h2h": [
           0,
-          0,
-          0
+          1,
+          1
         ]
       },
       "metrics": {
@@ -3867,21 +3715,165 @@
             "gf": 12,
             "ga": 17,
             "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "W",
+              "R",
+              "P"
+            ],
+            "gf": 15,
+            "ga": 14,
+            "n": 10
           }
+        ],
+        "rates": [
+          1.3933333333333333,
+          1.32
+        ],
+        "over": 0.5096360316656197,
+        "both": 0.5509336488002964,
+        "score": "1:1",
+        "exact": 0.12196725903076082,
+        "models": {
+          "elo": [
+            0.39798711320857416,
+            0.258735120170177,
+            0.3432777666212488
+          ],
+          "dc": [
+            0.37847967627891105,
+            0.27675775240937506,
+            0.3447625713117139
+          ],
+          "calibrated": [
+            0.39764567744638707,
+            0.24501806526414918,
+            0.3573362572894637
+          ],
+          "temperature": 0.85,
+          "samples": 53
+        },
+        "poisson": [
+          0.3882370570013716,
+          0.2572429909644531,
+          0.35451995203417447
+        ],
+        "ensemble": [
+          0.3863016398976298,
+          0.25862714603052656,
+          0.35507121407184355
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.62,
+          1.25
         ]
       },
+      "p": [
+        0.3882371,
+        0.257243,
+        0.35452
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [],
+        "blocked": false
+      },
       "threshold": 0.4,
+      "lab": {
+        "odds": [
+          4.0,
+          3.65,
+          1.87
+        ],
+        "quoted": "2026-12-23T09:48:34+01:00",
+        "players": [
+          {
+            "team": "Arbroath",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Inverness Caledonian Thistle",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.55295,
+        "reason": "Prognoza poniżej 40%",
+        "side": 0,
+        "p": [
+          0.3882371,
+          0.257243,
+          0.35452
+        ],
+        "models": {
+          "Poisson": [
+            0.3882370570013716,
+            0.2572429909644531,
+            0.35451995203417447
+          ],
+          "elo": [
+            0.39798711320857416,
+            0.258735120170177,
+            0.3432777666212488
+          ],
+          "dc": [
+            0.37847967627891105,
+            0.27675775240937506,
+            0.3447625713117139
+          ],
+          "calibrated": [
+            0.39764567744638707,
+            0.24501806526414918,
+            0.3573362572894637
+          ],
+          "Ensemble": [
+            0.3863016398976298,
+            0.25862714603052656,
+            0.35507121407184355
+          ],
+          "Rynek": [
+            0.2361315,
+            0.2587743,
+            0.5050942
+          ],
+          "Forma": [
+            0.4024667,
+            0.2567794,
+            0.340754
+          ]
+        }
+      },
       "coverage": {
         "missing": [
-          "prognoza",
           "składy",
           "pogoda"
         ],
         "n": 4
       },
+      "shadow094": [
+        0.35688208409572597,
+        0.26059082143613954,
+        0.38252709446813454
+      ],
       "explanation": {
         "support": [],
         "risks": [
+          "Różnica względem progu -1.2 p.p.",
+          "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
         ]
@@ -3908,7 +3900,7 @@
       "prices": {},
       "home": "Ayr United",
       "away": "Greenock Morton",
-      "action": "demo",
+      "action": "held",
       "reason": "Kupon demo",
       "profile": {
         "teams": [
@@ -4080,6 +4072,12 @@
       },
       "threshold": 0.4,
       "lab": {
+        "odds": [
+          1.69,
+          3.7,
+          5.0
+        ],
+        "quoted": "2026-12-23T09:48:34+01:00",
         "players": [
           {
             "team": "Ayr United",
@@ -4170,38 +4168,329 @@
           "Brak pogody"
         ]
       }
+    },
+    {
+      "name": "Olympiacos – AEK Athens",
+      "league": "gr.1",
+      "ctx": {
+        "home": "Olympiacos",
+        "away": "AEK Athens",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Olympiacos – AEK Athens",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.87,
+            3.65,
+            4.0
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Olympiacos",
+      "away": "AEK Athens",
+      "action": "held",
+      "reason": "Kupon demo",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 13,
+                "gf": 15,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 28,
+                "gf": 27,
+                "ga": 6
+              },
+              {
+                "n": 14,
+                "points": 35,
+                "gf": 30,
+                "ga": 8
+              },
+              {
+                "n": 14,
+                "points": 35,
+                "gf": 30,
+                "ga": 8
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 16,
+              "gf": 18,
+              "ga": 4
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.31,
+            "clean": 6
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 13,
+                "gf": 11,
+                "ga": 2
+              },
+              {
+                "n": 10,
+                "points": 25,
+                "gf": 23,
+                "ga": 6
+              },
+              {
+                "n": 14,
+                "points": 33,
+                "gf": 34,
+                "ga": 8
+              },
+              {
+                "n": 14,
+                "points": 33,
+                "gf": 34,
+                "ga": 8
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 12,
+              "gf": 8,
+              "ga": 5
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.22,
+            "clean": 6
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "R"
+            ],
+            "gf": 27,
+            "ga": 6,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 23,
+            "ga": 6,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.6500000000000001,
+          1.23
+        ],
+        "over": 0.5493950317778419,
+        "both": 0.5717922765325203,
+        "score": "1:1",
+        "exact": 0.11392550117187439,
+        "models": {
+          "elo": [
+            0.4498114447901103,
+            0.25505038393391166,
+            0.29513817127597797
+          ],
+          "dc": [
+            0.4629398039933889,
+            0.2609213234091228,
+            0.27613887259748826
+          ],
+          "calibrated": [
+            0.4974991841740377,
+            0.2274417523008364,
+            0.27505906352512594
+          ],
+          "temperature": 0.85,
+          "samples": 47
+        },
+        "poisson": [
+          0.47205384408713896,
+          0.24269324322162295,
+          0.28525291269123826
+        ],
+        "ensemble": [
+          0.47161237099348097,
+          0.24775893016062175,
+          0.2806286988458973
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          2.29,
+          1.71
+        ]
+      },
+      "p": [
+        0.4720538,
+        0.2426932,
+        0.2852529
+      ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +0.57"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          1.87,
+          3.65,
+          4.0
+        ],
+        "quoted": "2026-12-23T09:48:34+01:00",
+        "players": [
+          {
+            "team": "Olympiacos",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "AEK Athens",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.11726,
+        "reason": "Kupon demo",
+        "side": 0,
+        "p": [
+          0.4720538,
+          0.2426932,
+          0.2852529
+        ],
+        "models": {
+          "Poisson": [
+            0.47205384408713896,
+            0.24269324322162295,
+            0.28525291269123826
+          ],
+          "elo": [
+            0.4498114447901103,
+            0.25505038393391166,
+            0.29513817127597797
+          ],
+          "dc": [
+            0.4629398039933889,
+            0.2609213234091228,
+            0.27613887259748826
+          ],
+          "calibrated": [
+            0.4974991841740377,
+            0.2274417523008364,
+            0.27505906352512594
+          ],
+          "Ensemble": [
+            0.47161237099348097,
+            0.24775893016062175,
+            0.2806286988458973
+          ],
+          "Rynek": [
+            0.5050942,
+            0.2587743,
+            0.2361315
+          ],
+          "Forma": [
+            0.4822915,
+            0.2414238,
+            0.2762847
+          ]
+        }
+      },
+      "ticketAt": "2026-12-23T09:44:11+01:00",
+      "stake": 10000,
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.49980429219460704,
+        0.2456319745888796,
+        0.2545637332165134
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +7.2 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +0.57"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
     }
   ],
   "leagues": [
-    "de.1",
     "fr.1",
-    "en.1",
-    "pt.1",
+    "de.1",
+    "nl.1",
     "es.1",
+    "it.1",
+    "en.1",
+    "de.2",
+    "it.2",
+    "en.4",
     "es.2",
     "fr.2",
-    "de.2",
+    "pt.1",
     "en.3",
     "tr.1",
-    "sc.1",
     "be.1",
-    "it.2",
-    "nl.1",
-    "en.4",
-    "en.5",
+    "sc.1",
     "sc.3",
-    "en.2",
-    "at.1",
-    "us.1",
-    "ch.1",
-    "dk.1",
-    "mx.1",
-    "br.1",
+    "en.5",
     "sc.4",
+    "br.1",
+    "dk.1",
+    "us.1",
+    "at.1",
+    "mx.1",
+    "en.2",
+    "ch.1",
     "ar.1",
-    "it.1",
-    "gr.1",
-    "sc.2"
+    "sc.2",
+    "gr.1"
   ],
   "cap": 50000,
   "minimum": 10000,
@@ -4212,7 +4501,7 @@
       "held": 20000,
       "free": 979150
     },
-    "samples": 54,
+    "samples": 55,
     "finished": 52,
     "trials": 11,
     "stats": {
@@ -4476,7 +4765,8 @@
       }
     ],
     "reasons": {
-      "Kupon demo": 2
+      "Kupon demo": 2,
+      "Prognoza poniżej 40%": 1
     },
     "segments": [
       {
@@ -4669,8 +4959,7 @@
     "quality": {
       "total": 3,
       "składy": 3,
-      "pogoda": 3,
-      "prognoza": 1
+      "pogoda": 3
     },
     "history": [
       {
@@ -5213,9 +5502,9 @@
     }
   },
   "memory": {
-    "decisions": 9,
+    "decisions": 12,
     "live": 0,
-    "skipped": 7,
+    "skipped": 8,
     "day": "2026-12-23"
   },
   "review": {
@@ -8137,7 +8426,7 @@
         ]
       ]
     },
-    "updated": "2026-12-23T09:44:12+01:00",
+    "updated": "2026-12-23T09:48:35+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -8225,7 +8514,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Główna"
       },
       {
         "id": "401910173",
@@ -8309,7 +8599,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Główna"
       },
       {
         "id": "401910174",
@@ -8385,7 +8676,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Główna"
       },
       {
         "id": "401910175",
@@ -8461,7 +8753,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910176",
@@ -8537,7 +8830,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Główna"
       },
       {
         "id": "401910177",
@@ -8600,7 +8894,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910178",
@@ -8680,7 +8975,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910180",
@@ -8780,7 +9076,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910181",
@@ -8872,7 +9169,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910182",
@@ -8960,7 +9258,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910184",
@@ -9020,7 +9319,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Główna"
       },
       {
         "id": "401910185",
@@ -9112,7 +9412,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       },
       {
         "id": "401910186",
@@ -9208,7 +9509,8 @@
               "Out"
             ]
           ]
-        ]
+        ],
+        "category": "Kontrolna"
       }
     ],
     "events": [
@@ -9311,12 +9613,17 @@
             0.40612689706585725
           ]
         },
+        "rawP": [
+          0.59125,
+          0.40875
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.82645,
           2.02
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9414,12 +9721,17 @@
             0.38520813050778047
           ]
         },
+        "rawP": [
+          0.62707,
+          0.37293
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.64935,
           2.29
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9509,12 +9821,17 @@
             0.4850044983805899
           ]
         },
+        "rawP": [
+          0.54706,
+          0.45294
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           3.58,
           1.31348
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9604,12 +9921,17 @@
             0.1846733863969171
           ]
         },
+        "rawP": [
+          0.75842,
+          0.24158
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.24213,
           4.24
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9699,12 +10021,17 @@
             0.5
           ]
         },
+        "rawP": [
+          0.51769,
+          0.48231
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           4.98,
           1.19084
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9781,12 +10108,17 @@
             0.33001327894267574
           ]
         },
+        "rawP": [
+          0.65421,
+          0.34579
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.28986,
           3.76
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9880,12 +10212,17 @@
             0.44522076489278517
           ]
         },
+        "rawP": [
+          0.56455,
+          0.43545
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.32895,
           3.47
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9979,12 +10316,17 @@
             0.6592603884513855
           ]
         },
+        "rawP": [
+          0.42344,
+          0.57656
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           3.06,
           1.4
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -10098,12 +10440,17 @@
             0.34031854466685807
           ]
         },
+        "rawP": [
+          0.62514,
+          0.37486
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.37879,
           3.17
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10209,12 +10556,17 @@
             0.6404919537233387
           ]
         },
+        "rawP": [
+          0.40972,
+          0.59028
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           4.48,
           1.22272
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10316,12 +10668,17 @@
             0.4686349884327832
           ]
         },
+        "rawP": [
+          0.5169,
+          0.4831
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.88496,
           1.95238
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10431,12 +10788,17 @@
             0.5513804891835786
           ]
         },
+        "rawP": [
+          0.50739,
+          0.49261
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.67568,
           2.25
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -10510,12 +10872,17 @@
             0.32245770467253065
           ]
         },
+        "rawP": [
+          0.6773,
+          0.3227
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           1.54054,
           2.55
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10621,12 +10988,17 @@
             0.6208423256798017
           ]
         },
+        "rawP": [
+          0.41438,
+          0.58562
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          2.86,
-          1.44643
+          2.8,
+          1.46083
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10736,12 +11108,17 @@
             0.5355648379838539
           ]
         },
+        "rawP": [
+          0.45945,
+          0.54055
+        ],
+        "power": 1.0,
         "book": "Draft Kings",
         "odds": [
           2.51,
           1.55249
         ],
-        "quoted": "2026-12-23T09:44:12+01:00",
+        "quoted": "2026-12-23T09:48:35+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -10761,45 +11138,11 @@
     "held": 180000,
     "free": 819150,
     "closed": 9,
-    "updated": "2026-12-23T09:44:22+01:00"
+    "updated": "2026-12-23T09:48:44+01:00"
   },
   "cs2": {
-    "updated": "2026-12-23T09:44:21.954667+01:00",
+    "updated": "2026-12-23T09:48:43.020055+01:00",
     "events": [
-      {
-        "id": "326b4fa0-df45-455b-aaba-3297acd20340",
-        "slug": "elimai-esports-vs-alienn-academy-2026-12-23-lg-ultragear-1000hz-cup",
-        "kick": "2026-12-23T09:15:00+01:00",
-        "teams": [
-          "Elimai Esports",
-          "alienn academy"
-        ],
-        "ids": [
-          "d6e91553-dbf6-46af-b3ba-a553548c7b50",
-          "bcd3ac81-4763-4c6f-bcfb-5af831e2293b"
-        ],
-        "event": "LG UltraGear 1000Hz Cup (Group Stage)",
-        "bo": 3,
-        "state": "upcoming",
-        "reason": "Brak potwierdzonego rynku LIVE"
-      },
-      {
-        "id": "f6418f57-1fc7-44dd-9e72-603997d69722",
-        "slug": "luntiki-vs-dnk-2026-12-23-lg-ultragear-1000hz-cup",
-        "kick": "2026-12-23T09:15:00+01:00",
-        "teams": [
-          "LUNTIKI",
-          "DNK"
-        ],
-        "ids": [
-          "b199a802-9898-43b1-a098-0f12c04d668e",
-          "d8c17965-21a0-49f4-ab33-8b4830be63bd"
-        ],
-        "event": "LG UltraGear 1000Hz Cup (Group Stage)",
-        "bo": 3,
-        "state": "upcoming",
-        "reason": "Brak potwierdzonego rynku LIVE"
-      },
       {
         "id": "4fae32b9-3984-4018-a85f-42e9021f93ce",
         "slug": "depo-vs-young27-2026-12-23-2026-myskill-lg-ultragear-1000-hz-cuplg",
@@ -10815,7 +11158,7 @@
         "event": "2026 MySkill LG UltraGear 1000 Hz CupLG",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Brak kursów"
+        "reason": "Brak potwierdzonego rynku LIVE"
       },
       {
         "id": "2077af29-17d6-43ae-9d65-e8f53741675a",
@@ -10835,7 +11178,7 @@
         "reason": "Kupon zapisany",
         "books": 12,
         "n": [
-          9,
+          10,
           6
         ],
         "wins": [
@@ -10858,6 +11201,11 @@
           0.42708
         ],
         "side": 0,
+        "rawP": [
+          0.57292,
+          0.42708
+        ],
+        "power": 1.0,
         "edge": 0.07995,
         "tracking": {
           "first": 1.882,
@@ -10911,6 +11259,11 @@
           0.59064
         ],
         "side": 1,
+        "rawP": [
+          0.40936,
+          0.59064
+        ],
+        "power": 1.0,
         "edge": -0.0727,
         "tracking": {
           "first": 1.57,
@@ -10990,6 +11343,11 @@
           0.59064
         ],
         "side": 1,
+        "rawP": [
+          0.40936,
+          0.59064
+        ],
+        "power": 1.0,
         "edge": -0.05498,
         "tracking": {
           "first": 1.6,
@@ -11066,7 +11424,8 @@
         "stake": 10000,
         "phase": "pre",
         "control": false,
-        "at": "2026-12-23T08:50:39.110306+01:00"
+        "at": "2026-12-23T08:50:39.110306+01:00",
+        "category": "Główna"
       },
       {
         "id": "a09eeb4b-eb7c-48e4-be0e-6573e95c350c",
@@ -11113,7 +11472,8 @@
         "stake": 10000,
         "phase": "pre",
         "control": true,
-        "at": "2026-12-23T08:50:39.890531+01:00"
+        "at": "2026-12-23T08:50:39.890531+01:00",
+        "category": "Kontrolna"
       },
       {
         "id": "2bd0baab-4cd8-43a1-a5f9-cb3a115733d3",
@@ -11160,7 +11520,8 @@
         "stake": 10000,
         "phase": "pre",
         "control": true,
-        "at": "2026-12-23T08:50:41.649521+01:00"
+        "at": "2026-12-23T08:50:41.649521+01:00",
+        "category": "Kontrolna"
       }
     ],
     "tracks": {
@@ -11190,12 +11551,418 @@
       }
     },
     "history": {
+      "10d8ae66-e9b8-4449-905a-2dde1782d893": [
+        "2026-12-05T02:00:00.000Z",
+        "dc11ec55-5a89-405a-8f9d-19e2ceeb34a1",
+        "fa5895f0-ff45-4572-90f2-9655b8bc56c2",
+        0,
+        2
+      ],
+      "1f05d489-7f60-446d-ae40-617b3b57d87f": [
+        "2026-12-05T06:00:00.000Z",
+        "774295fb-f4c4-447e-ac69-dbd137c4dbf1",
+        "5a81a2b7-ac4c-4ade-9ce7-1aa31f75f01d",
+        0,
+        2
+      ],
+      "62b98cbb-4648-48f1-8e2e-744093b274d2": [
+        "2026-12-05T06:00:00.000Z",
+        "4cda00a7-7682-43fb-b919-b31399f8392c",
+        "2c4e11fb-80d1-44b0-82f6-089f4f803247",
+        0,
+        2
+      ],
+      "1c057970-ffe0-425a-bbf1-3e787c4936cd": [
+        "2026-12-05T08:30:00.000Z",
+        "48755967-33db-4799-8b1f-838c97378e39",
+        "7560f0d3-9dc5-4fd2-b9e2-1256e823ab60",
+        2,
+        0
+      ],
+      "b4013b4c-1eee-45aa-b1e4-b3cf48e80937": [
+        "2026-12-05T08:30:00.000Z",
+        "b6aeb0e7-7131-49dc-8938-0731d86f3d26",
+        "37277ad0-4296-4412-8387-8c1292578854",
+        2,
+        1
+      ],
+      "39fb8d43-531f-42f4-b692-cd8ede6f3ef7": [
+        "2026-12-05T09:00:00.000Z",
+        "4a6fbde8-0d3d-45fe-ac27-773245ba82a2",
+        "cebdda1d-fd2f-4a6f-84c3-c5567add52b2",
+        1,
+        2
+      ],
+      "9fdb7b55-247d-454a-9361-d2016b2e4c06": [
+        "2026-12-05T09:00:00.000Z",
+        "e55e7aeb-ff34-407d-ab1f-272c14107c10",
+        "02e7b6a4-9ba5-4278-bbfd-38031c1e3928",
+        2,
+        0
+      ],
+      "c53c9c4c-592a-4989-9105-69523fd37713": [
+        "2026-12-05T09:00:00.000Z",
+        "ffd403f2-50ab-432f-91d7-fe30161bff8e",
+        "cbc10c13-55c1-4fb4-bd02-0c23131242c9",
+        2,
+        0
+      ],
+      "c0829596-de2a-4fb3-9c88-6efe111c8624": [
+        "2026-12-05T09:10:00.000Z",
+        "b914af9e-562f-4166-8d00-803e4d599bd8",
+        "09afafdb-0891-4a38-a708-2a4d5a6bd737",
+        2,
+        0
+      ],
+      "39309fc4-615d-4097-be63-1e8df601b080": [
+        "2026-12-05T10:00:00.000Z",
+        "35036eff-fe0e-4f63-b51d-056e929bf3f5",
+        "045ba9df-8b4c-42a9-830d-c95fe3e22818",
+        0,
+        2
+      ],
+      "23f6a50b-0a30-4c09-94c5-2e7c7e0f0c77": [
+        "2026-12-05T11:00:00.000Z",
+        "fe606523-21da-4b0f-b8e6-058efacc4482",
+        "f4f22edf-e113-4401-a682-1ea5f15839cb",
+        2,
+        0
+      ],
+      "415a64b4-d892-4136-93dc-836862b74488": [
+        "2026-12-05T11:00:00.000Z",
+        "947059ab-0a57-4a44-a66b-bc375967ccf4",
+        "20f737c1-cae9-49df-83f8-e62b8e57c7bf",
+        2,
+        1
+      ],
+      "ef744112-0ecf-4dce-a9d6-cca81a998415": [
+        "2026-12-05T11:00:00.000Z",
+        "d3534f48-8757-4cf8-b873-402659994175",
+        "5a7779b2-a399-4a46-a755-80e832b6a47f",
+        0,
+        2
+      ],
+      "fca027f2-834e-427e-b201-0c1191f848ef": [
+        "2026-12-05T11:30:00.000Z",
+        "c2dc50bf-ed5e-4042-b510-8a034a0c79cf",
+        "bc99a1f4-17df-40c2-9f3a-cfc8b0c950f8",
+        2,
+        1
+      ],
+      "433df0c2-64b0-49d0-b64c-afdbc3ecf4ce": [
+        "2026-12-05T11:50:00.000Z",
+        "ac6c44d2-dd62-44d5-9a7f-2bbe11f5125f",
+        "1b06f45a-ce49-48a9-a547-87cea6fa7021",
+        0,
+        2
+      ],
+      "74dc50a7-aff9-404b-b24f-59182d1c61d3": [
+        "2026-12-05T12:00:00.000Z",
+        "b199a802-9898-43b1-a098-0f12c04d668e",
+        "c23b2ae7-fea6-434b-9358-5d8ce0f2e03b",
+        2,
+        1
+      ],
+      "b900bc91-4451-400c-98d7-d25640f59cb5": [
+        "2026-12-05T12:00:00.000Z",
+        "f8994108-6d8c-4226-a176-b57fbb4bfd86",
+        "3237cea0-f979-4549-8453-e11c6d55e975",
+        2,
+        1
+      ],
+      "c8a12df0-e05a-46f3-8404-fe83900f4b38": [
+        "2026-12-05T12:40:00.000Z",
+        "ffd403f2-50ab-432f-91d7-fe30161bff8e",
+        "cebdda1d-fd2f-4a6f-84c3-c5567add52b2",
+        2,
+        1
+      ],
+      "07d8a9c9-d2f9-480c-a7bb-91b7523bd1ca": [
+        "2026-12-05T14:00:00.000Z",
+        "8b963849-b6fc-4e9d-8015-d1092c86af7f",
+        "e4dc30e9-dadd-49c4-991b-078c92f59323",
+        2,
+        0
+      ],
+      "07e4fd42-1f2a-4c62-af4c-7ebe0d168f9b": [
+        "2026-12-05T14:00:00.000Z",
+        "e1db3ea9-2c49-41f0-ab55-6b2239122515",
+        "ae132cea-3db3-450a-8026-d834d38357e2",
+        2,
+        0
+      ],
+      "4bedcea4-c992-44d8-8f0c-11b2c97409e9": [
+        "2026-12-05T14:00:00.000Z",
+        "35019388-28f7-4ce7-b6a3-c7adb9c9c485",
+        "f028737f-213c-4921-a019-4debc9b1a736",
+        2,
+        0
+      ],
+      "e8fc7071-fb07-4370-88ae-2edd7f625dcf": [
+        "2026-12-05T14:00:00.000Z",
+        "b17d026a-2559-4423-af91-bb27cd151204",
+        "6c2e9518-976f-433b-882e-1784e37ca26d",
+        0,
+        2
+      ],
+      "dfccc933-b775-4c7a-9025-7483fddbd08c": [
+        "2026-12-05T15:00:00.000Z",
+        "bdd9cc1b-9ecb-43c1-aef6-bbe1dbc65b7d",
+        "4d3015a7-8cd8-454d-9b68-353468e8835c",
+        0,
+        2
+      ],
+      "f8edad64-5dea-4257-a572-df9344ca4d06": [
+        "2026-12-05T15:35:00.000Z",
+        "5451bca7-434f-49b6-a282-9630c120d39d",
+        "3d42499f-6309-4308-a14c-e2758fbdbdfd",
+        2,
+        1
+      ],
+      "88b6bf64-d39e-4ad6-b164-9d958e81e6bc": [
+        "2026-12-05T16:30:00.000Z",
+        "ffd403f2-50ab-432f-91d7-fe30161bff8e",
+        "3237cea0-f979-4549-8453-e11c6d55e975",
+        1,
+        2
+      ],
+      "3019e5d7-a88a-47db-a169-049b9a2d2b6e": [
+        "2026-12-05T18:00:00.000Z",
+        "5a7779b2-a399-4a46-a755-80e832b6a47f",
+        "e1db3ea9-2c49-41f0-ab55-6b2239122515",
+        2,
+        1
+      ],
+      "82669de5-8ee3-4cec-b61e-838a46f77fda": [
+        "2026-12-05T18:00:00.000Z",
+        "b17d026a-2559-4423-af91-bb27cd151204",
+        "f028737f-213c-4921-a019-4debc9b1a736",
+        2,
+        0
+      ],
+      "b2ecdef0-8e8f-4451-8d03-0df23de8fcf4": [
+        "2026-12-05T18:00:00.000Z",
+        "c23b2ae7-fea6-434b-9358-5d8ce0f2e03b",
+        "4ab15fda-e65f-4967-90fa-2b863abd8656",
+        1,
+        2
+      ],
+      "feefeb93-a4fd-4d16-b1bb-c309f505f8d8": [
+        "2026-12-05T18:00:00.000Z",
+        "6c2e9518-976f-433b-882e-1784e37ca26d",
+        "35019388-28f7-4ce7-b6a3-c7adb9c9c485",
+        2,
+        0
+      ],
+      "1670bac8-1063-4c42-bdb5-3983836e3f1b": [
+        "2026-12-05T18:25:00.000Z",
+        "eb0506c9-28c5-4c9b-9a3e-abbebb42f906",
+        "69d67949-0f69-4333-86b1-aa095ab0ed3e",
+        2,
+        1
+      ],
+      "4c6b499d-4114-4be1-855f-5eee4eec90f9": [
+        "2026-12-05T19:45:00.000Z",
+        "f8994108-6d8c-4226-a176-b57fbb4bfd86",
+        "3237cea0-f979-4549-8453-e11c6d55e975",
+        2,
+        0
+      ],
+      "372ce27f-8c68-4a72-ae00-c55d770e1282": [
+        "2026-12-05T21:00:00.000Z",
+        "cc9596ff-b053-440a-a3b4-2f1354db4e4a",
+        "220628f5-c041-4832-a619-238f0e7e8916",
+        1,
+        2
+      ],
+      "6d198fe6-32c0-4616-b194-03dd84812a1e": [
+        "2026-12-05T22:00:00.000Z",
+        "c9ebd138-1a82-4fa7-81e2-fe01dbab7ad6",
+        "938ac86d-5924-4198-8c58-c6d494878f27",
+        0,
+        2
+      ],
+      "a09c0849-e885-4133-95fc-052fea09f5df": [
+        "2026-12-05T22:00:00.000Z",
+        "d2eb6984-f578-4900-9534-139c21b3a285",
+        "bc460132-ad85-4fe5-b62b-58c86055fd86",
+        1,
+        2
+      ],
+      "c8c52ffc-814a-46a3-9b32-769f9fb27517": [
+        "2026-12-05T22:00:00.000Z",
+        "e01ff6d9-d5e3-4858-89ae-7077a5802ebf",
+        "4e7b60fe-841a-4c4c-abd0-2e00cf0b5ae8",
+        0,
+        2
+      ],
+      "d150d462-5943-4df9-a573-b123a2495deb": [
+        "2026-12-05T22:00:00.000Z",
+        "30ba0872-33c6-4036-bf4c-9df67e9c3eab",
+        "939459dd-e6fb-4318-8c97-545ed17d2bcc",
+        0,
+        2
+      ],
+      "5feeb36a-c6a2-4b36-849e-57e9c1e3b707": [
+        "2026-12-05T23:05:00.000Z",
+        "fa5895f0-ff45-4572-90f2-9655b8bc56c2",
+        "446a8ad2-63c7-4758-a0ad-351f888a1cc2",
+        1,
+        2
+      ],
+      "01c76e5c-a832-4fea-8c69-153de974c3f6": [
+        "2026-12-06T02:00:00.000Z",
+        "c417d701-68de-47a2-94c3-8bb1ca4ece18",
+        "dfe4881a-d3fd-4497-bf77-0b401927079b",
+        2,
+        0
+      ],
+      "03584dfd-372c-4d31-8318-3508021b2ef2": [
+        "2026-12-06T02:00:00.000Z",
+        "446a8ad2-63c7-4758-a0ad-351f888a1cc2",
+        "d4191693-8383-43cf-8a84-e71c5bc9f8c2",
+        2,
+        0
+      ],
+      "ccc69962-fd53-4f48-aea6-7c95e38132b4": [
+        "2026-12-06T02:00:00.000Z",
+        "8aab0f42-b4fb-4bdd-b621-9c0319a07210",
+        "31ef3aa7-ba4d-400e-87f9-a9a80066271f",
+        0,
+        2
+      ],
+      "e4034747-f7ce-4979-8586-23ad8abb17b7": [
+        "2026-12-06T02:00:00.000Z",
+        "2a6059b2-8f23-4fab-ac4b-8b1d928c3502",
+        "dc11ec55-5a89-405a-8f9d-19e2ceeb34a1",
+        2,
+        0
+      ],
+      "ef7ba4d2-3525-44a4-a3d1-970e2845f315": [
+        "2026-12-06T02:00:00.000Z",
+        "4016da59-ccbf-4f6e-b4c8-3dd26afbc40e",
+        "f70e357c-6413-44fb-ae38-976aa797ff5d",
+        2,
+        0
+      ],
+      "2423679b-8d26-497f-80e5-7d1b8ab1a96a": [
+        "2026-12-06T06:00:00.000Z",
+        "4cda00a7-7682-43fb-b919-b31399f8392c",
+        "5a81a2b7-ac4c-4ade-9ce7-1aa31f75f01d",
+        2,
+        1
+      ],
+      "2020b9eb-3bef-4a9c-9a01-0a194d9ba3d0": [
+        "2026-12-06T08:30:00.000Z",
+        "48755967-33db-4799-8b1f-838c97378e39",
+        "947059ab-0a57-4a44-a66b-bc375967ccf4",
+        2,
+        0
+      ],
+      "5aea8110-139c-4975-8d7c-c02d276f823f": [
+        "2026-12-06T09:00:00.000Z",
+        "bd658c77-47a7-43ca-a8bf-9226838439f3",
+        "e55e7aeb-ff34-407d-ab1f-272c14107c10",
+        2,
+        1
+      ],
+      "60fb4899-fed3-4c88-9783-17e91453b0bf": [
+        "2026-12-06T09:00:00.000Z",
+        "64ba7fff-8115-45e0-9ed3-850ce2c0568e",
+        "ac6c44d2-dd62-44d5-9a7f-2bbe11f5125f",
+        2,
+        0
+      ],
+      "e347070a-d783-486d-988c-a9d7975f60e0": [
+        "2026-12-06T09:00:00.000Z",
+        "c71885cd-7003-4f76-9720-7996991c562a",
+        "b286c1ec-d0c5-47e2-866d-c7a49bb71abb",
+        2,
+        0
+      ],
+      "f9411374-332b-4862-9da8-11660376bb23": [
+        "2026-12-06T09:00:00.000Z",
+        "02e7b6a4-9ba5-4278-bbfd-38031c1e3928",
+        "e2802e77-7b56-40c5-a3e9-d61c950d4850",
+        1,
+        2
+      ],
+      "1df3052b-50bc-4a73-9cef-c571d73587f7": [
+        "2026-12-06T10:00:00.000Z",
+        "045ba9df-8b4c-42a9-830d-c95fe3e22818",
+        "12e7b79b-6d3c-4b65-9e60-68350d140412",
+        2,
+        1
+      ],
+      "1e1c7c01-6423-4f48-88b2-091f66054136": [
+        "2026-12-06T10:00:00.000Z",
+        "315be525-aef1-4f63-848b-d5a9a14eaabe",
+        "b2cd6f32-0672-47ba-8336-c27b500da4e3",
+        1,
+        2
+      ],
+      "41989363-28e2-481f-ba3e-2a4a66291888": [
+        "2026-12-06T10:00:00.000Z",
+        "0109e951-9b3a-4063-a505-e09483766b50",
+        "30f76ece-ef61-4b3c-bc6a-249c1d36ec4b",
+        1,
+        2
+      ],
+      "f1cfebca-ad24-4f64-8f1e-7d3e7464de3b": [
+        "2026-12-06T10:00:00.000Z",
+        "bb349fbf-6533-4e1c-a831-16112044d55d",
+        "d84f90ea-6ad3-40d6-8f09-bd4bad17a2da",
+        2,
+        1
+      ],
+      "74398f05-fccb-46ea-bebe-300c00323d54": [
+        "2026-12-06T11:00:00.000Z",
+        "37277ad0-4296-4412-8387-8c1292578854",
+        "f4f22edf-e113-4401-a682-1ea5f15839cb",
+        1,
+        2
+      ],
+      "c5705530-3f7d-4e70-911b-d3072a9ed9ba": [
+        "2026-12-06T12:00:00.000Z",
+        "325eef94-7fd9-4927-bb58-d69f9cb11a17",
+        "4ab15fda-e65f-4967-90fa-2b863abd8656",
+        2,
+        1
+      ],
+      "fe42394c-5a07-4520-b17d-f10b45287cc2": [
+        "2026-12-06T12:00:00.000Z",
+        "f028737f-213c-4921-a019-4debc9b1a736",
+        "02e7b6a4-9ba5-4278-bbfd-38031c1e3928",
+        0,
+        2
+      ],
+      "e3ab1945-b6f6-4c52-8de3-55f129f665ef": [
+        "2026-12-06T12:26:20.000Z",
+        "d3105a69-5fdd-4f2c-b811-62108a967a31",
+        "b199a802-9898-43b1-a098-0f12c04d668e",
+        2,
+        1
+      ],
       "3eda831e-73a2-470b-ae2b-a007534296d5": [
         "2026-12-06T14:00:00.000Z",
         "b7fc0162-e529-47fc-b0a8-e6dc38c51d87",
         "31b32e70-ba54-48e8-b178-5f6e47543f4c",
         2,
         0
+      ],
+      "d51aabbf-beea-4811-b576-86d682fa5fca": [
+        "2026-12-06T14:00:00.000Z",
+        "78eacf42-c7c7-45c9-bdf9-73a7452428d0",
+        "eb1a500f-c780-4e07-bd0f-2bae2f534555",
+        0,
+        2
+      ],
+      "ef71529f-b61d-4995-8835-480a9e54b608": [
+        "2026-12-06T14:00:00.000Z",
+        "4daa8dfe-2456-4ad6-a817-403c3378cdec",
+        "fcd52e61-cc14-434e-9249-8bc489ecfcd8",
+        0,
+        2
       ],
       "4d695d7d-3236-44fa-a151-251ff3d234db": [
         "2026-12-06T14:02:04.000Z",
@@ -14194,11 +14961,11 @@
         1
       ]
     },
-    "cursor": "eyJ0IjoiMjAyNi0xMi0wNlQxNDowMDowMC4wMDAwMDBaIiwiaWQiOiIzZWRhODMxZS03M2EyLTQ3MGItYWUyYi1hMDA3NTM0Mjk2ZDUiLCJkaXIiOiJkZXNjIn0",
+    "cursor": "eyJ0IjoiMjAyNi0xMi0wNVQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMGQ4YWU2Ni1lOWI4LTQ0NDktOTA1YS0yZGRlMTc4MmQ4OTMiLCJkaXIiOiJkZXNjIn0",
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-23T09:44:22+01:00",
+    "updated": "2026-12-23T09:48:43+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -14238,6 +15005,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.63371,
+          0.36629
+        ],
+        "power": 1.0,
         "first": [
           0.63278,
           0.36722
@@ -14280,6 +15052,11 @@
         ],
         "side": 1,
         "agreement": true,
+        "rawP": [
+          0.47708,
+          0.52292
+        ],
+        "power": 1.0,
         "first": [
           0.46627,
           0.53373
@@ -14322,6 +15099,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.5547,
+          0.4453
+        ],
+        "power": 1.0,
         "first": [
           0.5425,
           0.4575
@@ -14364,6 +15146,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.61067,
+          0.38933
+        ],
+        "power": 1.0,
         "first": [
           0.58638,
           0.41362
@@ -14406,6 +15193,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.61805,
+          0.38195
+        ],
+        "power": 1.0,
         "first": [
           0.60547,
           0.39453
@@ -14448,6 +15240,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.59161,
+          0.40839
+        ],
+        "power": 1.0,
         "first": [
           0.57003,
           0.42997
@@ -14490,6 +15287,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.5295,
+          0.4705
+        ],
+        "power": 1.0,
         "first": [
           0.52847,
           0.47153
@@ -14532,6 +15334,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.52382,
+          0.47618
+        ],
+        "power": 1.0,
         "first": [
           0.55331,
           0.44669
@@ -14574,6 +15381,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.5658,
+          0.4342
+        ],
+        "power": 1.0,
         "first": [
           0.58324,
           0.41676
@@ -14616,6 +15428,11 @@
         ],
         "side": 0,
         "agreement": false,
+        "rawP": [
+          0.51726,
+          0.48274
+        ],
+        "power": 1.0,
         "first": [
           0.52948,
           0.47052
@@ -14658,6 +15475,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.61105,
+          0.38895
+        ],
+        "power": 1.0,
         "first": [
           0.60642,
           0.39358
@@ -14700,6 +15522,11 @@
         ],
         "side": 1,
         "agreement": false,
+        "rawP": [
+          0.49772,
+          0.50228
+        ],
+        "power": 1.0,
         "first": [
           0.51402,
           0.48598
@@ -14742,6 +15569,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.62249,
+          0.37751
+        ],
+        "power": 1.0,
         "first": [
           0.60867,
           0.39133
@@ -14784,6 +15616,11 @@
         ],
         "side": 0,
         "agreement": false,
+        "rawP": [
+          0.51287,
+          0.48713
+        ],
+        "power": 1.0,
         "first": [
           0.4854,
           0.5146
@@ -14826,6 +15663,11 @@
         ],
         "side": 1,
         "agreement": true,
+        "rawP": [
+          0.45652,
+          0.54348
+        ],
+        "power": 1.0,
         "first": [
           0.45505,
           0.54495
@@ -14868,6 +15710,11 @@
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.67041,
+          0.32959
+        ],
+        "power": 1.0,
         "first": [
           0.69375,
           0.30625
@@ -14910,6 +15757,11 @@
         ],
         "side": 0,
         "agreement": false,
+        "rawP": [
+          0.51526,
+          0.48474
+        ],
+        "power": 1.0,
         "first": [
           0.51007,
           0.48993
@@ -14952,6 +15804,11 @@
         ],
         "side": 1,
         "agreement": true,
+        "rawP": [
+          0.47997,
+          0.52003
+        ],
+        "power": 1.0,
         "first": [
           0.49415,
           0.50585
@@ -14981,11 +15838,11 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-23T09:44:22+01:00",
+    "updated": "2026-12-23T09:48:43+01:00",
     "errors": [],
     "bets": [],
     "events": [],
-    "count": 6438,
+    "count": 8297,
     "predicted": 0,
     "stats": {
       "noBet": {
@@ -15000,14 +15857,14 @@
       }
     },
     "test": {
-      "count": 1643,
-      "hits": 936,
-      "brier": 0.24216
+      "count": 2743,
+      "hits": 1577,
+      "brier": 0.2407
     },
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-23T09:44:22+01:00",
+    "updated": "2026-12-23T09:48:44+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -15026,12 +15883,12 @@
         "league": "Dota 2",
         "event": "Mapa turniejowa",
         "score": [
-          9,
-          14
+          16,
+          20
         ],
-        "seconds": 1552,
-        "lead": -2344,
-        "observed": 1798015400,
+        "seconds": 1877,
+        "lead": 3687,
+        "observed": 1798015700,
         "heroes": [
           16,
           19,
@@ -15053,11 +15910,16 @@
           1
         ],
         "p": [
-          0.63989,
-          0.36011
+          0.63866,
+          0.36134
         ],
         "side": 0,
         "agreement": true,
+        "rawP": [
+          0.63866,
+          0.36134
+        ],
+        "power": 1.0,
         "first": [
           0.64573,
           0.35427
@@ -15065,7 +15927,7 @@
         "reason": "Prognoza · brak kursu LIVE"
       }
     ],
-    "count": 914,
+    "count": 1154,
     "predicted": 1,
     "stats": {
       "noBet": {
@@ -15080,10 +15942,1053 @@
       }
     },
     "test": {
-      "count": 464,
-      "hits": 260,
-      "brier": 0.2394
+      "count": 646,
+      "hits": 392,
+      "brier": 0.23957
     },
     "latest": []
+  },
+  "ai": {
+    "updated": "2026-12-23T09:48:44.128801+01:00",
+    "models": {
+      "football/pre": {
+        "power": 1.0,
+        "n": 22,
+        "current": {
+          "brier": 0.5815,
+          "n": 4,
+          "units": -4,
+          "roi": -100
+        }
+      },
+      "football/in": {
+        "power": 1.0,
+        "n": 30,
+        "current": {
+          "brier": 0.532694,
+          "n": 0,
+          "units": 0,
+          "roi": null
+        }
+      },
+      "nba/pre": {
+        "power": 1.0,
+        "n": 0
+      },
+      "nba/in": {
+        "power": 1.0,
+        "n": 0
+      },
+      "cs2/pre": {
+        "power": 1.0,
+        "n": 0
+      },
+      "cs2/in": {
+        "power": 1.0,
+        "n": 0
+      },
+      "nhl/pre": {
+        "power": 1.0,
+        "n": 0
+      },
+      "nhl/in": {
+        "power": 1.0,
+        "n": 0
+      },
+      "tennis/pre": {
+        "power": 1.0,
+        "n": 0
+      },
+      "tennis/in": {
+        "power": 1.0,
+        "n": 0
+      },
+      "dota/pre": {
+        "power": 1.0,
+        "n": 0
+      },
+      "dota/in": {
+        "power": 1.0,
+        "n": 0
+      }
+    },
+    "checks": {
+      "football": {
+        "updated": "2026-12-23T09:48:34+01:00",
+        "errors": [],
+        "total": 3,
+        "missing": 0,
+        "noOdds": 0,
+        "stale": 0,
+        "late": 0,
+        "partial": 0
+      },
+      "nba": {
+        "updated": "2026-12-23T09:48:35+01:00",
+        "errors": [],
+        "total": 15,
+        "missing": 0,
+        "noOdds": 0,
+        "stale": 0,
+        "late": 0,
+        "partial": 0
+      },
+      "cs2": {
+        "updated": "2026-12-23T09:48:43.020055+01:00",
+        "errors": [],
+        "total": 6,
+        "missing": 0,
+        "noOdds": 3,
+        "stale": 0,
+        "late": 0,
+        "partial": 3
+      },
+      "nhl": {
+        "updated": "2026-12-23T09:48:43+01:00",
+        "errors": [],
+        "total": 18,
+        "missing": 0,
+        "noOdds": 18,
+        "stale": 0,
+        "late": 0,
+        "partial": 0
+      },
+      "tennis": {
+        "updated": "2026-12-23T09:48:43+01:00",
+        "errors": [],
+        "total": 0,
+        "missing": 0,
+        "noOdds": 0,
+        "stale": 0,
+        "late": 0,
+        "partial": 0
+      },
+      "dota": {
+        "updated": "2026-12-23T09:48:44+01:00",
+        "errors": [],
+        "total": 1,
+        "missing": 0,
+        "noOdds": 1,
+        "stale": 0,
+        "late": 0,
+        "partial": 0
+      }
+    },
+    "recent": [
+      {
+        "s": "football",
+        "name": "Sporting CP – Estoril",
+        "category": "Kontrolna",
+        "stake": 10000,
+        "ret": 11800,
+        "end": "2026-12-23T00:10:11+01:00",
+        "competition": "Kontrolna · pt.1",
+        "phase": "pre",
+        "band": "Kontrolna · <1,50",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-22T00:08:36+01:00",
+        "prob": 0.592819,
+        "score": 0.25,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
+      {
+        "s": "football",
+        "name": "Mansfield Town – Leyton Orient",
+        "category": "Modelowa",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-22T23:00:36+01:00",
+        "competition": "Modelowa · en.3",
+        "phase": "in",
+        "band": "Modelowa · <1,50",
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -1.40",
+          "Nietrafiony typ przy prognozie ≥70%",
+          "Bez niezależnego kursu"
+        ],
+        "at": "2026-12-22T21:56:17+01:00",
+        "prob": 0.7541007,
+        "score": 1.2143,
+        "segment": "Modelowa · FOOTBALL · LIVE"
+      },
+      {
+        "s": "football",
+        "name": "Braga – Académico de Viseu",
+        "category": "Kontrolna",
+        "stake": 10000,
+        "ret": 14000,
+        "end": "2026-12-22T21:56:17+01:00",
+        "competition": "Kontrolna · pt.1",
+        "phase": "pre",
+        "band": "Kontrolna · <1,50",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-22T08:18:17+01:00",
+        "prob": 0.407507,
+        "score": 0.5278,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
+      {
+        "s": "football",
+        "name": "FC Famalicao – FC Porto",
+        "category": "Kontrolna",
+        "stake": 1000,
+        "ret": 1410,
+        "end": "2026-12-22T00:08:36+01:00",
+        "competition": "Kontrolna · pt.1",
+        "phase": "pre",
+        "band": "Kontrolna · <1,50",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-21T07:57:52+01:00",
+        "prob": 0.4216338,
+        "score": 0.5067,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
+      {
+        "s": "football",
+        "name": "Chelsea – Aston Villa",
+        "category": "Kontrolna",
+        "stake": 1000,
+        "ret": 0,
+        "end": "2026-12-21T23:30:13+01:00",
+        "competition": "Kontrolna · en.1",
+        "phase": "pre",
+        "band": "Kontrolna · 2,00–2,99",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-21T07:57:52+01:00",
+        "prob": 0.4230162,
+        "score": 0.665,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
+      {
+        "s": "football",
+        "name": "Athletic Club – Real Betis",
+        "category": "Kontrolna",
+        "stake": 1000,
+        "ret": 1910,
+        "end": "2026-12-21T23:30:13+01:00",
+        "competition": "Kontrolna · es.1",
+        "phase": "pre",
+        "band": "Kontrolna · 1,50–1,99",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-21T07:57:52+01:00",
+        "prob": 0.4848749,
+        "score": 0.3992,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
+      {
+        "s": "football",
+        "name": "Rio Ave – Benfica",
+        "category": "Kontrolna",
+        "stake": 1000,
+        "ret": 1110,
+        "end": "2026-12-21T21:45:03+01:00",
+        "competition": "Kontrolna · pt.1",
+        "phase": "pre",
+        "band": "Kontrolna · <1,50",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-21T07:57:52+01:00",
+        "prob": 0.5135503,
+        "score": 0.3551,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
+      {
+        "s": "football",
+        "name": "PSV Eindhoven – PEC Zwolle",
+        "category": "Modelowa",
+        "stake": 10000,
+        "ret": 11470,
+        "end": "2026-12-20T22:21:57+01:00",
+        "competition": "Modelowa · nl.1",
+        "phase": "in",
+        "band": "Modelowa · <1,50",
+        "risks": [
+          "Bez niezależnego kursu"
+        ],
+        "at": "2026-12-20T21:31:59+01:00",
+        "prob": 0.8717462,
+        "score": 0.03,
+        "segment": "Modelowa · FOOTBALL · LIVE"
+      },
+      {
+        "s": "football",
+        "name": "1. FC Union Berlin – TSG Hoffenheim",
+        "category": "Modelowa",
+        "stake": 10000,
+        "ret": 11450,
+        "end": "2026-12-20T19:45:17+01:00",
+        "competition": "Modelowa · de.1",
+        "phase": "in",
+        "band": "Modelowa · <1,50",
+        "risks": [
+          "Bez niezależnego kursu"
+        ],
+        "at": "2026-12-20T17:49:04+01:00",
+        "prob": 0.8733114,
+        "score": 0.0255,
+        "segment": "Modelowa · FOOTBALL · LIVE"
+      }
+    ],
+    "tracks": [
+      {
+        "s": "nba",
+        "name": "Atlanta Hawks – Detroit Pistons",
+        "first": 1.82645,
+        "book": "Draft Kings",
+        "last": 1.82645,
+        "min": 1.82645,
+        "max": 1.82645,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Orlando Magic – Charlotte Hornets",
+        "first": 1.67568,
+        "book": "Draft Kings",
+        "last": 1.64935,
+        "min": 1.64935,
+        "max": 1.67568,
+        "changes": 1,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Washington Wizards – Cleveland Cavaliers",
+        "first": 3.58,
+        "book": "Draft Kings",
+        "last": 3.58,
+        "min": 3.58,
+        "max": 3.58,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Boston Celtics – Portland Trail Blazers",
+        "first": 1.24213,
+        "book": "Draft Kings",
+        "last": 1.24213,
+        "min": 1.24213,
+        "max": 1.24213,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Brooklyn Nets – San Antonio Spurs",
+        "first": 4.98,
+        "book": "Draft Kings",
+        "last": 4.98,
+        "min": 4.98,
+        "max": 4.98,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Miami Heat – Chicago Bulls",
+        "first": 1.3003,
+        "book": "Draft Kings",
+        "last": 1.28986,
+        "min": 1.28986,
+        "max": 1.3003,
+        "changes": 1,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "New York Knicks – Utah Jazz",
+        "first": 1.32895,
+        "book": "Draft Kings",
+        "last": 1.32895,
+        "min": 1.32895,
+        "max": 1.32895,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Memphis Grizzlies – Toronto Raptors",
+        "first": 1.37879,
+        "book": "Draft Kings",
+        "last": 1.37879,
+        "min": 1.37879,
+        "max": 1.37879,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Milwaukee Bucks – Minnesota Timberwolves",
+        "first": 1.22272,
+        "book": "Draft Kings",
+        "last": 1.22272,
+        "min": 1.22272,
+        "max": 1.22272,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "New Orleans Pelicans – Oklahoma City Thunder",
+        "first": 1.88496,
+        "book": "Draft Kings",
+        "last": 1.88496,
+        "min": 1.88496,
+        "max": 1.88496,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Los Angeles Lakers – Denver Nuggets",
+        "first": 1.54054,
+        "book": "Draft Kings",
+        "last": 1.54054,
+        "min": 1.54054,
+        "max": 1.54054,
+        "changes": 0,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Sacramento Kings – Dallas Mavericks",
+        "first": 1.44643,
+        "book": "Draft Kings",
+        "last": 1.46083,
+        "min": 1.44643,
+        "max": 1.46083,
+        "changes": 1,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "LA Clippers – Golden State Warriors",
+        "first": 1.58824,
+        "book": "Draft Kings",
+        "last": 1.55249,
+        "min": 1.55249,
+        "max": 1.58824,
+        "changes": 1,
+        "at": "2026-12-23T09:48:35+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Ayr United – Greenock Morton",
+        "first": 1.69,
+        "book": "ESPN · DraftKings",
+        "last": 1.69,
+        "min": 1.69,
+        "max": 1.69,
+        "changes": 0,
+        "at": "2026-12-23T09:48:34+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Olympiacos – AEK Athens",
+        "first": 1.87,
+        "book": "ESPN · DraftKings",
+        "last": 1.87,
+        "min": 1.87,
+        "max": 1.87,
+        "changes": 0,
+        "at": "2026-12-23T09:48:34+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "VOIT – SD Invicta",
+        "first": 1.6,
+        "book": "BC.Game",
+        "last": 1.6,
+        "min": 1.6,
+        "max": 1.6,
+        "changes": 0,
+        "at": "2026-12-23T09:40:08.568000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "The Chosen Few – Fortress Esport",
+        "first": 1.57,
+        "book": "BC.Game",
+        "last": 1.57,
+        "min": 1.57,
+        "max": 1.57,
+        "changes": 0,
+        "at": "2026-12-23T09:38:37.203000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Fire Flux – Navi Junior",
+        "first": 1.882,
+        "book": "EGB",
+        "last": 1.885,
+        "min": 1.882,
+        "max": 1.885,
+        "changes": 1,
+        "at": "2026-12-23T09:38:02.704000+01:00"
+      }
+    ],
+    "undated": 0,
+    "days": {
+      "2026-12-23": {
+        "total": {
+          "n": 1,
+          "open": 0,
+          "net": 1800,
+          "drawdown": 0,
+          "last20": null,
+          "wins": 1,
+          "roi": 18.0
+        },
+        "category": {
+          "Kontrolna": {
+            "n": 1,
+            "open": 0,
+            "net": 1800,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 1,
+            "roi": 18.0
+          }
+        },
+        "sports": {
+          "football": {
+            "n": 1,
+            "open": 0,
+            "net": 1800,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 1,
+            "roi": 18.0
+          }
+        }
+      },
+      "2026-12-22": {
+        "total": {
+          "n": 3,
+          "open": 0,
+          "net": -5590,
+          "drawdown": 10000,
+          "last20": null,
+          "wins": 2,
+          "roi": -26.62
+        },
+        "category": {
+          "Kontrolna": {
+            "n": 2,
+            "open": 0,
+            "net": 4410,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 2,
+            "roi": 40.09
+          },
+          "Modelowa": {
+            "n": 1,
+            "open": 0,
+            "net": -10000,
+            "drawdown": 10000,
+            "last20": null,
+            "wins": 0,
+            "roi": -100.0
+          }
+        },
+        "sports": {
+          "football": {
+            "n": 3,
+            "open": 0,
+            "net": -5590,
+            "drawdown": 10000,
+            "last20": null,
+            "wins": 2,
+            "roi": -26.62
+          }
+        }
+      },
+      "2026-12-21": {
+        "total": {
+          "n": 3,
+          "open": 0,
+          "net": 20,
+          "drawdown": 1000,
+          "last20": null,
+          "wins": 2,
+          "roi": 0.67
+        },
+        "category": {
+          "Kontrolna": {
+            "n": 3,
+            "open": 0,
+            "net": 20,
+            "drawdown": 1000,
+            "last20": null,
+            "wins": 2,
+            "roi": 0.67
+          }
+        },
+        "sports": {
+          "football": {
+            "n": 3,
+            "open": 0,
+            "net": 20,
+            "drawdown": 1000,
+            "last20": null,
+            "wins": 2,
+            "roi": 0.67
+          }
+        }
+      },
+      "2026-12-20": {
+        "total": {
+          "n": 2,
+          "open": 0,
+          "net": 2920,
+          "drawdown": 0,
+          "last20": null,
+          "wins": 2,
+          "roi": 14.6
+        },
+        "category": {
+          "Modelowa": {
+            "n": 2,
+            "open": 0,
+            "net": 2920,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 2,
+            "roi": 14.6
+          }
+        },
+        "sports": {
+          "football": {
+            "n": 2,
+            "open": 0,
+            "net": 2920,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 2,
+            "roi": 14.6
+          }
+        }
+      }
+    },
+    "weeks": {
+      "2026-W52": {
+        "total": {
+          "n": 7,
+          "open": 0,
+          "net": -3770,
+          "drawdown": 10000,
+          "last20": null,
+          "wins": 5,
+          "roi": -11.09
+        },
+        "category": {
+          "Kontrolna": {
+            "n": 6,
+            "open": 0,
+            "net": 6230,
+            "drawdown": 1000,
+            "last20": null,
+            "wins": 5,
+            "roi": 25.96
+          },
+          "Modelowa": {
+            "n": 1,
+            "open": 0,
+            "net": -10000,
+            "drawdown": 10000,
+            "last20": null,
+            "wins": 0,
+            "roi": -100.0
+          }
+        },
+        "sports": {
+          "football": {
+            "n": 7,
+            "open": 0,
+            "net": -3770,
+            "drawdown": 10000,
+            "last20": null,
+            "wins": 5,
+            "roi": -11.09
+          }
+        },
+        "strategies": {
+          "Kontrolna · FOOTBALL · Przed meczem": {
+            "n": 6,
+            "open": 0,
+            "net": 6230,
+            "drawdown": 1000,
+            "last20": null,
+            "wins": 5,
+            "roi": 25.96
+          },
+          "Modelowa · FOOTBALL · LIVE": {
+            "n": 1,
+            "open": 0,
+            "net": -10000,
+            "drawdown": 10000,
+            "last20": null,
+            "wins": 0,
+            "roi": -100.0
+          }
+        }
+      },
+      "2026-W51": {
+        "total": {
+          "n": 2,
+          "open": 0,
+          "net": 2920,
+          "drawdown": 0,
+          "last20": null,
+          "wins": 2,
+          "roi": 14.6
+        },
+        "category": {
+          "Modelowa": {
+            "n": 2,
+            "open": 0,
+            "net": 2920,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 2,
+            "roi": 14.6
+          }
+        },
+        "sports": {
+          "football": {
+            "n": 2,
+            "open": 0,
+            "net": 2920,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 2,
+            "roi": 14.6
+          }
+        },
+        "strategies": {
+          "Modelowa · FOOTBALL · LIVE": {
+            "n": 2,
+            "open": 0,
+            "net": 2920,
+            "drawdown": 0,
+            "last20": null,
+            "wins": 2,
+            "roi": 14.6
+          }
+        }
+      }
+    },
+    "total": {
+      "n": 9,
+      "open": 18,
+      "net": -850,
+      "drawdown": 10000,
+      "last20": null,
+      "wins": 7,
+      "roi": -1.57
+    },
+    "category": {
+      "Główna": {
+        "n": 0,
+        "open": 6,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna": {
+        "n": 6,
+        "open": 12,
+        "net": 6230,
+        "drawdown": 1000,
+        "last20": null,
+        "wins": 5,
+        "roi": 25.96
+      },
+      "Modelowa": {
+        "n": 3,
+        "open": 0,
+        "net": -7080,
+        "drawdown": 10000,
+        "last20": null,
+        "wins": 2,
+        "roi": -23.6
+      }
+    },
+    "s": {
+      "cs2": {
+        "n": 0,
+        "open": 3,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "football": {
+        "n": 9,
+        "open": 2,
+        "net": -850,
+        "drawdown": 10000,
+        "last20": null,
+        "wins": 7,
+        "roi": -1.57
+      },
+      "nba": {
+        "n": 0,
+        "open": 13,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      }
+    },
+    "segment": {
+      "Główna · CS2 · Przed meczem": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Główna · NBA · Przed meczem": {
+        "n": 0,
+        "open": 5,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · CS2 · Przed meczem": {
+        "n": 0,
+        "open": 2,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · FOOTBALL · Przed meczem": {
+        "n": 6,
+        "open": 2,
+        "net": 6230,
+        "drawdown": 1000,
+        "last20": null,
+        "wins": 5,
+        "roi": 25.96
+      },
+      "Kontrolna · NBA · Przed meczem": {
+        "n": 0,
+        "open": 8,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Modelowa · FOOTBALL · LIVE": {
+        "n": 3,
+        "open": 0,
+        "net": -7080,
+        "drawdown": 10000,
+        "last20": null,
+        "wins": 2,
+        "roi": -23.6
+      }
+    },
+    "competition": {
+      "Główna · European Pro League Series 11 (Playoffs)": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Główna · NBA": {
+        "n": 0,
+        "open": 5,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · Counter-Strike - Season 60": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · NBA": {
+        "n": 0,
+        "open": 8,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · United21 Season 60 (Playoffs)": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · en.1": {
+        "n": 1,
+        "open": 0,
+        "net": -1000,
+        "drawdown": 1000,
+        "last20": null,
+        "wins": 0,
+        "roi": -100.0
+      },
+      "Kontrolna · es.1": {
+        "n": 1,
+        "open": 0,
+        "net": 910,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 1,
+        "roi": 91.0
+      },
+      "Kontrolna · gr.1": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · pt.1": {
+        "n": 4,
+        "open": 0,
+        "net": 6320,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 4,
+        "roi": 28.73
+      },
+      "Kontrolna · sc.2": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Modelowa · de.1": {
+        "n": 1,
+        "open": 0,
+        "net": 1450,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 1,
+        "roi": 14.5
+      },
+      "Modelowa · en.3": {
+        "n": 1,
+        "open": 0,
+        "net": -10000,
+        "drawdown": 10000,
+        "last20": null,
+        "wins": 0,
+        "roi": -100.0
+      },
+      "Modelowa · nl.1": {
+        "n": 1,
+        "open": 0,
+        "net": 1470,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 1,
+        "roi": 14.7
+      }
+    },
+    "band": {
+      "Główna · 1,50–1,99": {
+        "n": 0,
+        "open": 4,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Główna · 3,00+": {
+        "n": 0,
+        "open": 2,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
+      "Kontrolna · 1,50–1,99": {
+        "n": 1,
+        "open": 6,
+        "net": 910,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 1,
+        "roi": 91.0
+      },
+      "Kontrolna · 2,00–2,99": {
+        "n": 1,
+        "open": 0,
+        "net": -1000,
+        "drawdown": 1000,
+        "last20": null,
+        "wins": 0,
+        "roi": -100.0
+      },
+      "Kontrolna · <1,50": {
+        "n": 4,
+        "open": 6,
+        "net": 6320,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 4,
+        "roi": 28.73
+      },
+      "Modelowa · <1,50": {
+        "n": 3,
+        "open": 0,
+        "net": -7080,
+        "drawdown": 10000,
+        "last20": null,
+        "wins": 2,
+        "roi": -23.6
+      }
+    }
   }
 }
