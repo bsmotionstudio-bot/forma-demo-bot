@@ -26,6 +26,12 @@ vm.runInContext(`(async()=>{
  assert(personal().includes('NBA A')&&!personal().includes('lostBet'))
  assert(sportBoard(true).includes('lostBet')&&sportBoard(true).includes('wonBet'))
  assert(!sportBoard(true).includes('NBA A'))
+ robot.cs2={updated:iso(0),events:[],errors:[],bets:[{...card,slug:'a-vs-b',teams:['CS A','CS B'],book:'Test',quoted:iso(0)}]}
+ assert(personal().includes('CS A')&&personal().includes('cs2odds.com/matches/a-vs-b'))
+ go(12);assert($('app').innerHTML.includes('CS B'))
+ Object.assign(robot.cs2.bets[0],{ret:0,settledAt:iso(0),result:[0,2]})
+ selectSport('cs2');assert(sportBoard(true).includes('CS A')&&!sportBoard(true).includes('Test A'))
+ selectSport('all')
  robot.portfolio={free:869150,held:130000,open:13,closed:9,profit:-850,equity:999150,initial:1000000,updated:iso(0)}
  assert(personal().includes(fmt(869150))&&personal().includes(gain(-850))&&personal().includes('Otwarte kupony · 13'))
  assert(!sportBoard(true).includes('fundNumbers'))
@@ -53,7 +59,7 @@ assert(!freshOdds(ev))
  await fetchLeague(false)
  if(matches.length){openMatch(0);switchTab(2);const original=matches[sel].id;page=1;tab=0;restoreScreen();assert.equal(restoringMatch,original);await fetchLeague(false);assert.equal(matches[sel].id,original);assert.equal(page,9);assert.equal(tab,2)}
  assert.equal(seasons.size,codes.length)
- for(let i of [1,0,7,8,3,5,2,9,10,11])go(i)
+ for(let i of [1,0,7,8,3,5,2,9,10,11,12])go(i)
  robot.errors=['STS · HTTPError']
  for(let i of [1,0,7,8,3]){
   go(i)

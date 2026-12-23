@@ -14,16 +14,160 @@ def fetch(suffix=''):
 def listing(data):
     return [m for s in data['sections'] for m in s['matches']]
 
-def check_source():
-    data=fetch()
-    for s in data['sections']:
-        print('CS2 section',s['key'],len(s['matches']),[(x.get('status'),x.get('displayState')) for x in s['matches'][:2]])
-    print('CS2 paging',str({k:v for k,v in data.items() if k!='sections'})[:540])
-    for m in listing(data):
-        if not m.get('availableBrandCount') or m.get('result') or not re.fullmatch('[a-zA-Z0-9_-]+',m['slug']):continue
-        print('CS2 active',m['slug'],m['status'],m['displayState'],str(m['headline'])[:600])
-        details=fetch('/'+m['slug']+'/odds')
-        print('CS2 detail',list(details['match']),str(details['sections'][0])[:1510])
-        break
-    prior=fetch('?date='+(datetime.now(PL)-timedelta(days=7)).date().isoformat())
-    print('CS2 archive',len(listing(prior)),listing(prior)[0]['scheduledStartAt'])
+from statistics import median
+from copy import deepcopy
+from collections import defaultdict
+from urllib.parse import urlencode
+from forma_lab import threshold,strategy
+
+def ts(x):
+    return datetime.fromisoformat(x.replace('Z','+00:00')).astimezone(PL)
+
+def valid_slug(s):
+    return isinstance(s,str) and re.fullmatch('[a-zA-Z0-9_-]{1,250}',s)
+
+def sides(m):
+    return [m[k]['id'] for k in ('teamA','teamB')]
+
+def final(m):
+    r=m.get('result') or {}
+    if not (r.get('confirmation') in ('confirmed','final') or r.get('resultStatus') in ('confirmed','final') or m.get('status') in ('completed_confirmed','completed_final')):return
+    if 'provisional' in (r.get('confirmation'),r.get('resultStatus')):return
+    score=[r.get(k+'Score') for k in ('teamA','teamB')]
+    if not all(type(v)==int and 0<=v<=3 for v in score) or score[0]==score[1]:return
+    winner=int(score[1]>score[0])
+    if r.get('winnerSide')!=['team_a','team_b'][winner]:return
+    return score
+
+def remember(hist,m,now):
+    score=final(m)
+    if score and ts(m['scheduledStartAt'])<now:
+        hist[m['id']]=[m['scheduledStartAt'],*sides(m),*score]
+
+def prices(detail,now):
+    pairs={}
+    for s in detail['sections']:
+        if s['key']!='match':continue
+        for market in s['markets']:
+            if market['marketType']!='match_winner' or market.get('mapNumber')!=None or market.get('period')!='regulation':continue
+            for line in market['lines']:
+                if line.get('line')!=None or len(line['selections'])!=2:continue
+                books=defaultdict(dict)
+                for sel in line['selections']:
+                    if sel['outcomeKey'] not in ('team_a','team_b'):continue
+                    k=int(sel['outcomeKey']=='team_b')
+                    for q in sel['quotes']:
+                        if q.get('isActive') is not True or q.get('isFrozen') or q.get('isClosed'):continue
+                        try:
+                            at=ts(q.get('lastActiveVerifiedAt') or q['observedAt'])
+                            odd=float(q['decimalOdds'])
+                            if not 0<=(now-at).total_seconds()<=900 or not 1<odd<=100:continue
+                            books[(q['bookmakerBrandId'],q['bookmakerMarketId'])][k]=(odd,at,q['bookmakerName'],q.get('openingOdds'))
+                        except (AttributeError,TypeError,KeyError,ValueError):continue
+                for (bid,_),pair in books.items():
+                    if len(pair)!=2:continue
+                    a,b=pair[0],pair[1]
+                    if not .999<=1/a[0]+1/b[0]<=1.18 or abs((a[1]-b[1]).total_seconds())>900:continue
+                    pairs[bid]=dict(book=a[2],odds=[a[0],b[0]],quoted=min(a[1],b[1]).isoformat(),opening=[a[3],b[3]],prob=b[0]/(a[0]+b[0]))
+    return list(pairs.values())
+
+def predict(e,books,hist):
+    e['books']=len(books)
+    rows=[[],[]]
+    for date,a,b,x,y in sorted(hist.values(),reverse=True):
+        if ts(date)>=ts(e['kick']):continue
+        for i,t in enumerate(e['ids']):
+            if t in (a,b) and len(rows[i])<10:rows[i].append(int((x>y)==(t==a)))
+    e['n']=[len(r) for r in rows];e['wins']=[sum(r) for r in rows]
+    if len(books)<3:return 'Mniej niż 3 aktualne pary kursów'
+    k=int(median(r['prob'] for r in books)<.5)
+    best=max(books,key=lambda r:r['odds'][k])
+    peers=[r['prob'] for r in books if r!=best]
+    if len(peers)<2:return 'Brak porównania kursów'
+    p=median(peers)
+    if min(e['n'])>=8:
+        rates=[(sum(r)+3)/(len(r)+6) for r in rows]
+        p=.85*p+.15*(.5+(rates[0]-rates[1])/2)
+        e['form']=True
+    odds=best['odds'];od=odds[k]
+    e.update(book=best['book'],quoted=best['quoted'],opening=best['opening'],odds=odds,od=od,p=[round(p,5),round(1-p,5)],side=k)
+    e['edge']=round(e['p'][k]*od-1,5)
+    if e['p'][k]<threshold('pre'):return 'Poniżej progu'
+    if e['p'][k]<=.5 or max(peers)-min(peers)>.15:return 'Rozbieżność wycen'
+    return ''
+
+def settle(b,m,now):
+    if 'ret' in b or b['id']!=m['id'] or b['ids']!=sides(m):return
+    if m.get('status') in ('canceled','cancelled'):
+        b.update(void=True,ret=b['stake'])
+    elif final(m):
+        score=final(m)
+        b.update(result=score,ret=round(b['stake']*b['od']) if score[b['side']]>score[1-b['side']] else 0)
+    else:return
+    b['settledAt']=now.isoformat()
+
+def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL).replace(microsecond=0)):
+    now=clock()
+    bets=deepcopy(old.get('bets',[]));hist=deepcopy(old.get('history',{}))
+    errors=[];events=[]
+    data=get()
+    if not 0<=(now-ts(data['generatedAt'])).total_seconds()<=900:raise ValueError('stale listing')
+    matches={m['id']:m for m in listing(data)}
+    for m in matches.values():remember(hist,m,now)
+    cursor=old.get('cursor') or data.get('pagination',{}).get('past',{}).get('nextCursor')
+    for _ in range(3 if len(hist)<500 else 0):
+        if not cursor or old.get('noPage'):break
+        try:
+            page=get('?'+urlencode({'pastCursor':cursor}))
+            batch=listing(page)
+            nxt=page['pagination']['past'].get('nextCursor')
+            if not batch or cursor==nxt:break
+            for m in batch:remember(hist,m,now)
+            cursor=nxt
+            if not nxt:break
+        except Exception:break
+    hist=dict(sorted(hist.items(),key=lambda x:x[1][0])[-600:])
+    known={b['id'] for b in bets}
+    for b in bets:
+        if 'ret' in b:continue
+        try:
+            m=matches.get(b['id'])
+            if not m and valid_slug(b['slug']):
+                res=get('/'+b['slug'])
+                m=res.get('match',res)
+            if m:
+                settle(b,m,now)
+                free+=b.get('ret',0)
+        except Exception:errors.append('Oczekiwanie na potwierdzenie wyniku')
+    for m in matches.values():
+        if m.get('displayState') not in ('upcoming','live') or not valid_slug(m.get('slug')):continue
+        try:
+            kick=ts(m['scheduledStartAt'])
+            if not -timedelta(hours=8)<kick-now<=timedelta(hours=24):continue
+            teams=[m[k]['name'] for k in ('teamA','teamB')]
+            if len(set(sides(m)))!=2 or not all(sides(m)):continue
+            e=dict(id=m['id'],slug=m['slug'],kick=kick.isoformat(),teams=teams,ids=sides(m),event=m.get('tournamentName'),bo=m.get('bestOf'),state=m['displayState'],reason='Czekam na dane')
+            events.append(e)
+            if m['id'] in known:e['reason']='Kupon zapisany';continue
+            if m['displayState']=='live' or kick<=now:e['reason']='Brak potwierdzonego rynku LIVE';continue
+            if not m.get('availableBrandCount'):e['reason']='Brak kursów';continue
+            details=get('/'+m['slug']+'/odds')
+            x=details['match'];at=clock()
+            if (x['id']!=m['id'] or sides(x)!=e['ids'] or x.get('displayState')!='upcoming' or x.get('result') or
+                x.get('actualStartAt') or x.get('firstLiveObservedAt') or ts(x['scheduledStartAt'])!=kick or
+                not 0<=(at-ts(details['generatedAt'])).total_seconds()<=900):
+                e['reason']='Zmiana statusu lub terminu';continue
+            reason=predict(e,prices(details,at),hist)
+            if paused:reason='Pauza'
+            elif kick-at<timedelta(minutes=5):reason='Za blisko startu'
+            elif not reason and strategy(bets,'pre',e['book']):reason='Pauza po 20 próbach'
+            elif free<10000:reason='Brak wolnych środków'
+            if reason:e['reason']=reason;continue
+            e['reason']='Kupon demo'
+            bets.append(dict(e,stake=10000,phase='pre',control=e['edge']<=0,at=at.isoformat()))
+            free-=10000;known.add(e['id'])
+        except Exception as exc:
+            print('CS2 series',type(exc).__name__,str(exc)[:65])
+            errors.append('Niepełny odczyt serii')
+    print('CS2',len(hist),'history',len(events),'games',len(bets),'bets')
+    return dict(updated=clock().isoformat(),events=sorted(events,key=lambda e:e['kick']),bets=bets,history=hist,cursor=cursor,errors=sorted(set(errors)))

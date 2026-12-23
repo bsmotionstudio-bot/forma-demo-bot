@@ -438,7 +438,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
 def portfolio(d):
  # One reporting baseline, without funding the consolidated view twice.
  initial=d['initial']
- tickets=d['bets']+d.get('nba',{}).get('bets',[])
+ tickets=d['bets']+d.get('nba',{}).get('bets',[])+d.get('cs2',{}).get('bets',[])
  open_bets=[b for b in tickets if b.get('ret') is None]
  held=sum(b['stake'] for b in open_bets)
  profit=sum(b['ret']-b['stake'] for b in tickets if b.get('ret') is not None)
@@ -590,8 +590,13 @@ if __name__=='__main__':
   errors.append('NBA · nie udało się odświeżyć danych')
   if 'nba' in d:d['nba']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
  try:
-  from forma_cs2 import check_source  # weryfikacja rynku serii
-  check_source()
- except Exception as exc:print('CS2 unavailable',type(exc).__name__,str(exc)[:120])
+  from forma_cs2 import scan as scan_cs2
+  cs2=scan_cs2(d.get('cs2',{}),portfolio(d)['free'],os.getenv('PAUSE')=='1')
+  json.dumps(cs2,allow_nan=False)
+  d['cs2']=cs2
+ except Exception as exc:
+  print('CS2 unavailable',type(exc).__name__,str(exc)[:120])
+  errors.append('CS2 · nie udało się odświeżyć danych')
+  if 'cs2' in d:d['cs2']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
  d['portfolio']=portfolio(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

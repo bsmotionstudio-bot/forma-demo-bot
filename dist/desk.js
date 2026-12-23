@@ -159,7 +159,7 @@ function reportsB(){
  let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=(robot?.initial||100000)+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
- return comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
+ return csStats()+comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
 const divisions={"en.5":"National League","sc.2":"Scottish Championship","sc.3":"Scottish League One","sc.4":"Scottish League Two","at.1":"Bundesliga Austrii","ch.1":"Super League Szwajcarii","dk.1":"Superliga Danii","us.1":"MLS","br.1":"Brasileirão","mx.1":"Liga MX","ar.1":"Liga Argentyny","de.2":"2. Bundesliga","es.2":"Segunda División","fr.2":"Ligue 2","it.2":"Serie B","en.3":"League One","en.4":"League Two","sc.1":"Scottish Premiership","be.1":"Pro League","tr.1":"Süper Lig","gr.1":"Super League Grecji",'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
@@ -398,6 +398,7 @@ function dailyBoard(stats=false){
 }
 const sports=[
  {id:'football',icon:'⚽',title:'Piłka nożna',page:0,rows:()=>[...all(),...db.bets.map(b=>({...b,local:true}))]},
+ {id:'cs2',icon:'🎮',title:'E-sport · CS2',page:12,rows:()=>robot?.cs2?.bets||[]},
  {id:'nba',icon:'🏀',title:'Koszykówka · NBA',page:10,rows:()=>robot?.nba?.bets||[]}
 ]
 let sportFilter='all'
@@ -412,18 +413,19 @@ function betCard(b,sport){
  const label=!done?'Otwarty':delta>0?'✓ Wygrany':delta<0?'✕ Przegrany':'Zwrot'
  const legs=b.legs||[b]
  const picks=legs.map(l=>{
-  const nba=sport.id==='nba'
-  const event=nba?robot?.nba?.events?.find(e=>e.id===l.id):todayEvents().find(e=>e.league===l.league&&e.home===l.home&&e.away===l.away&&l.fixture===day())?.ctx
+  const nba=sport.id!=='football'
+  const event=nba?robot?.[sport.id]?.events?.find(e=>e.id===l.id):todayEvents().find(e=>e.league===l.league&&e.home===l.home&&e.away===l.away&&l.fixture===day())?.ctx
   const live=!done&&event?.state==='in'&&event.score
   const name=nba?l.teams.join(' – '):l.name||[l.home,l.away].join(' – ')
   const tip=nba?l.teams[l.side]:[l.home||'1','Remis',l.away||'2'][l.side]
   const score=live?event.score.join(' : '):Array.isArray(l.result)?l.result.join(' : '):l.result
   const start=l.kick?(nba?when(l.kick):l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16)):l.fixture||l.date
-  return '<div class="betLeg"><small>'+esc(start||'')+' · '+esc(nba?'NBA':divisions[l.league]||'Piłka nożna')+'</small><strong>'+esc(name)+'</strong><div>Typ · <b>'+esc(tip)+'</b>'+(score?' <b class="betScore">'+(live?'LIVE ':'')+esc(score)+'</b>':'')+'</div></div>'
+  return '<div class="betLeg"><small>'+esc(start||'')+' · '+esc(nba?sport.id.toUpperCase():divisions[l.league]||'Piłka nożna')+'</small><strong>'+esc(name)+'</strong><div>Typ · <b>'+esc(tip)+'</b>'+(score?' <b class="betScore">'+(live?'LIVE ':'')+esc(score)+'</b>':'')+'</div></div>'
  }).join('')
  return '<article class="betCard '+tone+'"><div class="betBar"><b>'+label+'</b><small>'+(b.local?'Ręczny · na urządzeniu':b.legs?'AKO × '+legs.length:b.phase==='in'?'Bot · LIVE':'Bot')+(b.control?' · Kontrolny':'')+'</small></div>'+picks+
  '<div class="betFigures"><div><small>Stawka</small>'+fmt(b.stake)+'</div><div><small>Kurs</small>'+Number(b.od).toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:5})+'</div><div><small>'+(done?'Wynik netto':'Możliwy zwrot')+'</small><b>'+(done?gain(delta):fmt(possible(b)))+'</b></div></div>'+
  '<small>'+(b.at?'Zapis '+esc(when(b.at)):'')+(done?' · Rozliczenie '+esc(b.settledAt?when(b.settledAt):dateLabel(settledDay(b))):'')+'</small>'+
+ (sport.id==='cs2'?csSource(b):'')+
  (b.local&&!done?'<button class="link" onclick="go(2)">Rozlicz ręcznie →</button>':'')+'</article>'
 }
 const screenKey='forma-screen-v1'
@@ -441,7 +443,7 @@ function rememberScreen(){
 function restoreScreen(){
  try{
   const s=JSON.parse(sessionStorage.getItem(screenKey))
-  if(!s||![0,1,2,3,5,7,8,9,10,11].includes(s.page))return
+  if(!s||![0,1,2,3,5,7,8,9,10,11,12].includes(s.page))return
   const index=(v,max)=>Number.isInteger(v)&&v>=0&&v<=max?v:0
   page=s.page;filter=index(s.filter,5);view=index(s.view,3);kind=index(s.kind,2);period=index(s.period,2);tab=index(s.tab,5)
   sportFilter=sports.some(x=>x.id===s.sportFilter)?s.sportFilter:'all'
@@ -468,14 +470,14 @@ function portfolioPanel(){
  '<div><small>Wynik od startu</small><strong class="'+tone+'">'+gain(a.profit)+'</strong><small>Rozliczone · '+a.closed+'</small></div></div>'+
  '<div class="fundBase">Start '+fmt(a.initial)+' · Kapitał '+fmt(a.equity)+'</div>'+
  '<details><summary>Jak liczymy bilans?</summary><p>Wspólny bilans symulacji od jednej wpłaty. Wynik to zwroty z rozliczonych kuponów minus ich stawki. Otwarte stawki obniżają tylko wolne środki. Bez kuponów ręcznych i portfeli porównawczych.</p>'+
- line('⚽ Piłka nożna',gain(sumB(all().filter(paid),net)))+line('🏀 NBA',gain(sumB((robot.nba?.bets||[]).filter(paid),net)))+
+ line('⚽ Piłka nożna',gain(sumB(all().filter(paid),net)))+line('🏀 NBA',gain(sumB((robot.nba?.bets||[]).filter(paid),net)))+line('🎮 CS2',gain(sumB((robot.cs2?.bets||[]).filter(paid),net)))+
  '<small>Aktualizacja '+esc(when(a.updated))+'</small></details></section>'
 }
 function sportBoard(historyMode=false){
  const now=Date.now()
  const choices=[{id:'all',title:'Wszystkie'},...sports]
  let html='<div class="betHead"><div><small class="eyebrow">FORMA · DEMO</small><h1>'+(historyMode?'Historia kuponów':'Moje kupony')+'</h1></div><button class="link" onclick="go('+(historyMode?1:2)+')">'+(historyMode?'← Start':'Ręczne typy →')+'</button></div>'+
- '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
+ '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
  if(!historyMode)html+=portfolioPanel()
  for(const s of sports.filter(s=>sportFilter==='all'||sportFilter===s.id)){
   const bets=s.rows(),open=bets.filter(openB).sort((a,b)=>(a.kick||a.at||'').localeCompare(b.kick||b.at||''))
@@ -524,7 +526,7 @@ function insight(e){
 
 function home(){
  const open=all().filter(openB)
- return nbaLink()+'<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1>Portfel piłki nożnej</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+layoutSwitch()+statusText()+
+ return nbaLink()+csLink()+'<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1>Portfel piłki nożnej</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+layoutSwitch()+statusText()+
  '<section class="walletBrief">'+tile('Wolne środki',robot?fmt(cashB()):'—')+tile('W grze',robot?fmt(sumB(open,cost)):'—')+'</section>'+budget2()+dailyBoard()+'</div>'
 }
 function activity(){
@@ -563,11 +565,11 @@ function list(){
  $('list').innerHTML=[...byLeague].map(([k,v])=>'<h2>'+esc(k)+'</h2>'+deck(v.sort((a,b)=>(a.ctx?.start||'').localeCompare(b.ctx?.start||'')).map(matchRow).join(''),'fixtures')).join('')||'<p>'+(filter===1?'Brak meczów na żywo.':'Brak meczów dla tych filtrów.')+'</p>'
 }
 function games(){
- return nbaLink()+'<h1>Mecze piłkarskie</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Dzisiaj','Live','Jutro','Zakończone','Prognozy','Terminarz'],filter,'changeFilter')+'</div><div class="duo"><input type="search" aria-label="Szukaj drużyny" placeholder="Szukaj drużyny" value="'+esc(q)+'" oninput="q=this.value;rememberScreen();list()"><select aria-label="Liga" onchange="league=this.value;rememberScreen();list()"><option value="">Wszystkie ligi</option>'+Object.entries(divisions).map(([k,v])=>'<option value="'+k+'" '+(league===k?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'+statusText()+'<div id="list"></div>'
+ return nbaLink()+csLink()+'<h1>Mecze piłkarskie</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Dzisiaj','Live','Jutro','Zakończone','Prognozy','Terminarz'],filter,'changeFilter')+'</div><div class="duo"><input type="search" aria-label="Szukaj drużyny" placeholder="Szukaj drużyny" value="'+esc(q)+'" oninput="q=this.value;rememberScreen();list()"><select aria-label="Liga" onchange="league=this.value;rememberScreen();list()"><option value="">Wszystkie ligi</option>'+Object.entries(divisions).map(([k,v])=>'<option value="'+k+'" '+(league===k?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'+statusText()+'<div id="list"></div>'
 }
 function coupons(){
  let shown=all().filter(b=>(!kind||!!b.legs===(kind===1))&&[true,openB(b),paid(b)&&net(b)>0,paid(b)&&net(b)<0][view]).reverse()
- return nbaLink()+'<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(deck(shown.map(ticket).join(''))||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
+ return nbaLink()+csLink()+'<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(deck(shown.map(ticket).join(''))||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
 }
 function settings(){
  return '<h1>Ustawienia</h1><section>'+alerts2()+'<h2>Wygląd</h2><div class="tabs">'+buttons(['Ciemny','Jasny'],localStorage.theme==='light'?1:0,'theme')+'</div><h2>Instalacja na telefonie</h2><p>iPhone · Safari → Udostępnij → Do ekranu początkowego.</p><p>Android · Chrome → ⋮ → Dodaj do ekranu głównego → Zainstaluj.</p><button onclick="installApp()">Zainstaluj FORMĘ</button></section><section><details><summary>Dane i diagnostyka</summary>'+statusText()+'<p>'+esc([problem,...(robot?.errors||[])].filter(Boolean).join(' · ')||'Brak zgłoszonych błędów')+'</p>'+Object.entries(robot?.reasons||{}).map(([k,v])=>line(esc(k),Number(v))).join('')+'<p>Terminarz i wyniki: ESPN, Football-Data, OpenFootball. Pogoda: Open-Meteo. Kursy: Betclic po podłączeniu źródła. Dane mogą być opóźnione.</p><button onclick="fetchLeague()">Odśwież ligi</button><p>Import sezonu JSON</p><input type=file accept=".json" onchange="this.files[0]?.text().then(JSON.parse).then(loadData).catch(()=>alert(\'Nieprawidłowy plik\'))"></details></section>'
@@ -577,9 +579,9 @@ function render(){
  rememberScreen()
  if(document.documentElement)document.documentElement.dataset.theme=localStorage.theme||'dark'
  const ids=[1,0,7,11,3]
- $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2||page===10?1:page===8?7:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(n===11?'M3 4v5h5M3 9a9 9 0 1 1 0 6M12 7v5l3 2':icons[n===3?3:i])+'"/></svg>'+['Start','Mecze','Bot','Historia','Statystyki'][i]+'</button>').join('')
+ $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2||page===10?1:page===8?7:page===9||page===12?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(n===11?'M3 4v5h5M3 9a9 9 0 1 1 0 6M12 7v5l3 2':icons[n===3?3:i])+'"/></svg>'+['Start','Mecze','Bot','Historia','Statystyki'][i]+'</button>').join('')
  const expanded=[...openPanels(),...restoreOpen]
- $('app').innerHTML=page===11?sportBoard(true):page===10?nbaPanel():page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
+ $('app').innerHTML=page===12?csPanel():page===11?sportBoard(true):page===10?nbaPanel():page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
  if(page!==3)chartSelection=null
  if(page===3&&chartSelection){
   const graph=document.querySelector?.('.balanceChart')
@@ -727,3 +729,35 @@ function nbaPanel(){
 }
 
 restoreScreen()
+
+function csSource(e){
+ return '<small><a target="_blank" rel="noopener" href="https://cs2odds.com/matches/'+encodeURIComponent(e.slug)+'">CS2Odds ↗</a>'+(e.book?' · '+esc(e.book)+' · zwycięzca serii · '+esc(when(e.quoted)):'')+'</small>'
+}
+function csLink(){
+ const c=robot?.cs2
+ return '<button class="scout" onclick="go(12)">🎮 CS2 · '+(c?'serie '+c.events.length+' · otwarte kupony '+c.bets.filter(openB).length:'Mecze i wyniki')+' →</button>'
+}
+function csStats(){
+ const c=robot?.cs2
+ if(!c)return ''
+ const group=(title,bets)=>{
+  const done=bets.filter(b=>paid(b)&&!b.void),turnover=sumB(done,cost),profit=sumB(done,net)
+  return '<h3>'+title+'</h3>'+line('Wygrane / rozliczone',done.filter(b=>net(b)>0).length+' / '+done.length)+line('Wynik netto',gain(profit))+line('Zwrot ze stawek',turnover?pc(profit/turnover):'—')
+ }
+ return '<details class="scout"><summary>🎮 Counter-Strike 2 · wyniki testu</summary>'+group('Dodatnia przewaga przy zapisie',c.bets.filter(b=>!b.control))+group('Kontrolne',c.bets.filter(b=>b.control))+'</details>'
+}
+function csPanel(){
+ const c=robot?.cs2
+ const title='<button onclick="go(1)">← Start</button><h1>🎮 Counter-Strike 2</h1>'
+ if(!c)return title+'<p>Brak aktualnego odczytu CS2.</p>'
+ const open=c.bets.filter(openB)
+ return title+'<section>'+line('Ostatni skan',esc(when(c.updated)))+(Date.now()-Date.parse(c.updated)>900000?'<p>Dane sprzed ponad 15 minut.</p>':'')+c.errors.map(x=>'<p>'+esc(x)+'</p>').join('')+
+ line('Otwarte kupony',open.length)+line('W grze',fmt(sumB(open,cost)))+line('Wynik od startu',gain(sumB(c.bets.filter(paid),net)))+
+ '<small>Demo · 100 zł za serię. Prognoza z kursów po odjęciu marży, bez wybranej oferty. Forma uwzględniana od 8 serii na drużynę. Brak danych o zmianach składu i kursów LIVE. Kupony kontrolne mają zerową lub ujemną szacowaną przewagę.</small></section>'+csStats()+
+ '<h2>Serie w najbliższych 24 h i LIVE</h2>'+
+ (c.events.map(e=>'<details class="scout" data-match="cs-'+esc(e.id)+'"><summary>'+esc(when(e.kick))+' · '+esc(e.teams.join(' – '))+' · '+esc(e.reason)+'</summary>'+
+ '<small>'+esc(e.event||'CS2')+(e.bo?' · BO'+esc(e.bo):'')+'</small>'+
+ (e.p?line('Prognoza · '+esc(e.teams[e.side]),pc(e.p[e.side]))+line('Kurs na zwycięstwo',Number(e.od).toLocaleString('pl-PL'))+line('Szacowana przewaga',pc(e.edge))+line('Model',e.form?'Kursy i forma':'Tylko kursy'):'')+
+ (e.n?line('Źródła kursów',e.books)+e.teams.map((t,i)=>line('Wygrane · '+esc(t),e.wins[i]+' / '+e.n[i])).join(''):'')+csSource(e)+'</details>').join('')||'<p>Brak serii w aktualnym odczycie.</p>')+
+ '<h2>Otwarte kupony</h2><div class="betGrid">'+open.map(b=>betCard(b,sports.find(s=>s.id==='cs2'))).join('')+'</div><button onclick="selectSport(\'cs2\');go(11)">Historia CS2 →</button>'
+}
