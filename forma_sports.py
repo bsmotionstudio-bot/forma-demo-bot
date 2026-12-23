@@ -21,18 +21,37 @@ def boards(now):
 
 from collections import defaultdict
 from copy import deepcopy
-from pathlib import Path
+from itertools import groupby
 from forma_lab import threshold,strategy
 
 def ratings(history):
     rating=defaultdict(lambda:1500.)
     games=defaultdict(list)
-    for start,h,a,x,y in sorted(history.values()):
-        home=40 if h.startswith('nhl:') else 0
-        delta=24*((x>y)-1/(1+10**((rating[a]-rating[h]-home)/400)))
-        rating[h]+=delta;rating[a]-=delta
-        games[h].append((start,x-y));games[a].append((start,y-x))
+    for row in sorted(history.values()):
+        update_rating((rating,games),row)
     return rating,games
+
+def update_rating(model,row):
+    rating,games=model
+    start,h,a,x,y=row
+    home=40 if h.startswith('nhl:') else 0
+    delta=24*((x>y)-1/(1+10**((rating[a]-rating[h]-home)/400)))
+    rating[h]+=delta;rating[a]-=delta
+    games[h].append((start,x-y));games[a].append((start,y-x))
+
+def backtest(hist):
+    # Hold a full calendar day out of training, including simultaneous games.
+    model=ratings({})
+    scored={}
+    for _,day in groupby(sorted(hist.values()),key=lambda row:row[0][:10]):
+        rows=list(day)
+        for start,a,b,x,y in rows:
+            e=dict(ids=[a,b])
+            if predict(e,model):
+                e['actual']=int(y>x)
+                scored[len(scored)]=e
+        for row in rows:update_rating(model,row)
+    return metrics(scored,set(),False)
 
 def predict(e,model):
     rating,games=model
@@ -105,9 +124,9 @@ def load(sport,state,now,get):
         for league in (['nhl'] if sport=='nhl' else ['atp','wta']):
             base=urls[league].split('?')[0]+'?dates='
             shifts=list(range(-1,5)) if sport=='nhl' else [0,4]
-            prior=range(-2,-36,-1) if sport=='nhl' else range(-3,-367,-7)
-            fresh=[i for i in prior if league+(day+timedelta(days=i)).strftime('%Y%m%d') not in seen and (league=='nhl' or (day+timedelta(days=i)).weekday()==3)]
-            if league!='nhl':
+            if league=='nhl':
+                fresh=[i for i in range(-2,-36,-1) if league+(day+timedelta(days=i)).strftime('%Y%m%d') not in seen]
+            else:
                 fresh=[i for i in range(-3,-367,-1) if (day+timedelta(days=i)).weekday()==3 and league+(day+timedelta(days=i)).strftime('%Y%m%d') not in seen]
                 jobs[league]=urls[league]
             for i in shifts+fresh[:(30 if league=='nhl' else 6)]:
@@ -144,6 +163,19 @@ def load(sport,state,now,get):
                             try:e=espn(league,ev,c)
                             except (KeyError,ValueError,TypeError,IndexError):continue
                             if e['id'] not in found or 'actual' in e:found[e['id']]=e
+    if sport=='dota' and valid:
+        for _ in range(2):
+            before=state.get('before')
+            if not before or len(state.get('history',{}))+len(found)>=1500:break
+            extra=get(DOTA+'proMatches?less_than_match_id='+str(before))
+            if not extra:break
+            state['before']=min(int(x['match_id']) for x in extra)
+            if state['before']>=before:break
+            for r in extra:
+                try:
+                    e=dota(r,False)
+                    if e:found[e['id']]=e
+                except (TypeError,ValueError,KeyError):continue
     if not valid:raise ValueError('Brak danych')
     state['days']=sorted(seen)[-200:]
     return found,sorted(set(errors))
@@ -213,4 +245,4 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
     stats=dict(noBet=metrics(pred,tickets,False),bet=metrics(tickets,tickets,True))
     print('MULTI',sport,len(hist),'history',len(events),'events',len(pred),'predictions',len(bets),'tickets',errors)
     return dict(updated=clock().isoformat(),errors=errors,bets=bets,events=events,count=len(hist),predicted=len(pred),
-                stats=stats,latest=sorted((r for r in pred.values() if 'actual' in r),key=lambda r:r['settledAt'],reverse=True)[:12])
+                stats=stats,test=backtest(hist),latest=sorted((r for r in pred.values() if 'actual' in r),key=lambda r:r['settledAt'],reverse=True)[:12])

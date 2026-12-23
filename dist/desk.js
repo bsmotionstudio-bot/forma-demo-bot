@@ -159,7 +159,7 @@ function reportsB(){
  let d=start(i);if(robot.started&&d<robot.started.slice(0,10))continue;let a=all().filter(b=>b.date<=d),ending=(robot?.initial||100000)+sumB(a,b=>(b.closed<=d?b.ret:0)-b.stake)
  daily+='<details><summary>'+d+'　·　wolne '+fmt(ending)+'</summary>'+statsB(d,d)+'</details>'
  }
- return csStats()+comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
+ return addedSports.map(sportStats).join('')+csStats()+comparison34()+lab3(true)+daily2()+reviewPanel()+intelligence()+learningReport()+historicalReport()+performanceB()+(robot.memory?'<details><summary>Pamięć FORMY · 1.1</summary><small>'+esc(robot.memory.day)+' · zapisujemy zmiany analiz, także bez kuponu.</small>'+line('Zapisane decyzje',Number(robot.memory.decisions))+line('W tym LIVE',Number(robot.memory.live))+line('Bez nowego kuponu',Number(robot.memory.skipped))+'</details>':'')+(robot.week?'<h2>Stan po 7 dniach</h2>'+line('Dostępne',fmt(robot.week.available))+line('Otwarte stawki',fmt(robot.week.pending)):'')+'<div class="tabs">'+buttons(['Dzisiaj','7 dni','Cały okres'],period,'setPeriod')+'</div>'+statsB([day(),start(6),''][period],day())+(period===1?'<h2>Poprzednie 7 dni</h2>'+statsB(start(13),start(7)):'')+'<p>Wynik według dnia rozliczenia. Stawki według dnia zapisu. Czas polski.</p><h2>Dzienne zestawienia</h2>'+daily+'<details><summary>Test na danych historycznych</summary>'+audit()+'</details>'
 }
 const divisions={"en.5":"National League","sc.2":"Scottish Championship","sc.3":"Scottish League One","sc.4":"Scottish League Two","at.1":"Bundesliga Austrii","ch.1":"Super League Szwajcarii","dk.1":"Superliga Danii","us.1":"MLS","br.1":"Brasileirão","mx.1":"Liga MX","ar.1":"Liga Argentyny","de.2":"2. Bundesliga","es.2":"Segunda División","fr.2":"Ligue 2","it.2":"Serie B","en.3":"League One","en.4":"League Two","sc.1":"Scottish Premiership","be.1":"Pro League","tr.1":"Süper Lig","gr.1":"Super League Grecji",'en.1':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League','en.2':'🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship','de.1':'🇩🇪 Bundesliga','es.1':'🇪🇸 La Liga','fr.1':'🇫🇷 Ligue 1','it.1':'🇮🇹 Serie A','pt.1':'🇵🇹 Liga Portugal','nl.1':'🇳🇱 Eredivisie'}
 const icons=['M3 10 12 3l9 7v11h-6v-7H9v7H3Z','M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11 3 9m14 2 4-2M9 16l-3 4m9-4 3 4','M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3','M4 20V10m8 10V4m8 16v-7']
@@ -396,10 +396,48 @@ function dailyBoard(stats=false){
  const stale=!scores.size&&(Date.now()-Date.parse(robot?.updated)>600000||problem)
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
+const addedSports=[
+ {id:'nhl',icon:'🏒',title:'Hokej · NHL',short:'NHL',page:13},
+ {id:'tennis',icon:'🎾',title:'Tenis · ATP/WTA',short:'Tenis',page:14},
+ {id:'dota',icon:'🎮',title:'Dota 2',short:'Dota 2',page:15}
+]
+function sportLinks(){
+ return '<div class="extraLinks">'+addedSports.map(s=>'<button onclick="go('+s.page+')">'+s.icon+' '+s.short+' →</button>').join('')+'</div>'
+}
+function sportStats(s){
+ const x=robot?.[s.id]
+ if(!x)return ''
+ const paidRows=x.bets.filter(b=>paid(b)&&!b.void)
+ const summary=v=>line('Trafione / ocenione',v.hits+' / '+v.count)+line('Trafność',v.count?pc(v.hits/v.count):'—')+line('Błąd Brier · mniej to lepiej',v.count?Number(v.brier).toFixed(3):'—')
+ return '<details class="scout"><summary>'+s.icon+' '+s.title+' · wyniki testu</summary><h3>Prognozy bez kuponu</h3>'+summary(x.stats.noBet)+'<h3>Kupony demo</h3>'+summary(x.stats.bet)+line('Wynik netto',gain(sumB(paidRows,net)))+line('Zwrot ze stawek',paidRows.length?pc(sumB(paidRows,net)/sumB(paidRows,cost)):'—')+(x.test?'<h3>Test na wcześniejszych wynikach</h3>'+summary(x.test)+'<small>Tylko dane sprzed dnia meczu. Bez kursów i wirtualnych stawek.</small>':'')+'</details>'
+}
+function sportScreen(s){
+ const x=robot?.[s.id]
+ const title='<button onclick="go(1)">← Start</button><h1>'+s.icon+' '+s.title+'</h1>'
+ if(!x)return title+'<p>Oczekiwanie na dane z serwera.</p>'
+ const dota=s.id==='dota'
+ const info=dota?'OpenDota · mapy turniejowe LIVE z rozpoznanymi zespołami. Prognoza formy bez kursu. Liczy się zwycięstwo na mapie, niezależnie od liczby zabójstw.':
+ s.id==='nhl'?'ESPN · zwycięzca z dogrywką i rzutami karnymi. Bramkarze są przewidywani, ich udział nie jest pewny.':'ESPN · single ATP i WTA. Krecz lub walkower oznacza zwrot stawki demo.'
+ const overview='<section>'+line('Ostatni skan',esc(when(x.updated)))+(Date.now()-Date.parse(x.updated)>900000?'<p>Dane sprzed ponad 15 minut.</p>':'')+x.errors.map(e=>'<p>'+esc(e)+'</p>').join('')+
+ line('Wyniki w bazie',x.count)+line('Zapisane prognozy',x.predicted)+line('Otwarte kupony',x.bets.filter(openB).length)+line('Stawki w grze',fmt(sumB(x.bets.filter(openB),cost)))+
+ '<small>'+info+' Model testowy wykorzystuje Elo i do 10 ostatnich wyników. Do oceny zapisujemy pierwszą prognozę. Zakłady demo rozliczamy według typu zapisanego na kuponie.</small></section>'
+ const item=e=>'<details class="scout" data-match="'+esc(e.id)+'"><summary>'+esc(when(e.kick))+' · '+esc(e.teams.join(' – '))+(e.state==='in'?' · LIVE':'')+'</summary><small>'+esc(e.league)+' · '+esc(e.event)+'</small>'+
+ line('Decyzja',esc(e.reason))+(e.p?line('Prognoza · '+esc(e.teams[e.side]),pc(e.p[e.side])):'')+
+ (e.odds?line('Kursy · '+esc(e.book),e.odds.map(o=>o.toFixed(2)).join(' / ')):'')+
+ (e.score?.every(Number.isFinite)?line(dota?'Zabójstwa':'Wynik',e.score.join(' : ')):'')+
+ (Number.isFinite(e.lead)?line('Przewaga złota Radiant',e.lead):'')+
+ e.teams.map((team,i)=>'<h3>'+esc(team)+'</h3>'+line('Wygrane / spotkania',e.wins[i]+' / '+e.n[i])+(e.goalies?line('Przewidywany bramkarz',esc(e.goalies[i]||'brak danych')):'')+(e.rank?.[i]?line('Pozycja wg źródła',esc(e.rank[i])):'')).join('')+'</details>'
+ return title+overview+sportStats(s)+'<h2>'+(dota?'Mapy turniejowe LIVE':'Mecze LIVE i najbliższe 5 dni')+'</h2>'+
+ (x.events.map(item).join('')||'<p>Brak spotkań w aktualnym odczycie.</p>')+
+ '<h2>Otwarte kupony</h2><div class="betGrid">'+(x.bets.filter(openB).map(b=>betCard(b,s)).join('')||'<small>Brak otwartych kuponów.</small>')+'</div>'+
+ '<h2>Ostatnie ocenione prognozy</h2>'+(x.latest.map(f=>'<section><small>'+esc(when(f.settledAt))+'</small><b>'+esc(f.teams.join(' – '))+'</b>'+line('Prognoza · '+esc(f.teams[f.side]),pc(f.p[f.side]))+'<b class="'+(f.actual===f.side?'green':'red')+'">'+(f.actual===f.side?'Trafiona':'Nietrafiona')+' · '+esc(f.teams[f.actual])+'</b></section>').join('')||'<small>Oczekiwanie na potwierdzone wyniki.</small>')
+}
+
 const sports=[
  {id:'football',icon:'⚽',title:'Piłka nożna',page:0,rows:()=>[...all(),...db.bets.map(b=>({...b,local:true}))]},
  {id:'cs2',icon:'🎮',title:'E-sport · CS2',page:12,rows:()=>robot?.cs2?.bets||[]},
- {id:'nba',icon:'🏀',title:'Koszykówka · NBA',page:10,rows:()=>robot?.nba?.bets||[]}
+ {id:'nba',icon:'🏀',title:'Koszykówka · NBA',page:10,rows:()=>robot?.nba?.bets||[]},
+ ...addedSports.map(s=>({...s,rows:()=>robot?.[s.id]?.bets||[]}))
 ]
 let sportFilter='all'
 function selectSport(id){sportFilter=id;render()}
@@ -420,7 +458,7 @@ function betCard(b,sport){
   const tip=nba?l.teams[l.side]:[l.home||'1','Remis',l.away||'2'][l.side]
   const score=live?event.score.join(' : '):Array.isArray(l.result)?l.result.join(' : '):l.result
   const start=l.kick?(nba?when(l.kick):l.kick.slice(5,10).split('-').reverse().join('.')+' · '+l.kick.slice(11,16)):l.fixture||l.date
-  return '<div class="betLeg"><small>'+esc(start||'')+' · '+esc(nba?sport.id.toUpperCase():divisions[l.league]||'Piłka nożna')+'</small><strong>'+esc(name)+'</strong><div>Typ · <b>'+esc(tip)+'</b>'+(score?' <b class="betScore">'+(live?'LIVE ':'')+esc(score)+'</b>':'')+'</div></div>'
+  return '<div class="betLeg"><small>'+esc(start||'')+' · '+esc(nba?(l.league||sport.short||sport.id.toUpperCase()):divisions[l.league]||'Piłka nożna')+'</small><strong>'+esc(name)+'</strong><div>Typ · <b>'+esc(tip)+'</b>'+(score?' <b class="betScore">'+(live?'LIVE ':'')+esc(score)+'</b>':'')+'</div></div>'
  }).join('')
  return '<article class="betCard '+tone+'"><div class="betBar"><b>'+label+'</b><small>'+(b.local?'Ręczny · na urządzeniu':b.legs?'AKO × '+legs.length:b.phase==='in'?'Bot · LIVE':'Bot')+(b.control?' · Kontrolny':'')+'</small></div>'+picks+
  '<div class="betFigures"><div><small>Stawka</small>'+fmt(b.stake)+'</div><div><small>Kurs</small>'+Number(b.od).toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:5})+'</div><div><small>'+(done?'Wynik netto':'Możliwy zwrot')+'</small><b>'+(done?gain(delta):fmt(possible(b)))+'</b></div></div>'+
@@ -443,7 +481,7 @@ function rememberScreen(){
 function restoreScreen(){
  try{
   const s=JSON.parse(sessionStorage.getItem(screenKey))
-  if(!s||![0,1,2,3,5,7,8,9,10,11,12].includes(s.page))return
+  if(!s||![0,1,2,3,5,7,8,9,10,11,12,13,14,15].includes(s.page))return
   const index=(v,max)=>Number.isInteger(v)&&v>=0&&v<=max?v:0
   page=s.page;filter=index(s.filter,5);view=index(s.view,3);kind=index(s.kind,2);period=index(s.period,2);tab=index(s.tab,5)
   sportFilter=sports.some(x=>x.id===s.sportFilter)?s.sportFilter:'all'
@@ -470,14 +508,14 @@ function portfolioPanel(){
  '<div><small>Wynik od startu</small><strong class="'+tone+'">'+gain(a.profit)+'</strong><small>Rozliczone · '+a.closed+'</small></div></div>'+
  '<div class="fundBase">Start '+fmt(a.initial)+' · Kapitał '+fmt(a.equity)+'</div>'+
  '<details><summary>Jak liczymy bilans?</summary><p>Wspólny bilans symulacji od jednej wpłaty. Wynik to zwroty z rozliczonych kuponów minus ich stawki. Otwarte stawki obniżają tylko wolne środki. Bez kuponów ręcznych i portfeli porównawczych.</p>'+
- line('⚽ Piłka nożna',gain(sumB(all().filter(paid),net)))+line('🏀 NBA',gain(sumB((robot.nba?.bets||[]).filter(paid),net)))+line('🎮 CS2',gain(sumB((robot.cs2?.bets||[]).filter(paid),net)))+
+ line('⚽ Piłka nożna',gain(sumB(all().filter(paid),net)))+line('🏀 NBA',gain(sumB((robot.nba?.bets||[]).filter(paid),net)))+line('🎮 CS2',gain(sumB((robot.cs2?.bets||[]).filter(paid),net)))+addedSports.map(s=>line(s.icon+' '+s.short,gain(sumB((robot[s.id]?.bets||[]).filter(paid),net)))).join('')+
  '<small>Aktualizacja '+esc(when(a.updated))+'</small></details></section>'
 }
 function sportBoard(historyMode=false){
  const now=Date.now()
  const choices=[{id:'all',title:'Wszystkie'},...sports]
  let html='<div class="betHead"><div><small class="eyebrow">FORMA · DEMO</small><h1>'+(historyMode?'Historia kuponów':'Moje kupony')+'</h1></div><button class="link" onclick="go('+(historyMode?1:2)+')">'+(historyMode?'← Start':'Ręczne typy →')+'</button></div>'+
- '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
+ '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.short?s.short:s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
  if(!historyMode)html+=portfolioPanel()
  for(const s of sports.filter(s=>sportFilter==='all'||sportFilter===s.id)){
   const bets=s.rows(),open=bets.filter(openB).sort((a,b)=>(a.kick||a.at||'').localeCompare(b.kick||b.at||''))
@@ -485,6 +523,7 @@ function sportBoard(historyMode=false){
   const recent=closed.filter(b=>recentlyClosed(b,now))
   const group=(title,rows)=>'<h3 class="betGroup">'+esc(title)+' <span>'+rows.length+'</span></h3><div class="betGrid">'+rows.map(b=>betCard(b,s)).join('')+'</div>'
   html+='<div class="sportHead"><h2>'+s.icon+' '+s.title+'</h2><button class="link" onclick="go('+s.page+')">Mecze →</button></div>'
+  if(!historyMode&&s.short&&robot?.[s.id])html+='<small>Wyniki w bazie · '+robot[s.id].count+'　Prognozy · '+robot[s.id].predicted+'</small>'
   if(historyMode){
    if(!closed.length)html+='<p>Brak rozliczonych kuponów.</p>'
    const byDay=new Map()
@@ -526,7 +565,7 @@ function insight(e){
 
 function home(){
  const open=all().filter(openB)
- return nbaLink()+csLink()+'<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1>Portfel piłki nożnej</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+layoutSwitch()+statusText()+
+ return sportLinks()+nbaLink()+csLink()+'<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1>Portfel piłki nożnej</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+layoutSwitch()+statusText()+
  '<section class="walletBrief">'+tile('Wolne środki',robot?fmt(cashB()):'—')+tile('W grze',robot?fmt(sumB(open,cost)):'—')+'</section>'+budget2()+dailyBoard()+'</div>'
 }
 function activity(){
@@ -565,11 +604,11 @@ function list(){
  $('list').innerHTML=[...byLeague].map(([k,v])=>'<h2>'+esc(k)+'</h2>'+deck(v.sort((a,b)=>(a.ctx?.start||'').localeCompare(b.ctx?.start||'')).map(matchRow).join(''),'fixtures')).join('')||'<p>'+(filter===1?'Brak meczów na żywo.':'Brak meczów dla tych filtrów.')+'</p>'
 }
 function games(){
- return nbaLink()+csLink()+'<h1>Mecze piłkarskie</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Dzisiaj','Live','Jutro','Zakończone','Prognozy','Terminarz'],filter,'changeFilter')+'</div><div class="duo"><input type="search" aria-label="Szukaj drużyny" placeholder="Szukaj drużyny" value="'+esc(q)+'" oninput="q=this.value;rememberScreen();list()"><select aria-label="Liga" onchange="league=this.value;rememberScreen();list()"><option value="">Wszystkie ligi</option>'+Object.entries(divisions).map(([k,v])=>'<option value="'+k+'" '+(league===k?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'+statusText()+'<div id="list"></div>'
+ return sportLinks()+nbaLink()+csLink()+'<h1>Mecze piłkarskie</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Dzisiaj','Live','Jutro','Zakończone','Prognozy','Terminarz'],filter,'changeFilter')+'</div><div class="duo"><input type="search" aria-label="Szukaj drużyny" placeholder="Szukaj drużyny" value="'+esc(q)+'" oninput="q=this.value;rememberScreen();list()"><select aria-label="Liga" onchange="league=this.value;rememberScreen();list()"><option value="">Wszystkie ligi</option>'+Object.entries(divisions).map(([k,v])=>'<option value="'+k+'" '+(league===k?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'+statusText()+'<div id="list"></div>'
 }
 function coupons(){
  let shown=all().filter(b=>(!kind||!!b.legs===(kind===1))&&[true,openB(b),paid(b)&&net(b)>0,paid(b)&&net(b)<0][view]).reverse()
- return nbaLink()+csLink()+'<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(deck(shown.map(ticket).join(''))||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
+ return sportLinks()+nbaLink()+csLink()+'<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(deck(shown.map(ticket).join(''))||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
 }
 function settings(){
  return '<h1>Ustawienia</h1><section>'+alerts2()+'<h2>Wygląd</h2><div class="tabs">'+buttons(['Ciemny','Jasny'],localStorage.theme==='light'?1:0,'theme')+'</div><h2>Instalacja na telefonie</h2><p>iPhone · Safari → Udostępnij → Do ekranu początkowego.</p><p>Android · Chrome → ⋮ → Dodaj do ekranu głównego → Zainstaluj.</p><button onclick="installApp()">Zainstaluj FORMĘ</button></section><section><details><summary>Dane i diagnostyka</summary>'+statusText()+'<p>'+esc([problem,...(robot?.errors||[])].filter(Boolean).join(' · ')||'Brak zgłoszonych błędów')+'</p>'+Object.entries(robot?.reasons||{}).map(([k,v])=>line(esc(k),Number(v))).join('')+'<p>Terminarz i wyniki: ESPN, Football-Data, OpenFootball. Pogoda: Open-Meteo. Kursy: Betclic po podłączeniu źródła. Dane mogą być opóźnione.</p><button onclick="fetchLeague()">Odśwież ligi</button><p>Import sezonu JSON</p><input type=file accept=".json" onchange="this.files[0]?.text().then(JSON.parse).then(loadData).catch(()=>alert(\'Nieprawidłowy plik\'))"></details></section>'
@@ -579,9 +618,9 @@ function render(){
  rememberScreen()
  if(document.documentElement)document.documentElement.dataset.theme=localStorage.theme||'dark'
  const ids=[1,0,7,11,3]
- $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2||page===10?1:page===8?7:page===9||page===12?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(n===11?'M3 4v5h5M3 9a9 9 0 1 1 0 6M12 7v5l3 2':icons[n===3?3:i])+'"/></svg>'+['Start','Mecze','Bot','Historia','Statystyki'][i]+'</button>').join('')
+ $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2||page===10?1:page===8?7:page===9||page>=12?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(n===11?'M3 4v5h5M3 9a9 9 0 1 1 0 6M12 7v5l3 2':icons[n===3?3:i])+'"/></svg>'+['Start','Mecze','Bot','Historia','Statystyki'][i]+'</button>').join('')
  const expanded=[...openPanels(),...restoreOpen]
- $('app').innerHTML=page===12?csPanel():page===11?sportBoard(true):page===10?nbaPanel():page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
+ $('app').innerHTML=page>=13?sportScreen(addedSports.find(s=>s.page===page)):page===12?csPanel():page===11?sportBoard(true):page===10?nbaPanel():page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
  if(page!==3)chartSelection=null
  if(page===3&&chartSelection){
   const graph=document.querySelector?.('.balanceChart')

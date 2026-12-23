@@ -35,3 +35,5 @@ r=dict(match_id=1,radiant_team_id=12,dire_team_id=23,radiant_name='A',dire_name=
 assert dota(r,False)['actual']==1
 assert not dota(dict(r,match_id=0),False)
 print('Multi sports tests OK')
+assert backtest(state()['history'])['count']==2
+assert backtest({k:[t.isoformat(),*v[1:]] for k,v in state()['history'].items()})['count']==0

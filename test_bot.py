@@ -175,4 +175,4 @@ data['nba']['bets'][0]['ret']=18000
 a=portfolio(data)
 assert a['free']==1003500 and a['open']==0 and a['profit']==3500
 import test_cs2  # includes timestamps and price tracking
-import test_sports
+import test_sports  # historical and prospective results

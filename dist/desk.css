@@ -190,3 +190,6 @@ nav button{min-height:52px}
 .fundNumbers small,.fundBase{font-size:12px}
 .fundNumbers strong{font-size:clamp(16px,4.7vw,21px)}
 }
+.extraLinks{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+.extraLinks button{flex:1 0 auto;padding:9px;font-size:14px}
+@media(max-width:600px){.sportFilters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.sportFilters button{font-size:12px;padding:5px 2px}.sportFilters button:nth-child(2){grid-column:span 2}}
