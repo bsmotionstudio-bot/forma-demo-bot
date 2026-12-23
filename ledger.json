@@ -3102,12 +3102,64 @@
       "result": "1:1"
     }
   ],
-  "updated": "2026-12-23T06:21:33+01:00",
+  "updated": "2026-12-23T07:06:45+01:00",
   "paused": false,
   "reasons": {
     "Mniej niż 8 meczów historii": 3
   },
   "events": [
+    {
+      "name": "Olympiacos – AEK Athens",
+      "league": "gr.1",
+      "ctx": {
+        "home": "Olympiacos",
+        "away": "AEK Athens",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Olympiacos – AEK Athens",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.87,
+            3.65,
+            4.0
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Olympiacos",
+      "away": "AEK Athens",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
     {
       "name": "Arbroath – Inverness Caledonian Thistle",
       "league": "sc.2",
@@ -3263,90 +3315,38 @@
           "Brak pogody"
         ]
       }
-    },
-    {
-      "name": "Olympiacos – AEK Athens",
-      "league": "gr.1",
-      "ctx": {
-        "home": "Olympiacos",
-        "away": "AEK Athens",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Olympiacos – AEK Athens",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.87,
-            3.65,
-            4.0
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Olympiacos",
-      "away": "AEK Athens",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
     }
   ],
   "leagues": [
-    "pt.1",
+    "de.1",
+    "es.1",
     "it.1",
     "en.1",
+    "pt.1",
     "fr.1",
-    "es.1",
-    "de.1",
-    "de.2",
-    "es.2",
-    "fr.2",
-    "it.2",
-    "en.3",
     "nl.1",
-    "en.4",
+    "de.2",
     "en.2",
+    "es.2",
+    "it.2",
+    "fr.2",
+    "en.3",
+    "en.4",
     "sc.1",
-    "be.1",
     "tr.1",
-    "sc.3",
+    "be.1",
     "en.5",
-    "sc.4",
-    "dk.1",
-    "at.1",
     "ch.1",
-    "br.1",
-    "mx.1",
+    "at.1",
+    "sc.3",
+    "dk.1",
+    "sc.4",
     "us.1",
+    "br.1",
     "ar.1",
-    "sc.2",
-    "gr.1"
+    "mx.1",
+    "gr.1",
+    "sc.2"
   ],
   "cap": 50000,
   "minimum": 10000,
