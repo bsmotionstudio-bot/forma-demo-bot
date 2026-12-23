@@ -598,5 +598,9 @@ if __name__=='__main__':
   print('CS2 unavailable',type(exc).__name__,str(exc)[:120])
   errors.append('CS2 · nie udało się odświeżyć danych')
   if 'cs2' in d:d['cs2']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
+ try:
+  from forma_sports import check
+  check()
+ except Exception as ex:print('MULTI',type(ex).__name__)
  d['portfolio']=portfolio(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
