@@ -157,4 +157,5 @@ assert norm('Mansfield Town')==norm('Mansfield')
 assert norm('Académico de Viseu')==norm('Academico Viseu')==norm('Viseu')
 assert norm('Académico de Viseu')!=norm('Académica Coimbra')
 
+# NBA regression tests run alongside the existing deployment checks.
 import test_nba

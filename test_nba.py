@@ -10,7 +10,7 @@ def event(i,done=True):
 def mock(path):
     if path=='injuries':return dict(injuries=[dict(id='2',injuries=[])])
     if path.startswith('summary'):return {}
-    return dict(events=[event(i) for i in range(1,11)]+[event(0,False)])
+    return dict(events=[event(i) for i in range(1,11)]+([event(0,False)] if path.endswith('20261223') else []))
 tick=lambda:now
 d=scan({},False,mock,tick)
 b,=d['bets']
@@ -30,3 +30,7 @@ assert b['ret']==16667
 settle(b,dict(m,status='STATUS_FINAL',complete=True,score=[100,111]))
 assert b['ret']==16667
 print('NBA OK')
+
+calls=[]
+scan(d,False,lambda path:calls.append(path) or mock(path),tick)
+assert len(calls)==4 and len(d['history'])==28

@@ -610,7 +610,7 @@ function nbaPanel(){
  (openB(b)?line('Możliwy zwrot',fmt(possible(b))):line(b.void?'Zwrot stawki':esc(b.result.join(' : ')),gain(net(b))))+'<small>Zapis '+esc(when(b.at))+'</small></section>'
  html+='<h2>Mecze · najbliższe 24 h i LIVE</h2>'
  html+=n.events.map(m=>'<details class="scout"><summary>'+esc(when(m.kick))+' · '+esc(m.teams.join(' – '))+(m.state==='in'?' · '+esc(m.score.join(':'))+' · '+esc(m.period)+' / '+esc(m.clock):'')+'</summary>'+
- line('Decyzja',esc(m.reason))+(m.odds?line(esc(m.book),m.odds.map(x=>Number(x).toFixed(2)).join(' / ')):'')+
+ line('Decyzja',esc(m.reason))+(m.changed?line('Zmiana raportu kadrowego',esc(when(m.changed))):'')+(m.odds?line(esc(m.book),m.odds.map(x=>Number(x).toFixed(2)).join(' / ')):'')+
  m.teams.map((t,i)=>'<h3>'+esc(t)+'</h3>'+(m.p?line('Prognoza zwycięstwa',pc(m.p[i]))+line('Wygrane / ostatnie mecze',m.wins[i]+' / '+m.n[i])+line('Średnia różnica pkt (limit ±25)',m.margin[i])+line('Odstęp między meczami',m.rest[i]+' h'):'')+
  '<p>Pierwsza piątka · '+esc(m.starters[i]?.join(', ')||'brak potwierdzenia')+'</p><small>Raport kadrowy · '+(m.absent[i]?.map(([who,s])=>esc(who)+' — '+(status[s]||'status do weryfikacji')).join(', ')||'brak wpisów, dostępność niepotwierdzona')+'</small>').join('')+'</details>').join('')||'<p>Brak spotkań w aktualnym odczycie.</p>'
  return html+'<h2>Otwarte kupony · '+open.length+'</h2>'+open.map(slip).join('')+'<details><summary>Rozliczone · '+closed.length+'</summary>'+closed.reverse().map(slip).join('')+'</details>'

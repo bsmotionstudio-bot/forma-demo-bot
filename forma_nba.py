@@ -128,6 +128,7 @@ def decide(m,bets,now,paused):
     b.update(phase=m['state'],at=now.isoformat(),od=od,edge=round(edge,5),control=edge<0,evidence=dict(risks=risks),ctx={},players=[])
     b['stake']=stake38(b)
     if wallet(bets,1000000)['free']<b['stake']:return 'Brak wolnych środków'
+    b['absentAtPick']=m.get('absent')
     bets.append(b)
     return 'Kupon demo'
 
@@ -138,10 +139,15 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
     dates.update(stamp(b['kick']).astimezone(ET).date() for b in bets if 'ret' not in b)
     dates=sorted(dates,reverse=True)[:12]
     def board(d):return 'scoreboard?limit=500&dates='+d
-    paths=[board((day-timedelta(days=42)).strftime('%Y%m%d')+'-'+(day-timedelta(days=2)).strftime('%Y%m%d'))]
+    days=[(day-timedelta(days=i)).strftime('%Y%m%d') for i in range(2,30)]
+    cache={k:v for k,v in old.get('history',{}).items() if k in days}
+    paths=[board(k) for k in days if k not in cache]
     paths.extend(board(d.strftime('%Y%m%d')) for d in dates)
     paths.append('injuries')
     games={};errors=[]
+    for batch in cache.values():
+        for key,kick,ids,score in batch:
+            games[key]=dict(id=key,kick=kick,ids=ids,score=score,complete=True,status='STATUS_FINAL',state='post')
     with ThreadPoolExecutor(4) as pool:
         for path,data in zip(paths,pool.map(fetch,paths)):
             if path=='injuries':
@@ -149,10 +155,14 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
                 if not injury:errors.append('Brak raportu absencji')
                 continue
             if 'events' not in data:errors.append('Brak terminarza '+path.split('=')[-1])
+            batch=[]
             for event in data.get('events',[]):
                 try:
                     m=parse(event);games[m['id']]=m
+                    if final(m):batch.append([m['id'],m['kick'],m['ids'],m['score']])
                 except (KeyError,TypeError,ValueError,IndexError):errors.append('Niepełny zapis meczu')
+            key=path.split('=')[-1]
+            if key in days and 'events' in data and len(batch)==len(data['events']):cache[key]=batch
         rows,elo=history(games.values(),now)
         for b in bets:
             if b['id'] in games:settle(b,games[b['id']])
@@ -167,6 +177,11 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
             m['starters']=[info.get(t) for t in m['ids']]
             injuries={**injury,**absences(s)}
             m['absent']=[injuries.get(t) for t in m['ids']]
+            previous=next((x for x in old.get('events',[]) if x['id']==m['id']),None)
+            if previous:
+                m['changed']=previous.get('changed')
+                if previous.get('absent')!=m['absent'] or previous.get('starters')!=m['starters']:
+                    m['changed']=now.isoformat()
             market=m.pop('market')
             forecast(m,rows,elo)
             if m['state']=='pre':
@@ -180,4 +195,4 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
                     m['quoted']=stamp(live[0]['lastUpdated']).isoformat()
             m['reason']=decide(m,bets,clock(),paused)
     print('NBA',len(games),'events',len(current),'active',len(bets),'tickets',errors)
-    return dict(updated=clock().isoformat(),bets=bets,events=current,errors=list(dict.fromkeys(errors)),account=wallet(bets,1000000),paused=paused)
+    return dict(history=cache,updated=clock().isoformat(),bets=bets,events=current,errors=list(dict.fromkeys(errors)),account=wallet(bets,1000000),paused=paused)
