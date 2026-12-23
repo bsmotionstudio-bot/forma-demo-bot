@@ -165,7 +165,9 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
             if key in days and 'events' in data and len(batch)==len(data['events']):cache[key]=batch
         rows,elo=history(games.values(),now)
         for b in bets:
-            if b['id'] in games:settle(b,games[b['id']])
+            if b['id'] in games and 'ret' not in b:
+                settle(b,games[b['id']])
+                if 'ret' in b:b['settledAt']=clock().isoformat()
         current=[m for m in games.values() if m['state'] in ('pre','in') and -8*3600<(stamp(m['kick'])-now).total_seconds()<=86400]
         current.sort(key=lambda m:m['kick'])
         def details(m):

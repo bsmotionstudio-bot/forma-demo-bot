@@ -149,3 +149,27 @@ nav button{min-height:52px}
 .scout{font-size:14px;padding:12px}
 .scout summary{padding:9px 0}
 }
+
+.betHead,.sportHead,.betBar,.betFigures,.sportFilters,.betGroup{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.betHead h1,.sportHead h2{margin:0}
+.sportHead{margin:20px 0 6px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.sportFilters{justify-content:flex-start;flex-wrap:wrap;margin:15px 0}
+.sportFilters button{font-size:13px;padding:7px 10px}
+.sportFilters [aria-pressed=true]{color:var(--bg);background:var(--accent)}
+.betGroup{justify-content:flex-start;margin:14px 0 9px;font-size:15px}
+.betGroup span{color:var(--dim);font-size:13px}
+.betGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,312px),1fr));gap:12px}
+.betCard{--ink:var(--dim);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:15px;background:var(--card);padding:14px;display:flex;flex-direction:column;gap:10px}
+.betCard.pending{--ink:var(--gold)}
+.betCard.wonBet{--ink:var(--accent)}
+.betCard.lostBet{--ink:var(--bad)}
+.betCard:is(.wonBet,.lostBet){background:color-mix(in srgb,var(--ink) 7%,var(--card))}
+.betBar b,.betFigures b{color:var(--ink)}
+.betCard small{font-size:12px}
+.betLeg strong{display:block;font-size:16px;margin:3px 0}
+.betScore{float:right}
+.betFigures{margin-top:auto;border-top:1px solid var(--line);padding-top:8px;font-size:14px;flex-wrap:wrap}
+.betFigures>div:last-child{text-align:right}
+@media(max-width:930px){nav button{padding-inline:3px}}
+@media(max-width:820px){nav{grid-template-columns:repeat(5,minmax(0,1fr))}nav button{font-size:clamp(10px,2.9vw,12px)}}
+@media(max-width:389px){.sportFilters{gap:4px}.sportFilters button{padding:7px;font-size:12px}.betHead h1{font-size:23px}.sportHead h2{font-size:18px}}

@@ -159,3 +159,11 @@ assert norm('Académico de Viseu')!=norm('Académica Coimbra')
 
 # NBA regression tests run alongside the existing deployment checks.
 import test_nba
+
+from tempfile import TemporaryDirectory
+with TemporaryDirectory() as tmp:
+    sample=dict(at='2026-12-22T21:00:00+01:00',fixture='2026-12-22',league='en.1',home='A',away='B',ret=0)
+    first='2026-12-23T00:01:00+01:00'
+    (Path(tmp)/'facts-2026-12-22.jsonl').write_text(''.join(json.dumps(dict(kind='ticket',at=t,data=sample))+'\n' for t in (first,'2026-12-23T05:30:00+01:00')))
+    settlement_times([sample],Path(tmp))
+    assert sample['settledAt']==first

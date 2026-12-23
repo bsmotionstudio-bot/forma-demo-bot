@@ -18,6 +18,15 @@ for(let m of read('dist/index.html').matchAll(/<script([^>]*)>(.*?)<\/script>/gs
 ctx.assert=assert
 vm.runInContext(`(async()=>{
  await pull();assert(robot)
+ const before=robot
+ const now=Date.now(),iso=ms=>new Date(now-ms).toISOString()
+ const card={home:'Test A',away:'Test B',name:'Test A – Test B',side:0,at:iso(90000000),kick:iso(90000000),od:2,stake:10000}
+ robot={bets:[{...card,ret:20000,settledAt:iso(86399900)},{...card,ret:0,settledAt:iso(86400000)}],nba:{bets:[{...card,teams:['NBA A','NBA B']}]}}
+ assert(recentlyClosed(robot.bets[0],now)&&!recentlyClosed(robot.bets[1],now))
+ assert(personal().includes('NBA A')&&!personal().includes('lostBet'))
+ assert(sportBoard(true).includes('lostBet')&&sportBoard(true).includes('wonBet'))
+ assert(!sportBoard(true).includes('NBA A'))
+ robot=before
  robot.dashboard={account:{equity:100000,reserve:25000,available:75000},days:{'2026-12-19':{placed:0,won:0,lost:0,refund:0,net:0,turnover:0,returned:0,equity:100000,forecasts:0,hits:0}},groups:{AKO:{n:1,won:0,net:-10000,staked:10000}},issues:[],drawdown:0}
  go(3);assert($('app').innerHTML.includes('Raporty dzienne'))
  assert(research2({profile:{teams:[null,null],h2h:[0,0,0]},ctx:{home:'A',away:'B'}}).includes('Brak historii'))
@@ -30,12 +39,12 @@ assert(!freshOdds(ev))
 
  await fetchLeague(false)
  assert.equal(seasons.size,codes.length)
- for(let i of [1,0,7,8,3,5,2,9])go(i)
+ for(let i of [1,0,7,8,3,5,2,9,10,11])go(i)
  robot.errors=['STS · HTTPError']
  for(let i of [1,0,7,8,3]){
   go(i)
   assert(!$('app').innerHTML.includes('HTTPError'))
-  assert.equal(($('nav').innerHTML.match(/<button/g)||[]).length,4)
+  assert.equal(($('nav').innerHTML.match(/<button/g)||[]).length,5)
  }
  go(5);assert($('app').innerHTML.includes('HTTPError'))
  await fetchLeague(true)

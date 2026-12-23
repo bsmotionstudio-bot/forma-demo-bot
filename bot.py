@@ -435,6 +435,21 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
   for leg in group:
    by_match[identity(leg)].update(action='demo',reason='Próg i warunki symulacji spełnione',ticketAt=at,stake=stake,combinedOdds=b['od'],legs=len(group),availableBefore=cash)
 
+def settlement_times(bets,root=Path('memory')):
+ # Use the first recorded return, not the scheduled kick-off or midnight.
+ def key(b):
+  return b['at'],tuple((l['fixture'],l['league'],l['home'],l['away']) for l in legs(b))
+ pending={key(b):b for b in bets if b.get('ret') is not None and not b.get('settledAt')}
+ for day in {k[0][:10] for k in pending}:
+  path=root/('facts-'+day+'.jsonl')
+  if not path.exists():continue
+  with path.open(encoding='utf8') as f:
+   for line in f:
+    row=json.loads(line)
+    if row['kind']!='ticket' or row['data'].get('ret') is None:continue
+    match=pending.pop(key(row['data']),None)
+    if match is not None:match['settledAt']=row['at']
+
 if __name__=='__main__':
  from concurrent.futures import ThreadPoolExecutor
  extended={"de.2":["ger.2","D2","2. Bundesliga"],"es.2":["esp.2","SP2","Segunda División"],"fr.2":["fra.2","F2","Ligue 2"],"it.2":["ita.2","I2","Serie B"],"en.3":["eng.3","E2","League One"],"en.4":["eng.4","E3","League Two"],"sc.1":["sco.1","SC0","Scottish Premiership"],"be.1":["bel.1","B1","Pro League"],"tr.1":["tur.1","T1","Süper Lig"],"gr.1":["gre.1","G1","Super League Grecji"]}
@@ -545,6 +560,7 @@ if __name__=='__main__':
    event['explanation'][kind].extend(event.get('evidence',{}).get(kind,[]))
  from forma_memory import archive
  d["memory"]=archive(d)
+ settlement_times(d["bets"])
  try:d['review']=audit(d)
  except (OSError,ValueError,TypeError,KeyError,IndexError) as exc:
   print('Review unavailable',type(exc).__name__)

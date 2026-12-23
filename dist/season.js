@@ -115,7 +115,7 @@ function reconcile(){
  let m=historyRows.find(m=>m.date===b.fixture&&m.team1===b.home&&m.team2===b.away)
  if(!m)continue
  let [x,y]=m.score.ft
- b.actual=x>y?0:x===y?1:2;b.result=x+':'+y;b.ret=b.side===b.actual?Math.round(b.stake*b.od*b.share/100):0;b.closed=day();changed=true
+ b.actual=x>y?0:x===y?1:2;b.result=x+':'+y;b.ret=b.side===b.actual?Math.round(b.stake*b.od*b.share/100):0;b.closed=day();b.settledAt=new Date().toISOString();changed=true
  }
  if(changed)save()
 }
