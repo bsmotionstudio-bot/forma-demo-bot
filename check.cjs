@@ -9,7 +9,7 @@ for(const name of fs.readdirSync('dist')){
 assert(read('dist/feed.js').includes('bsmotionstudio-bot/forma-demo-bot/main/ledger.json'))
 JSON.parse(read('dist/manifest.webmanifest'))
 const season=url=>({name:url.split('/').pop(),matches:Array.from({length:11},(_,i)=>({date:i===10?'2027-12-01':'2026-09-'+(10+i),team1:'Alpha',team2:'Beta',score:i===10?undefined:{ft:[2,1]}}))})
-let store={},ctx={matchMedia:()=>({}),innerWidth:1000,addEventListener(){},localStorage:{getItem(){},setItem(){}},window:{addEventListener(){}},document:{getElementById:n=>store[n]??={},addEventListener(){}},navigator:{},location:{},setInterval(){},console,AbortSignal,fetch:async url=>({ok:true,json:async()=>url.includes('ledger')?{updated:new Date().toISOString(),bets:[],errors:[],reasons:{},offers:0}:season(url)})}
+let store={},session=new Map(),ctx={sessionStorage:{getItem:k=>session.get(k),setItem:(k,v)=>session.set(k,v)},matchMedia:()=>({}),innerWidth:1000,addEventListener(){},localStorage:{getItem(){},setItem(){}},window:{addEventListener(){}},document:{getElementById:n=>store[n]??={},addEventListener(){}},navigator:{},location:{},setInterval(){},console,AbortSignal,fetch:async url=>({ok:true,json:async()=>url.includes('ledger')?{updated:new Date().toISOString(),bets:[],errors:[],reasons:{},offers:0}:season(url)})}
 vm.createContext(ctx)
 for(let m of read('dist/index.html').matchAll(/<script([^>]*)>(.*?)<\/script>/gs)){
  if(m[1].includes('module')||m[2].startsWith('render();pull'))continue
@@ -21,11 +21,24 @@ vm.runInContext(`(async()=>{
  const before=robot
  const now=Date.now(),iso=ms=>new Date(now-ms).toISOString()
  const card={home:'Test A',away:'Test B',name:'Test A – Test B',side:0,at:iso(90000000),kick:iso(90000000),od:2,stake:10000}
- robot={bets:[{...card,ret:20000,settledAt:iso(86399900)},{...card,ret:0,settledAt:iso(86400000)}],nba:{bets:[{...card,teams:['NBA A','NBA B']}]}}
+ robot={bets:[{...card,ret:20000,settledAt:iso(86399900)},{...card,ret:0,settledAt:iso(86400000)}],nba:{events:[],bets:[{...card,teams:['NBA A','NBA B']}]}}
  assert(recentlyClosed(robot.bets[0],now)&&!recentlyClosed(robot.bets[1],now))
  assert(personal().includes('NBA A')&&!personal().includes('lostBet'))
  assert(sportBoard(true).includes('lostBet')&&sportBoard(true).includes('wonBet'))
  assert(!sportBoard(true).includes('NBA A'))
+ robot.portfolio={free:869150,held:130000,open:13,closed:9,profit:-850,equity:999150,initial:1000000,updated:iso(0)}
+ assert(personal().includes(fmt(869150))&&personal().includes(gain(-850))&&personal().includes('Otwarte kupony · 13'))
+ assert(!sportBoard(true).includes('fundNumbers'))
+ go(11);selectSport('nba')
+ page=1;sportFilter='all';restoreScreen()
+ assert.equal(page,11);assert.equal(sportFilter,'nba')
+ go(0);q='United';league='en.1';changeFilter(3)
+ page=1;filter=0;q=league='';restoreScreen()
+ assert.equal(page,0);assert.equal(filter,3);assert.equal(q,'United');assert.equal(league,'en.1')
+ go(8);setView(2);changeKind(1)
+ page=1;view=kind=0;restoreScreen()
+ assert.equal(page,8);assert.equal(view,2);assert.equal(kind,1)
+ sportFilter='all';q=league='';filter=kind=view=0;go(1)
  robot=before
  robot.dashboard={account:{equity:100000,reserve:25000,available:75000},days:{'2026-12-19':{placed:0,won:0,lost:0,refund:0,net:0,turnover:0,returned:0,equity:100000,forecasts:0,hits:0}},groups:{AKO:{n:1,won:0,net:-10000,staked:10000}},issues:[],drawdown:0}
  go(3);assert($('app').innerHTML.includes('Raporty dzienne'))
@@ -38,6 +51,7 @@ ev.quoted=new Date(Date.now()+61000).toISOString()
 assert(!freshOdds(ev))
 
  await fetchLeague(false)
+ if(matches.length){openMatch(0);switchTab(2);const original=matches[sel].id;page=1;tab=0;restoreScreen();assert.equal(restoringMatch,original);await fetchLeague(false);assert.equal(matches[sel].id,original);assert.equal(page,9);assert.equal(tab,2)}
  assert.equal(seasons.size,codes.length)
  for(let i of [1,0,7,8,3,5,2,9,10,11])go(i)
  robot.errors=['STS · HTTPError']

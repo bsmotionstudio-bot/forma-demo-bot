@@ -64,7 +64,8 @@ function applySeason(data,label,at,stale){
  matches=parts.flatMap(x=>x.next).sort((a,b)=>a.date.localeCompare(b.date))
  stats=Object.fromEntries(['n','hit','loss','base'].map(k=>[k,parts.reduce((a,x)=>a+x.stats[k],0)]))
  historyRows=parts.flatMap(x=>x.past);source='OpenFootball · wszystkie ligi';stamp=at;offline=parts.some(x=>x.stale)
- sel=matches.findIndex(m=>m.id===old);if(sel<0){sel=0;tab=0}
+ if(restoringMatch)sel=matches.findIndex(m=>m.id===restoringMatch)
+ else {sel=matches.findIndex(m=>m.id===old);if(sel<0){sel=0;tab=0}}
  notice=(stale?'Kopia lokalna · ':'')+label+' · pobrano '+new Date(at).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw'})+' · sezon 2026/27'+(!next.length?' · Brak meczów z historią min. 3 występów.':'')
  if(label==='Plik JSON')render()
 }
@@ -76,6 +77,10 @@ async function fetchLeague(manual=true){
  await Promise.all(codes.map(code=>fetchOne(code,token)))
  if(token!==generation)return
  notice='Wczytano '+codes.filter(c=>seasons.has('OpenFootball · '+c)).length+' / '+codes.length+' lig · '+matches.length+' spotkań'+(codes.some(c=>!seasons.has('OpenFootball · '+c))?' · brak '+codes.filter(c=>!seasons.has('OpenFootball · '+c)).join(', '):'')+(offline?' · część danych lokalnie':'')
+ if(!manual&&page===9&&restoringMatch){
+  if(sel>=0){restoringMatch=null;render()}
+  else if($('detail'))$('detail').textContent='Nie znaleziono tego spotkania w aktualnym terminarzu.'
+ }
  if(manual){q=league='';go(0)}else if(page===0&&!document.activeElement?.matches('input,textarea,select'))render()
  reconcile()
 }

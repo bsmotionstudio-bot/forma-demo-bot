@@ -167,3 +167,10 @@ with TemporaryDirectory() as tmp:
     (Path(tmp)/'facts-2026-12-22.jsonl').write_text(''.join(json.dumps(dict(kind='ticket',at=t,data=sample))+'\n' for t in (first,'2026-12-23T05:30:00+01:00')))
     settlement_times([sample],Path(tmp))
     assert sample['settledAt']==first
+
+data=dict(initial=1000000,bets=[dict(stake=10000,ret=15500),dict(stake=10000,ret=0)],nba=dict(bets=[dict(stake=10000),dict(stake=20000,ret=20000)]))
+a=portfolio(data)
+assert (a['free'],a['held'],a['profit'],a['open'],a['closed'])==(985500,10000,-4500,1,3)
+data['nba']['bets'][0]['ret']=18000
+a=portfolio(data)
+assert a['free']==1003500 and a['open']==0 and a['profit']==3500

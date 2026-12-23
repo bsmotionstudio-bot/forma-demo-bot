@@ -435,6 +435,17 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
   for leg in group:
    by_match[identity(leg)].update(action='demo',reason='Próg i warunki symulacji spełnione',ticketAt=at,stake=stake,combinedOdds=b['od'],legs=len(group),availableBefore=cash)
 
+def portfolio(d):
+ # One reporting baseline, without funding the consolidated view twice.
+ initial=d['initial']
+ tickets=d['bets']+d.get('nba',{}).get('bets',[])
+ open_bets=[b for b in tickets if b.get('ret') is None]
+ held=sum(b['stake'] for b in open_bets)
+ profit=sum(b['ret']-b['stake'] for b in tickets if b.get('ret') is not None)
+ return dict(initial=initial,equity=initial+profit,profit=profit,open=len(open_bets),
+             held=held,free=initial+profit-held,closed=len(tickets)-len(open_bets),
+             updated=clock().isoformat(timespec='seconds'))
+
 def settlement_times(bets,root=Path('memory')):
  # Use the first recorded return, not the scheduled kick-off or midnight.
  def key(b):
@@ -578,4 +589,5 @@ if __name__=='__main__':
   print('NBA scan failed',type(exc).__name__,str(exc)[:120])
   errors.append('NBA · nie udało się odświeżyć danych')
   if 'nba' in d:d['nba']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
+ d['portfolio']=portfolio(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
