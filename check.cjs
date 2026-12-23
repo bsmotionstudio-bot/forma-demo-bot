@@ -19,6 +19,11 @@ ctx.assert=assert
 vm.runInContext(`(async()=>{
  await pull();assert(robot)
  const before=robot
+ robot.lab={account:{value:1000000,held:0},tickets:[],samples:0,finished:0,trials:0}
+ robot.finished=true;robot.ends='2026-12-24T23:45:00+01:00';robot.periods=[{n:9}]
+ assert(lab3(false).includes('Tryb ciągły')&&!lab3(false).includes('KONIEC TESTU'))
+ robot.paused=true;assert(lab3(false).includes('Pauza'))
+ delete robot.lab;delete robot.finished;delete robot.ends;delete robot.periods;delete robot.paused
  const now=Date.now(),iso=ms=>new Date(now-ms).toISOString()
  const card={home:'Test A',away:'Test B',name:'Test A – Test B',side:0,at:iso(90000000),kick:iso(90000000),od:2,stake:10000}
  robot={bets:[{...card,ret:20000,settledAt:iso(86399900)},{...card,ret:0,settledAt:iso(86400000)}],nba:{events:[],bets:[{...card,teams:['NBA A','NBA B']}]}}

@@ -150,11 +150,6 @@ def snapshot_ok(e,k):
 def threshold(phase):
     return .55 if phase=='in' else .40
 
-def trial_stake(r):
-    p=r['p'][r['side']]
-    if r['control']:return 1000
-    return 10000 if p>=.70 else 5000 if p>=.55 else 2500
-
 def stake37(r):
     # Control, model-only and disputed forecasts stay at the base stake.
     if r['control'] or r['book']==MODEL_LIVE or r['evidence']['risks']:return 10000
@@ -185,11 +180,7 @@ def calibration(trials,version='3.7'):
 
 def process(d,state,leagues,now,settle,paused=False):
     initial=d.get('initial',100000)
-    sprint=bool(d.get('round'))
-    active=bool(d.get('continuousFrom'))
-    experiment=bool(d.get('experimentStart'))
-    if experiment:
-        paused=paused or not active or not datetime.fromisoformat(d['experimentStart'])<=now<datetime.fromisoformat(d['ends'])
+    demo=bool(d.get('round'))
     day=now.date().isoformat()
     rows=state.setdefault('rows',[])
     if state.get('day')!=day:state.update(day=day,ticks={})
@@ -224,7 +215,7 @@ def process(d,state,leagues,now,settle,paused=False):
         if weather.get('wind',0)>=40 or weather.get('rain',0)>=2:risks.append('Trudna pogoda')
         if any(len(x['missing'])>=3 for x in players):risks.append('Duża rotacja podstawowych graczy')
         single=snapshot_ok(e,k) if phase=='in' else False
-        simulated=(sprint and phase=='in' and not odds and not e.get('prices')
+        simulated=(demo and phase=='in' and not odds and not e.get('prices')
                    and not e.get('quoted') and e.get('reason')!='Sprzeczne kursy LIVE'
                    and threshold(phase)<=p[k]<.995 and (w or single) and bool(e.get('pressure')))
         if simulated:
@@ -235,17 +226,17 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
-        if sprint:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.8' if experiment else '3.7' if active else '3.6',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
-        if active and top(e['p'])!=k:risks.append('Rozbieżność kierunku prognoz')
+        if demo:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.8',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
+        if demo and top(e['p'])!=k:risks.append('Rozbieżność kierunku prognoz')
         if paused:reason='Pauza'
-        elif sprint and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'
+        elif demo and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'
         elif key in used:reason='Mecz już na kuponie'
         elif not odds:reason='Brak kursu i potwierdzenia LIVE' if phase=='in' else 'Bez niezależnego kursu'
         elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
-        elif phase=='in' and (not e.get('pressure') or not (w or (sprint and single))):reason='Za mało danych LIVE'
-        elif e.get('evidence',{}).get('blocked') or (risks and (not active or len(risks)>1 or risks[0] in ('Trudna pogoda','Duża rotacja podstawowych graczy','Rozbieżność kierunku prognoz'))):reason='Ostrzeżenie modelu'
+        elif phase=='in' and (not e.get('pressure') or not (w or (demo and single))):reason='Za mało danych LIVE'
+        elif e.get('evidence',{}).get('blocked') or (risks and (not demo or len(risks)>1 or risks[0] in ('Trudna pogoda','Duża rotacja podstawowych graczy','Rozbieżność kierunku prognoz'))):reason='Ostrzeżenie modelu'
         elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
-        elif not sprint and (edge<.05 or p[k]<.5):reason='Za mała przewaga modelu'
+        elif not demo and (edge<.05 or p[k]<.5):reason='Za mała przewaga modelu'
         else:reason='Kandydat'
         r['reason']=reason
         e['lab']=dict(players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
@@ -264,9 +255,9 @@ def process(d,state,leagues,now,settle,paused=False):
             if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and (r['edge'] or 0)>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
-        if sprint:stake=stake38(r) if experiment else stake37(r) if active else trial_stake(r)
+        if demo:stake=stake38(r)
         if 0<stake<=a['free'] and identity(r) not in used:
-            r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if sprint else 'Próba badawcza')
+            r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if demo else 'Próba badawcza')
             used.add(identity(r))
         else:
             r['reason']='Limit ekspozycji'
@@ -285,6 +276,6 @@ def process(d,state,leagues,now,settle,paused=False):
                         ('Pozostałe',[t for t in trials if not t.get('control') and t['book']!=MODEL_LIVE])]:
         done=[t for t in group if 'ret' in t]
         report['segments'].append(dict(label=label,n=len(group),closed=len(done),net=sum(t['ret']-t['stake'] for t in done)))
-    report['calibration']=calibration(trials,'3.8' if experiment else '3.7')
+    report['calibration']=calibration(trials,'3.8')
     d['lab']=report
     return state

@@ -708,14 +708,14 @@ function lab3(full){
  const x=robot?.lab
  if(!x)return ''
  const a=x.account,labels=['1','X','2']
- const summary='<section class="scout"><small class="eyebrow">'+(robot.finished?'KONIEC TESTU':'TEST 72 H')+' · DEMO</small>'+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
- line('Kupony w bieżącej dobie · cel 20–50',robot.periods?.[robot.period-1]?.n??0)+
- '<small>'+(robot.experimentStart?esc(when(robot.experimentStart))+' – '+esc(when(robot.ends))+' · 100–500 zł demo':'Oczekiwanie na dane')+' · Próby kontrolne mają ujemny oczekiwany zwrot według modelu.</small>'
+ const summary='<section class="scout"><small class="eyebrow">PIŁKA NOŻNA · DEMO</small>'+line('Status',robot.paused?'Pauza':'Tryb ciągły')+line('Kapitał',fmt(a.value))+line('W grze',fmt(a.held))+
+ line('Kupony na dziś',robot.todayCount??0)+
+ '<small>Stawki 100–500 zł demo. Próby kontrolne mają ujemny oczekiwany zwrot według modelu.</small>'
  if(!full)return summary+(all().some(b=>b.book==='FORMA LIVE · kurs modelowy')?'<small>Saldo obejmuje symulacje LIVE po kursach modelowych. To nie są kursy bukmachera.</small>':'')+'<button class="link" onclick="go(3)">Wyniki i analiza strat →</button></section>'
  const losses=(list,title)=>'<details class="scout"><summary>'+title+'</summary>'+ (list.map(r=>'<h3>'+esc(when(r.at))+' · −'+fmt(r.cost)+'</h3>'+r.legs.map(l=>'<b>'+esc(l.match)+'</b>'+line('Typ / wynik',labels[l.side]+' / '+esc(l.result))+
  line('Szansa modelu',pc(l.probability))+'<p>'+esc(l.risks.join(' · ')||'Brak zapisanych ostrzeżeń')+'</p>'+
  (l.alternatives.length?'<small>Trafne modele porównawcze · '+esc(l.alternatives.join(', '))+'</small>':'')).join('')).join('')||'Brak strat')+'</details>'
- return summary+(x&&robot.periods||[]).map((r,i)=>line('Doba '+(i+1)+' · rozliczone '+r.closed+' / '+r.n,fmt(r.net))).join('')+'<details><summary>Kalibracja od wersji 3.8</summary><small>Prognoza / trafność / wynik</small>'+((x.calibration||[]).map(g=>line((g.phase==='in'?'LIVE':'Przed meczem')+' · '+esc(g.book)+' · '+esc(g.band)+' ('+g.n+')',pc(g.prob)+' / '+pc(g.hit)+' / '+fmt(g.net))).join('')||'<p>Czekamy na rozliczenia nowych kuponów.</p>')+'</details>'+(x.segments||[]).map(g=>line(esc(g.label)+' · rozliczone '+g.closed+' / '+g.n,fmt(g.net))).join('')+line('Rozliczone prognozy',x.finished+' / '+x.samples)+line('Próby',x.trials)+
+ return summary+'<details><summary>Kalibracja od wersji 3.8</summary><small>Prognoza / trafność / wynik</small>'+((x.calibration||[]).map(g=>line((g.phase==='in'?'LIVE':'Przed meczem')+' · '+esc(g.book)+' · '+esc(g.band)+' ('+g.n+')',pc(g.prob)+' / '+pc(g.hit)+' / '+fmt(g.net))).join('')||'<p>Czekamy na rozliczenia nowych kuponów.</p>')+'</details>'+(x.segments||[]).map(g=>line(esc(g.label)+' · rozliczone '+g.closed+' / '+g.n,fmt(g.net))).join('')+line('Rozliczone prognozy',x.finished+' / '+x.samples)+line('Próby',x.trials)+
  '<small>Kursy ESPN są referencyjne. Pierwsza prognoza każdej fazy liczy się do oceny modeli.</small>'+
  x.tickets.map(t=>'<div class="reading"><b>'+esc(t.name)+'</b><small>'+esc(when(t.at))+' · '+esc(t.book)+' · '+(t.phase==='in'?'LIVE':'przed meczem')+'</small>'+line('Typ '+labels[t.side]+' · kurs '+t.od,fmt(t.stake))+line('Wynik',t.ret==null?'W grze':fmt(t.ret-t.stake))+'</div>').join('')+'</section>'+
  losses(x.failed,'Ostatnie straty')+
