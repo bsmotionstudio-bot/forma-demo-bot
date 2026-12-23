@@ -134,6 +134,11 @@ sporting cp|sp lisbon
 braga|sp braga
 academico de viseu|academico viseu|academico v|ac viseu|viseu
 mansfield town|mansfield
+olympiacos|olympiakos|olympiakos piraeus|olympiacos piraeus|olympiakos pir|olympiacos pir
+aek athens|aek|aek athens fc
+inverness caledonian thistle|inverness|inverness ct|inverness c t
+ayr united|ayr
+greenock morton|morton
 psv|psv eindhoven
 nacional|c d nacional|nacional madeira
 vitoria de guimaraes|guimaraes|vitoria guimaraes
@@ -509,9 +514,18 @@ if __name__=='__main__':
      if 'final' in v:extra.append(dict(date=past_date,team1=v['home'],team2=v['away'],score=v['final']))
    except Exception:errors.append('ESPN wyniki '+c)
   contexts[c]=ctx
-  leagues[c]=combine(rows,extra,ctx,date)
+  cache=Path('memory')/('scores-'+c+'.json')
+  cache.parent.mkdir(exist_ok=True)
+  prior=[]
+  if cache.exists():
+   try:prior=json.loads(cache.read_text())
+   except ValueError:errors.append('Historia '+c)
+  leagues[c]=combine(rows,prior+extra,ctx,date)
+  saved=[m for m in leagues[c] if m['date']<date and ft(m)]
+  if saved:cache.write_text(json.dumps(saved,ensure_ascii=False))
+  if c in ('sc.2','gr.1'):print('Historia',c,sorted({n for m in saved for n in key(m)}))
  with ThreadPoolExecutor(8) as pool:list(pool.map(load,codes))
- if not any(leagues.values()):raise RuntimeError('Brak lig')
+ if not any(leagues.values()):errors.append('Brak aktywnych lig piłkarskich')
  feed=[]
  api=os.getenv('ARBISCAN_API_KEY')
  if api:
