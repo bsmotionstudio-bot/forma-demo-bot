@@ -76,11 +76,12 @@ assert(!freshOdds(ev))
  if(matches.length){openMatch(0);switchTab(2);const original=matches[sel].id;page=1;tab=0;restoreScreen();assert.equal(restoringMatch,original);await fetchLeague(false);assert.equal(matches[sel].id,original);assert.equal(page,9);assert.equal(tab,2)}
  assert.equal(seasons.size,codes.length)
  for(let i of [1,0,7,8,3,5,2,9,10,11,12,13,14,15])go(i)
+ go(16);assert($('app').innerHTML.includes("Rozwój AI"));page=1;restoreScreen();assert.equal(page,16)
  robot.errors=['STS · HTTPError']
  for(let i of [1,0,7,8,3]){
   go(i)
   assert(!$('app').innerHTML.includes('HTTPError'))
-  assert.equal(($('nav').innerHTML.match(/<button/g)||[]).length,5)
+  assert.equal(($('nav').innerHTML.match(/<button/g)||[]).length,6)
  }
  go(5);assert($('app').innerHTML.includes('HTTPError'))
  await fetchLeague(true)

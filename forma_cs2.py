@@ -91,6 +91,8 @@ def predict(e,books,hist):
         e['form']=True
     odds=best['odds'];od=odds[k]
     e.update(book=best['book'],quoted=best['quoted'],opening=best['opening'],odds=odds,od=od,p=[round(p,5),round(1-p,5)],side=k)
+    from forma_ai import apply
+    apply('cs2','pre',e)
     e['edge']=round(e['p'][k]*od-1,5)
     if e['p'][k]<threshold('pre'):return 'Poniżej progu'
     if e['p'][k]<=.5 or max(peers)-min(peers)>.15:return 'Rozbieżność wycen'
@@ -177,7 +179,7 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
                 e['reason']='Możliwy duplikat serii';continue
             if paused:reason='Pauza'
             elif kick-at<timedelta(minutes=5):reason='Za blisko startu'
-            elif not reason and strategy(bets,'pre',e['book']):reason='Pauza po 20 próbach'
+            elif not reason and strategy(bets,'pre',e['book'],e['edge']<=0):reason='Pauza po 20 próbach'
             elif free<10000:reason='Brak wolnych środków'
             if reason:e['reason']=reason;continue
             e['reason']='Kupon demo'

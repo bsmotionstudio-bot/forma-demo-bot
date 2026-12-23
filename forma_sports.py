@@ -220,6 +220,9 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
             e['reason']='Niepotwierdzony start';continue
         if live and sport=='dota' and (not e.get('observed') or not 0<=at.timestamp()-e['observed']<=180):
             e['reason']='Opóźniony odczyt LIVE';continue
+        from forma_ai import apply
+        apply(sport,e['state'],e)
+        if e.get('odds'):e['quoted']=now.isoformat()
         if key not in pred:
             pred[key]=dict(deepcopy(e),at=at.isoformat(),phase='in' if live else 'pre')
         e['first']=pred[key]['p']
@@ -233,7 +236,7 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
         elif not e.get('odds'):reason='Prognoza · brak kursu'
         elif not e['agreement'] or p<=.5:reason='Rozbieżność modeli'
         elif (at-now).total_seconds()>900:reason='Nieaktualny odczyt'
-        elif strategy(bets,'pre',e['book']):reason='Pauza po 20 próbach'
+        elif strategy(bets,'pre',e['book'],p*e['odds'][k]<=1):reason='Pauza po 20 próbach'
         elif free<10000:reason='Brak wolnych środków'
         else:
             od=e['odds'][k]

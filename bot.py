@@ -136,7 +136,7 @@ academico de viseu|academico viseu|academico v|ac viseu|viseu
 mansfield town|mansfield
 olympiacos|olympiakos|olympiakos piraeus|olympiacos piraeus|olympiakos pir|olympiacos pir
 aek athens|aek|aek athens fc
-inverness caledonian thistle|inverness|inverness ct|inverness c t
+inverness caledonian thistle|inverness|inverness ct|inverness c|inverness c t
 ayr united|ayr
 greenock morton|morton
 psv|psv eindhoven
@@ -475,6 +475,11 @@ if __name__=='__main__':
  divs.update({k:v[1] for k,v in extended.items()})
  file=Path('ledger.json')
  d=json.loads(file.read_text()) if file.exists() else {'bets':[]}
+ from forma_ai import configure,report as ai_report
+ model_path=Path('memory/ai.json')
+ model_data=json.loads(model_path.read_text()) if model_path.exists() else {}
+ configure(model_data)
+ sports_memory={}
  labfile=Path('research.json')
  lab=json.loads(labfile.read_text()) if labfile.exists() else {}
  compare_file=Path('comparison.json')
@@ -594,7 +599,8 @@ if __name__=='__main__':
  d['dashboard']={**dashboard,'days':dict(list(dashboard['days'].items())[:31])}
  try:
   from forma_nba import scan
-  nba=scan(d.get('nba',{}),os.getenv('PAUSE')=='1')
+  reserved=sum(b['stake']-(b.get('ret') or 0) for a in [d]+[d.get(k,{}) for k in ('cs2','nhl','tennis','dota')] for b in a.get('bets',[]))
+  nba=scan(d.get('nba',{}),os.getenv('PAUSE')=='1',reserved=max(0,reserved))
   json.dumps(nba,allow_nan=False)
   d['nba']=nba
  except Exception as exc:
@@ -619,9 +625,16 @@ if __name__=='__main__':
    json.dumps(result,allow_nan=False)
    cache.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
    d[sport]=result
+   sports_memory[sport]=state
   except Exception as exc:
    print('MULTI',sport,type(exc).__name__,str(exc)[:110])
    errors.append(sport.upper()+' · problem z odczytem')
    if sport in d:d[sport]['errors']=['Nieudany odczyt · poprzednie dane']
  d['portfolio']=portfolio(d)
+ try:d['ai']=ai_report(d,lab,sports_memory,model_data,clock())
+ except Exception as exc:
+  import traceback
+  traceback.print_exc()
+  errors.append('Rozwój AI · brak aktualizacji')
+  d['ai']={'error':True}
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

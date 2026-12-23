@@ -109,7 +109,7 @@ def players(summary):
         if len(set(names))==5:out[str(t['team']['id'])]=names
     return out
 
-def decide(m,bets,now,paused):
+def decide(m,bets,now,paused,reserved=0):
     if any(b['id']==m['id'] for b in bets):return 'Kupon zapisany'
     if paused:return 'Pauza'
     live=m['state']=='in'
@@ -120,19 +120,20 @@ def decide(m,bets,now,paused):
     if p<threshold(m['state']):return 'Poniżej progu'
     if k!=int(m['models']['elo'][1]>.5) or k!=int(m['models']['Forma'][1]>.5):return 'Rozbieżność modeli'
     if not m.get('odds'):return 'Brak potwierdzonego kursu LIVE' if live else 'Brak kursu na zwycięstwo'
-    if strategy(bets,m['state'],m['book']):return 'Pauza po 20 próbach'
+    if strategy(bets,m['state'],m['book'],p*m['odds'][k]<=1):return 'Pauza po 20 próbach'
     if not 0<=(now-stamp(m['quoted'])).total_seconds()<=(60 if live else 900):return 'Nieaktualny odczyt'
     od=m['odds'][k];edge=p*od-1
     risks=[] if all(m.get('starters',[])) and len(m.get('starters',[]))==2 and m.get('absent')==[[],[]] else ['Niepełne składy lub absencje']
     b={key:m[key] for key in ('id','kick','teams','ids','p','side','book','odds','models','quoted')}
+    b.update(rawP=m.get('rawP',m['p']),power=m.get('power',1))
     b.update(phase=m['state'],at=now.isoformat(),od=od,edge=round(edge,5),control=edge<0,evidence=dict(risks=risks),ctx={},players=[])
     b['stake']=stake38(b)
-    if wallet(bets,1000000)['free']<b['stake']:return 'Brak wolnych środków'
+    if wallet(bets,1000000)['free']-reserved<b['stake']:return 'Brak wolnych środków'
     b['absentAtPick']=m.get('absent')
     bets.append(b)
     return 'Kupon demo'
 
-def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(microsecond=0)):
+def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(microsecond=0),reserved=0):
     now=clock(); day=now.astimezone(ET).date()
     bets=deepcopy(old.get('bets',[]))
     dates={day+timedelta(days=i) for i in (-1,0,1)}
@@ -186,6 +187,8 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
                     m['changed']=now.isoformat()
             market=m.pop('market')
             forecast(m,rows,elo)
+            from forma_ai import apply
+            apply('nba',m['state'],m)
             if m['state']=='pre':
                 m['book'],m['odds']=prices(market+(s.get('pickcenter') or []))
                 m['quoted']=now.isoformat()
@@ -195,6 +198,6 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
                 if live and m['period'] and all(m['starters']):
                     m['book'],m['odds']=prices(live[:1])
                     m['quoted']=stamp(live[0]['lastUpdated']).isoformat()
-            m['reason']=decide(m,bets,clock(),paused)
+            m['reason']=decide(m,bets,clock(),paused,reserved)
     print('NBA',len(games),'events',len(current),'active',len(bets),'tickets',errors)
     return dict(history=cache,updated=clock().isoformat(),bets=bets,events=current,errors=list(dict.fromkeys(errors)),account=wallet(bets,1000000),paused=paused)

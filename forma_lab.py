@@ -103,7 +103,7 @@ def training(rows):
     results={}
     for phase in ('pre','in'):
         stats=defaultdict(list)
-        for r in rows:
+        for r in sorted(rows,key=lambda x:x.get('at','')):
             if r.get('retry') or r['phase']!=phase or 'actual' not in r:continue
             base=score(r['models']['Poisson'],r['actual'])
             for k,p in r['models'].items():
@@ -111,13 +111,15 @@ def training(rows):
         results[phase]={}
         for k,v in stats.items():
             n=len(v);loss=sum(a for a,b in v)/n;diff=sum(b-a for a,b in v)/n
-            recent=sum(b-a for a,b in v[-30:])
-            weight=1 if k=='Poisson' else min(1,5*diff) if n>=100 and diff>.005 and recent>0 and k!='Rynek' else 0
+            recent=sum(b-a for a,b in v[-30:])/30
+            fit=sum(b-a for a,b in v[:-30])/max(1,n-30)
+            weight=1 if k=='Poisson' else min(1,5*fit) if n>=100 and fit>.005 and recent>.005 and k!='Rynek' else 0
             results[phase][k]=dict(n=n,brier=round(loss,5),gain=round(diff,5),weight=round(weight,4))
     return results
 
-def strategy(rows,phase,book):
-    done=[r for r in rows if r['phase']==phase and r.get('book')==book and 'ret' in r]
+def strategy(rows,phase,book,control=None):
+    done=[r for r in rows if r['phase']==phase and r.get('book')==book and 'ret' in r and (control is None or ((r.get('edge') or 0)<=0)==control)]
+    done.sort(key=lambda r:r.get('settledAt') or r.get('closed') or r.get('at',''))
     return len(done)>=20 and sum(r['ret']-r['stake'] for r in done[-20:])<0
 
 def wallet(rows,initial=100000):
@@ -209,6 +211,10 @@ def process(d,state,leagues,now,settle,paused=False):
         models=variants(e,players,w,odds)
         weights={k:stats[phase].get(k,{}).get('weight',int(k=='Poisson')) for k in models}
         p=adjust([sum(weights[k]*v[i] for k,v in models.items()) for i in range(3)],0)
+        from forma_ai import apply
+        calibrated=dict(p=p)
+        apply('football',phase,calibrated)
+        p=calibrated['p']
         k=top(p)
         risks=list(e.get('evidence',{}).get('risks',[]))
         weather=c.get('weather') or {}
@@ -223,7 +229,7 @@ def process(d,state,leagues,now,settle,paused=False):
             odds=[round(1/max(.001,v),3) for v in p]
         edge=round(p[k]*odds[k]-1,5) if odds and not simulated else None
         r=dict(fixture=day,league=e['league'],home=e['home'],away=e['away'],name=e['name'],phase=phase,
-               minute=c.get('minute'),at=d['updated'],p=p,side=k,models=models,book=book,odds=odds,
+               minute=c.get('minute'),at=d['updated'],**calibrated,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
         if demo:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.8',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
@@ -235,11 +241,11 @@ def process(d,state,leagues,now,settle,paused=False):
         elif phase=='pre' and (datetime.fromisoformat(day+'T'+c['start']).replace(tzinfo=now.tzinfo)-now).total_seconds()<300:reason='Za blisko startu'
         elif phase=='in' and (not e.get('pressure') or not (w or (demo and single))):reason='Za mało danych LIVE'
         elif e.get('evidence',{}).get('blocked') or (risks and (not demo or len(risks)>1 or risks[0] in ('Trudna pogoda','Duża rotacja podstawowych graczy','Rozbieżność kierunku prognoz'))):reason='Ostrzeżenie modelu'
-        elif strategy(rows,phase,book):reason='Strategia wstrzymana po 20 próbach'
+        elif strategy(rows,phase,book,None if simulated else edge<=0):reason='Strategia wstrzymana po 20 próbach'
         elif not demo and (edge<.05 or p[k]<.5):reason='Za mała przewaga modelu'
         else:reason='Kandydat'
         r['reason']=reason
-        e['lab']=dict(players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
+        e['lab']=dict(odds=odds,quoted=r.get('quoted'),players=players,windows=w,book=book,edge=edge,reason=reason,side=k,p=p,models=models)
         if (key,phase) not in seen:
             rows.append(r);seen.add((key,phase))
             if reason=='Kandydat':candidates.append((r,e))
@@ -256,7 +262,8 @@ def process(d,state,leagues,now,settle,paused=False):
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
         if demo:stake=stake38(r)
-        if 0<stake<=a['free'] and identity(r) not in used:
+        reserve=sum(b['stake']-(b.get('ret') or 0) for sport in ('nba','cs2','nhl','tennis','dota') for b in d.get(sport,{}).get('bets',[])) if demo else 0
+        if 0<stake<=a['free']-max(0,reserve) and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if demo else 'Próba badawcza')
             used.add(identity(r))
         else:
