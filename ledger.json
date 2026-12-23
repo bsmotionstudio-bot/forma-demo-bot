@@ -3111,12 +3111,64 @@
       "result": "1:1"
     }
   ],
-  "updated": "2026-12-23T08:47:01+01:00",
+  "updated": "2026-12-23T08:49:37+01:00",
   "paused": false,
   "reasons": {
     "Mniej niż 8 meczów historii": 3
   },
   "events": [
+    {
+      "name": "Olympiacos – AEK Athens",
+      "league": "gr.1",
+      "ctx": {
+        "home": "Olympiacos",
+        "away": "AEK Athens",
+        "start": "19:00",
+        "state": "pre",
+        "teams": "Olympiacos – AEK Athens",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.87,
+            3.65,
+            4.0
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Olympiacos",
+      "away": "AEK Athens",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
     {
       "name": "Arbroath – Inverness Caledonian Thistle",
       "league": "sc.2",
@@ -3272,90 +3324,38 @@
           "Brak pogody"
         ]
       }
-    },
-    {
-      "name": "Olympiacos – AEK Athens",
-      "league": "gr.1",
-      "ctx": {
-        "home": "Olympiacos",
-        "away": "AEK Athens",
-        "start": "19:00",
-        "state": "pre",
-        "teams": "Olympiacos – AEK Athens",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.87,
-            3.65,
-            4.0
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Olympiacos",
-      "away": "AEK Athens",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
     }
   ],
   "leagues": [
-    "pt.1",
     "fr.1",
-    "nl.1",
-    "it.1",
-    "en.2",
-    "es.1",
-    "en.1",
-    "de.1",
-    "be.1",
-    "it.2",
+    "pt.1",
     "de.2",
-    "en.4",
-    "en.3",
+    "it.1",
+    "de.1",
+    "en.1",
     "fr.2",
+    "en.3",
     "es.2",
+    "it.2",
+    "es.1",
+    "en.4",
+    "nl.1",
     "sc.1",
+    "be.1",
     "tr.1",
-    "at.1",
+    "en.5",
+    "en.2",
+    "dk.1",
+    "sc.4",
     "ch.1",
     "sc.3",
-    "en.5",
-    "sc.4",
-    "us.1",
-    "ar.1",
-    "dk.1",
+    "at.1",
     "mx.1",
+    "ar.1",
     "br.1",
-    "sc.2",
-    "gr.1"
+    "us.1",
+    "gr.1",
+    "sc.2"
   ],
   "cap": 50000,
   "minimum": 10000,
@@ -3867,7 +3867,9 @@
     ]
   },
   "modelDemo": true,
-  "errors": [],
+  "errors": [
+    "CS2 · nie udało się odświeżyć danych"
+  ],
   "provider": "Betclic",
   "connected": false,
   "offers": 0,
@@ -7284,7 +7286,7 @@
         ]
       ]
     },
-    "updated": "2026-12-23T08:47:01+01:00",
+    "updated": "2026-12-23T08:49:37+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -8458,12 +8460,12 @@
             0.40612689706585725
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.82645,
           2.02
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -8561,12 +8563,12 @@
             0.38520813050778047
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
-          1.67568,
-          2.25
+          1.64935,
+          2.29
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -8656,12 +8658,12 @@
             0.4850044983805899
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           3.58,
           1.31348
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -8751,12 +8753,12 @@
             0.1846733863969171
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.24213,
           4.24
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -8846,12 +8848,12 @@
             0.5
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           4.98,
           1.19084
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -8928,12 +8930,12 @@
             0.33001327894267574
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.28986,
           3.76
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9027,12 +9029,12 @@
             0.44522076489278517
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.32895,
           3.47
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9126,12 +9128,12 @@
             0.6592603884513855
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           2.96,
           1.42194
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -9245,12 +9247,12 @@
             0.34031854466685807
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.37879,
           3.17
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9356,12 +9358,12 @@
             0.6404919537233387
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           4.48,
           1.22272
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9463,12 +9465,12 @@
             0.4686349884327832
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.88496,
           1.95238
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9578,12 +9580,12 @@
             0.5513804891835786
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.67568,
           2.25
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -9657,12 +9659,12 @@
             0.32245770467253065
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           1.54054,
           2.55
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9768,12 +9770,12 @@
             0.6208423256798017
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           2.86,
           1.44643
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9883,12 +9885,12 @@
             0.5355648379838539
           ]
         },
-        "book": "DraftKings",
+        "book": "Draft Kings",
         "odds": [
           2.51,
           1.55249
         ],
-        "quoted": "2026-12-23T08:47:01+01:00",
+        "quoted": "2026-12-23T08:49:37+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -9908,6 +9910,6 @@
     "held": 130000,
     "free": 869150,
     "closed": 9,
-    "updated": "2026-12-23T08:47:03+01:00"
+    "updated": "2026-12-23T08:49:38+01:00"
   }
 }
