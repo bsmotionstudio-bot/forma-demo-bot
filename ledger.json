@@ -1268,6 +1268,11 @@
       "quoted": "2026-12-23T09:44:11+01:00",
       "reason": "Kupon demo",
       "od": 1.87,
+      "actual": 1,
+      "result": "1:1",
+      "closed": "2026-12-23",
+      "ret": 0,
+      "settledAt": "2026-12-23T21:13:21+01:00",
       "category": "Kontrolna"
     },
     {
@@ -3415,7 +3420,9 @@
           2.29,
           1.71
         ]
-      }
+      },
+      "actual": 1,
+      "result": "1:1"
     },
     {
       "league": "sc.2",
@@ -3588,309 +3595,12 @@
       }
     }
   ],
-  "updated": "2026-12-23T20:35:11+01:00",
+  "updated": "2026-12-23T21:13:21+01:00",
   "paused": false,
   "reasons": {
     "Prognoza poniżej 55%": 1
   },
   "events": [
-    {
-      "name": "Olympiacos – AEK Athens",
-      "league": "gr.1",
-      "ctx": {
-        "home": "Olympiacos",
-        "away": "AEK Athens",
-        "start": "19:00",
-        "state": "in",
-        "teams": "Olympiacos – AEK Athens",
-        "eventId": "401896717",
-        "observed": "2026-12-23T20:35:08+01:00",
-        "stats": {
-          "shots": [
-            11.0,
-            11.0
-          ],
-          "target": [
-            4.0,
-            3.0
-          ],
-          "possession": [
-            50.1,
-            49.9
-          ],
-          "corners": [
-            4.0,
-            5.0
-          ],
-          "fouls": [
-            17.0,
-            17.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          0
-        ],
-        "minute": 76,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-1-4-1",
-          "away": "4-4-2"
-        },
-        "lineups": {
-          "home": [
-            "Stefan Ortega",
-            "Lorenzo Pirola",
-            "Panagiotis Retsos",
-            "Santiago Hezze",
-            "Nayair Tiknizyan",
-            "Manolis Saliakas",
-            "Gustavo Sá",
-            "Remo Freuler",
-            "Kostas Fortounis",
-            "Jota Silva",
-            "Roman Yaremchuk"
-          ],
-          "away": [
-            "Thomas Strakosha",
-            "Filipe Relvas",
-            "Harold Moukoudi",
-            "Stavros Pilios",
-            "Lazaros Rota",
-            "Milán Vitális",
-            "Razvan Marin",
-            "Mijat Gacinovic",
-            "Aboubakary Koita",
-            "Luka Jovic",
-            "Zini"
-          ]
-        },
-        "weather": {
-          "city": "Piraeus",
-          "temp": 13.3,
-          "wind": 2.8,
-          "rain": 0.25
-        }
-      },
-      "prices": {},
-      "home": "Olympiacos",
-      "away": "AEK Athens",
-      "action": "held",
-      "reason": "Kupon demo",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 13,
-                "gf": 15,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 28,
-                "gf": 27,
-                "ga": 6
-              },
-              {
-                "n": 14,
-                "points": 35,
-                "gf": 30,
-                "ga": 8
-              },
-              {
-                "n": 14,
-                "points": 35,
-                "gf": 30,
-                "ga": 8
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 16,
-              "gf": 18,
-              "ga": 4
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.31,
-            "clean": 6
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 13,
-                "gf": 11,
-                "ga": 2
-              },
-              {
-                "n": 10,
-                "points": 25,
-                "gf": 23,
-                "ga": 6
-              },
-              {
-                "n": 14,
-                "points": 33,
-                "gf": 34,
-                "ga": 8
-              },
-              {
-                "n": 14,
-                "points": 33,
-                "gf": 34,
-                "ga": 8
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 12,
-              "gf": 8,
-              "ga": 5
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.22,
-            "clean": 6
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.041,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "R"
-            ],
-            "gf": 27,
-            "ga": 6,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 23,
-            "ga": 6,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.2566666666666667,
-          0.19133333333333333
-        ],
-        "over": 0.0748660175217853,
-        "both": 0.17414274348703407,
-        "score": "1:0",
-        "exact": 0.6389046840319161
-      },
-      "p": [
-        0.8620502,
-        0.1252701,
-        0.0126798
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.57"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "odds": null,
-        "quoted": "2026-12-23T20:35:11+01:00",
-        "players": [
-          {
-            "team": "Olympiacos",
-            "shape": "4-1-4-1",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "AEK Athens",
-            "shape": "4-4-2",
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": null,
-        "edge": null,
-        "reason": "Kupon demo",
-        "side": 0,
-        "p": [
-          0.8620502,
-          0.1252701,
-          0.0126798
-        ],
-        "models": {
-          "Poisson": [
-            0.8620501599512397,
-            0.12527005911770447,
-            0.012679780931055797
-          ],
-          "Forma": [
-            0.8654773,
-            0.1224545,
-            0.0120682
-          ],
-          "Ustawienie": [
-            0.8567653,
-            0.1295831,
-            0.0136516
-          ],
-          "Presja": [
-            0.8637441,
-            0.1238802,
-            0.0123757
-          ]
-        }
-      },
-      "ticketAt": "2026-12-23T09:44:11+01:00",
-      "stake": 10000,
-      "coverage": {
-        "missing": [
-          "kurs",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [
-          "Różnica względem progu +31.2 p.p.",
-          "Typowana drużyna prowadzi",
-          "Dom i wyjazd · różnica pkt/mecz +0.57"
-        ],
-        "risks": []
-      }
-    },
     {
       "name": "Arbroath – Inverness Caledonian Thistle",
       "league": "sc.2",
@@ -3901,23 +3611,27 @@
         "state": "in",
         "teams": "Arbroath – Inverness Caledonian Thistle",
         "eventId": "401878501",
-        "observed": "2026-12-23T20:35:07+01:00",
+        "observed": "2026-12-23T21:13:17+01:00",
         "stats": {
           "shots": [
-            0.0,
-            1.0
+            2.0,
+            2.0
           ],
           "target": [
             0.0,
             0.0
           ],
+          "possession": [
+            50.0,
+            50.0
+          ],
           "corners": [
-            0.0,
-            0.0
+            1.0,
+            4.0
           ],
           "fouls": [
-            1.0,
-            0.0
+            5.0,
+            8.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
@@ -3925,7 +3639,7 @@
           0,
           0
         ],
-        "minute": 5,
+        "minute": 43,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -3961,8 +3675,8 @@
         },
         "weather": {
           "city": "Arbroath",
-          "temp": 7.8,
-          "wind": 24.8,
+          "temp": 8.0,
+          "wind": 28.8,
           "rain": 0.0
         }
       },
@@ -4057,7 +3771,7 @@
         ]
       },
       "pressure": {
-        "index": -0.057,
+        "index": -0.048,
         "against": false,
         "direction": 1,
         "red": null,
@@ -4091,18 +3805,18 @@
           }
         ],
         "rates": [
-          1.315925925925926,
-          1.2466666666666666
+          0.7276296296296295,
+          0.6893333333333332
         ],
-        "over": 0.47213949938571154,
-        "both": 0.5214173230576054,
-        "score": "1:1",
-        "exact": 0.12649168226709598
+        "over": 0.17061635326480823,
+        "both": 0.25748601479362326,
+        "score": "0:0",
+        "exact": 0.24244922718405296
       },
       "p": [
-        0.3833424,
-        0.2659669,
-        0.3506908
+        0.3213762,
+        0.3801827,
+        0.298441
       ],
       "evidence": {
         "support": [],
@@ -4112,7 +3826,7 @@
       "threshold": 0.55,
       "lab": {
         "odds": null,
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "players": [
           {
             "team": "Arbroath",
@@ -4135,32 +3849,32 @@
         "book": null,
         "edge": null,
         "reason": "Prognoza poniżej 55%",
-        "side": 0,
+        "side": 1,
         "p": [
-          0.3833424,
-          0.2659669,
-          0.3506908
+          0.3213762,
+          0.3801827,
+          0.298441
         ],
         "models": {
           "Poisson": [
-            0.383342364626681,
-            0.26596687335815594,
-            0.3506907620151626
+            0.32137622073485356,
+            0.3801827349560779,
+            0.298441044309068
           ],
           "Forma": [
-            0.397411,
-            0.2654999,
-            0.3370891
+            0.3333201,
+            0.3796853,
+            0.2869946
           ],
           "Ustawienie": [
-            0.3833424,
-            0.2659669,
-            0.3506908
+            0.3213762,
+            0.3801827,
+            0.298441
           ],
           "Presja": [
-            0.3765919,
-            0.2660929,
-            0.3573152
+            0.316566,
+            0.3802889,
+            0.3031451
           ]
         }
       },
@@ -4174,7 +3888,7 @@
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -16.7 p.p.",
+          "Różnica względem progu -17.0 p.p.",
           "Dwa zbliżone typy"
         ]
       }
@@ -4186,16 +3900,39 @@
         "home": "Ayr United",
         "away": "Greenock Morton",
         "start": "20:45",
-        "state": "pre",
+        "state": "in",
         "teams": "Ayr United – Greenock Morton",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.69,
-            3.7,
-            5.0
+        "eventId": "401878500",
+        "observed": "2026-12-23T21:13:18+01:00",
+        "stats": {
+          "shots": [
+            3.0,
+            1.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            61.0,
+            39.0
+          ],
+          "corners": [
+            1.0,
+            0.0
+          ],
+          "fouls": [
+            2.0,
+            6.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 28,
+        "summaryState": "missing",
         "shape": {
           "home": "4-3-3",
           "away": "4-2-3-1"
@@ -4231,7 +3968,7 @@
         "weather": {
           "city": "Ayr",
           "temp": 10.6,
-          "wind": 24.5,
+          "wind": 22.0,
           "rain": 0.0
         }
       },
@@ -4239,7 +3976,7 @@
       "home": "Ayr United",
       "away": "Greenock Morton",
       "action": "held",
-      "reason": "Kupon demo",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -4325,6 +4062,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.1,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -4353,53 +4097,18 @@
           }
         ],
         "rates": [
-          1.5033333333333334,
-          1.23
+          1.0356296296296297,
+          0.8473333333333333
         ],
-        "over": 0.5145053876227572,
-        "both": 0.5503220450984383,
-        "score": "1:1",
-        "exact": 0.12019566780304718,
-        "models": {
-          "elo": [
-            0.48112509199767894,
-            0.2512044248409577,
-            0.26767048316136344
-          ],
-          "dc": [
-            0.4260391955658692,
-            0.2728306014609784,
-            0.3011302029731524
-          ],
-          "calibrated": [
-            0.4543191800213601,
-            0.24037923085335242,
-            0.30530158912528743
-          ],
-          "temperature": 0.85,
-          "samples": 53
-        },
-        "poisson": [
-          0.43565484899011314,
-          0.2535992946124909,
-          0.31074585639739627
-        ],
-        "ensemble": [
-          0.4560444757378169,
-          0.25049513753273134,
-          0.29346038672945185
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.38,
-          1.25
-        ]
+        "over": 0.2916823198240282,
+        "both": 0.36857963965243923,
+        "score": "1:0",
+        "exact": 0.15755930003775268
       },
       "p": [
-        0.4356548,
-        0.2535993,
-        0.3107459
+        0.3914737,
+        0.3179504,
+        0.2905759
       ],
       "evidence": {
         "support": [
@@ -4408,14 +4117,10 @@
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          1.69,
-          3.7,
-          5.0
-        ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "odds": null,
+        "quoted": "2026-12-23T21:13:21+01:00",
         "players": [
           {
             "team": "Ayr United",
@@ -4435,106 +4140,86 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.26374,
-        "reason": "Kupon demo",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.4356548,
-          0.2535993,
-          0.3107459
+          0.3914737,
+          0.3179504,
+          0.2905759
         ],
         "models": {
           "Poisson": [
-            0.43565484899011314,
-            0.2535992946124909,
-            0.31074585639739627
-          ],
-          "elo": [
-            0.48112509199767894,
-            0.2512044248409577,
-            0.26767048316136344
-          ],
-          "dc": [
-            0.4260391955658692,
-            0.2728306014609784,
-            0.3011302029731524
-          ],
-          "calibrated": [
-            0.4543191800213601,
-            0.24037923085335242,
-            0.30530158912528743
-          ],
-          "Ensemble": [
-            0.4560444757378169,
-            0.25049513753273134,
-            0.29346038672945185
-          ],
-          "Rynek": [
-            0.5571786,
-            0.2544951,
-            0.1883264
+            0.3914737480676868,
+            0.31795036189638587,
+            0.29057589003592704
           ],
           "Forma": [
-            0.4918385,
-            0.2470166,
-            0.2611449
+            0.4438008,
+            0.3109875,
+            0.2452117
           ],
           "Ustawienie": [
-            0.4661621,
-            0.2504949,
-            0.2833431
+            0.4197699,
+            0.31472,
+            0.2655101
+          ],
+          "Presja": [
+            0.4027622,
+            0.3168166,
+            0.2804212
           ]
         }
       },
       "ticketAt": "2026-12-23T09:44:11+01:00",
       "stake": 10000,
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.4374720751521871,
-        0.24316764315186956,
-        0.31936028169594344
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +3.6 p.p.",
           "Forma z 5 meczów · różnica pkt/mecz +0.80"
         ],
-        "risks": []
+        "risks": [
+          "Różnica względem progu -15.9 p.p.",
+          "Dwa zbliżone typy"
+        ]
       }
     }
   ],
   "leagues": [
-    "es.1",
     "nl.1",
     "de.1",
-    "fr.1",
-    "de.2",
-    "en.3",
-    "it.2",
+    "en.1",
+    "es.1",
     "pt.1",
-    "en.2",
-    "fr.2",
+    "it.1",
     "es.2",
+    "fr.2",
+    "fr.1",
+    "it.2",
+    "en.3",
+    "de.2",
+    "en.2",
     "en.4",
+    "tr.1",
     "be.1",
     "sc.1",
     "en.5",
-    "it.1",
     "sc.4",
-    "ch.1",
-    "dk.1",
-    "tr.1",
-    "br.1",
     "at.1",
-    "en.1",
+    "sc.3",
+    "dk.1",
+    "ch.1",
+    "br.1",
+    "us.1",
     "mx.1",
     "ar.1",
-    "sc.3",
-    "us.1",
     "gr.1",
     "sc.2"
   ],
@@ -4543,55 +4228,55 @@
   "engine": "3.8",
   "lab": {
     "account": {
-      "value": 999150,
-      "held": 20000,
+      "value": 989150,
+      "held": 10000,
       "free": 979150
     },
-    "samples": 57,
-    "finished": 52,
+    "samples": 58,
+    "finished": 54,
     "trials": 11,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 22,
-          "brier": 0.5815,
+          "n": 23,
+          "brier": 0.59438,
           "gain": 0.0,
           "weight": 1
         },
         "elo": {
-          "n": 22,
-          "brier": 0.57475,
-          "gain": 0.00675,
+          "n": 23,
+          "brier": 0.58648,
+          "gain": 0.0079,
           "weight": 0
         },
         "dc": {
-          "n": 22,
-          "brier": 0.58019,
-          "gain": 0.00131,
+          "n": 23,
+          "brier": 0.59135,
+          "gain": 0.00303,
           "weight": 0
         },
         "calibrated": {
-          "n": 22,
-          "brier": 0.57359,
-          "gain": 0.00791,
+          "n": 23,
+          "brier": 0.58865,
+          "gain": 0.00573,
           "weight": 0
         },
         "Ensemble": {
-          "n": 22,
-          "brier": 0.56994,
-          "gain": 0.01156,
+          "n": 23,
+          "brier": 0.58285,
+          "gain": 0.01153,
           "weight": 0
         },
         "Rynek": {
-          "n": 22,
-          "brier": 0.46443,
-          "gain": 0.11707,
+          "n": 23,
+          "brier": 0.48164,
+          "gain": 0.11274,
           "weight": 0
         },
         "Forma": {
-          "n": 22,
-          "brier": 0.5371,
-          "gain": 0.0444,
+          "n": 23,
+          "brier": 0.5522,
+          "gain": 0.04218,
           "weight": 0
         },
         "Ustawienie": {
@@ -4603,32 +4288,48 @@
       },
       "in": {
         "Poisson": {
-          "n": 30,
-          "brier": 0.53269,
+          "n": 31,
+          "brier": 0.54289,
           "gain": 0.0,
           "weight": 1
         },
         "Forma": {
-          "n": 30,
-          "brier": 0.49033,
-          "gain": 0.04237,
+          "n": 31,
+          "brier": 0.50209,
+          "gain": 0.04079,
           "weight": 0
         },
         "Ustawienie": {
-          "n": 30,
-          "brier": 0.53363,
-          "gain": -0.00094,
+          "n": 31,
+          "brier": 0.54352,
+          "gain": -0.00064,
           "weight": 0
         },
         "Presja": {
-          "n": 30,
-          "brier": 0.52992,
-          "gain": 0.00278,
+          "n": 31,
+          "brier": 0.53956,
+          "gain": 0.00333,
           "weight": 0
         }
       }
     },
     "losses": [
+      {
+        "at": "2026-12-23T09:44:11+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Olympiacos – AEK Athens",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.4720538,
+            "risks": [],
+            "alternatives": [],
+            "minute": null,
+            "result": "1:1"
+          }
+        ]
+      },
       {
         "at": "2026-12-22T21:56:17+01:00",
         "cost": 10000,
@@ -4665,6 +4366,22 @@
       }
     ],
     "failed": [
+      {
+        "at": "2026-12-23T09:44:11+01:00",
+        "cost": 10000,
+        "legs": [
+          {
+            "match": "Olympiacos – AEK Athens",
+            "side": 0,
+            "actual": 1,
+            "probability": 0.4720538,
+            "risks": [],
+            "alternatives": [],
+            "minute": null,
+            "result": "1:1"
+          }
+        ]
+      },
       {
         "at": "2026-12-22T21:56:17+01:00",
         "cost": 10000,
@@ -4717,7 +4434,8 @@
         "side": 0,
         "book": "ESPN · DraftKings",
         "od": 1.87,
-        "stake": 10000
+        "stake": 10000,
+        "ret": 0
       },
       {
         "name": "Mansfield Town – Leyton Orient",
@@ -4813,14 +4531,14 @@
     "reasons": {
       "Kupon demo": 2,
       "Prognoza poniżej 40%": 1,
-      "Prognoza poniżej 55%": 2
+      "Prognoza poniżej 55%": 3
     },
     "segments": [
       {
         "label": "Kontrolne",
         "n": 8,
-        "closed": 6,
-        "net": 6230
+        "closed": 7,
+        "net": -3770
       },
       {
         "label": "Modelowe LIVE",
@@ -4858,10 +4576,10 @@
         "phase": "pre",
         "book": "ESPN · DraftKings",
         "band": "< 55%",
-        "n": 1,
-        "prob": 0.407507,
-        "hit": 1.0,
-        "net": 4000
+        "n": 2,
+        "prob": 0.4397804,
+        "hit": 0.5,
+        "net": -6000
       }
     ]
   },
@@ -4870,16 +4588,33 @@
     "bots": {
       "A": {
         "name": "FORMA 3.0",
-        "value": 999150,
-        "held": 20000,
+        "value": 989150,
+        "held": 10000,
         "free": 979150,
-        "n": 9,
-        "open": 2,
+        "n": 10,
+        "open": 1,
         "won": 7,
-        "staked": 54000,
-        "drawdown": 0.009927036283317592,
-        "brier": 0.4414953595633322,
+        "staked": 64000,
+        "drawdown": 0.01806720603563805,
+        "brier": 0.485117583244908,
         "errors": [
+          {
+            "name": "Olympiacos – AEK Athens",
+            "at": "2026-12-23T09:44:11+01:00",
+            "closed": "2026-12-23",
+            "phase": "pre",
+            "result": "1:1",
+            "side": 0,
+            "book": "ESPN · DraftKings",
+            "cost": 10000,
+            "confidence": 0.4720538,
+            "brier": 0.8777,
+            "missing": [
+              "składy",
+              "pogoda"
+            ],
+            "alternatives": []
+          },
           {
             "name": "Mansfield Town – Leyton Orient",
             "at": "2026-12-22T21:56:17+01:00",
@@ -4916,13 +4651,6 @@
           }
         ],
         "openBets": [
-          {
-            "name": "Olympiacos – AEK Athens",
-            "side": 0,
-            "stake": 10000,
-            "od": 1.87,
-            "book": "ESPN · DraftKings"
-          },
           {
             "name": "Ayr United – Greenock Morton",
             "side": 0,
@@ -5004,7 +4732,7 @@
       }
     },
     "quality": {
-      "total": 3,
+      "total": 2,
       "kurs": 2,
       "dynamika": 2
     },
@@ -5528,53 +5256,53 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 22,
-      "misses": 10,
+      "n": 23,
+      "misses": 11,
       "confidentMisses": 0,
-      "brier": 0.5815
+      "brier": 0.59438
     },
     "live": {
-      "n": 22,
-      "misses": 9,
+      "n": 23,
+      "misses": 10,
       "confidentMisses": 0,
-      "brier": 0.4939
+      "brier": 0.50932
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 22,
-        "base": 0.5815,
-        "candidate": 0.556501
+        "n": 23,
+        "base": 0.594379,
+        "candidate": 0.570726
       }
     }
   },
   "memory": {
-    "decisions": 57,
-    "live": 4,
-    "skipped": 23,
+    "decisions": 59,
+    "live": 6,
+    "skipped": 24,
     "day": "2026-12-23"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 22,
-        "miss": 10,
-        "confidence": 0.4643423682328194
+        "n": 23,
+        "miss": 11,
+        "confidence": 0.4646776497917028
       },
       "live": {
-        "n": 22,
-        "miss": 9,
-        "confidence": 0.5411499272727273
+        "n": 23,
+        "miss": 10,
+        "confidence": 0.5377027
       },
       "ticket": {
-        "n": 9,
-        "miss": 2,
-        "confidence": 0.5936177222222222
+        "n": 10,
+        "miss": 3,
+        "confidence": 0.58146133
       },
       "early": {
-        "n": 21,
-        "miss": 9,
-        "confidence": 0.5319264904761906
+        "n": 22,
+        "miss": 10,
+        "confidence": 0.5287418181818182
       },
       "leading": {
         "n": 8,
@@ -5597,11 +5325,41 @@
         "confidence": 0.4618969396962679
       }
     },
-    "pairs": 22,
-    "better": 12,
+    "pairs": 23,
+    "better": 13,
     "worse": 10,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2026-12-23",
+        "home": "Olympiacos",
+        "away": "AEK Athens",
+        "actual": 1,
+        "pre": {
+          "side": 0,
+          "prob": 0.47205384408713896,
+          "error": 0.877718
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.4618637,
+          "error": 0.848612,
+          "minute": 7
+        },
+        "pick": {
+          "side": 0,
+          "prob": 0.4720538,
+          "error": 0.877718
+        },
+        "notes": [
+          "Różnica względem progu +7.2 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +0.57",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ],
+        "reason": "Kupon demo"
+      },
       {
         "date": "2026-12-22",
         "home": "Sporting CP",
@@ -6178,19 +5936,19 @@
   },
   "dashboard": {
     "account": {
-      "equity": 999150,
-      "held": 20000,
+      "equity": 989150,
+      "held": 10000,
       "cash": 979150,
       "reserve": 0,
       "available": 979150
     },
-    "drawdown": 0.005573613576086306,
+    "drawdown": 0.013749576245837239,
     "groups": {
       "Single": {
-        "n": 9,
+        "n": 10,
         "won": 7,
-        "net": -850,
-        "staked": 54000
+        "net": -10850,
+        "staked": 64000
       },
       "LIVE": {
         "n": 3,
@@ -6211,16 +5969,16 @@
         "staked": 31000
       },
       "Przed meczem": {
-        "n": 6,
+        "n": 7,
         "won": 5,
-        "net": 6230,
-        "staked": 24000
+        "net": -3770,
+        "staked": 34000
       },
       "Pozostałe kursy": {
-        "n": 6,
+        "n": 7,
         "won": 5,
-        "net": 6230,
-        "staked": 24000
+        "net": -3770,
+        "staked": 34000
       },
       "Kurs ≥ 2,00": {
         "n": 1,
@@ -6229,10 +5987,10 @@
         "staked": 1000
       },
       "Kurs 1,30–1,99": {
-        "n": 4,
+        "n": 5,
         "won": 3,
-        "net": -4680,
-        "staked": 22000
+        "net": -14680,
+        "staked": 32000
       }
     },
     "days": {
@@ -6240,14 +5998,14 @@
         "placed": 2,
         "staked": 20000,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "refund": 0,
-        "net": 1800,
-        "turnover": 10000,
+        "net": -8200,
+        "turnover": 20000,
         "returned": 11800,
-        "forecasts": 0,
+        "forecasts": 1,
         "hits": 0,
-        "equity": 999150
+        "equity": 989150
       },
       "2026-12-22": {
         "placed": 3,
@@ -8473,7 +8231,7 @@
         ]
       ]
     },
-    "updated": "2026-12-23T20:35:11+01:00",
+    "updated": "2026-12-23T21:13:21+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -9665,12 +9423,12 @@
           0.40875
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.70423,
           2.19
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9777,12 +9535,12 @@
           0.37293
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.60241,
           2.4
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9881,12 +9639,12 @@
           0.45294
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           3.7,
           1.29762
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9985,12 +9743,12 @@
           0.24158
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.21598,
           4.58
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10081,12 +9839,12 @@
           0.48231
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           5.04,
           1.18727
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10172,12 +9930,12 @@
           0.34579
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.28986,
           3.76
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10276,12 +10034,12 @@
           0.43545
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.41322,
           3.0
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10380,12 +10138,12 @@
           0.57656
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.81,
           1.45872
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -10508,12 +10266,12 @@
           0.37486
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          1.37736,
-          3.17
+          1.39841,
+          3.07
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10624,12 +10382,12 @@
           0.59028
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           4.59,
           1.21505
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10675,7 +10433,7 @@
           [
             [
               "Jaylin Williams",
-              "Day-To-Day"
+              "Out"
             ],
             [
               "Alex Caruso",
@@ -10703,7 +10461,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-23T19:07:00+01:00",
+        "changed": "2026-12-23T21:13:21+01:00",
         "n": [
           10,
           10
@@ -10740,12 +10498,12 @@
           0.4831
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          2.09,
-          1.77519
+          2.13,
+          1.74627
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10868,12 +10626,12 @@
           0.49261
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.74074,
           2.14
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -10952,12 +10710,12 @@
           0.3227
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.60241,
           2.39
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -11068,12 +10826,12 @@
           0.58562
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           3.42,
           1.3367
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -11188,12 +10946,12 @@
           0.54055
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.46,
           1.57471
         ],
-        "quoted": "2026-12-23T20:35:11+01:00",
+        "quoted": "2026-12-23T21:13:21+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -11207,16 +10965,16 @@
   },
   "portfolio": {
     "initial": 1000000,
-    "equity": 1019670,
-    "profit": 19670,
+    "equity": 1009670,
+    "profit": 9670,
     "open": 15,
     "held": 150000,
-    "free": 869670,
-    "closed": 12,
-    "updated": "2026-12-23T20:35:17+01:00"
+    "free": 859670,
+    "closed": 13,
+    "updated": "2026-12-23T21:13:27+01:00"
   },
   "cs2": {
-    "updated": "2026-12-23T20:35:16.899978+01:00",
+    "updated": "2026-12-23T21:13:27.091968+01:00",
     "events": [
       {
         "id": "46747bf1-ef40-4885-b02f-c7122df021fb",
@@ -11233,7 +10991,16 @@
         "event": "LG UltraGear 1000Hz Cup (Group Stage)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Mniej niż 3 aktualne pary kursów",
+        "books": 2,
+        "n": [
+          3,
+          3
+        ],
+        "wins": [
+          1,
+          1
+        ]
       },
       {
         "id": "1c1af69b-f5f9-439a-8565-f47786777851",
@@ -11250,7 +11017,16 @@
         "event": "Counter-Strike - Season 7",
         "bo": null,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Mniej niż 3 aktualne pary kursów",
+        "books": 2,
+        "n": [
+          4,
+          3
+        ],
+        "wins": [
+          2,
+          3
+        ]
       },
       {
         "id": "dd341aa9-ff19-4d26-afb0-a2e3e2d6c27c",
@@ -11267,7 +11043,16 @@
         "event": "Streamers Battle #7",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Mniej niż 3 aktualne pary kursów",
+        "books": 2,
+        "n": [
+          3,
+          4
+        ],
+        "wins": [
+          3,
+          2
+        ]
       },
       {
         "id": "8bc0eed6-a5cc-4db0-97df-8dcbf460e041",
@@ -11284,7 +11069,38 @@
         "event": "LG UltraGear 1000Hz Cup (Group Stage)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon demo",
+        "books": 4,
+        "n": [
+          4,
+          5
+        ],
+        "wins": [
+          3,
+          4
+        ],
+        "book": "SportsBetting",
+        "quoted": "2026-12-23T21:07:51.776000+01:00",
+        "opening": [
+          5.11,
+          1.16
+        ],
+        "odds": [
+          4.08,
+          1.22
+        ],
+        "od": 1.22,
+        "p": [
+          0.23004,
+          0.76996
+        ],
+        "side": 1,
+        "rawP": [
+          0.23004,
+          0.76996
+        ],
+        "power": 1.0,
+        "edge": -0.06065
       }
     ],
     "bets": [
@@ -11449,6 +11265,59 @@
         ],
         "ret": 16000,
         "settledAt": "2026-12-23T16:14:48.960506+01:00"
+      },
+      {
+        "id": "8bc0eed6-a5cc-4db0-97df-8dcbf460e041",
+        "slug": "young27-vs-luntiki-2026-12-24-2026-myskill-lg-ultragear-1000-hz-cuplg",
+        "kick": "2026-12-24T13:00:00+01:00",
+        "teams": [
+          "Young27",
+          "LUNTIKI"
+        ],
+        "ids": [
+          "985e6963-ea00-4bec-bc36-0c1a6707c19d",
+          "b199a802-9898-43b1-a098-0f12c04d668e"
+        ],
+        "event": "LG UltraGear 1000Hz Cup (Group Stage)",
+        "bo": 3,
+        "state": "upcoming",
+        "reason": "Kupon demo",
+        "books": 4,
+        "n": [
+          4,
+          5
+        ],
+        "wins": [
+          3,
+          4
+        ],
+        "book": "SportsBetting",
+        "quoted": "2026-12-23T21:07:51.776000+01:00",
+        "opening": [
+          5.11,
+          1.16
+        ],
+        "odds": [
+          4.08,
+          1.22
+        ],
+        "od": 1.22,
+        "p": [
+          0.23004,
+          0.76996
+        ],
+        "side": 1,
+        "rawP": [
+          0.23004,
+          0.76996
+        ],
+        "power": 1.0,
+        "edge": -0.06065,
+        "stake": 10000,
+        "phase": "pre",
+        "control": true,
+        "at": "2026-12-23T21:13:27.090879+01:00",
+        "category": "Kontrolna"
       }
     ],
     "tracks": {
@@ -15348,13 +15217,20 @@
         "d6e91553-dbf6-46af-b3ba-a553548c7b50",
         2,
         1
+      ],
+      "139b8feb-0ec9-4315-bd4e-ecb69b109750": [
+        "2026-12-23T15:00:00.000Z",
+        "b199a802-9898-43b1-a098-0f12c04d668e",
+        "f9cc1f14-53b0-44aa-a517-0400166945b6",
+        2,
+        0
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-23T20:35:17+01:00",
+    "updated": "2026-12-23T21:13:27+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -15378,7 +15254,7 @@
           "Jacob Markstrom",
           "Andrei Vasilevskiy"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.8,
           2.05
@@ -15402,7 +15278,7 @@
           0.36629
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.63278,
           0.36722
@@ -15429,7 +15305,7 @@
           "Jeremy Swayman",
           "Ilya Sorokin"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.8,
           2.05
@@ -15453,7 +15329,7 @@
           0.52292
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.46627,
           0.53373
@@ -15480,7 +15356,7 @@
           "Ukko-Pekka Luukkonen",
           "Connor Hellebuyck"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.2,
           1.70423
@@ -15504,7 +15380,7 @@
           0.4453
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.5425,
           0.4575
@@ -15531,7 +15407,7 @@
           "Jacob Fowler",
           "Anthony Stolarz"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.52083,
           2.6
@@ -15555,7 +15431,7 @@
           0.38933
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.58638,
           0.41362
@@ -15582,7 +15458,7 @@
           "Pyotr Kochetkov",
           "Arturs Silovs"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.30769,
           3.6
@@ -15606,7 +15482,7 @@
           0.38195
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.60547,
           0.39453
@@ -15633,7 +15509,7 @@
           "Juuse Saros",
           "Michal Postava"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.61728,
           2.36
@@ -15657,7 +15533,7 @@
           0.40839
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.57003,
           0.42997
@@ -15684,7 +15560,7 @@
           "Jesper Wallstedt",
           "Stuart Skinner"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.50505,
           2.64
@@ -15708,7 +15584,7 @@
           0.4705
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.52847,
           0.47153
@@ -15735,7 +15611,7 @@
           "Logan Thompson",
           "Jet Greaves"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.54054,
           2.54
@@ -15759,7 +15635,7 @@
           0.47618
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.55331,
           0.44669
@@ -15786,7 +15662,7 @@
           "Dustin Wolf",
           "Leevi Merilainen"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.55556,
           2.5
@@ -15810,7 +15686,7 @@
           0.4342
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.58324,
           0.41676
@@ -15837,7 +15713,7 @@
           "Anton Forsberg",
           "Karel Vejmelka"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.95238,
           1.86957
@@ -15861,7 +15737,7 @@
           0.48274
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.52948,
           0.47052
@@ -15888,7 +15764,7 @@
           "Alex Nedeljkovic",
           "Carter Hart"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.4,
           1.60241
@@ -15912,7 +15788,7 @@
           0.38895
         ],
         "power": 1.0,
-        "quoted": "2026-12-23T20:35:16+01:00",
+        "quoted": "2026-12-23T21:13:27+01:00",
         "first": [
           0.60642,
           0.39358
@@ -16271,7 +16147,7 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-23T20:35:17+01:00",
+    "updated": "2026-12-23T21:13:27+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -16297,10 +16173,97 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-23T20:35:17+01:00",
+    "updated": "2026-12-23T21:13:27+01:00",
     "errors": [],
     "bets": [],
-    "events": [],
+    "events": [
+      {
+        "id": "dota:9164389684",
+        "teams": [
+          "Rostik Club",
+          "Cooman Club"
+        ],
+        "ids": [
+          "dota:10241785",
+          "dota:10241804"
+        ],
+        "kick": "2026-12-23T20:41:53+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          25,
+          21
+        ],
+        "seconds": 1759,
+        "lead": 894,
+        "observed": 1798056800,
+        "heroes": [
+          37,
+          21,
+          62,
+          39,
+          2,
+          60,
+          46,
+          103,
+          5,
+          88
+        ],
+        "n": [
+          8,
+          2
+        ],
+        "wins": [
+          4,
+          2
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "dota:9164432754",
+        "teams": [
+          "Rostikfacekid Club",
+          "Stray Club"
+        ],
+        "ids": [
+          "dota:10240261",
+          "dota:10241694"
+        ],
+        "kick": "2026-12-23T21:06:01+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          0,
+          4
+        ],
+        "seconds": 376,
+        "lead": -1625,
+        "observed": 1798056800,
+        "heroes": [
+          129,
+          30,
+          105,
+          108,
+          70,
+          44,
+          7,
+          77,
+          88,
+          9
+        ],
+        "n": [
+          6,
+          2
+        ],
+        "wins": [
+          3,
+          0
+        ],
+        "reason": "Za mało historii · minimum 8"
+      }
+    ],
     "count": 1530,
     "predicted": 7,
     "stats": {
@@ -16746,13 +16709,13 @@
     ]
   },
   "ai": {
-    "updated": "2026-12-23T20:35:17.474474+01:00",
+    "updated": "2026-12-23T21:13:27.903223+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
-        "n": 22,
+        "n": 23,
         "current": {
-          "brier": 0.5815,
+          "brier": 0.594379,
           "n": 4,
           "units": -4,
           "roi": -100
@@ -16760,9 +16723,9 @@
       },
       "football/in": {
         "power": 1.0,
-        "n": 30,
+        "n": 31,
         "current": {
-          "brier": 0.532694,
+          "brier": 0.542885,
           "n": 0,
           "units": 0,
           "roi": null
@@ -16823,9 +16786,9 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-23T20:35:11+01:00",
+        "updated": "2026-12-23T21:13:21+01:00",
         "errors": [],
-        "total": 3,
+        "total": 2,
         "missing": 0,
         "noOdds": 2,
         "stale": 0,
@@ -16833,7 +16796,7 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2026-12-23T20:35:11+01:00",
+        "updated": "2026-12-23T21:13:21+01:00",
         "errors": [],
         "total": 15,
         "missing": 0,
@@ -16843,17 +16806,17 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-23T20:35:16.899978+01:00",
+        "updated": "2026-12-23T21:13:27.091968+01:00",
         "errors": [],
         "total": 4,
         "missing": 0,
-        "noOdds": 4,
+        "noOdds": 3,
         "stale": 0,
         "late": 0,
-        "partial": 4
+        "partial": 3
       },
       "nhl": {
-        "updated": "2026-12-23T20:35:17+01:00",
+        "updated": "2026-12-23T21:13:27+01:00",
         "errors": [],
         "total": 18,
         "missing": 0,
@@ -16863,7 +16826,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-23T20:35:17+01:00",
+        "updated": "2026-12-23T21:13:27+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -16873,17 +16836,35 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-23T20:35:17+01:00",
+        "updated": "2026-12-23T21:13:27+01:00",
         "errors": [],
-        "total": 0,
-        "missing": 0,
-        "noOdds": 0,
+        "total": 2,
+        "missing": 2,
+        "noOdds": 2,
         "stale": 0,
         "late": 0,
-        "partial": 0
+        "partial": 2
       }
     },
     "recent": [
+      {
+        "s": "football",
+        "name": "Olympiacos – AEK Athens",
+        "category": "Kontrolna",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-23T21:13:21+01:00",
+        "competition": "Kontrolna · gr.1",
+        "phase": "pre",
+        "band": "Kontrolna · 1,50–1,99",
+        "risks": [
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-23T09:44:11+01:00",
+        "prob": 0.4720538,
+        "score": 0.8777,
+        "segment": "Kontrolna · FOOTBALL · Przed meczem"
+      },
       {
         "s": "cs2",
         "name": "VOIT – SD Invicta",
@@ -17103,6 +17084,17 @@
     ],
     "tracks": [
       {
+        "s": "cs2",
+        "name": "Young27 – LUNTIKI",
+        "first": 1.22,
+        "book": "SportsBetting",
+        "last": 1.22,
+        "min": 1.22,
+        "max": 1.22,
+        "changes": 0,
+        "at": "2026-12-23T21:07:51.776000+01:00"
+      },
+      {
         "s": "football",
         "name": "Ayr United – Greenock Morton",
         "first": 1.69,
@@ -17305,13 +17297,13 @@
     "days": {
       "2026-12-23": {
         "total": {
-          "n": 4,
+          "n": 5,
           "open": 0,
-          "net": 22320,
-          "drawdown": 0,
+          "net": 12320,
+          "drawdown": 10000,
           "last20": null,
           "wins": 4,
-          "roi": 55.8
+          "roi": 24.64
         },
         "category": {
           "Główna": {
@@ -17324,13 +17316,13 @@
             "roi": 88.2
           },
           "Kontrolna": {
-            "n": 3,
+            "n": 4,
             "open": 0,
-            "net": 13500,
-            "drawdown": 0,
+            "net": 3500,
+            "drawdown": 10000,
             "last20": null,
             "wins": 3,
-            "roi": 45.0
+            "roi": 8.75
           }
         },
         "sports": {
@@ -17344,13 +17336,13 @@
             "roi": 68.4
           },
           "football": {
-            "n": 1,
+            "n": 2,
             "open": 0,
-            "net": 1800,
-            "drawdown": 0,
+            "net": -8200,
+            "drawdown": 10000,
             "last20": null,
             "wins": 1,
-            "roi": 18.0
+            "roi": -41.0
           }
         }
       },
@@ -17466,13 +17458,13 @@
     "weeks": {
       "2026-W52": {
         "total": {
-          "n": 10,
+          "n": 11,
           "open": 0,
-          "net": 16750,
+          "net": 6750,
           "drawdown": 10000,
           "last20": null,
           "wins": 8,
-          "roi": 26.17
+          "roi": 9.12
         },
         "category": {
           "Główna": {
@@ -17485,13 +17477,13 @@
             "roi": 88.2
           },
           "Kontrolna": {
-            "n": 8,
+            "n": 9,
             "open": 0,
-            "net": 17930,
-            "drawdown": 1000,
+            "net": 7930,
+            "drawdown": 10000,
             "last20": null,
             "wins": 7,
-            "roi": 40.75
+            "roi": 14.69
           },
           "Modelowa": {
             "n": 1,
@@ -17514,13 +17506,13 @@
             "roi": 68.4
           },
           "football": {
-            "n": 7,
+            "n": 8,
             "open": 0,
-            "net": -3770,
-            "drawdown": 10000,
+            "net": -13770,
+            "drawdown": 18200,
             "last20": null,
             "wins": 5,
-            "roi": -11.09
+            "roi": -31.3
           }
         },
         "strategies": {
@@ -17543,13 +17535,13 @@
             "roi": 58.5
           },
           "Kontrolna · FOOTBALL · Przed meczem": {
-            "n": 6,
+            "n": 7,
             "open": 0,
-            "net": 6230,
-            "drawdown": 1000,
+            "net": -3770,
+            "drawdown": 10000,
             "last20": null,
             "wins": 5,
-            "roi": 25.96
+            "roi": -11.09
           },
           "Modelowa · FOOTBALL · LIVE": {
             "n": 1,
@@ -17608,13 +17600,13 @@
       }
     },
     "total": {
-      "n": 12,
+      "n": 13,
       "open": 15,
-      "net": 19670,
+      "net": 9670,
       "drawdown": 10000,
       "last20": null,
       "wins": 10,
-      "roi": 23.42
+      "roi": 10.29
     },
     "category": {
       "Główna": {
@@ -17627,13 +17619,13 @@
         "roi": 88.2
       },
       "Kontrolna": {
-        "n": 8,
+        "n": 9,
         "open": 10,
-        "net": 17930,
-        "drawdown": 1000,
+        "net": 7930,
+        "drawdown": 10000,
         "last20": null,
         "wins": 7,
-        "roi": 40.75
+        "roi": 14.69
       },
       "Modelowa": {
         "n": 3,
@@ -17648,7 +17640,7 @@
     "s": {
       "cs2": {
         "n": 3,
-        "open": 0,
+        "open": 1,
         "net": 20520,
         "drawdown": 0,
         "last20": null,
@@ -17656,13 +17648,13 @@
         "roi": 68.4
       },
       "football": {
-        "n": 9,
-        "open": 2,
-        "net": -850,
-        "drawdown": 10000,
+        "n": 10,
+        "open": 1,
+        "net": -10850,
+        "drawdown": 18200,
         "last20": null,
         "wins": 7,
-        "roi": -1.57
+        "roi": -16.95
       },
       "nba": {
         "n": 0,
@@ -17695,7 +17687,7 @@
       },
       "Kontrolna · CS2 · Przed meczem": {
         "n": 2,
-        "open": 0,
+        "open": 1,
         "net": 11700,
         "drawdown": 0,
         "last20": null,
@@ -17703,13 +17695,13 @@
         "roi": 58.5
       },
       "Kontrolna · FOOTBALL · Przed meczem": {
-        "n": 6,
-        "open": 2,
-        "net": 6230,
-        "drawdown": 1000,
+        "n": 7,
+        "open": 1,
+        "net": -3770,
+        "drawdown": 10000,
         "last20": null,
         "wins": 5,
-        "roi": 25.96
+        "roi": -11.09
       },
       "Kontrolna · NBA · Przed meczem": {
         "n": 0,
@@ -17758,6 +17750,15 @@
         "wins": 1,
         "roi": 57.0
       },
+      "Kontrolna · LG UltraGear 1000Hz Cup (Group Stage)": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
+      },
       "Kontrolna · NBA": {
         "n": 0,
         "open": 8,
@@ -17795,13 +17796,13 @@
         "roi": 91.0
       },
       "Kontrolna · gr.1": {
-        "n": 0,
-        "open": 1,
-        "net": 0,
-        "drawdown": 0,
+        "n": 1,
+        "open": 0,
+        "net": -10000,
+        "drawdown": 10000,
         "last20": null,
         "wins": 0,
-        "roi": null
+        "roi": -100.0
       },
       "Kontrolna · pt.1": {
         "n": 4,
@@ -17869,13 +17870,13 @@
         "roi": null
       },
       "Kontrolna · 1,50–1,99": {
-        "n": 3,
-        "open": 4,
-        "net": 12610,
-        "drawdown": 0,
+        "n": 4,
+        "open": 3,
+        "net": 2610,
+        "drawdown": 10000,
         "last20": null,
         "wins": 3,
-        "roi": 60.05
+        "roi": 8.42
       },
       "Kontrolna · 2,00–2,99": {
         "n": 1,
@@ -17888,7 +17889,7 @@
       },
       "Kontrolna · <1,50": {
         "n": 4,
-        "open": 6,
+        "open": 7,
         "net": 6320,
         "drawdown": 0,
         "last20": null,
