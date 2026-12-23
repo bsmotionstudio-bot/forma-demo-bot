@@ -438,7 +438,7 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
 def portfolio(d):
  # One reporting baseline, without funding the consolidated view twice.
  initial=d['initial']
- tickets=d['bets']+d.get('nba',{}).get('bets',[])+d.get('cs2',{}).get('bets',[])
+ tickets=d['bets']+[b for k in ('nba','cs2','nhl','tennis','dota') for b in d.get(k,{}).get('bets',[])]
  open_bets=[b for b in tickets if b.get('ret') is None]
  held=sum(b['stake'] for b in open_bets)
  profit=sum(b['ret']-b['stake'] for b in tickets if b.get('ret') is not None)
@@ -598,9 +598,18 @@ if __name__=='__main__':
   print('CS2 unavailable',type(exc).__name__,str(exc)[:120])
   errors.append('CS2 · nie udało się odświeżyć danych')
   if 'cs2' in d:d['cs2']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
- try:
-  from forma_sports import check
-  check()
- except Exception as ex:print('MULTI',type(ex).__name__)
+ for sport in ('nhl','tennis','dota'):
+  try:
+   from forma_sports import scan as analyse
+   cache=Path('memory')/(sport+'.json')
+   state=json.loads(cache.read_text()) if cache.exists() else {}
+   result=analyse(sport,state,d.get(sport,{}),portfolio(d)['free'],os.getenv('PAUSE')=='1')
+   json.dumps(result,allow_nan=False)
+   cache.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
+   d[sport]=result
+  except Exception as exc:
+   print('MULTI',sport,type(exc).__name__,str(exc)[:110])
+   errors.append(sport.upper()+' · problem z odczytem')
+   if sport in d:d[sport]['errors']=['Nieudany odczyt · poprzednie dane']
  d['portfolio']=portfolio(d)
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
