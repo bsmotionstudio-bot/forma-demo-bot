@@ -11,18 +11,19 @@ def fetch(suffix=''):
     with urllib.request.urlopen(req,timeout=8) as response:
         return json.loads(response.read(12000000))
 
+def listing(data):
+    return [m for s in data['sections'] for m in s['matches']]
+
 def check_source():
     data=fetch()
-    def shape(x):
-        if isinstance(x,list):return [len(x),shape(x[0]) if x else None]
-        if isinstance(x,dict):return {k:shape(v) for k,v in x.items()}
-        return str(x)[:60]
-    print('CS2 listing',json.dumps(shape(data))[:2600])
-    rows=data if isinstance(data,list) else next((v for v in data.values() if isinstance(v,list)),[])
-    print('CS2 examples',[(r.get('slug'),r.get('status')) for r in rows[:40]])
-    for r in rows:
-        slug=r.get('slug','')
-        if re.fullmatch('[a-zA-Z0-9_-]+',slug):
-            details=fetch('/'+slug+'/odds')
-            print('CS2 odds',json.dumps(shape(details.get('sections')))[:1900])
-            break
+    for s in data['sections']:
+        print('CS2 section',s['key'],len(s['matches']),[(x.get('status'),x.get('displayState')) for x in s['matches'][:2]])
+    print('CS2 paging',str({k:v for k,v in data.items() if k!='sections'})[:540])
+    for m in listing(data):
+        if not m.get('availableBrandCount') or m.get('result') or not re.fullmatch('[a-zA-Z0-9_-]+',m['slug']):continue
+        print('CS2 active',m['slug'],m['status'],m['displayState'],str(m['headline'])[:600])
+        details=fetch('/'+m['slug']+'/odds')
+        print('CS2 detail',list(details['match']),str(details['sections'][0])[:1510])
+        break
+    prior=fetch('?date='+(datetime.now(PL)-timedelta(days=7)).date().isoformat())
+    print('CS2 archive',len(listing(prior)),listing(prior)[0]['scheduledStartAt'])

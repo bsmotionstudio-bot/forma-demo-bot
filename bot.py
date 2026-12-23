@@ -590,7 +590,7 @@ if __name__=='__main__':
   errors.append('NBA · nie udało się odświeżyć danych')
   if 'nba' in d:d['nba']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
  try:
-  from forma_cs2 import check_source
+  from forma_cs2 import check_source  # weryfikacja rynku serii
   check_source()
  except Exception as exc:print('CS2 unavailable',type(exc).__name__,str(exc)[:120])
  d['portfolio']=portfolio(d)
