@@ -751,13 +751,14 @@ function csPanel(){
  const title='<button onclick="go(1)">← Start</button><h1>🎮 Counter-Strike 2</h1>'
  if(!c)return title+'<p>Brak aktualnego odczytu CS2.</p>'
  const open=c.bets.filter(openB)
- return title+'<section>'+line('Ostatni skan',esc(when(c.updated)))+(Date.now()-Date.parse(c.updated)>900000?'<p>Dane sprzed ponad 15 minut.</p>':'')+c.errors.map(x=>'<p>'+esc(x)+'</p>').join('')+
+ return title+'<section>'+line('Ostatni skan',esc(when(c.updated)))+line('Serie w bazie wyników',Object.keys(c.history||{}).length)+(Date.now()-Date.parse(c.updated)>900000?'<p>Dane sprzed ponad 15 minut.</p>':'')+c.errors.map(x=>'<p>'+esc(x)+'</p>').join('')+
  line('Otwarte kupony',open.length)+line('W grze',fmt(sumB(open,cost)))+line('Wynik od startu',gain(sumB(c.bets.filter(paid),net)))+
  '<small>Demo · 100 zł za serię. Prognoza z kursów po odjęciu marży, bez wybranej oferty. Forma uwzględniana od 8 serii na drużynę. Brak danych o zmianach składu i kursów LIVE. Kupony kontrolne mają zerową lub ujemną szacowaną przewagę.</small></section>'+csStats()+
  '<h2>Serie w najbliższych 24 h i LIVE</h2>'+
  (c.events.map(e=>'<details class="scout" data-match="cs-'+esc(e.id)+'"><summary>'+esc(when(e.kick))+' · '+esc(e.teams.join(' – '))+' · '+esc(e.reason)+'</summary>'+
  '<small>'+esc(e.event||'CS2')+(e.bo?' · BO'+esc(e.bo):'')+'</small>'+
  (e.p?line('Prognoza · '+esc(e.teams[e.side]),pc(e.p[e.side]))+line('Kurs na zwycięstwo',Number(e.od).toLocaleString('pl-PL'))+line('Szacowana przewaga',pc(e.edge))+line('Model',e.form?'Kursy i forma':'Tylko kursy'):'')+
+ (e.tracking?line('Kurs przy zapisie → teraz · '+esc(e.tracking.team),esc(e.tracking.first+' → '+e.tracking.last))+line('Min. / maks. · '+esc(e.tracking.book),esc(e.tracking.low+' / '+e.tracking.high))+'<small>Odczyt '+esc(when(e.tracking.at))+'</small>':'')+
  (e.n?line('Źródła kursów',e.books)+e.teams.map((t,i)=>line('Wygrane · '+esc(t),e.wins[i]+' / '+e.n[i])).join(''):'')+csSource(e)+'</details>').join('')||'<p>Brak serii w aktualnym odczycie.</p>')+
  '<h2>Otwarte kupony</h2><div class="betGrid">'+open.map(b=>betCard(b,sports.find(s=>s.id==='cs2'))).join('')+'</div><button onclick="selectSport(\'cs2\');go(11)">Historia CS2 →</button>'
 }

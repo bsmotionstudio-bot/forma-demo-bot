@@ -34,3 +34,7 @@ scan({},0,False,timed,lambda:t)
 try:scan({},0,False,timed,lambda:t+timedelta(hours=1))
 except ValueError:pass
 else:raise AssertionError('stale feed')
+m.update(displayState='upcoming',result=None)
+market['lines'][0]['selections'][0]['quotes'][0]['decimalOdds']=1.63
+again=tick(out)
+assert again['bets']==out['bets'] and again['tracks']['m']['last']==1.63 and again['tracks']['m']['changes']==1

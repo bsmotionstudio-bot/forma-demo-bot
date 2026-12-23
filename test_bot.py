@@ -174,4 +174,4 @@ assert (a['free'],a['held'],a['profit'],a['open'],a['closed'])==(985500,10000,-4
 data['nba']['bets'][0]['ret']=18000
 a=portfolio(data)
 assert a['free']==1003500 and a['open']==0 and a['profit']==3500
-import test_cs2  # includes provider timestamp precision
+import test_cs2  # includes timestamps and price tracking

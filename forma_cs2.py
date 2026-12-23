@@ -127,7 +127,8 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             if not nxt:break
         except Exception:break
     hist=dict(sorted(hist.items(),key=lambda x:x[1][0])[-600:])
-    known={b['id'] for b in bets}
+    known={b['id']:b for b in bets}
+    tracks=deepcopy(old.get('tracks',{}))
     for b in bets:
         if 'ret' in b:continue
         try:
@@ -148,7 +149,10 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             if len(set(sides(m)))!=2 or not all(sides(m)):continue
             e=dict(id=m['id'],slug=m['slug'],kick=kick.isoformat(),teams=teams,ids=sides(m),event=m.get('tournamentName'),bo=m.get('bestOf'),state=m['displayState'],reason='Czekam na dane')
             events.append(e)
-            if m['id'] in known:e['reason']='Kupon zapisany';continue
+            previous=known.get(e['id'])
+            if previous and (kick<=now or e['state']=='live'):
+                e['reason']='Kupon zapisany · oczekiwanie na wynik'
+                continue
             if m['displayState']=='live' or kick<=now:e['reason']='Brak potwierdzonego rynku LIVE';continue
             if not m.get('availableBrandCount'):e['reason']='Brak kursów';continue
             details=get('/'+m['slug']+'/odds')
@@ -157,7 +161,20 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
                 x.get('actualStartAt') or x.get('firstLiveObservedAt') or ts(x['scheduledStartAt'])!=kick or
                 not -3<=(at-ts(details['generatedAt'])).total_seconds()<=900):
                 e['reason']='Zmiana statusu lub terminu';continue
-            reason=predict(e,prices(details,at),hist)
+            offers=prices(details,at)
+            reason=predict(e,offers,hist)
+            if previous:
+                e['reason']='Kupon zapisany'
+                quote=next((o for o in offers if o['book']==previous['book']),None)
+                if quote and previous['ids']==e['ids']:
+                    current=quote['odds'][previous['side']]
+                    track=tracks.setdefault(e['id'],dict(first=previous['od'],low=previous['od'],high=previous['od'],last=previous['od'],changes=0))
+                    track.update(low=min(track['low'],current),high=max(track['high'],current),
+                                 changes=track['changes']+int(current!=track['last']),last=current,at=quote['quoted'])
+                    e['tracking']=dict(track,book=previous['book'],team=e['teams'][previous['side']])
+                continue
+            if any(set(b['ids'])==set(e['ids']) and abs((ts(b['kick'])-kick).total_seconds())<3600 for b in bets):
+                e['reason']='Możliwy duplikat serii';continue
             if paused:reason='Pauza'
             elif kick-at<timedelta(minutes=5):reason='Za blisko startu'
             elif not reason and strategy(bets,'pre',e['book']):reason='Pauza po 20 próbach'
@@ -165,9 +182,9 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             if reason:e['reason']=reason;continue
             e['reason']='Kupon demo'
             bets.append(dict(e,stake=10000,phase='pre',control=e['edge']<=0,at=at.isoformat()))
-            free-=10000;known.add(e['id'])
+            free-=10000;known[e['id']]=bets[-1]
         except Exception as exc:
             print('CS2 series',type(exc).__name__,str(exc)[:65])
             errors.append('Niepełny odczyt serii')
     print('CS2',len(hist),'history',len(events),'games',len(bets),'bets')
-    return dict(updated=clock().isoformat(),events=sorted(events,key=lambda e:e['kick']),bets=bets,history=hist,cursor=cursor,errors=sorted(set(errors)))
+    return dict(updated=clock().isoformat(),events=sorted(events,key=lambda e:e['kick']),bets=bets,tracks=tracks,history=hist,cursor=cursor,errors=sorted(set(errors)))
