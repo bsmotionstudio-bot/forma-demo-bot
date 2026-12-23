@@ -106,12 +106,12 @@ def settle(b,m,now):
     else:return
     b['settledAt']=now.isoformat()
 
-def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL).replace(microsecond=0)):
-    now=clock()
+def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
     bets=deepcopy(old.get('bets',[]));hist=deepcopy(old.get('history',{}))
     errors=[];events=[]
     data=get()
-    if not 0<=(now-ts(data['generatedAt'])).total_seconds()<=900:raise ValueError('stale listing')
+    now=clock()
+    if not -3<=(now-ts(data['generatedAt'])).total_seconds()<=900:raise ValueError('stale listing')
     matches={m['id']:m for m in listing(data)}
     for m in matches.values():remember(hist,m,now)
     cursor=old.get('cursor') or data.get('pagination',{}).get('past',{}).get('nextCursor')
@@ -155,7 +155,7 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL).replace(m
             x=details['match'];at=clock()
             if (x['id']!=m['id'] or sides(x)!=e['ids'] or x.get('displayState')!='upcoming' or x.get('result') or
                 x.get('actualStartAt') or x.get('firstLiveObservedAt') or ts(x['scheduledStartAt'])!=kick or
-                not 0<=(at-ts(details['generatedAt'])).total_seconds()<=900):
+                not -3<=(at-ts(details['generatedAt'])).total_seconds()<=900):
                 e['reason']='Zmiana statusu lub terminu';continue
             reason=predict(e,prices(details,at),hist)
             if paused:reason='Pauza'

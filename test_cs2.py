@@ -27,3 +27,10 @@ m['result']['confirmation']='confirmed'
 assert tick(out)['bets'][0]['ret']==16500
 assert tick(out)['bets'][0]['settledAt']==t.isoformat()
 print('CS2 checks passed')
+def timed(path=''):
+    data=mock(path)
+    return dict(data,generatedAt=(t+timedelta(milliseconds=500)).isoformat())
+scan({},0,False,timed,lambda:t)
+try:scan({},0,False,timed,lambda:t+timedelta(hours=1))
+except ValueError:pass
+else:raise AssertionError('stale feed')
