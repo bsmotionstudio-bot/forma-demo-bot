@@ -156,3 +156,5 @@ assert norm('Borussia Mönchengladbach')!=norm('Borussia Dortmund')
 assert norm('Mansfield Town')==norm('Mansfield')
 assert norm('Académico de Viseu')==norm('Academico Viseu')==norm('Viseu')
 assert norm('Académico de Viseu')!=norm('Académica Coimbra')
+
+import test_nba

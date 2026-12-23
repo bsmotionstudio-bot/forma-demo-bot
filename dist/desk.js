@@ -397,7 +397,7 @@ function dailyBoard(stats=false){
  return groups.map((items,i)=>items.length?'<h2>'+[stale?'W trakcie przy ostatnim odczycie':'W trakcie','Nadchodzące','Czekamy na wynik','Zakończone'][i]+' <small>('+items.length+')</small></h2>'+deck(items.sort((a,b)=>a.start.localeCompare(b.start)).map(x=>x.html).join('')):'').join('')||'<section>'+(robot?'Brak zapisanych typów na dziś.':problem?'Nie udało się pobrać typów.':'Pobieranie typów…')+'</section>'
 }
 function personal(){
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.8 · DEMO</small>Dzisiejsze typy bota</h1><button class="link" onclick="go(2)">Moje ręczne typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
+ return nbaLink()+'<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1><small class="eyebrow">FORMA 3.8 · DEMO</small>Dzisiejsze typy bota</h1><button class="link" onclick="go(2)">Moje ręczne typy →</button></div>'+layoutSwitch()+statusText()+lab3(false)+dailyBoard()+'<button class="link" onclick="go(0)">Wszystkie mecze →</button></div>'
 }
 function insight(e){
  let c=e.ctx,p=e.p
@@ -421,7 +421,7 @@ function insight(e){
 
 function home(){
  const open=all().filter(openB)
- return '<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1>Portfel demo</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+layoutSwitch()+statusText()+
+ return nbaLink()+'<div class="pickBoard'+(shelf?' shelf':'')+'" ><div class="between"><h1>Portfel demo</h1><button class="link" onclick="go(8)">Kupony →</button></div>'+layoutSwitch()+statusText()+
  '<section class="walletBrief">'+tile('Wolne środki',robot?fmt(cashB()):'—')+tile('W grze',robot?fmt(sumB(open,cost)):'—')+'</section>'+budget2()+dailyBoard()+'</div>'
 }
 function activity(){
@@ -460,11 +460,11 @@ function list(){
  $('list').innerHTML=[...byLeague].map(([k,v])=>'<h2>'+esc(k)+'</h2>'+deck(v.sort((a,b)=>(a.ctx?.start||'').localeCompare(b.ctx?.start||'')).map(matchRow).join(''),'fixtures')).join('')||'<p>'+(filter===1?'Brak meczów na żywo.':'Brak meczów dla tych filtrów.')+'</p>'
 }
 function games(){
- return '<h1>Mecze</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Dzisiaj','Live','Jutro','Zakończone','Prognozy','Terminarz'],filter,'changeFilter')+'</div><div class="duo"><input type="search" aria-label="Szukaj drużyny" placeholder="Szukaj drużyny" value="'+esc(q)+'" oninput="q=this.value;list()"><select aria-label="Liga" onchange="league=this.value;list()"><option value="">Wszystkie ligi</option>'+Object.entries(divisions).map(([k,v])=>'<option value="'+k+'" '+(league===k?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'+statusText()+'<div id="list"></div>'
+ return nbaLink()+'<h1>Mecze piłkarskie</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Dzisiaj','Live','Jutro','Zakończone','Prognozy','Terminarz'],filter,'changeFilter')+'</div><div class="duo"><input type="search" aria-label="Szukaj drużyny" placeholder="Szukaj drużyny" value="'+esc(q)+'" oninput="q=this.value;list()"><select aria-label="Liga" onchange="league=this.value;list()"><option value="">Wszystkie ligi</option>'+Object.entries(divisions).map(([k,v])=>'<option value="'+k+'" '+(league===k?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'+statusText()+'<div id="list"></div>'
 }
 function coupons(){
  let shown=all().filter(b=>(!kind||!!b.legs===(kind===1))&&[true,openB(b),paid(b)&&net(b)>0,paid(b)&&net(b)<0][view]).reverse()
- return '<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(deck(shown.map(ticket).join(''))||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
+ return nbaLink()+'<button onclick="go(7)">← Bot</button><h1>Kupony bota</h1>'+layoutSwitch()+'<div class="tabs">'+buttons(['Wszystkie','Otwarte','Wygrane','Przegrane'],view,'setView')+'</div><div class="tabs">'+buttons(['Każdy typ','AKO','Pojedyncze'],kind,'changeKind')+'</div>'+(deck(shown.map(ticket).join(''))||'<section>Brak kuponów w tej kategorii.</section>')+'<button onclick="go(2)">Portfel ręczny →</button>'
 }
 function settings(){
  return '<h1>Ustawienia</h1><section>'+alerts2()+'<h2>Wygląd</h2><div class="tabs">'+buttons(['Ciemny','Jasny'],localStorage.theme==='light'?1:0,'theme')+'</div><h2>Instalacja na telefonie</h2><p>iPhone · Safari → Udostępnij → Do ekranu początkowego.</p><p>Android · Chrome → ⋮ → Dodaj do ekranu głównego → Zainstaluj.</p><button onclick="installApp()">Zainstaluj FORMĘ</button></section><section><details><summary>Dane i diagnostyka</summary>'+statusText()+'<p>'+esc([problem,...(robot?.errors||[])].filter(Boolean).join(' · ')||'Brak zgłoszonych błędów')+'</p>'+Object.entries(robot?.reasons||{}).map(([k,v])=>line(esc(k),Number(v))).join('')+'<p>Terminarz i wyniki: ESPN, Football-Data, OpenFootball. Pogoda: Open-Meteo. Kursy: Betclic po podłączeniu źródła. Dane mogą być opóźnione.</p><button onclick="fetchLeague()">Odśwież ligi</button><p>Import sezonu JSON</p><input type=file accept=".json" onchange="this.files[0]?.text().then(JSON.parse).then(loadData).catch(()=>alert(\'Nieprawidłowy plik\'))"></details></section>'
@@ -473,9 +473,9 @@ function theme(i){localStorage.theme=i?'light':'dark';render()}
 function render(){
  if(document.documentElement)document.documentElement.dataset.theme=localStorage.theme||'dark'
  const ids=[1,0,7,3]
- $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2?1:page===8?7:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+['Start','Mecze','Bot','Statystyki'][i]+'</button>').join('')
+ $('nav').innerHTML=ids.map((n,i)=>'<button '+(n===(page===2||page===10?1:page===8?7:page===9?0:page)?'aria-current="page"':'')+' onclick="go('+n+')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+['Start','Mecze','Bot','Statystyki'][i]+'</button>').join('')
  const expanded=[...document.querySelectorAll?.('main details[open]')||[]].map(d=>d.dataset.match||d.querySelector('summary').textContent)
- $('app').innerHTML=page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
+ $('app').innerHTML=page===10?nbaPanel():page===1?personal():page===7?home():page===0?games():page===8?coupons():page===3?'<h1>Statystyki</h1><section>'+reportsB()+'</section>':page===2?'<button onclick="go(1)">← Start</button><h1>Moje typy</h1><section>'+line('Na tym urządzeniu',fmt(balance()))+'<button onclick="db.paused=!db.paused;save()">'+(db.paused?'Wznów':'Wstrzymaj')+'</button> <button onclick="download()">Eksport</button>'+rows()+'</section>':page===9?'<button onclick="go(0)">← Mecze</button><div id="liveDetail"></div><section id="detail"></section>':settings()
  if(page!==3)chartSelection=null
  if(page===3&&chartSelection){
   const graph=document.querySelector?.('.balanceChart')
@@ -586,4 +586,32 @@ function comparison34(){
  Object.entries(x.quality).filter(([k])=>k!=='total').map(([k,v])=>line(esc(k),v)).join('')+'</details>'+
  '<details class="scout"><summary>Historyczna trafność prognoz</summary><small>Prognozy przedmeczowe według deklarowanej szansy. Niższy błąd Briera jest lepszy. Bez symulowania wypłat.</small>'+
  (x.history.map(r=>'<h3>'+esc(r.model)+' · '+esc(r.band)+'</h3>'+line('Próba',r.n)+line('Prognoza / trafność',pc(r.confidence)+' / '+pc(r.hit))+line('Błąd Briera',r.brier)).join('')||'Brak archiwum')+'</details>'
+}
+
+function nbaLink(){
+ const n=robot?.nba
+ return '<button class="scout" onclick="go(10)">NBA · '+(n?n.events.length+' meczów · otwarte kupony '+n.bets.filter(openB).length:'Mecze i portfel demo')+' →</button>'
+}
+function nbaPanel(){
+ const n=robot?.nba
+ let html='<button onclick="go(1)">← Piłka nożna</button><h1>NBA · demo</h1>'
+ if(!n)return html+'<p>Oczekiwanie na pierwszy skan NBA.</p>'
+ const open=n.bets.filter(openB),closed=n.bets.filter(paid)
+ const status={Out:'Nie zagra',Questionable:'Występ niepewny',Doubtful:'Występ mało prawdopodobny',Probable:'Prawdopodobnie zagra','Day-To-Day':'Decyzja przed meczem',Available:'Dostępny',Suspended:'Zawieszony'}
+ const stale=Date.now()-Date.parse(n.updated)>900000
+ html+='<section>'+line('Ostatni skan',esc(when(n.updated)))+(stale?'<p>Dane sprzed ponad 15 minut.</p>':'')+(n.paused?'<p>Skanowanie trwa · kupony wstrzymane</p>':'')+
+ (n.errors||[]).map(e=>'<small>'+esc(e)+'</small>').join('')+
+ '<div class="duo">'+tile('Wolne środki',fmt(n.account.free))+tile('W grze',fmt(n.account.held))+'</div>'+
+ line('Wynik po rozliczeniach',gain(n.account.value-1000000))+
+ '<small>Osobny portfel · start 10 000 zł. Zwycięzca z dogrywką. Model testowy · próg 40% przed meczem i 55% LIVE. Kupon kontrolny oznacza ujemną przewagę według modelu.</small></section>'
+ const slip=b=>'<section><small>'+esc(when(b.kick))+' · '+(b.phase==='in'?'LIVE':'Przed meczem')+'</small><h3>'+esc(b.teams.join(' – '))+'</h3>'+
+ line(esc(b.teams[b.side]),pc(b.p[b.side]))+line('Stawka demo',fmt(b.stake))+line(esc(b.book),Number(b.od).toFixed(2).replace('.',','))+
+ (b.control?'<small>Kupon kontrolny</small>':'')+
+ (openB(b)?line('Możliwy zwrot',fmt(possible(b))):line(b.void?'Zwrot stawki':esc(b.result.join(' : ')),gain(net(b))))+'<small>Zapis '+esc(when(b.at))+'</small></section>'
+ html+='<h2>Mecze · najbliższe 24 h i LIVE</h2>'
+ html+=n.events.map(m=>'<details class="scout"><summary>'+esc(when(m.kick))+' · '+esc(m.teams.join(' – '))+(m.state==='in'?' · '+esc(m.score.join(':'))+' · '+esc(m.period)+' / '+esc(m.clock):'')+'</summary>'+
+ line('Decyzja',esc(m.reason))+(m.odds?line(esc(m.book),m.odds.map(x=>Number(x).toFixed(2)).join(' / ')):'')+
+ m.teams.map((t,i)=>'<h3>'+esc(t)+'</h3>'+(m.p?line('Prognoza zwycięstwa',pc(m.p[i]))+line('Wygrane / ostatnie mecze',m.wins[i]+' / '+m.n[i])+line('Średnia różnica pkt (limit ±25)',m.margin[i])+line('Odstęp między meczami',m.rest[i]+' h'):'')+
+ '<p>Pierwsza piątka · '+esc(m.starters[i]?.join(', ')||'brak potwierdzenia')+'</p><small>Raport kadrowy · '+(m.absent[i]?.map(([who,s])=>esc(who)+' — '+(status[s]||'status do weryfikacji')).join(', ')||'brak wpisów, dostępność niepotwierdzona')+'</small>').join('')+'</details>').join('')||'<p>Brak spotkań w aktualnym odczycie.</p>'
+ return html+'<h2>Otwarte kupony · '+open.length+'</h2>'+open.map(slip).join('')+'<details><summary>Rozliczone · '+closed.length+'</summary>'+closed.reverse().map(slip).join('')+'</details>'
 }

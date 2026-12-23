@@ -553,4 +553,13 @@ if __name__=='__main__':
  dashboard=summarize(d)
  save_reports(dashboard)
  d['dashboard']={**dashboard,'days':dict(list(dashboard['days'].items())[:31])}
+ try:
+  from forma_nba import scan
+  nba=scan(d.get('nba',{}),os.getenv('PAUSE')=='1')
+  json.dumps(nba,allow_nan=False)
+  d['nba']=nba
+ except Exception as exc:
+  print('NBA scan failed',type(exc).__name__,str(exc)[:120])
+  errors.append('NBA · nie udało się odświeżyć danych')
+  if 'nba' in d:d['nba']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
