@@ -3604,40 +3604,40 @@
       "result": "0:1"
     }
   ],
-  "updated": "2026-12-24T17:25:06+01:00",
+  "updated": "2026-12-24T18:10:21+01:00",
   "paused": false,
   "reasons": {},
   "events": [],
   "leagues": [
+    "pt.1",
     "fr.1",
-    "nl.1",
     "de.1",
+    "es.1",
+    "en.1",
+    "nl.1",
+    "it.1",
+    "en.2",
     "de.2",
-    "fr.2",
+    "en.4",
+    "en.3",
     "es.2",
     "it.2",
-    "en.3",
-    "en.4",
+    "fr.2",
+    "be.1",
     "sc.1",
     "tr.1",
-    "be.1",
-    "gr.1",
-    "it.1",
     "sc.2",
-    "en.2",
-    "pt.1",
-    "en.5",
-    "us.1",
-    "dk.1",
-    "at.1",
-    "ch.1",
+    "gr.1",
     "sc.4",
+    "dk.1",
+    "ch.1",
+    "at.1",
     "br.1",
-    "es.1",
-    "mx.1",
+    "us.1",
     "ar.1",
-    "en.1",
-    "sc.3"
+    "mx.1",
+    "sc.3",
+    "en.5"
   ],
   "cap": 50000,
   "minimum": 10000,
@@ -7696,7 +7696,7 @@
         ]
       ]
     },
-    "updated": "2026-12-24T17:25:06+01:00",
+    "updated": "2026-12-24T18:10:21+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -8859,14 +8859,212 @@
           109
         ],
         "settledAt": "2026-12-24T07:18:28+01:00"
+      },
+      {
+        "id": "401909097",
+        "kick": "2026-12-25T18:00:00+01:00",
+        "teams": [
+          "New York Knicks",
+          "San Antonio Spurs"
+        ],
+        "ids": [
+          "18",
+          "24"
+        ],
+        "p": [
+          0.41244,
+          0.58756
+        ],
+        "side": 1,
+        "book": "Draft Kings",
+        "odds": [
+          2.48,
+          1.56497
+        ],
+        "models": {
+          "elo": [
+            0.41995771187169545,
+            0.5800422881283045
+          ],
+          "Forma": [
+            0.40492152613386595,
+            0.5950784738661341
+          ]
+        },
+        "quoted": "2026-12-24T18:10:21+01:00",
+        "rawP": [
+          0.41244,
+          0.58756
+        ],
+        "power": 1.0,
+        "phase": "pre",
+        "at": "2026-12-24T18:10:21+01:00",
+        "od": 1.56497,
+        "edge": -0.08049,
+        "control": true,
+        "evidence": {
+          "risks": [
+            "Niepełne składy lub absencje"
+          ]
+        },
+        "ctx": {},
+        "players": [],
+        "stake": 10000,
+        "absentAtPick": [
+          [
+            [
+              "Miles McBride",
+              "Out"
+            ],
+            [
+              "Landry Shamet",
+              "Out"
+            ],
+            [
+              "Mohamed Diawara",
+              "Out"
+            ],
+            [
+              "Jordan Clarkson",
+              "Out"
+            ]
+          ],
+          [
+            [
+              "Maliq Brown",
+              "Day-To-Day"
+            ],
+            [
+              "Jayden Quaintance",
+              "Out"
+            ],
+            [
+              "De'Aaron Fox",
+              "Out"
+            ],
+            [
+              "Keldon Johnson",
+              "Out"
+            ]
+          ]
+        ],
+        "category": "Kontrolna"
       }
     ],
-    "events": [],
+    "events": [
+      {
+        "id": "401909097",
+        "kick": "2026-12-25T18:00:00+01:00",
+        "ids": [
+          "18",
+          "24"
+        ],
+        "teams": [
+          "New York Knicks",
+          "San Antonio Spurs"
+        ],
+        "state": "pre",
+        "status": "STATUS_SCHEDULED",
+        "complete": false,
+        "score": [
+          0,
+          0
+        ],
+        "period": 0,
+        "clock": "0.0",
+        "seconds": 0.0,
+        "starters": [
+          null,
+          null
+        ],
+        "absent": [
+          [
+            [
+              "Miles McBride",
+              "Out"
+            ],
+            [
+              "Landry Shamet",
+              "Out"
+            ],
+            [
+              "Mohamed Diawara",
+              "Out"
+            ],
+            [
+              "Jordan Clarkson",
+              "Out"
+            ]
+          ],
+          [
+            [
+              "Maliq Brown",
+              "Day-To-Day"
+            ],
+            [
+              "Jayden Quaintance",
+              "Out"
+            ],
+            [
+              "De'Aaron Fox",
+              "Out"
+            ],
+            [
+              "Keldon Johnson",
+              "Out"
+            ]
+          ]
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          3,
+          8
+        ],
+        "margin": [
+          -3.1,
+          6.5
+        ],
+        "rest": [
+          40,
+          40
+        ],
+        "p": [
+          0.41244,
+          0.58756
+        ],
+        "side": 1,
+        "models": {
+          "elo": [
+            0.41995771187169545,
+            0.5800422881283045
+          ],
+          "Forma": [
+            0.40492152613386595,
+            0.5950784738661341
+          ]
+        },
+        "rawP": [
+          0.41244,
+          0.58756
+        ],
+        "power": 1.0,
+        "book": "Draft Kings",
+        "odds": [
+          2.48,
+          1.56497
+        ],
+        "quoted": "2026-12-24T18:10:21+01:00",
+        "reason": "Kupon demo"
+      }
+    ],
     "errors": [],
     "account": {
       "value": 941164,
-      "held": 0,
-      "free": 941164
+      "held": 10000,
+      "free": 931164
     },
     "paused": false
   },
@@ -8874,14 +9072,14 @@
     "initial": 1000000,
     "equity": 964034,
     "profit": -35966,
-    "open": 4,
-    "held": 40000,
-    "free": 924034,
+    "open": 6,
+    "held": 60000,
+    "free": 904034,
     "closed": 30,
-    "updated": "2026-12-24T17:25:13+01:00"
+    "updated": "2026-12-24T18:10:29+01:00"
   },
   "cs2": {
-    "updated": "2026-12-24T17:25:12.886822+01:00",
+    "updated": "2026-12-24T18:10:28.491933+01:00",
     "events": [
       {
         "id": "d5a6a907-2907-458c-9a1e-b43f1e5494c5",
@@ -8898,7 +9096,16 @@
         "event": "Counter-Strike - Season 7",
         "bo": null,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Mniej niż 3 aktualne pary kursów",
+        "books": 2,
+        "n": [
+          3,
+          5
+        ],
+        "wins": [
+          1,
+          3
+        ]
       },
       {
         "id": "aa5a7f92-0da1-4e7f-a16b-f716dbd0f82f",
@@ -8915,7 +9122,48 @@
         "event": "VOID Masters 2026",
         "bo": null,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 4,
+        "n": [
+          4,
+          0
+        ],
+        "wins": [
+          1,
+          0
+        ],
+        "book": "1xBet",
+        "quoted": "2026-12-24T18:08:33.915000+01:00",
+        "opening": [
+          1.03,
+          6.91
+        ],
+        "odds": [
+          1.04,
+          6.49
+        ],
+        "od": 1.04,
+        "p": [
+          0.86189,
+          0.13811
+        ],
+        "side": 0,
+        "rawP": [
+          0.86189,
+          0.13811
+        ],
+        "power": 1.0,
+        "edge": -0.10363,
+        "tracking": {
+          "first": 1.04,
+          "low": 1.04,
+          "high": 1.04,
+          "last": 1.04,
+          "changes": 0,
+          "at": "2026-12-24T18:08:33.915000+01:00",
+          "book": "1xBet",
+          "team": "Lynn Vision"
+        }
       },
       {
         "id": "6bb1f4fc-2edb-4f7a-b468-bf5ab772b187",
@@ -8932,7 +9180,48 @@
         "event": "VOID Masters 2026",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 4,
+        "n": [
+          1,
+          0
+        ],
+        "wins": [
+          0,
+          0
+        ],
+        "book": "1xBet",
+        "quoted": "2026-12-24T18:08:33.915000+01:00",
+        "opening": [
+          1.65,
+          2.142
+        ],
+        "odds": [
+          1.63,
+          2.163
+        ],
+        "od": 1.63,
+        "p": [
+          0.57026,
+          0.42974
+        ],
+        "side": 0,
+        "rawP": [
+          0.57026,
+          0.42974
+        ],
+        "power": 1.0,
+        "edge": -0.07048,
+        "tracking": {
+          "first": 1.63,
+          "low": 1.63,
+          "high": 1.63,
+          "last": 1.63,
+          "changes": 0,
+          "at": "2026-12-24T18:08:33.915000+01:00",
+          "book": "1xBet",
+          "team": "The Huns Esports"
+        }
       },
       {
         "id": "7bc48c62-292f-4e25-811c-e1844996b20e",
@@ -8949,7 +9238,48 @@
         "event": "CyberClash Season 3 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 6,
+        "n": [
+          5,
+          7
+        ],
+        "wins": [
+          2,
+          6
+        ],
+        "book": "SportsBetting",
+        "quoted": "2026-12-24T18:07:33.669000+01:00",
+        "opening": [
+          2.44,
+          1.52
+        ],
+        "odds": [
+          2.96,
+          1.38
+        ],
+        "od": 1.38,
+        "p": [
+          0.31765,
+          0.68235
+        ],
+        "side": 1,
+        "rawP": [
+          0.31765,
+          0.68235
+        ],
+        "power": 1.0,
+        "edge": -0.05836,
+        "tracking": {
+          "first": 1.38,
+          "low": 1.38,
+          "high": 1.38,
+          "last": 1.38,
+          "changes": 0,
+          "at": "2026-12-24T18:07:33.669000+01:00",
+          "book": "SportsBetting",
+          "team": "LUNTIKI"
+        }
       },
       {
         "id": "5ec6b436-4070-42f6-ad69-ab96587bdcab",
@@ -8966,7 +9296,38 @@
         "event": "CyberClash Season 3 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon demo",
+        "books": 8,
+        "n": [
+          9,
+          5
+        ],
+        "wins": [
+          5,
+          3
+        ],
+        "book": "BC.Game",
+        "quoted": "2026-12-24T18:08:12.394000+01:00",
+        "opening": [
+          1.15,
+          5.2
+        ],
+        "odds": [
+          1.16,
+          4.9
+        ],
+        "od": 1.16,
+        "p": [
+          0.81499,
+          0.18501
+        ],
+        "side": 0,
+        "rawP": [
+          0.81499,
+          0.18501
+        ],
+        "power": 1.0,
+        "edge": -0.05461
       }
     ],
     "bets": [
@@ -9520,6 +9881,59 @@
         "control": true,
         "at": "2026-12-24T15:12:39.766141+01:00",
         "category": "Kontrolna"
+      },
+      {
+        "id": "5ec6b436-4070-42f6-ad69-ab96587bdcab",
+        "slug": "team-nemesis-vs-young27-2026-12-25",
+        "kick": "2026-12-25T16:00:00+01:00",
+        "teams": [
+          "Nemesis",
+          "Young27"
+        ],
+        "ids": [
+          "34bb65e4-da93-40ce-9944-f75f790e32c1",
+          "985e6963-ea00-4bec-bc36-0c1a6707c19d"
+        ],
+        "event": "CyberClash Season 3 (Playoffs)",
+        "bo": 3,
+        "state": "upcoming",
+        "reason": "Kupon demo",
+        "books": 8,
+        "n": [
+          9,
+          5
+        ],
+        "wins": [
+          5,
+          3
+        ],
+        "book": "BC.Game",
+        "quoted": "2026-12-24T18:08:12.394000+01:00",
+        "opening": [
+          1.15,
+          5.2
+        ],
+        "odds": [
+          1.16,
+          4.9
+        ],
+        "od": 1.16,
+        "p": [
+          0.81499,
+          0.18501
+        ],
+        "side": 0,
+        "rawP": [
+          0.81499,
+          0.18501
+        ],
+        "power": 1.0,
+        "edge": -0.05461,
+        "stake": 10000,
+        "phase": "pre",
+        "control": true,
+        "at": "2026-12-24T18:10:28.490868+01:00",
+        "category": "Kontrolna"
       }
     ],
     "tracks": {
@@ -9577,7 +9991,7 @@
         "high": 1.04,
         "last": 1.04,
         "changes": 0,
-        "at": "2026-12-24T15:08:00.499000+01:00"
+        "at": "2026-12-24T18:08:33.915000+01:00"
       },
       "6bb1f4fc-2edb-4f7a-b468-bf5ab772b187": {
         "first": 1.63,
@@ -9585,7 +9999,7 @@
         "high": 1.63,
         "last": 1.63,
         "changes": 0,
-        "at": "2026-12-24T15:08:00.499000+01:00"
+        "at": "2026-12-24T18:08:33.915000+01:00"
       },
       "7bc48c62-292f-4e25-811c-e1844996b20e": {
         "first": 1.38,
@@ -9593,7 +10007,7 @@
         "high": 1.38,
         "last": 1.38,
         "changes": 0,
-        "at": "2026-12-24T15:07:36.663000+01:00"
+        "at": "2026-12-24T18:07:33.669000+01:00"
       }
     },
     "history": {
@@ -13529,7 +13943,7 @@
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-24T17:25:13+01:00",
+    "updated": "2026-12-24T18:10:28+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -13577,7 +13991,7 @@
           0.36629
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.63278,
           0.36722
@@ -13628,7 +14042,7 @@
           0.52292
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.46627,
           0.53373
@@ -13679,7 +14093,7 @@
           0.4453
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.5425,
           0.4575
@@ -13730,7 +14144,7 @@
           0.38933
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.58638,
           0.41362
@@ -13781,7 +14195,7 @@
           0.38195
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.60547,
           0.39453
@@ -13832,7 +14246,7 @@
           0.40839
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.57003,
           0.42997
@@ -13883,7 +14297,7 @@
           0.4705
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.52847,
           0.47153
@@ -13934,7 +14348,7 @@
           0.47618
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.55331,
           0.44669
@@ -13985,7 +14399,7 @@
           0.4342
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.58324,
           0.41676
@@ -14036,7 +14450,7 @@
           0.48274
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.52948,
           0.47052
@@ -14087,7 +14501,7 @@
           0.38895
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T17:25:12+01:00",
+        "quoted": "2026-12-24T18:10:28+01:00",
         "first": [
           0.60642,
           0.39358
@@ -14775,7 +15189,7 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-24T17:25:13+01:00",
+    "updated": "2026-12-24T18:10:29+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -14801,7 +15215,7 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-24T17:25:13+01:00",
+    "updated": "2026-12-24T18:10:29+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -14820,12 +15234,12 @@
         "league": "Dota 2",
         "event": "Mapa turniejowa",
         "score": [
-          0,
-          0
+          42,
+          31
         ],
-        "seconds": -72,
-        "lead": -50,
-        "observed": 1798129400,
+        "seconds": 2641,
+        "lead": 17800,
+        "observed": 1798132200,
         "heroes": [
           69,
           145,
@@ -14847,10 +15261,68 @@
           6
         ],
         "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "dota:9166091112",
+        "teams": [
+          "Froglings",
+          "Kalmychata"
+        ],
+        "ids": [
+          "dota:10331884",
+          "dota:10370704"
+        ],
+        "kick": "2026-12-24T17:58:32+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          3,
+          5
+        ],
+        "seconds": 632,
+        "lead": -2002,
+        "observed": 1798132200,
+        "heroes": [
+          85,
+          1,
+          16,
+          86,
+          155,
+          131,
+          19,
+          119,
+          50,
+          114
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          6,
+          7
+        ],
+        "p": [
+          0.43075,
+          0.56925
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.43075,
+          0.56925
+        ],
+        "power": 1.0,
+        "first": [
+          0.43075,
+          0.56925
+        ],
+        "reason": "Prognoza · brak kursu LIVE"
       }
     ],
-    "count": 1549,
-    "predicted": 14,
+    "count": 1550,
+    "predicted": 15,
     "stats": {
       "noBet": {
         "count": 14,
@@ -15604,7 +16076,7 @@
     ]
   },
   "ai": {
-    "updated": "2026-12-24T17:25:13.581421+01:00",
+    "updated": "2026-12-24T18:10:29.376012+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -15687,7 +16159,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-24T17:25:06+01:00",
+        "updated": "2026-12-24T18:10:21+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -15697,9 +16169,9 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2026-12-24T17:25:06+01:00",
+        "updated": "2026-12-24T18:10:21+01:00",
         "errors": [],
-        "total": 0,
+        "total": 1,
         "missing": 0,
         "noOdds": 0,
         "stale": 0,
@@ -15707,17 +16179,17 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-24T17:25:12.886822+01:00",
+        "updated": "2026-12-24T18:10:28.491933+01:00",
         "errors": [],
         "total": 5,
         "missing": 0,
-        "noOdds": 5,
+        "noOdds": 1,
         "stale": 0,
         "late": 0,
-        "partial": 5
+        "partial": 1
       },
       "nhl": {
-        "updated": "2026-12-24T17:25:13+01:00",
+        "updated": "2026-12-24T18:10:28+01:00",
         "errors": [],
         "total": 25,
         "missing": 0,
@@ -15727,7 +16199,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-24T17:25:13+01:00",
+        "updated": "2026-12-24T18:10:29+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -15737,11 +16209,11 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-24T17:25:13+01:00",
+        "updated": "2026-12-24T18:10:29+01:00",
         "errors": [],
-        "total": 1,
+        "total": 2,
         "missing": 1,
-        "noOdds": 1,
+        "noOdds": 2,
         "stale": 0,
         "late": 0,
         "partial": 1
@@ -16299,15 +16771,15 @@
     ],
     "tracks": [
       {
-        "s": "cs2",
-        "name": "Team Aunkere – Team Shadowkek",
-        "first": 1.57,
-        "book": "BC.Game",
-        "last": 1.57,
-        "min": 1.57,
-        "max": 1.57,
+        "s": "nba",
+        "name": "New York Knicks – San Antonio Spurs",
+        "first": 1.56497,
+        "book": "Draft Kings",
+        "last": 1.56497,
+        "min": 1.56497,
+        "max": 1.56497,
         "changes": 0,
-        "at": "2026-12-24T15:08:33.131000+01:00"
+        "at": "2026-12-24T18:10:21+01:00"
       },
       {
         "s": "cs2",
@@ -16318,7 +16790,7 @@
         "min": 1.04,
         "max": 1.04,
         "changes": 0,
-        "at": "2026-12-24T15:08:00.499000+01:00"
+        "at": "2026-12-24T18:08:33.915000+01:00"
       },
       {
         "s": "cs2",
@@ -16329,7 +16801,18 @@
         "min": 1.63,
         "max": 1.63,
         "changes": 0,
-        "at": "2026-12-24T15:08:00.499000+01:00"
+        "at": "2026-12-24T18:08:33.915000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Nemesis – Young27",
+        "first": 1.16,
+        "book": "BC.Game",
+        "last": 1.16,
+        "min": 1.16,
+        "max": 1.16,
+        "changes": 0,
+        "at": "2026-12-24T18:08:12.394000+01:00"
       },
       {
         "s": "cs2",
@@ -16340,7 +16823,18 @@
         "min": 1.38,
         "max": 1.38,
         "changes": 0,
-        "at": "2026-12-24T15:07:36.663000+01:00"
+        "at": "2026-12-24T18:07:33.669000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Team Aunkere – Team Shadowkek",
+        "first": 1.57,
+        "book": "BC.Game",
+        "last": 1.57,
+        "min": 1.57,
+        "max": 1.57,
+        "changes": 0,
+        "at": "2026-12-24T15:08:33.131000+01:00"
       },
       {
         "s": "cs2",
@@ -16960,7 +17454,7 @@
     },
     "total": {
       "n": 30,
-      "open": 4,
+      "open": 6,
       "net": -35966,
       "drawdown": 67100,
       "last20": -40816,
@@ -16979,7 +17473,7 @@
       },
       "Kontrolna": {
         "n": 21,
-        "open": 4,
+        "open": 6,
         "net": -5970,
         "drawdown": 30200,
         "last20": -6080,
@@ -16999,7 +17493,7 @@
     "s": {
       "cs2": {
         "n": 6,
-        "open": 4,
+        "open": 5,
         "net": 26820,
         "drawdown": 0,
         "last20": null,
@@ -17017,7 +17511,7 @@
       },
       "nba": {
         "n": 13,
-        "open": 0,
+        "open": 1,
         "net": -58836,
         "drawdown": 67100,
         "last20": null,
@@ -17046,7 +17540,7 @@
       },
       "Kontrolna · CS2 · Przed meczem": {
         "n": 5,
-        "open": 4,
+        "open": 5,
         "net": 18000,
         "drawdown": 0,
         "last20": null,
@@ -17064,7 +17558,7 @@
       },
       "Kontrolna · NBA · Przed meczem": {
         "n": 8,
-        "open": 0,
+        "open": 1,
         "net": -27100,
         "drawdown": 27100,
         "last20": null,
@@ -17120,7 +17614,7 @@
       },
       "Kontrolna · CyberClash Season 3 (Playoffs)": {
         "n": 0,
-        "open": 1,
+        "open": 2,
         "net": 0,
         "drawdown": 0,
         "last20": null,
@@ -17138,7 +17632,7 @@
       },
       "Kontrolna · NBA": {
         "n": 8,
-        "open": 0,
+        "open": 1,
         "net": -27100,
         "drawdown": 27100,
         "last20": null,
@@ -17257,7 +17751,7 @@
       },
       "Kontrolna · 1,50–1,99": {
         "n": 7,
-        "open": 2,
+        "open": 3,
         "net": -10490,
         "drawdown": 23100,
         "last20": null,
@@ -17275,7 +17769,7 @@
       },
       "Kontrolna · <1,50": {
         "n": 13,
-        "open": 2,
+        "open": 3,
         "net": 5520,
         "drawdown": 20000,
         "last20": null,
