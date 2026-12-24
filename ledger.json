@@ -3604,40 +3604,40 @@
       "result": "0:1"
     }
   ],
-  "updated": "2026-12-24T03:21:36+01:00",
+  "updated": "2026-12-24T04:10:31+01:00",
   "paused": false,
   "reasons": {},
   "events": [],
   "leagues": [
-    "nl.1",
-    "en.1",
+    "de.1",
+    "pt.1",
+    "en.2",
     "fr.1",
     "it.1",
-    "pt.1",
     "es.1",
-    "es.2",
-    "en.3",
-    "de.2",
-    "fr.2",
-    "en.2",
+    "nl.1",
     "it.2",
+    "en.3",
+    "en.1",
+    "es.2",
     "en.4",
-    "be.1",
-    "gr.1",
+    "de.2",
     "sc.1",
-    "sc.3",
     "tr.1",
+    "be.1",
     "en.5",
     "sc.2",
-    "at.1",
+    "gr.1",
+    "ch.1",
+    "sc.3",
     "sc.4",
-    "mx.1",
+    "dk.1",
     "us.1",
     "br.1",
-    "ch.1",
-    "dk.1",
     "ar.1",
-    "de.1"
+    "at.1",
+    "mx.1",
+    "fr.2"
   ],
   "cap": 50000,
   "minimum": 10000,
@@ -7696,7 +7696,7 @@
         ]
       ]
     },
-    "updated": "2026-12-24T03:21:37+01:00",
+    "updated": "2026-12-24T04:10:32+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -7785,7 +7785,13 @@
             ]
           ]
         ],
-        "category": "Główna"
+        "category": "Główna",
+        "ret": 18264,
+        "result": [
+          129,
+          102
+        ],
+        "settledAt": "2026-12-24T04:10:32+01:00"
       },
       {
         "id": "401910173",
@@ -7870,7 +7876,13 @@
             ]
           ]
         ],
-        "category": "Główna"
+        "category": "Główna",
+        "ret": 0,
+        "result": [
+          114,
+          129
+        ],
+        "settledAt": "2026-12-24T04:10:32+01:00"
       },
       {
         "id": "401910174",
@@ -7947,7 +7959,13 @@
             ]
           ]
         ],
-        "category": "Główna"
+        "category": "Główna",
+        "ret": 0,
+        "result": [
+          112,
+          125
+        ],
+        "settledAt": "2026-12-24T04:10:32+01:00"
       },
       {
         "id": "401910175",
@@ -8101,7 +8119,13 @@
             ]
           ]
         ],
-        "category": "Główna"
+        "category": "Główna",
+        "ret": 0,
+        "result": [
+          90,
+          94
+        ],
+        "settledAt": "2026-12-24T04:10:32+01:00"
       },
       {
         "id": "401910177",
@@ -8165,7 +8189,13 @@
             ]
           ]
         ],
-        "category": "Kontrolna"
+        "category": "Kontrolna",
+        "ret": 0,
+        "result": [
+          110,
+          143
+        ],
+        "settledAt": "2026-12-24T04:10:32+01:00"
       },
       {
         "id": "401910178",
@@ -8246,7 +8276,13 @@
             ]
           ]
         ],
-        "category": "Kontrolna"
+        "category": "Kontrolna",
+        "ret": 0,
+        "result": [
+          114,
+          127
+        ],
+        "settledAt": "2026-12-24T04:10:32+01:00"
       },
       {
         "id": "401910180",
@@ -8785,344 +8821,6 @@
     ],
     "events": [
       {
-        "id": "401910172",
-        "kick": "2026-12-24T01:00:00+01:00",
-        "ids": [
-          "1",
-          "8"
-        ],
-        "teams": [
-          "Atlanta Hawks",
-          "Detroit Pistons"
-        ],
-        "state": "in",
-        "status": "STATUS_IN_PROGRESS",
-        "complete": false,
-        "score": [
-          127,
-          102
-        ],
-        "period": 4,
-        "clock": "56.3",
-        "seconds": 56.3,
-        "starters": [
-          [
-            "Onyeka Okongwu",
-            "Nickeil Alexander-Walker",
-            "Luguentz Dort",
-            "Dyson Daniels",
-            "Kingston Flemings"
-          ],
-          [
-            "Duncan Robinson",
-            "John Collins",
-            "Isaiah Joe",
-            "Ausar Thompson",
-            "Daniss Jenkins"
-          ]
-        ],
-        "absent": [
-          [
-            [
-              "Aaron Wiggins",
-              "Out"
-            ],
-            [
-              "Mouhamed Gueye",
-              "Out"
-            ],
-            [
-              "CJ McCollum",
-              "Out"
-            ],
-            [
-              "Jalen Johnson",
-              "Out"
-            ],
-            [
-              "Asa Newell",
-              "Out"
-            ]
-          ],
-          [
-            [
-              "Jalen Duren",
-              "Out"
-            ],
-            [
-              "Cade Cunningham",
-              "Out"
-            ],
-            [
-              "Taurean Prince",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T01:21:09+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          5,
-          5
-        ],
-        "margin": [
-          0.0,
-          1.2
-        ],
-        "rest": [
-          72,
-          23
-        ],
-        "p": [
-          0.99995,
-          5e-05
-        ],
-        "side": 0,
-        "models": {
-          "elo": [
-            0.5886289561768162,
-            0.4113710438231838
-          ],
-          "Forma": [
-            0.5938731029341427,
-            0.40612689706585725
-          ]
-        },
-        "rawP": [
-          0.99995,
-          5e-05
-        ],
-        "power": 1.0,
-        "reason": "Kupon zapisany"
-      },
-      {
-        "id": "401910173",
-        "kick": "2026-12-24T01:00:00+01:00",
-        "ids": [
-          "19",
-          "30"
-        ],
-        "teams": [
-          "Orlando Magic",
-          "Charlotte Hornets"
-        ],
-        "state": "in",
-        "status": "STATUS_IN_PROGRESS",
-        "complete": false,
-        "score": [
-          103,
-          111
-        ],
-        "period": 4,
-        "clock": "4:04",
-        "seconds": 244.0,
-        "starters": [
-          [
-            "Tristan da Silva",
-            "Nikola Vucevic",
-            "Wendell Carter Jr.",
-            "Desmond Bane",
-            "Jalen Suggs"
-          ],
-          [
-            "Brandon Miller",
-            "Naz Reid",
-            "Ryan Kalkbrenner",
-            "Grayson Allen",
-            "Coby White"
-          ]
-        ],
-        "absent": [
-          [
-            [
-              "Jase Richardson",
-              "Out"
-            ],
-            [
-              "Franz Wagner",
-              "Out"
-            ],
-            [
-              "Paolo Banchero",
-              "Out"
-            ],
-            [
-              "Goga Bitadze",
-              "Out"
-            ],
-            [
-              "Noah Penda",
-              "Out"
-            ]
-          ],
-          [
-            [
-              "Coby White",
-              "Day-To-Day"
-            ],
-            [
-              "Grayson Allen",
-              "Day-To-Day"
-            ],
-            [
-              "Moussa Diabate",
-              "Out"
-            ],
-            [
-              "Kon Knueppel",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T03:21:36+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          7,
-          6
-        ],
-        "margin": [
-          6.9,
-          4.1
-        ],
-        "rest": [
-          48,
-          48
-        ],
-        "p": [
-          0.03559,
-          0.96441
-        ],
-        "side": 1,
-        "models": {
-          "elo": [
-            0.6393510294457989,
-            0.3606489705542011
-          ],
-          "Forma": [
-            0.6147918694922195,
-            0.38520813050778047
-          ]
-        },
-        "rawP": [
-          0.03559,
-          0.96441
-        ],
-        "power": 1.0,
-        "reason": "Kupon zapisany"
-      },
-      {
-        "id": "401910174",
-        "kick": "2026-12-24T01:00:00+01:00",
-        "ids": [
-          "27",
-          "5"
-        ],
-        "teams": [
-          "Washington Wizards",
-          "Cleveland Cavaliers"
-        ],
-        "state": "in",
-        "status": "STATUS_IN_PROGRESS",
-        "complete": false,
-        "score": [
-          109,
-          120
-        ],
-        "period": 4,
-        "clock": "1:47",
-        "seconds": 107.0,
-        "starters": [
-          [
-            "AJ Dybantsa",
-            "Kyshawn George",
-            "Alex Sarr",
-            "Trae Young",
-            "Bilal Coulibaly"
-          ],
-          [
-            "Jarrett Allen",
-            "Evan Mobley",
-            "James Harden",
-            "Donovan Mitchell",
-            "Sam Merrill"
-          ]
-        ],
-        "absent": [
-          [
-            [
-              "Anthony Davis",
-              "Out"
-            ],
-            [
-              "Tristan Vukcevic",
-              "Out"
-            ],
-            [
-              "Justin Champagnie",
-              "Out"
-            ],
-            [
-              "Jamir Watkins",
-              "Out"
-            ]
-          ],
-          [
-            [
-              "Jaylon Tyson",
-              "Out"
-            ],
-            [
-              "Nae'Qwan Tomlin",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T01:21:09+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          4,
-          4
-        ],
-        "margin": [
-          -4.1,
-          -3.7
-        ],
-        "rest": [
-          24,
-          48
-        ],
-        "p": [
-          0.00081,
-          0.99919
-        ],
-        "side": 1,
-        "models": {
-          "elo": [
-            0.5791241666313787,
-            0.42087583336862133
-          ],
-          "Forma": [
-            0.5149955016194101,
-            0.4850044983805899
-          ]
-        },
-        "rawP": [
-          0.00081,
-          0.99919
-        ],
-        "power": 1.0,
-        "reason": "Kupon zapisany"
-      },
-      {
         "id": "401910175",
         "kick": "2026-12-24T01:30:00+01:00",
         "ids": [
@@ -9137,12 +8835,12 @@
         "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          68,
-          66
+          103,
+          100
         ],
-        "period": 3,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 5,
+        "clock": "13.4",
+        "seconds": 13.4,
         "starters": [
           [
             "Paul George",
@@ -9203,8 +8901,8 @@
           48
         ],
         "p": [
-          0.776,
-          0.224
+          0.93376,
+          0.06624
         ],
         "side": 0,
         "models": {
@@ -9218,414 +8916,11 @@
           ]
         },
         "rawP": [
-          0.776,
-          0.224
+          0.93376,
+          0.06624
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
-      },
-      {
-        "id": "401910176",
-        "kick": "2026-12-24T01:30:00+01:00",
-        "ids": [
-          "17",
-          "24"
-        ],
-        "teams": [
-          "Brooklyn Nets",
-          "San Antonio Spurs"
-        ],
-        "state": "in",
-        "status": "STATUS_IN_PROGRESS",
-        "complete": false,
-        "score": [
-          58,
-          60
-        ],
-        "period": 3,
-        "clock": "2:45",
-        "seconds": 165.0,
-        "starters": [
-          [
-            "Julius Randle",
-            "Trey Murphy III",
-            "Danny Wolf",
-            "Day'Ron Sharpe",
-            "Mikel Brown Jr."
-          ],
-          [
-            "Julian Champagnie",
-            "Victor Wembanyama",
-            "Devin Vassell",
-            "Stephon Castle",
-            "Dylan Harper"
-          ]
-        ],
-        "absent": [
-          [
-            [
-              "Nolan Traore",
-              "Out"
-            ]
-          ],
-          [
-            [
-              "Maliq Brown",
-              "Day-To-Day"
-            ],
-            [
-              "Jayden Quaintance",
-              "Out"
-            ],
-            [
-              "De'Aaron Fox",
-              "Out"
-            ],
-            [
-              "Keldon Johnson",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T02:29:49+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          6,
-          8
-        ],
-        "margin": [
-          3.2,
-          7.2
-        ],
-        "rest": [
-          48,
-          48
-        ],
-        "p": [
-          0.38913,
-          0.61087
-        ],
-        "side": 1,
-        "models": {
-          "elo": [
-            0.5353850313587453,
-            0.46461496864125473
-          ],
-          "Forma": [
-            0.5,
-            0.5
-          ]
-        },
-        "rawP": [
-          0.38913,
-          0.61087
-        ],
-        "power": 1.0,
-        "reason": "Kupon zapisany"
-      },
-      {
-        "id": "401910177",
-        "kick": "2026-12-24T01:30:00+01:00",
-        "ids": [
-          "14",
-          "4"
-        ],
-        "teams": [
-          "Miami Heat",
-          "Chicago Bulls"
-        ],
-        "state": "in",
-        "status": "STATUS_END_PERIOD",
-        "complete": false,
-        "score": [
-          83,
-          99
-        ],
-        "period": 3,
-        "clock": "0.0",
-        "seconds": 0.0,
-        "starters": [
-          [
-            "Giannis Antetokounmpo",
-            "Bam Adebayo",
-            "Klay Thompson",
-            "Davion Mitchell",
-            "Pelle Larsson"
-          ],
-          [
-            "Isaac Okoro",
-            "Matas Buzelis",
-            "Nic Claxton",
-            "Norman Powell",
-            "Josh Giddey"
-          ]
-        ],
-        "absent": [
-          [],
-          [
-            [
-              "Patrick Williams",
-              "Out"
-            ],
-            [
-              "Noa Essengue",
-              "Out"
-            ],
-            [
-              "Caleb Wilson",
-              "Out"
-            ],
-            [
-              "Jalen Smith",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T02:29:49+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          8,
-          5
-        ],
-        "margin": [
-          4.2,
-          -2.1
-        ],
-        "rest": [
-          48,
-          48
-        ],
-        "p": [
-          0.02543,
-          0.97457
-        ],
-        "side": 1,
-        "models": {
-          "elo": [
-            0.6384315775533359,
-            0.3615684224466641
-          ],
-          "Forma": [
-            0.6699867210573243,
-            0.33001327894267574
-          ]
-        },
-        "rawP": [
-          0.02543,
-          0.97457
-        ],
-        "power": 1.0,
-        "reason": "Kupon zapisany"
-      },
-      {
-        "id": "401910178",
-        "kick": "2026-12-24T01:30:00+01:00",
-        "ids": [
-          "18",
-          "26"
-        ],
-        "teams": [
-          "New York Knicks",
-          "Utah Jazz"
-        ],
-        "state": "in",
-        "status": "STATUS_IN_PROGRESS",
-        "complete": false,
-        "score": [
-          90,
-          103
-        ],
-        "period": 3,
-        "clock": "15.7",
-        "seconds": 15.7,
-        "starters": [
-          [
-            "OG Anunoby",
-            "Karl-Anthony Towns",
-            "Josh Hart",
-            "Mikal Bridges",
-            "Jalen Brunson"
-          ],
-          [
-            "Lauri Markkanen",
-            "Jaren Jackson Jr.",
-            "Brice Sensabaugh",
-            "Keyonte George",
-            "Ace Bailey"
-          ]
-        ],
-        "absent": [
-          [
-            [
-              "Miles McBride",
-              "Out"
-            ],
-            [
-              "Landry Shamet",
-              "Out"
-            ],
-            [
-              "Mohamed Diawara",
-              "Out"
-            ],
-            [
-              "Jordan Clarkson",
-              "Out"
-            ]
-          ],
-          [
-            [
-              "Josh Green",
-              "Out"
-            ],
-            [
-              "Darryn Peterson",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T02:29:49+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          3,
-          4
-        ],
-        "margin": [
-          -4.2,
-          -3.4
-        ],
-        "rest": [
-          48,
-          74
-        ],
-        "p": [
-          0.04294,
-          0.95706
-        ],
-        "side": 1,
-        "models": {
-          "elo": [
-            0.5743139381266582,
-            0.4256860618733418
-          ],
-          "Forma": [
-            0.5547792351072148,
-            0.44522076489278517
-          ]
-        },
-        "rawP": [
-          0.04294,
-          0.95706
-        ],
-        "power": 1.0,
-        "reason": "Kupon zapisany"
-      },
-      {
-        "id": "401910179",
-        "kick": "2026-12-24T01:30:00+01:00",
-        "ids": [
-          "20",
-          "10"
-        ],
-        "teams": [
-          "Philadelphia 76ers",
-          "Houston Rockets"
-        ],
-        "state": "in",
-        "status": "STATUS_IN_PROGRESS",
-        "complete": false,
-        "score": [
-          59,
-          80
-        ],
-        "period": 3,
-        "clock": "4:32",
-        "seconds": 272.0,
-        "starters": [
-          [
-            "Dean Wade",
-            "Adem Bona",
-            "Jaylen Brown",
-            "Tyrese Maxey",
-            "VJ Edgecombe"
-          ],
-          [
-            "Kevin Durant",
-            "Alperen Sengun",
-            "Marcus Smart",
-            "Fred VanVleet",
-            "Amen Thompson"
-          ]
-        ],
-        "absent": [
-          [
-            [
-              "LeBron James",
-              "Out"
-            ],
-            [
-              "Joel Embiid",
-              "Out"
-            ],
-            [
-              "Ariel Hukporti",
-              "Out"
-            ]
-          ],
-          [
-            [
-              "Jabari Smith Jr.",
-              "Out"
-            ]
-          ]
-        ],
-        "changed": "2026-12-24T02:29:49+01:00",
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          4,
-          7
-        ],
-        "margin": [
-          -5.6,
-          8.0
-        ],
-        "rest": [
-          48,
-          76
-        ],
-        "p": [
-          0.00769,
-          0.99231
-        ],
-        "side": 1,
-        "models": {
-          "elo": [
-            0.50613368344287,
-            0.49386631655713
-          ],
-          "Forma": [
-            0.34073961154861454,
-            0.6592603884513855
-          ]
-        },
-        "rawP": [
-          0.00769,
-          0.99231
-        ],
-        "power": 1.0,
-        "reason": "Rozbieżność modeli"
       },
       {
         "id": "401910180",
@@ -9639,15 +8934,15 @@
           "Toronto Raptors"
         ],
         "state": "in",
-        "status": "STATUS_HALFTIME",
+        "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          75,
-          52
+          115,
+          85
         ],
-        "period": 2,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 4,
+        "clock": "9:28",
+        "seconds": 568.0,
         "starters": [
           [
             "Kris Murray",
@@ -9728,8 +9023,8 @@
           25
         ],
         "p": [
-          0.98938,
-          0.01062
+          0.99984,
+          0.00016
         ],
         "side": 0,
         "models": {
@@ -9743,8 +9038,8 @@
           ]
         },
         "rawP": [
-          0.98938,
-          0.01062
+          0.99984,
+          0.00016
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -9761,15 +9056,15 @@
           "Minnesota Timberwolves"
         ],
         "state": "in",
-        "status": "STATUS_HALFTIME",
+        "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          47,
-          51
+          82,
+          94
         ],
-        "period": 2,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 4,
+        "clock": "6:12",
+        "seconds": 372.0,
         "starters": [
           [
             "Kyle Kuzma",
@@ -9846,8 +9141,8 @@
           48
         ],
         "p": [
-          0.24685,
-          0.75315
+          0.01236,
+          0.98764
         ],
         "side": 1,
         "models": {
@@ -9861,8 +9156,8 @@
           ]
         },
         "rawP": [
-          0.24685,
-          0.75315
+          0.01236,
+          0.98764
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -9879,15 +9174,15 @@
           "Oklahoma City Thunder"
         ],
         "state": "in",
-        "status": "STATUS_HALFTIME",
+        "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          53,
-          60
+          88,
+          92
         ],
-        "period": 2,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 4,
+        "clock": "6:43",
+        "seconds": 403.0,
         "starters": [
           [
             "Michael Porter Jr.",
@@ -9921,10 +9216,6 @@
           ],
           [
             [
-              "Bennett Stirtz",
-              "Day-To-Day"
-            ],
-            [
               "Jaylin Williams",
               "Out"
             ],
@@ -9939,10 +9230,14 @@
             [
               "Jalen Williams",
               "Out"
+            ],
+            [
+              "Thomas Sorber",
+              "Out"
             ]
           ]
         ],
-        "changed": "2026-12-24T03:21:36+01:00",
+        "changed": "2026-12-24T04:10:31+01:00",
         "n": [
           10,
           10
@@ -9960,8 +9255,8 @@
           24
         ],
         "p": [
-          0.24074,
-          0.75926
+          0.21591,
+          0.78409
         ],
         "side": 1,
         "models": {
@@ -9975,8 +9270,8 @@
           ]
         },
         "rawP": [
-          0.24074,
-          0.75926
+          0.21591,
+          0.78409
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -9996,12 +9291,12 @@
         "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          13,
-          6
+          49,
+          50
         ],
-        "period": 1,
-        "clock": "6:22",
-        "seconds": 382.0,
+        "period": 2,
+        "clock": "26.1",
+        "seconds": 26.1,
         "starters": [
           [
             "Miles Bridges",
@@ -10074,10 +9369,10 @@
           47
         ],
         "p": [
-          0.67647,
-          0.32353
+          0.4201,
+          0.5799
         ],
-        "side": 0,
+        "side": 1,
         "models": {
           "elo": [
             0.5661688015444768,
@@ -10089,8 +9384,8 @@
           ]
         },
         "rawP": [
-          0.67647,
-          0.32353
+          0.4201,
+          0.5799
         ],
         "power": 1.0,
         "reason": "Rozbieżność modeli"
@@ -10166,12 +9461,12 @@
           0.3227
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.67568,
           2.25
         ],
-        "quoted": "2026-12-24T03:21:36+01:00",
+        "quoted": "2026-12-24T04:10:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10216,11 +9511,15 @@
           ],
           [
             [
-              "Tobi Lawal",
+              "Tarik Biberovic",
               "Out"
             ],
             [
-              "Tarik Biberovic",
+              "Naji Marshall",
+              "Out"
+            ],
+            [
+              "Tobi Lawal",
               "Out"
             ],
             [
@@ -10228,16 +9527,12 @@
               "Out"
             ],
             [
-              "Naji Marshall",
-              "Day-To-Day"
-            ],
-            [
               "Kyrie Irving",
               "Out"
             ]
           ]
         ],
-        "changed": "2026-12-24T03:21:36+01:00",
+        "changed": "2026-12-24T04:10:31+01:00",
         "n": [
           10,
           10
@@ -10274,12 +9569,12 @@
           0.58562
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          3.21,
-          1.37037
+          3.28,
+          1.35842
         ],
-        "quoted": "2026-12-24T03:21:36+01:00",
+        "quoted": "2026-12-24T04:10:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -10346,18 +9641,10 @@
             [
               "Moses Moody",
               "Out"
-            ],
-            [
-              "Jimmy Butler III",
-              "Out"
-            ],
-            [
-              "Kristaps Porzingis",
-              "Out"
             ]
           ]
         ],
-        "changed": "2026-12-24T03:21:36+01:00",
+        "changed": "2026-12-24T04:10:31+01:00",
         "n": [
           10,
           10
@@ -10394,35 +9681,35 @@
           0.54055
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          2.51,
-          1.55556
+          2.86,
+          1.44643
         ],
-        "quoted": "2026-12-24T03:21:36+01:00",
+        "quoted": "2026-12-24T04:10:31+01:00",
         "reason": "Kupon zapisany"
       }
     ],
     "errors": [],
     "account": {
-      "value": 1000000,
-      "held": 130000,
-      "free": 870000
+      "value": 958264,
+      "held": 70000,
+      "free": 888264
     },
     "paused": false
   },
   "portfolio": {
     "initial": 1000000,
-    "equity": 1016570,
-    "profit": 16570,
-    "open": 16,
-    "held": 160000,
-    "free": 856570,
-    "closed": 14,
-    "updated": "2026-12-24T03:21:45+01:00"
+    "equity": 974834,
+    "profit": -25166,
+    "open": 10,
+    "held": 100000,
+    "free": 874834,
+    "closed": 20,
+    "updated": "2026-12-24T04:10:39+01:00"
   },
   "cs2": {
-    "updated": "2026-12-24T03:21:44.307045+01:00",
+    "updated": "2026-12-24T04:10:38.730838+01:00",
     "events": [
       {
         "id": "06b44cee-fe53-4961-837b-dc95c3c8d708",
@@ -10439,48 +9726,7 @@
         "event": "United21 Season 60 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 5,
-        "n": [
-          2,
-          5
-        ],
-        "wins": [
-          2,
-          3
-        ],
-        "book": "BC.Game",
-        "quoted": "2026-12-24T03:08:58.490000+01:00",
-        "opening": [
-          2.98,
-          1.37
-        ],
-        "odds": [
-          2.98,
-          1.37
-        ],
-        "od": 1.37,
-        "p": [
-          0.31637,
-          0.68363
-        ],
-        "side": 1,
-        "rawP": [
-          0.31637,
-          0.68363
-        ],
-        "power": 1.0,
-        "edge": -0.06343,
-        "tracking": {
-          "first": 1.33,
-          "low": 1.33,
-          "high": 1.33,
-          "last": 1.33,
-          "changes": 0,
-          "at": "2026-12-24T03:08:11.038000+01:00",
-          "book": "1xBet",
-          "team": "KOMANDA"
-        }
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "46747bf1-ef40-4885-b02f-c7122df021fb",
@@ -10497,48 +9743,7 @@
         "event": "LG UltraGear 1000Hz Cup (Group Stage)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 5,
-        "n": [
-          3,
-          3
-        ],
-        "wins": [
-          1,
-          1
-        ],
-        "book": "BC.Game",
-        "quoted": "2026-12-24T03:08:43.206000+01:00",
-        "opening": [
-          4.7,
-          1.18
-        ],
-        "odds": [
-          4.7,
-          1.18
-        ],
-        "od": 1.18,
-        "p": [
-          0.20397,
-          0.79603
-        ],
-        "side": 1,
-        "rawP": [
-          0.20397,
-          0.79603
-        ],
-        "power": 1.0,
-        "edge": -0.06068,
-        "tracking": {
-          "first": 1.08,
-          "low": 1.08,
-          "high": 1.13,
-          "last": 1.13,
-          "changes": 1,
-          "at": "2026-12-24T03:08:11.038000+01:00",
-          "book": "1xBet",
-          "team": "Team WW"
-        }
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "1c1af69b-f5f9-439a-8565-f47786777851",
@@ -10555,16 +9760,7 @@
         "event": "Counter-Strike - Season 7",
         "bo": null,
         "state": "upcoming",
-        "reason": "Mniej niż 3 aktualne pary kursów",
-        "books": 2,
-        "n": [
-          4,
-          3
-        ],
-        "wins": [
-          2,
-          3
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "dd341aa9-ff19-4d26-afb0-a2e3e2d6c27c",
@@ -10581,16 +9777,7 @@
         "event": "Streamers Battle #7",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Mniej niż 3 aktualne pary kursów",
-        "books": 2,
-        "n": [
-          3,
-          4
-        ],
-        "wins": [
-          3,
-          2
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "c8c5ea04-4970-4c3c-8e76-19cb714715f9",
@@ -10607,16 +9794,7 @@
         "event": "LG UltraGear",
         "bo": null,
         "state": "upcoming",
-        "reason": "Mniej niż 3 aktualne pary kursów",
-        "books": 1,
-        "n": [
-          5,
-          0
-        ],
-        "wins": [
-          4,
-          0
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "8bc0eed6-a5cc-4db0-97df-8dcbf460e041",
@@ -10633,38 +9811,24 @@
         "event": "LG UltraGear 1000Hz Cup (Group Stage)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 6,
-        "n": [
-          4,
-          5
+        "reason": "Zmiana statusu lub terminu"
+      },
+      {
+        "id": "aa5a7f92-0da1-4e7f-a16b-f716dbd0f82f",
+        "slug": "lynn-vision-vs-dqzs-2026-12-25",
+        "kick": "2026-12-25T04:00:00+01:00",
+        "teams": [
+          "Lynn Vision",
+          "DQZS"
         ],
-        "wins": [
-          3,
-          4
+        "ids": [
+          "77ee35c7-3830-4230-82d8-44e9a50943f2",
+          "eb5677ff-ccc1-4a53-a516-4aca62cb4414"
         ],
-        "book": "1xBet",
-        "quoted": "2026-12-24T03:08:11.038000+01:00",
-        "opening": [
-          4.295,
-          1.19
-        ],
-        "odds": [
-          2.489,
-          1.43
-        ],
-        "od": 1.43,
-        "p": [
-          0.36489,
-          0.63511
-        ],
-        "side": 1,
-        "rawP": [
-          0.36489,
-          0.63511
-        ],
-        "power": 1.0,
-        "edge": -0.09179
+        "event": "VOID Masters 2026",
+        "bo": null,
+        "state": "upcoming",
+        "reason": "Zmiana statusu lub terminu"
       }
     ],
     "bets": [
@@ -14931,7 +14095,7 @@
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-24T03:21:44+01:00",
+    "updated": "2026-12-24T04:10:38+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -14955,10 +14119,10 @@
           "Jacob Markstrom",
           "Andrei Vasilevskiy"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          1.83333,
-          2.0
+          1.8,
+          2.05
         ],
         "n": [
           10,
@@ -14979,7 +14143,7 @@
           0.36629
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.63278,
           0.36722
@@ -15006,7 +14170,7 @@
           "Jeremy Swayman",
           "Ilya Sorokin"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.8,
           2.05
@@ -15030,7 +14194,7 @@
           0.52292
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.46627,
           0.53373
@@ -15057,7 +14221,7 @@
           "Ukko-Pekka Luukkonen",
           "Connor Hellebuyck"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.2,
           1.70423
@@ -15081,7 +14245,7 @@
           0.4453
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.5425,
           0.4575
@@ -15108,7 +14272,7 @@
           "Jacob Fowler",
           "Anthony Stolarz"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.52083,
           2.6
@@ -15132,7 +14296,7 @@
           0.38933
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.58638,
           0.41362
@@ -15159,7 +14323,7 @@
           "Pyotr Kochetkov",
           "Arturs Silovs"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.30769,
           3.6
@@ -15183,7 +14347,7 @@
           0.38195
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.60547,
           0.39453
@@ -15210,7 +14374,7 @@
           "Juuse Saros",
           "Michal Postava"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.61728,
           2.36
@@ -15234,7 +14398,7 @@
           0.40839
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.57003,
           0.42997
@@ -15261,7 +14425,7 @@
           "Jesper Wallstedt",
           "Stuart Skinner"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.50505,
           2.64
@@ -15285,7 +14449,7 @@
           0.4705
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.52847,
           0.47153
@@ -15312,7 +14476,7 @@
           "Logan Thompson",
           "Jet Greaves"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.54054,
           2.54
@@ -15336,7 +14500,7 @@
           0.47618
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.55331,
           0.44669
@@ -15363,7 +14527,7 @@
           "Dustin Wolf",
           "Leevi Merilainen"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.55556,
           2.5
@@ -15387,7 +14551,7 @@
           0.4342
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.58324,
           0.41676
@@ -15414,7 +14578,7 @@
           "Anton Forsberg",
           "Karel Vejmelka"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.95238,
           1.86957
@@ -15438,7 +14602,7 @@
           0.48274
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.52948,
           0.47052
@@ -15465,7 +14629,7 @@
           "Alex Nedeljkovic",
           "Carter Hart"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.4,
           1.60241
@@ -15489,7 +14653,7 @@
           0.38895
         ],
         "power": 1.0,
-        "quoted": "2026-12-24T03:21:44+01:00",
+        "quoted": "2026-12-24T04:10:38+01:00",
         "first": [
           0.60642,
           0.39358
@@ -15848,7 +15012,7 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-24T03:21:44+01:00",
+    "updated": "2026-12-24T04:10:39+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -15874,7 +15038,7 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-24T03:21:45+01:00",
+    "updated": "2026-12-24T04:10:39+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -16323,7 +15487,7 @@
     ]
   },
   "ai": {
-    "updated": "2026-12-24T03:21:45.315497+01:00",
+    "updated": "2026-12-24T04:10:39.486119+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -16347,7 +15511,13 @@
       },
       "nba/pre": {
         "power": 1.0,
-        "n": 0
+        "n": 6,
+        "current": {
+          "brier": 0.624759,
+          "n": 4,
+          "units": -2.1736,
+          "roi": -54.34
+        }
       },
       "nba/in": {
         "power": 1.0,
@@ -16400,7 +15570,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-24T03:21:36+01:00",
+        "updated": "2026-12-24T04:10:31+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -16410,27 +15580,27 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2026-12-24T03:21:37+01:00",
+        "updated": "2026-12-24T04:10:32+01:00",
         "errors": [],
-        "total": 15,
+        "total": 8,
         "missing": 0,
-        "noOdds": 12,
+        "noOdds": 5,
         "stale": 0,
         "late": 0,
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-24T03:21:44.307045+01:00",
+        "updated": "2026-12-24T04:10:38.730838+01:00",
         "errors": [],
-        "total": 6,
+        "total": 7,
         "missing": 0,
-        "noOdds": 3,
+        "noOdds": 7,
         "stale": 0,
         "late": 0,
-        "partial": 3
+        "partial": 7
       },
       "nhl": {
-        "updated": "2026-12-24T03:21:44+01:00",
+        "updated": "2026-12-24T04:10:38+01:00",
         "errors": [],
         "total": 18,
         "missing": 0,
@@ -16440,7 +15610,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-24T03:21:44+01:00",
+        "updated": "2026-12-24T04:10:39+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -16450,7 +15620,7 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-24T03:21:45+01:00",
+        "updated": "2026-12-24T04:10:39+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -16461,6 +15631,116 @@
       }
     },
     "recent": [
+      {
+        "s": "nba",
+        "name": "Atlanta Hawks – Detroit Pistons",
+        "category": "Główna",
+        "stake": 10000,
+        "ret": 18264,
+        "end": "2026-12-24T04:10:32+01:00",
+        "competition": "Główna · NBA",
+        "phase": "pre",
+        "band": "Główna · 1,50–1,99",
+        "risks": [
+          "Niepełne składy lub absencje"
+        ],
+        "at": "2026-12-23T08:10:57+01:00",
+        "prob": 0.59125,
+        "score": 0.3342,
+        "segment": "Główna · NBA · Przed meczem"
+      },
+      {
+        "s": "nba",
+        "name": "Orlando Magic – Charlotte Hornets",
+        "category": "Główna",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-24T04:10:32+01:00",
+        "competition": "Główna · NBA",
+        "phase": "pre",
+        "band": "Główna · 1,50–1,99",
+        "risks": [
+          "Niepełne składy lub absencje"
+        ],
+        "at": "2026-12-23T08:10:57+01:00",
+        "prob": 0.62707,
+        "score": 0.7864,
+        "segment": "Główna · NBA · Przed meczem"
+      },
+      {
+        "s": "nba",
+        "name": "Washington Wizards – Cleveland Cavaliers",
+        "category": "Główna",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-24T04:10:32+01:00",
+        "competition": "Główna · NBA",
+        "phase": "pre",
+        "band": "Główna · 3,00+",
+        "risks": [
+          "Niepełne składy lub absencje"
+        ],
+        "at": "2026-12-23T08:10:57+01:00",
+        "prob": 0.54706,
+        "score": 0.5985,
+        "segment": "Główna · NBA · Przed meczem"
+      },
+      {
+        "s": "nba",
+        "name": "Brooklyn Nets – San Antonio Spurs",
+        "category": "Główna",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-24T04:10:32+01:00",
+        "competition": "Główna · NBA",
+        "phase": "pre",
+        "band": "Główna · 3,00+",
+        "risks": [
+          "Niepełne składy lub absencje"
+        ],
+        "at": "2026-12-23T08:10:57+01:00",
+        "prob": 0.51769,
+        "score": 0.536,
+        "segment": "Główna · NBA · Przed meczem"
+      },
+      {
+        "s": "nba",
+        "name": "Miami Heat – Chicago Bulls",
+        "category": "Kontrolna",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-24T04:10:32+01:00",
+        "competition": "Kontrolna · NBA",
+        "phase": "pre",
+        "band": "Kontrolna · <1,50",
+        "risks": [
+          "Niepełne składy lub absencje",
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-23T08:10:57+01:00",
+        "prob": 0.65421,
+        "score": 0.856,
+        "segment": "Kontrolna · NBA · Przed meczem"
+      },
+      {
+        "s": "nba",
+        "name": "New York Knicks – Utah Jazz",
+        "category": "Kontrolna",
+        "stake": 10000,
+        "ret": 0,
+        "end": "2026-12-24T04:10:32+01:00",
+        "competition": "Kontrolna · NBA",
+        "phase": "pre",
+        "band": "Kontrolna · <1,50",
+        "risks": [
+          "Niepełne składy lub absencje",
+          "Brak dodatniej przewagi przy wyborze"
+        ],
+        "at": "2026-12-23T08:10:57+01:00",
+        "prob": 0.56455,
+        "score": 0.6374,
+        "segment": "Kontrolna · NBA · Przed meczem"
+      },
       {
         "s": "football",
         "name": "Ayr United – Greenock Morton",
@@ -16951,16 +16231,45 @@
     "days": {
       "2026-12-24": {
         "total": {
-          "n": 0,
+          "n": 6,
           "open": 0,
-          "net": 0,
-          "drawdown": 0,
+          "net": -41736,
+          "drawdown": 50000,
           "last20": null,
-          "wins": 0,
-          "roi": null
+          "wins": 1,
+          "roi": -69.56
         },
-        "category": {},
-        "sports": {}
+        "category": {
+          "Główna": {
+            "n": 4,
+            "open": 0,
+            "net": -21736,
+            "drawdown": 30000,
+            "last20": null,
+            "wins": 1,
+            "roi": -54.34
+          },
+          "Kontrolna": {
+            "n": 2,
+            "open": 0,
+            "net": -20000,
+            "drawdown": 20000,
+            "last20": null,
+            "wins": 0,
+            "roi": -100.0
+          }
+        },
+        "sports": {
+          "nba": {
+            "n": 6,
+            "open": 0,
+            "net": -41736,
+            "drawdown": 50000,
+            "last20": null,
+            "wins": 1,
+            "roi": -69.56
+          }
+        }
       },
       "2026-12-23": {
         "total": {
@@ -17125,32 +16434,32 @@
     "weeks": {
       "2026-W52": {
         "total": {
-          "n": 12,
+          "n": 18,
           "open": 0,
-          "net": 13650,
-          "drawdown": 10000,
+          "net": -28086,
+          "drawdown": 50000,
           "last20": null,
-          "wins": 9,
-          "roi": 16.25
+          "wins": 10,
+          "roi": -19.5
         },
         "category": {
           "Główna": {
-            "n": 1,
+            "n": 5,
             "open": 0,
-            "net": 8820,
-            "drawdown": 0,
+            "net": -12916,
+            "drawdown": 30000,
             "last20": null,
-            "wins": 1,
-            "roi": 88.2
+            "wins": 2,
+            "roi": -25.83
           },
           "Kontrolna": {
-            "n": 10,
+            "n": 12,
             "open": 0,
-            "net": 14830,
-            "drawdown": 10000,
+            "net": -5170,
+            "drawdown": 23100,
             "last20": null,
             "wins": 8,
-            "roi": 23.17
+            "roi": -6.15
           },
           "Modelowa": {
             "n": 1,
@@ -17180,6 +16489,15 @@
             "last20": null,
             "wins": 6,
             "roi": -12.72
+          },
+          "nba": {
+            "n": 6,
+            "open": 0,
+            "net": -41736,
+            "drawdown": 50000,
+            "last20": null,
+            "wins": 1,
+            "roi": -69.56
           }
         },
         "strategies": {
@@ -17191,6 +16509,15 @@
             "last20": null,
             "wins": 1,
             "roi": 88.2
+          },
+          "Główna · NBA · Przed meczem": {
+            "n": 4,
+            "open": 0,
+            "net": -21736,
+            "drawdown": 30000,
+            "last20": null,
+            "wins": 1,
+            "roi": -54.34
           },
           "Kontrolna · CS2 · Przed meczem": {
             "n": 2,
@@ -17209,6 +16536,15 @@
             "last20": null,
             "wins": 6,
             "roi": 7.11
+          },
+          "Kontrolna · NBA · Przed meczem": {
+            "n": 2,
+            "open": 0,
+            "net": -20000,
+            "drawdown": 20000,
+            "last20": null,
+            "wins": 0,
+            "roi": -100.0
           },
           "Modelowa · FOOTBALL · LIVE": {
             "n": 1,
@@ -17267,32 +16603,32 @@
       }
     },
     "total": {
-      "n": 14,
-      "open": 16,
-      "net": 16570,
-      "drawdown": 10000,
-      "last20": null,
-      "wins": 11,
-      "roi": 15.93
+      "n": 20,
+      "open": 10,
+      "net": -25166,
+      "drawdown": 50000,
+      "last20": -25166,
+      "wins": 12,
+      "roi": -15.35
     },
     "category": {
       "Główna": {
-        "n": 1,
-        "open": 5,
-        "net": 8820,
-        "drawdown": 0,
+        "n": 5,
+        "open": 1,
+        "net": -12916,
+        "drawdown": 30000,
         "last20": null,
-        "wins": 1,
-        "roi": 88.2
+        "wins": 2,
+        "roi": -25.83
       },
       "Kontrolna": {
-        "n": 10,
-        "open": 11,
-        "net": 14830,
-        "drawdown": 10000,
+        "n": 12,
+        "open": 9,
+        "net": -5170,
+        "drawdown": 23100,
         "last20": null,
         "wins": 8,
-        "roi": 23.17
+        "roi": -6.15
       },
       "Modelowa": {
         "n": 3,
@@ -17324,13 +16660,13 @@
         "roi": -5.34
       },
       "nba": {
-        "n": 0,
-        "open": 13,
-        "net": 0,
-        "drawdown": 0,
+        "n": 6,
+        "open": 7,
+        "net": -41736,
+        "drawdown": 50000,
         "last20": null,
-        "wins": 0,
-        "roi": null
+        "wins": 1,
+        "roi": -69.56
       }
     },
     "segment": {
@@ -17344,13 +16680,13 @@
         "roi": 88.2
       },
       "Główna · NBA · Przed meczem": {
-        "n": 0,
-        "open": 5,
-        "net": 0,
-        "drawdown": 0,
+        "n": 4,
+        "open": 1,
+        "net": -21736,
+        "drawdown": 30000,
         "last20": null,
-        "wins": 0,
-        "roi": null
+        "wins": 1,
+        "roi": -54.34
       },
       "Kontrolna · CS2 · Przed meczem": {
         "n": 2,
@@ -17371,13 +16707,13 @@
         "roi": 7.11
       },
       "Kontrolna · NBA · Przed meczem": {
-        "n": 0,
-        "open": 8,
-        "net": 0,
-        "drawdown": 0,
+        "n": 2,
+        "open": 6,
+        "net": -20000,
+        "drawdown": 20000,
         "last20": null,
         "wins": 0,
-        "roi": null
+        "roi": -100.0
       },
       "Modelowa · FOOTBALL · LIVE": {
         "n": 3,
@@ -17400,13 +16736,13 @@
         "roi": 88.2
       },
       "Główna · NBA": {
-        "n": 0,
-        "open": 5,
-        "net": 0,
-        "drawdown": 0,
+        "n": 4,
+        "open": 1,
+        "net": -21736,
+        "drawdown": 30000,
         "last20": null,
-        "wins": 0,
-        "roi": null
+        "wins": 1,
+        "roi": -54.34
       },
       "Kontrolna · Counter-Strike - Season 60": {
         "n": 1,
@@ -17427,13 +16763,13 @@
         "roi": null
       },
       "Kontrolna · NBA": {
-        "n": 0,
-        "open": 8,
-        "net": 0,
-        "drawdown": 0,
+        "n": 2,
+        "open": 6,
+        "net": -20000,
+        "drawdown": 20000,
         "last20": null,
         "wins": 0,
-        "roi": null
+        "roi": -100.0
       },
       "Kontrolna · United21 Season 60 (Playoffs)": {
         "n": 1,
@@ -17519,22 +16855,22 @@
     },
     "band": {
       "Główna · 1,50–1,99": {
-        "n": 1,
-        "open": 3,
-        "net": 8820,
-        "drawdown": 0,
+        "n": 3,
+        "open": 1,
+        "net": 7084,
+        "drawdown": 10000,
         "last20": null,
-        "wins": 1,
-        "roi": 88.2
+        "wins": 2,
+        "roi": 23.61
       },
       "Główna · 3,00+": {
-        "n": 0,
-        "open": 2,
-        "net": 0,
-        "drawdown": 0,
+        "n": 2,
+        "open": 0,
+        "net": -20000,
+        "drawdown": 20000,
         "last20": null,
         "wins": 0,
-        "roi": null
+        "roi": -100.0
       },
       "Kontrolna · 1,50–1,99": {
         "n": 5,
@@ -17555,13 +16891,13 @@
         "roi": -100.0
       },
       "Kontrolna · <1,50": {
-        "n": 4,
-        "open": 9,
-        "net": 6320,
-        "drawdown": 0,
+        "n": 6,
+        "open": 7,
+        "net": -13680,
+        "drawdown": 20000,
         "last20": null,
         "wins": 4,
-        "roi": 28.73
+        "roi": -32.57
       },
       "Modelowa · <1,50": {
         "n": 3,
