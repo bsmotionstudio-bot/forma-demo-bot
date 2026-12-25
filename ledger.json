@@ -3604,40 +3604,40 @@
       "result": "0:1"
     }
   ],
-  "updated": "2026-12-25T18:00:14+01:00",
+  "updated": "2026-12-25T18:33:23+01:00",
   "paused": false,
   "reasons": {},
   "events": [],
   "leagues": [
-    "fr.1",
-    "it.1",
-    "de.1",
     "en.1",
-    "es.1",
+    "nl.1",
+    "it.1",
+    "en.2",
+    "fr.1",
     "pt.1",
+    "de.1",
+    "es.1",
     "de.2",
+    "sc.1",
+    "en.4",
     "it.2",
     "es.2",
-    "nl.1",
     "en.3",
-    "fr.2",
-    "en.2",
-    "en.4",
-    "sc.1",
-    "tr.1",
     "be.1",
+    "fr.2",
     "gr.1",
+    "sc.4",
+    "tr.1",
+    "at.1",
     "sc.2",
-    "dk.1",
     "sc.3",
     "en.5",
     "ch.1",
-    "us.1",
+    "dk.1",
+    "ar.1",
     "br.1",
-    "at.1",
     "mx.1",
-    "sc.4",
-    "ar.1"
+    "us.1"
   ],
   "cap": 20000,
   "minimum": 10000,
@@ -7740,7 +7740,7 @@
         ]
       ]
     },
-    "updated": "2026-12-25T18:00:14+01:00",
+    "updated": "2026-12-25T18:33:24+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -9342,19 +9342,31 @@
           "New York Knicks",
           "San Antonio Spurs"
         ],
-        "state": "pre",
-        "status": "STATUS_SCHEDULED",
+        "state": "in",
+        "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          0,
-          0
+          12,
+          16
         ],
-        "period": 0,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 1,
+        "clock": "2:31",
+        "seconds": 151.0,
         "starters": [
-          null,
-          null
+          [
+            "OG Anunoby",
+            "Karl-Anthony Towns",
+            "Josh Hart",
+            "Mikal Bridges",
+            "Jalen Brunson"
+          ],
+          [
+            "Julian Champagnie",
+            "Victor Wembanyama",
+            "Devin Vassell",
+            "Stephon Castle",
+            "Dylan Harper"
+          ]
         ],
         "absent": [
           [
@@ -9390,7 +9402,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-25T16:42:07+01:00",
+        "changed": "2026-12-25T18:33:24+01:00",
         "n": [
           10,
           10
@@ -9408,8 +9420,8 @@
           40
         ],
         "p": [
-          0.40418,
-          0.59582
+          0.28842,
+          0.71158
         ],
         "side": 1,
         "models": {
@@ -9423,16 +9435,10 @@
           ]
         },
         "rawP": [
-          0.40418,
-          0.59582
+          0.28842,
+          0.71158
         ],
         "power": 1.0,
-        "book": "DraftKings",
-        "odds": [
-          2.55,
-          1.54054
-        ],
-        "quoted": "2026-12-25T18:00:14+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9511,7 +9517,7 @@
           1.43478,
           2.91
         ],
-        "quoted": "2026-12-25T18:00:14+01:00",
+        "quoted": "2026-12-25T18:33:24+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9604,10 +9610,10 @@
         "power": 1.0,
         "book": "DraftKings",
         "odds": [
-          1.92593,
-          1.90909
+          1.89286,
+          1.95238
         ],
-        "quoted": "2026-12-25T18:00:14+01:00",
+        "quoted": "2026-12-25T18:33:24+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9731,7 +9737,7 @@
           1.54054,
           2.55
         ],
-        "quoted": "2026-12-25T18:00:14+01:00",
+        "quoted": "2026-12-25T18:33:24+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9843,7 +9849,7 @@
           2.6,
           1.52356
         ],
-        "quoted": "2026-12-25T18:00:14+01:00",
+        "quoted": "2026-12-25T18:33:24+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -9863,11 +9869,28 @@
     "held": 130000,
     "free": 809534,
     "closed": 36,
-    "updated": "2026-12-25T18:00:18+01:00"
+    "updated": "2026-12-25T18:33:28+01:00"
   },
   "cs2": {
-    "updated": "2026-12-25T18:00:17.978440+01:00",
+    "updated": "2026-12-25T18:33:27.387688+01:00",
     "events": [
+      {
+        "id": "5ec6b436-4070-42f6-ad69-ab96587bdcab",
+        "slug": "team-nemesis-vs-young27-2026-12-25",
+        "kick": "2026-12-25T18:00:00+01:00",
+        "teams": [
+          "Nemesis",
+          "Y27"
+        ],
+        "ids": [
+          "34bb65e4-da93-40ce-9944-f75f790e32c1",
+          "eee8b8f8-6ae8-4147-b062-619be0e960db"
+        ],
+        "event": "CyberClash Season 3 (Playoffs)",
+        "bo": 3,
+        "state": "live",
+        "reason": "Kupon zapisany · oczekiwanie na wynik"
+      },
       {
         "id": "2c61b015-6842-42a4-b300-9881a5e52ccc",
         "slug": "synergy-vs-vp-prodigy-2026-12-25",
@@ -9883,7 +9906,7 @@
         "event": "GLuck Community RAVE",
         "bo": null,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany · oczekiwanie na wynik"
       },
       {
         "id": "a4e05608-eeb6-401a-9f42-18654e748761",
@@ -15199,7 +15222,7 @@
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-25T18:00:18+01:00",
+    "updated": "2026-12-25T18:33:27+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -15247,7 +15270,7 @@
           0.36629
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.63278,
           0.36722
@@ -15298,7 +15321,7 @@
           0.52292
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.46627,
           0.53373
@@ -15349,7 +15372,7 @@
           0.4453
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.5425,
           0.4575
@@ -15400,7 +15423,7 @@
           0.38933
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.58638,
           0.41362
@@ -15451,7 +15474,7 @@
           0.38195
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.60547,
           0.39453
@@ -15502,7 +15525,7 @@
           0.40839
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.57003,
           0.42997
@@ -15553,7 +15576,7 @@
           0.4705
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.52847,
           0.47153
@@ -15604,7 +15627,7 @@
           0.47618
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.55331,
           0.44669
@@ -15655,7 +15678,7 @@
           0.4342
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.58324,
           0.41676
@@ -15706,7 +15729,7 @@
           0.48274
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.52948,
           0.47052
@@ -15757,7 +15780,7 @@
           0.38895
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T18:00:17+01:00",
+        "quoted": "2026-12-25T18:33:27+01:00",
         "first": [
           0.60642,
           0.39358
@@ -16962,7 +16985,7 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-25T18:00:18+01:00",
+    "updated": "2026-12-25T18:33:28+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -16988,10 +17011,254 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-25T18:00:18+01:00",
+    "updated": "2026-12-25T18:33:28+01:00",
     "errors": [],
     "bets": [],
     "events": [
+      {
+        "id": "dota:9168319788",
+        "teams": [
+          "Rostik Club",
+          "NS Club"
+        ],
+        "ids": [
+          "dota:10241785",
+          "dota:10241682"
+        ],
+        "kick": "2026-12-25T18:23:25+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          0,
+          0
+        ],
+        "seconds": -65,
+        "lead": 0,
+        "observed": 1798219400,
+        "heroes": [
+          103,
+          18,
+          102,
+          17,
+          120,
+          20,
+          85,
+          119,
+          129,
+          75
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          6
+        ],
+        "p": [
+          0.45247,
+          0.54753
+        ],
+        "side": 1,
+        "agreement": true,
+        "reason": "Opóźniony odczyt LIVE"
+      },
+      {
+        "id": "dota:9168297121",
+        "teams": [
+          "Kalmychata",
+          "Natus Vincere"
+        ],
+        "ids": [
+          "dota:10370704",
+          "dota:36"
+        ],
+        "kick": "2026-12-25T18:27:06+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          3,
+          8
+        ],
+        "seconds": 347,
+        "lead": -2525,
+        "observed": 1798219900,
+        "heroes": [
+          23,
+          13,
+          91,
+          120,
+          68,
+          79,
+          102,
+          123,
+          126,
+          65
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          6,
+          6
+        ],
+        "p": [
+          0.48801,
+          0.51199
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.48801,
+          0.51199
+        ],
+        "power": 1.0,
+        "first": [
+          0.48801,
+          0.51199
+        ],
+        "reason": "Poniżej progu"
+      },
+      {
+        "id": "dota:9168330823",
+        "teams": [
+          "Rostik Club",
+          "NS Club"
+        ],
+        "ids": [
+          "dota:10241785",
+          "dota:10241682"
+        ],
+        "kick": "2026-12-25T18:28:16+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          0,
+          0
+        ],
+        "seconds": 203,
+        "lead": 50,
+        "observed": 1798219900,
+        "heroes": [
+          75,
+          102,
+          85,
+          17,
+          103,
+          119,
+          120,
+          20,
+          18,
+          129
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          6
+        ],
+        "p": [
+          0.45247,
+          0.54753
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.45247,
+          0.54753
+        ],
+        "power": 1.0,
+        "first": [
+          0.45247,
+          0.54753
+        ],
+        "reason": "Poniżej progu"
+      },
+      {
+        "id": "dota:9168298759",
+        "teams": [
+          "4Pirates",
+          "Yellow Submarine"
+        ],
+        "ids": [
+          "dota:9586122",
+          "dota:2576071"
+        ],
+        "kick": "2026-12-25T18:30:31+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          0,
+          1
+        ],
+        "seconds": 88,
+        "lead": -680,
+        "observed": 1798219900,
+        "heroes": [
+          50,
+          19,
+          97,
+          34,
+          131,
+          33,
+          126,
+          62,
+          21,
+          37
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          3,
+          8
+        ],
+        "p": [
+          0.28069,
+          0.71931
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.28069,
+          0.71931
+        ],
+        "power": 1.0,
+        "first": [
+          0.28069,
+          0.71931
+        ],
+        "reason": "Prognoza · brak kursu LIVE"
+      }
+    ],
+    "count": 1575,
+    "predicted": 32,
+    "stats": {
+      "noBet": {
+        "count": 29,
+        "hits": 18,
+        "brier": 0.22924
+      },
+      "bet": {
+        "count": 0,
+        "hits": 0,
+        "brier": null
+      }
+    },
+    "test": {
+      "count": 856,
+      "hits": 479,
+      "brier": 0.241
+    },
+    "latest": [
       {
         "id": "dota:9168119819",
         "teams": [
@@ -17007,12 +17274,12 @@
         "league": "Dota 2",
         "event": "Mapa turniejowa",
         "score": [
-          27,
-          51
+          2,
+          3
         ],
-        "seconds": 2280,
-        "lead": -18233,
-        "observed": 1798218000,
+        "seconds": 430,
+        "lead": -939,
+        "observed": 1798215700,
         "heroes": [
           102,
           59,
@@ -17044,11 +17311,14 @@
           0.70933
         ],
         "power": 1.0,
-        "first": [
-          0.29067,
-          0.70933
-        ],
-        "reason": "Prognoza · brak kursu LIVE"
+        "at": "2026-12-25T17:23:08+01:00",
+        "phase": "in",
+        "settledAt": "2026-12-25T18:33:28+01:00",
+        "actual": 1,
+        "result": [
+          0,
+          1
+        ]
       },
       {
         "id": "dota:9168180085",
@@ -17102,33 +17372,15 @@
           0.51517
         ],
         "power": 1.0,
-        "first": [
-          0.48483,
-          0.51517
-        ],
-        "reason": "Poniżej progu"
-      }
-    ],
-    "count": 1573,
-    "predicted": 29,
-    "stats": {
-      "noBet": {
-        "count": 27,
-        "hits": 16,
-        "brier": 0.23439
+        "at": "2026-12-25T18:00:18+01:00",
+        "phase": "in",
+        "settledAt": "2026-12-25T18:33:28+01:00",
+        "actual": 1,
+        "result": [
+          0,
+          1
+        ]
       },
-      "bet": {
-        "count": 0,
-        "hits": 0,
-        "brier": null
-      }
-    },
-    "test": {
-      "count": 854,
-      "hits": 477,
-      "brier": 0.24123
-    },
-    "latest": [
       {
         "id": "dota:9168124432",
         "teams": [
@@ -17738,133 +17990,11 @@
           1,
           0
         ]
-      },
-      {
-        "id": "dota:9166238459",
-        "teams": [
-          "Legends Gaming",
-          "Zero Tenacity"
-        ],
-        "ids": [
-          "dota:10371179",
-          "dota:9600141"
-        ],
-        "kick": "2026-12-24T19:16:08+01:00",
-        "state": "in",
-        "league": "Dota 2",
-        "event": "Mapa turniejowa",
-        "score": [
-          1,
-          3
-        ],
-        "seconds": 204,
-        "lead": 149,
-        "observed": 1798136300,
-        "heroes": [
-          37,
-          56,
-          99,
-          49,
-          145,
-          97,
-          50,
-          21,
-          105,
-          7
-        ],
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          4,
-          8
-        ],
-        "p": [
-          0.37962,
-          0.62038
-        ],
-        "side": 1,
-        "agreement": true,
-        "rawP": [
-          0.37962,
-          0.62038
-        ],
-        "power": 1.0,
-        "at": "2026-12-24T19:19:30+01:00",
-        "phase": "in",
-        "settledAt": "2026-12-24T20:10:21+01:00",
-        "actual": 1,
-        "result": [
-          0,
-          1
-        ]
-      },
-      {
-        "id": "dota:9166138347",
-        "teams": [
-          "Zero Tenacity",
-          "Legends Gaming"
-        ],
-        "ids": [
-          "dota:9600141",
-          "dota:10371179"
-        ],
-        "kick": "2026-12-24T18:20:18+01:00",
-        "state": "in",
-        "league": "Dota 2",
-        "event": "Mapa turniejowa",
-        "score": [
-          24,
-          10
-        ],
-        "seconds": 1595,
-        "lead": 13978,
-        "observed": 1798134400,
-        "heroes": [
-          145,
-          19,
-          7,
-          126,
-          135,
-          86,
-          30,
-          39,
-          37,
-          105
-        ],
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          7,
-          4
-        ],
-        "p": [
-          0.59213,
-          0.40787
-        ],
-        "side": 0,
-        "agreement": true,
-        "rawP": [
-          0.59213,
-          0.40787
-        ],
-        "power": 1.0,
-        "at": "2026-12-24T18:47:02+01:00",
-        "phase": "in",
-        "settledAt": "2026-12-24T19:19:29+01:00",
-        "actual": 0,
-        "result": [
-          1,
-          0
-        ]
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-25T18:00:18.883355+01:00",
+    "updated": "2026-12-25T18:33:28.325720+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -17942,9 +18072,9 @@
       },
       "dota/in": {
         "power": 1.0,
-        "n": 27,
+        "n": 29,
         "current": {
-          "brier": 0.468773,
+          "brier": 0.458481,
           "n": 0,
           "units": 0,
           "roi": null
@@ -17953,7 +18083,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-25T18:00:14+01:00",
+        "updated": "2026-12-25T18:33:23+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -17963,27 +18093,27 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2026-12-25T18:00:14+01:00",
+        "updated": "2026-12-25T18:33:24+01:00",
         "errors": [],
         "total": 5,
         "missing": 0,
-        "noOdds": 0,
+        "noOdds": 1,
         "stale": 0,
         "late": 0,
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-25T18:00:17.978440+01:00",
+        "updated": "2026-12-25T18:33:27.387688+01:00",
         "errors": [],
-        "total": 4,
+        "total": 5,
         "missing": 0,
-        "noOdds": 4,
+        "noOdds": 5,
         "stale": 0,
-        "late": 2,
-        "partial": 4
+        "late": 3,
+        "partial": 5
       },
       "nhl": {
-        "updated": "2026-12-25T18:00:18+01:00",
+        "updated": "2026-12-25T18:33:27+01:00",
         "errors": [],
         "total": 36,
         "missing": 0,
@@ -17993,7 +18123,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-25T18:00:18+01:00",
+        "updated": "2026-12-25T18:33:28+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -18003,11 +18133,11 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-25T18:00:18+01:00",
+        "updated": "2026-12-25T18:33:28+01:00",
         "errors": [],
-        "total": 2,
+        "total": 4,
         "missing": 0,
-        "noOdds": 2,
+        "noOdds": 4,
         "stale": 0,
         "late": 0,
         "partial": 0
@@ -18681,18 +18811,18 @@
         "min": 1.43478,
         "max": 1.43668,
         "changes": 1,
-        "at": "2026-12-25T18:00:14+01:00"
+        "at": "2026-12-25T18:33:24+01:00"
       },
       {
         "s": "nba",
         "name": "Los Angeles Lakers – Philadelphia 76ers",
         "first": 1.67114,
         "book": "DraftKings",
-        "last": 1.92593,
+        "last": 1.89286,
         "min": 1.61728,
         "max": 1.96154,
-        "changes": 3,
-        "at": "2026-12-25T18:00:14+01:00"
+        "changes": 4,
+        "at": "2026-12-25T18:33:24+01:00"
       },
       {
         "s": "nba",
@@ -18703,7 +18833,7 @@
         "min": 2.6,
         "max": 2.6,
         "changes": 0,
-        "at": "2026-12-25T18:00:14+01:00"
+        "at": "2026-12-25T18:33:24+01:00"
       },
       {
         "s": "cs2",
@@ -19949,29 +20079,29 @@
     "reasons": {
       "football": {},
       "nba": {
-        "Kupon zapisany": 30
+        "Kupon zapisany": 35
       },
       "cs2": {
-        "Zmiana statusu lub terminu": 59,
+        "Zmiana statusu lub terminu": 62,
         "Kupon zapisany": 18,
-        "Kupon zapisany · oczekiwanie na wynik": 10,
+        "Kupon zapisany · oczekiwanie na wynik": 12,
         "Mniej niż 3 aktualne pary kursów": 7,
         "Brak potwierdzonego rynku LIVE": 2,
         "Kupon demo": 1,
         "Brak kursów": 1
       },
       "nhl": {
-        "Prognoza · ponad 24 h do startu": 432
+        "Prognoza · ponad 24 h do startu": 468
       },
       "tennis": {
-        "Brak spotkań w skanie": 12
+        "Brak spotkań w skanie": 13
       },
       "dota": {
         "Brak spotkań w skanie": 5,
-        "Prognoza · brak kursu LIVE": 4,
+        "Prognoza · brak kursu LIVE": 5,
+        "Poniżej progu": 5,
         "Za mało historii · minimum 8": 3,
-        "Poniżej progu": 3,
-        "Opóźniony odczyt LIVE": 2
+        "Opóźniony odczyt LIVE": 3
       }
     },
     "groups": {
