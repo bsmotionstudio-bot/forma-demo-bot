@@ -178,3 +178,5 @@ import test_cs2  # includes timestamps and price tracking
 import test_sports  # historical and prospective results
 
 import test_ai
+
+import test_trial

@@ -68,12 +68,14 @@ def learn(m,rows,now):
     better=mean(diffs)>max(.005,1.96*stdev(diffs)/len(trial)**.5) and sum(diffs[-25:])>0
     if better and min(old['n'],new['n'])<20:return
     accept=better and new['roi']>=old['roi'] and new['units']>=old['units']
+    reason='Poprawa błędu i wyników na nowych danych' if accept else 'Brak stabilnej poprawy błędu' if not better else 'Pogorszenie ROI lub wyniku'
     if accept:m.update(power=v,current=evaluate(rows,v))
-    m.setdefault('log',[]).append(dict(at=now,before=w,test=v,accepted=accept,old=old,new=new,n=len(trial)))
+    m.setdefault('log',[]).append(dict(at=now,before=w,test=v,accepted=accept,reason=reason,old=old,new=new,n=len(trial)))
     m.pop('candidate');m.update(retryAfter=now)
 
 def group(b):
     if 'modelowy' in str(b.get('book')):return NAMES[2]
+    if b.get('diagnostic'):return 'Diagnostyczna NBA'
     if b.get('control') or (b.get('edge') is not None and b['edge']<=0):return NAMES[1]
     return NAMES[0] if b.get('edge') is not None else NAMES[3]
 

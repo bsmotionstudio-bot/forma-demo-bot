@@ -83,7 +83,7 @@ assert(!freshOdds(ev))
   assert(!$('app').innerHTML.includes('HTTPError'))
   assert.equal(($('nav').innerHTML.match(/<button/g)||[]).length,6)
  }
- go(5);assert($('app').innerHTML.includes('HTTPError'))
+ go(5);assert(!$('app').innerHTML.includes('HTTPError') && $('app').innerHTML.includes('Nie udało się pobrać danych'))
  await fetchLeague(true)
  assert.equal(seasons.size,codes.length)
  console.log('OK: wszystkie ligi i widoki')

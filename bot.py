@@ -205,7 +205,7 @@ def betclic(data,contexts):
    kick=datetime.fromisoformat(e['commence_time']).astimezone(zone)
    names=norm(e['home_team']),norm(e['away_team'])
    (league,info),=[(code,events[names]) for code,events in contexts.items() if names in events and events[names]['start']==kick.strftime('%H:%M') and events[names]['state']=='pre']
-   book,=[b for b in e['bookmakers'] if b['key'].lower()=='betclic']
+   book,=[b for b in e['bookmakers'] if b['key'].strip().lower() in ('betclic','betclic_pl')]
    market,=[m for m in book['markets'] if m['key']=='h2h']
    outcomes=market['outcomes']
    if len(outcomes)!=3:continue
@@ -354,11 +354,12 @@ def run(d,leagues,market,now,paused=False,contexts=None,feed=(),demo=False,ensem
    options=list(quotes(feed,code,m,now,ctx))
    if contexts is None and not live and market.get(key(m)):options.append(('Betclic',*market[key(m)],at))
    valid=[]
-   if live and len(options)>1:
+   if len(options)>1:
     latest=max(datetime.fromisoformat(x[4]) for x in options)
     options=[x for x in options if datetime.fromisoformat(x[4])==latest]
-    if len(options)>1:
-     options=[];reject('Sprzeczne kursy LIVE')
+    if len({(tuple(x[2]),x[3]) for x in options})>1:
+     options=[];reject('Sprzeczne kursy LIVE' if live else 'Sprzeczne kursy przedmeczowe')
+    else:options=options[:1]
    for book,num,od,t,stamp in options:
     if any(not 1<x<1000 for x in od) or not .97<sum(1/x for x in od)<1.35:continue
     if ctx.get('start',t)!=t:continue
@@ -559,10 +560,11 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,True,contexts,feed,demo=not(api or url),ensemble=ensemble)
  from forma_lab import process
- d['engine']='3.8'
+ d['engine']='3.9'
  paused=os.getenv('PAUSE')=='1'
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)
+ d["cap"]=20000
  from forma_compare import publish
  publish(d,lab,comparison,leagues,now,settle,paused)
  labfile.write_text(json.dumps(lab,ensure_ascii=False,allow_nan=False))
@@ -637,4 +639,8 @@ if __name__=='__main__':
   traceback.print_exc()
   errors.append('Rozwój AI · brak aktualizacji')
   d['ai']={'error':True}
+ d['betclicStatus']=('Kursy dopasowane' if d['connected'] else 'Brak konfiguracji źródła' if not (api or url.startswith('https://')) else 'Błąd pobierania oferty' if any('odczytać oferty' in e or 'źródła kursów' in e for e in errors) else 'Brak dopasowań' if feed else 'Brak oferty dla tych spotkań')
+ from forma_trial import snapshot
+ if not paused or d.get('trial39'):
+  d['trial39']=snapshot(d,comparison,now,clock(),d.get('trial39',{}))
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

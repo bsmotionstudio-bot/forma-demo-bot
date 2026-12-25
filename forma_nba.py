@@ -126,8 +126,14 @@ def decide(m,bets,now,paused,reserved=0):
     risks=[] if all(m.get('starters',[])) and len(m.get('starters',[]))==2 and m.get('absent')==[[],[]] else ['Niepełne składy lub absencje']
     b={key:m[key] for key in ('id','kick','teams','ids','p','side','book','odds','models','quoted')}
     b.update(rawP=m.get('rawP',m['p']),power=m.get('power',1))
-    b.update(phase=m['state'],at=now.isoformat(),od=od,edge=round(edge,5),control=edge<0,evidence=dict(risks=risks),ctx={},players=[])
-    b['stake']=stake38(b)
+    b.update(phase=m['state'],at=now.isoformat(),od=od,edge=round(edge,5),control=edge<=0,evidence=dict(risks=risks),ctx={},players=[])
+    b['restAtPick']=m.get('rest')
+    b['startersAtPick']=m.get('starters')
+    b['diagnostics']=['Składy potwierdzone' if len(m.get('starters',[]))==2 and all(m['starters']) else 'Brak pełnych składów',
+        'Zgłoszone absencje' if any(m.get('absent') or []) else 'Bez absencji' if m.get('absent')==[[],[]] else 'Brak informacji o absencjach',
+        'Odpoczynek poniżej 32 h' if min(m.get('rest') or [99])<32 else 'Odpoczynek od 32 h' if m.get('rest') else 'Brak danych o odpoczynku']
+    b['diagnostic']=bool(risks)
+    b['stake']=10000 if risks else stake38(b)
     if wallet(bets,1000000)['free']-reserved<b['stake']:return 'Brak wolnych środków'
     b['absentAtPick']=m.get('absent')
     bets.append(b)

@@ -5,7 +5,7 @@ import gzip
 import json
 from forma_lab import top, score, wallet, quote
 
-NAMES={'A':'FORMA 3.0','B':'Statystyka','C':'LIVE','D':'Przed meczem','E':'Różnica kursowa','F':'Połączone modele'}
+NAMES={'A':'FORMA · portfel piłkarski','B':'Statystyka','C':'LIVE','D':'Przed meczem','E':'Różnica kursowa','F':'Połączone modele'}
 
 def average(vectors):
     return [sum(col)/len(vectors) for col in zip(*vectors)]
@@ -87,8 +87,8 @@ def compare(d,lab,state,leagues,now,settle,paused=False):
             if k=='E':side=max(range(3),key=lambda j:p[j]*odds[j])
             edge=p[side]*odds[side]-1
             if edge<(.10 if k=='E' else .05) or p[side]<(.35 if k=='E' else .50):continue
-            if d.get('round') and (p[side]<.70 or x['p'][side]<.70):continue
-            if side!=top(e['p']):continue
+            if d.get('round') and d.get('engine')!='3.9' and (p[side]<.70 or x['p'][side]<.70):continue
+            if d.get('engine')!='3.9' and side!=top(e['p']):continue
             key=(day,e['league'],e['home'],e['away'])
             queue.append((edge,key,k,dict(fixture=day,league=e['league'],home=e['home'],away=e['away'],
                 name=e['name'],at=at,phase=phase,side=side,p=p,od=odds[side],book=book,missing=missing,
