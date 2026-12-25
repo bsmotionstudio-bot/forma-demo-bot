@@ -3604,44 +3604,44 @@
       "result": "0:1"
     }
   ],
-  "updated": "2026-12-25T10:24:28+01:00",
+  "updated": "2026-12-25T11:03:43+01:00",
   "paused": false,
   "reasons": {},
   "events": [],
   "leagues": [
-    "fr.1",
+    "it.1",
     "de.1",
-    "en.1",
-    "nl.1",
-    "pt.1",
-    "es.2",
     "de.2",
+    "es.2",
+    "fr.2",
     "it.2",
     "en.3",
-    "fr.2",
-    "es.1",
-    "it.1",
-    "en.2",
+    "nl.1",
+    "en.4",
     "sc.1",
+    "tr.1",
+    "gr.1",
     "be.1",
+    "en.5",
     "sc.2",
     "sc.3",
-    "gr.1",
-    "en.5",
-    "tr.1",
+    "sc.4",
     "at.1",
     "dk.1",
-    "us.1",
-    "br.1",
     "ch.1",
-    "sc.4",
+    "us.1",
+    "ar.1",
     "mx.1",
-    "en.4",
-    "ar.1"
+    "br.1",
+    "en.2",
+    "fr.1",
+    "en.1",
+    "pt.1",
+    "es.1"
   ],
-  "cap": 50000,
+  "cap": 20000,
   "minimum": 10000,
-  "engine": "3.8",
+  "engine": "3.9",
   "lab": {
     "account": {
       "value": 996050,
@@ -3966,41 +3966,13 @@
         "net": 0
       }
     ],
-    "calibration": [
-      {
-        "phase": "in",
-        "book": "FORMA LIVE · kurs modelowy",
-        "band": "70%+",
-        "n": 1,
-        "prob": 0.7541007,
-        "hit": 0.0,
-        "net": -10000
-      },
-      {
-        "phase": "pre",
-        "book": "ESPN · DraftKings",
-        "band": "55–69%",
-        "n": 1,
-        "prob": 0.592819,
-        "hit": 1.0,
-        "net": 1800
-      },
-      {
-        "phase": "pre",
-        "book": "ESPN · DraftKings",
-        "band": "< 55%",
-        "n": 3,
-        "prob": 0.43840520000000005,
-        "hit": 0.6666666666666666,
-        "net": 900
-      }
-    ]
+    "calibration": []
   },
   "comparison": {
     "started": "2026-12-20T15:03:33+01:00",
     "bots": {
       "A": {
-        "name": "FORMA 3.0",
+        "name": "FORMA · portfel piłkarski",
         "value": 996050,
         "held": 0,
         "free": 996050,
@@ -7768,7 +7740,7 @@
         ]
       ]
     },
-    "updated": "2026-12-25T10:24:29+01:00",
+    "updated": "2026-12-25T11:03:43+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -9464,7 +9436,7 @@
           2.79,
           1.46512
         ],
-        "quoted": "2026-12-25T10:24:29+01:00",
+        "quoted": "2026-12-25T11:03:43+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9540,10 +9512,10 @@
         "power": 1.0,
         "book": "DraftKings",
         "odds": [
-          1.43668,
-          2.9
+          1.43478,
+          2.91
         ],
-        "quoted": "2026-12-25T10:24:29+01:00",
+        "quoted": "2026-12-25T11:03:43+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9639,7 +9611,7 @@
           1.96154,
           1.87719
         ],
-        "quoted": "2026-12-25T10:24:29+01:00",
+        "quoted": "2026-12-25T11:03:43+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9763,7 +9735,7 @@
           1.46948,
           2.77
         ],
-        "quoted": "2026-12-25T10:24:29+01:00",
+        "quoted": "2026-12-25T11:03:43+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -9875,7 +9847,7 @@
           2.6,
           1.52356
         ],
-        "quoted": "2026-12-25T10:24:29+01:00",
+        "quoted": "2026-12-25T11:03:43+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -9895,45 +9867,11 @@
     "held": 150000,
     "free": 805734,
     "closed": 33,
-    "updated": "2026-12-25T10:24:37+01:00"
+    "updated": "2026-12-25T11:03:52+01:00"
   },
   "cs2": {
-    "updated": "2026-12-25T10:24:37.040409+01:00",
+    "updated": "2026-12-25T11:03:52.024298+01:00",
     "events": [
-      {
-        "id": "91b16b7f-2225-4244-a0fb-32fe9ce65474",
-        "slug": "komanda-vs-g300-2026-12-25-european-pro-league-regular-season-8",
-        "kick": "2026-12-25T10:00:00+01:00",
-        "teams": [
-          "KOMANDA",
-          "G300"
-        ],
-        "ids": [
-          "a2482187-0bf8-42b4-a88c-d0ba8145ae75",
-          "53e66732-d907-4bbb-a1ef-49398c00df6d"
-        ],
-        "event": "European Pro League Regular Season 8 (Group Stage)",
-        "bo": 3,
-        "state": "upcoming",
-        "reason": "Brak potwierdzonego rynku LIVE"
-      },
-      {
-        "id": "c6eef190-44c7-42de-86cd-789d3cd34f60",
-        "slug": "passion-academy-vs-fortress-esport-2026-12-25",
-        "kick": "2026-12-25T10:00:00+01:00",
-        "teams": [
-          "Passion Academy",
-          "Fortress Esport"
-        ],
-        "ids": [
-          "c2dc50bf-ed5e-4042-b510-8a034a0c79cf",
-          "bba03d2e-f3db-4351-8a65-dacb4dbb19a8"
-        ],
-        "event": "Counter-Strike - Season 60",
-        "bo": 3,
-        "state": "upcoming",
-        "reason": "Brak potwierdzonego rynku LIVE"
-      },
       {
         "id": "6bb1f4fc-2edb-4f7a-b468-bf5ab772b187",
         "slug": "the-huns-esports-vs-wept-xyloid-melancholy-2026-12-25",
@@ -9949,7 +9887,7 @@
         "event": "VOID Masters 2026",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Brak kursów"
+        "reason": "Kupon zapisany · oczekiwanie na wynik"
       },
       {
         "id": "9dcbca84-a2e0-4bbb-9bad-5690da3ddb9f",
@@ -9966,16 +9904,7 @@
         "event": "United21 Season 60 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 0,
-        "n": [
-          3,
-          4
-        ],
-        "wins": [
-          2,
-          3
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "a59ebcd1-07da-4fdc-8a82-4d72f8a3be0b",
@@ -9992,16 +9921,7 @@
         "event": "GLuck Community RAVE",
         "bo": null,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 1,
-        "n": [
-          0,
-          5
-        ],
-        "wins": [
-          0,
-          0
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "7bc48c62-292f-4e25-811c-e1844996b20e",
@@ -10018,16 +9938,7 @@
         "event": "CyberClash Season 3 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 0,
-        "n": [
-          5,
-          7
-        ],
-        "wins": [
-          2,
-          6
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "40c31231-0044-482a-91a3-7b4d2234b7c1",
@@ -10044,16 +9955,7 @@
         "event": "GLuck Community RAVE",
         "bo": null,
         "state": "upcoming",
-        "reason": "Mniej niż 3 aktualne pary kursów",
-        "books": 0,
-        "n": [
-          0,
-          0
-        ],
-        "wins": [
-          0,
-          0
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "5ec6b436-4070-42f6-ad69-ab96587bdcab",
@@ -10070,16 +9972,7 @@
         "event": "CyberClash Season 3 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 1,
-        "n": [
-          9,
-          1
-        ],
-        "wins": [
-          5,
-          0
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "cd56690a-dc8b-4994-b71c-e8a0c4c86098",
@@ -10113,16 +10006,7 @@
         "event": "GLuck Community RAVE",
         "bo": null,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 0,
-        "n": [
-          0,
-          0
-        ],
-        "wins": [
-          0,
-          0
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "2c61b015-6842-42a4-b300-9881a5e52ccc",
@@ -10139,16 +10023,7 @@
         "event": "GLuck Community RAVE",
         "bo": null,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 0,
-        "n": [
-          0,
-          1
-        ],
-        "wins": [
-          0,
-          1
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "a4e05608-eeb6-401a-9f42-18654e748761",
@@ -10165,16 +10040,7 @@
         "event": "GLuck Community RAVE",
         "bo": null,
         "state": "upcoming",
-        "reason": "Kupon zapisany",
-        "books": 0,
-        "n": [
-          0,
-          0
-        ],
-        "wins": [
-          0,
-          0
-        ]
+        "reason": "Zmiana statusu lub terminu"
       },
       {
         "id": "9ddcf2f5-622d-4c3c-a2aa-5c612457fbd4",
@@ -10191,16 +10057,7 @@
         "event": "United21 Season 60 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Mniej niż 3 aktualne pary kursów",
-        "books": 0,
-        "n": [
-          6,
-          7
-        ],
-        "wins": [
-          4,
-          4
-        ]
+        "reason": "Zmiana statusu lub terminu"
       }
     ],
     "bets": [
@@ -15350,7 +15207,7 @@
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-25T10:24:37+01:00",
+    "updated": "2026-12-25T11:03:52+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -15398,7 +15255,7 @@
           0.36629
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.63278,
           0.36722
@@ -15449,7 +15306,7 @@
           0.52292
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.46627,
           0.53373
@@ -15500,7 +15357,7 @@
           0.4453
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.5425,
           0.4575
@@ -15551,7 +15408,7 @@
           0.38933
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.58638,
           0.41362
@@ -15602,7 +15459,7 @@
           0.38195
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.60547,
           0.39453
@@ -15631,8 +15488,8 @@
         ],
         "book": "DraftKings",
         "odds": [
-          1.64516,
-          2.3
+          1.67568,
+          2.24
         ],
         "n": [
           10,
@@ -15653,7 +15510,7 @@
           0.40839
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.57003,
           0.42997
@@ -15704,7 +15561,7 @@
           0.4705
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.52847,
           0.47153
@@ -15755,7 +15612,7 @@
           0.47618
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.55331,
           0.44669
@@ -15806,7 +15663,7 @@
           0.4342
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.58324,
           0.41676
@@ -15857,7 +15714,7 @@
           0.48274
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.52948,
           0.47052
@@ -15908,7 +15765,7 @@
           0.38895
         ],
         "power": 1.0,
-        "quoted": "2026-12-25T10:24:37+01:00",
+        "quoted": "2026-12-25T11:03:52+01:00",
         "first": [
           0.60642,
           0.39358
@@ -17113,7 +16970,7 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-25T10:24:37+01:00",
+    "updated": "2026-12-25T11:03:52+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -17139,10 +16996,30 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-25T10:24:37+01:00",
+    "updated": "2026-12-25T11:03:52+01:00",
     "errors": [],
     "bets": [],
-    "events": [
+    "events": [],
+    "count": 1564,
+    "predicted": 23,
+    "stats": {
+      "noBet": {
+        "count": 23,
+        "hits": 15,
+        "brier": 0.23226
+      },
+      "bet": {
+        "count": 0,
+        "hits": 0,
+        "brier": null
+      }
+    },
+    "test": {
+      "count": 848,
+      "hits": 476,
+      "brier": 0.24106
+    },
+    "latest": [
       {
         "id": "dota:9167310351",
         "teams": [
@@ -17195,33 +17072,15 @@
           0.45653
         ],
         "power": 1.0,
-        "first": [
-          0.54347,
-          0.45653
-        ],
-        "reason": "Poniżej progu"
-      }
-    ],
-    "count": 1563,
-    "predicted": 23,
-    "stats": {
-      "noBet": {
-        "count": 22,
-        "hits": 15,
-        "brier": 0.22939
+        "at": "2026-12-25T10:24:37+01:00",
+        "phase": "in",
+        "settledAt": "2026-12-25T11:03:52+01:00",
+        "actual": 1,
+        "result": [
+          0,
+          1
+        ]
       },
-      "bet": {
-        "count": 0,
-        "hits": 0,
-        "brier": null
-      }
-    },
-    "test": {
-      "count": 847,
-      "hits": 476,
-      "brier": 0.24095
-    },
-    "latest": [
       {
         "id": "dota:9167239269",
         "teams": [
@@ -17892,72 +17751,11 @@
           0,
           1
         ]
-      },
-      {
-        "id": "dota:9165597824",
-        "teams": [
-          "LEGION",
-          "Yellow Submarine"
-        ],
-        "ids": [
-          "dota:10291652",
-          "dota:2576071"
-        ],
-        "kick": "2026-12-24T14:18:28+01:00",
-        "state": "in",
-        "league": "Dota 2",
-        "event": "Mapa turniejowa",
-        "score": [
-          24,
-          27
-        ],
-        "seconds": 2854,
-        "lead": -15096,
-        "observed": 1798121500,
-        "heroes": [
-          16,
-          137,
-          131,
-          7,
-          109,
-          50,
-          119,
-          21,
-          23,
-          126
-        ],
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          5,
-          9
-        ],
-        "p": [
-          0.29499,
-          0.70501
-        ],
-        "side": 1,
-        "agreement": true,
-        "rawP": [
-          0.29499,
-          0.70501
-        ],
-        "power": 1.0,
-        "at": "2026-12-24T15:12:44+01:00",
-        "phase": "in",
-        "settledAt": "2026-12-24T15:57:31+01:00",
-        "actual": 1,
-        "result": [
-          0,
-          1
-        ]
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-25T10:24:37.425292+01:00",
+    "updated": "2026-12-25T11:03:52.387337+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -18035,9 +17833,9 @@
       },
       "dota/in": {
         "power": 1.0,
-        "n": 22,
+        "n": 23,
         "current": {
-          "brier": 0.458786,
+          "brier": 0.464522,
           "n": 0,
           "units": 0,
           "roi": null
@@ -18046,7 +17844,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-25T10:24:28+01:00",
+        "updated": "2026-12-25T11:03:43+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -18056,7 +17854,7 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2026-12-25T10:24:29+01:00",
+        "updated": "2026-12-25T11:03:43+01:00",
         "errors": [],
         "total": 5,
         "missing": 0,
@@ -18066,17 +17864,17 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-25T10:24:37.040409+01:00",
+        "updated": "2026-12-25T11:03:52.024298+01:00",
         "errors": [],
-        "total": 13,
+        "total": 11,
         "missing": 0,
-        "noOdds": 13,
+        "noOdds": 11,
         "stale": 0,
         "late": 0,
-        "partial": 13
+        "partial": 11
       },
       "nhl": {
-        "updated": "2026-12-25T10:24:37+01:00",
+        "updated": "2026-12-25T11:03:52+01:00",
         "errors": [],
         "total": 36,
         "missing": 0,
@@ -18086,7 +17884,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-25T10:24:37+01:00",
+        "updated": "2026-12-25T11:03:52+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -18096,11 +17894,11 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-25T10:24:37+01:00",
+        "updated": "2026-12-25T11:03:52+01:00",
         "errors": [],
-        "total": 1,
+        "total": 0,
         "missing": 0,
-        "noOdds": 1,
+        "noOdds": 0,
         "stale": 0,
         "late": 0,
         "partial": 0
@@ -18716,11 +18514,11 @@
         "name": "Boston Celtics – Miami Heat",
         "first": 1.43668,
         "book": "DraftKings",
-        "last": 1.43668,
-        "min": 1.43668,
+        "last": 1.43478,
+        "min": 1.43478,
         "max": 1.43668,
-        "changes": 0,
-        "at": "2026-12-25T10:24:29+01:00"
+        "changes": 1,
+        "at": "2026-12-25T11:03:43+01:00"
       },
       {
         "s": "nba",
@@ -18731,7 +18529,7 @@
         "min": 1.61728,
         "max": 1.96154,
         "changes": 2,
-        "at": "2026-12-25T10:24:29+01:00"
+        "at": "2026-12-25T11:03:43+01:00"
       },
       {
         "s": "nba",
@@ -18742,7 +18540,7 @@
         "min": 2.6,
         "max": 2.6,
         "changes": 0,
-        "at": "2026-12-25T10:24:29+01:00"
+        "at": "2026-12-25T11:03:43+01:00"
       },
       {
         "s": "nba",
@@ -19917,6 +19715,133 @@
         "last20": null,
         "wins": 2,
         "roi": -23.6
+      }
+    }
+  },
+  "betclicStatus": "Brak konfiguracji źródła",
+  "trial39": {
+    "start": "2026-12-25T11:03:43.419245+01:00",
+    "end": "2026-12-28T11:03:43.419245+01:00",
+    "days": [
+      0,
+      0,
+      0
+    ],
+    "total": {
+      "count": 0,
+      "n": 0,
+      "open": 0,
+      "void": 0,
+      "stake": 0,
+      "net": 0,
+      "roi": null,
+      "wins": 0,
+      "prob": null,
+      "brier": null
+    },
+    "weights": [
+      {
+        "at": "2026-12-25T11:03:52.391627+01:00",
+        "value": {
+          "pre": {
+            "Poisson": 1,
+            "elo": 0,
+            "dc": 0,
+            "calibrated": 0,
+            "Ensemble": 0,
+            "Rynek": 0,
+            "Forma": 0,
+            "Ustawienie": 0
+          },
+          "in": {
+            "Poisson": 1,
+            "Forma": 0,
+            "Ustawienie": 0,
+            "Presja": 0
+          }
+        },
+        "reason": "Stan początkowy"
+      }
+    ],
+    "reasons": {
+      "football": {},
+      "nba": {},
+      "cs2": {
+        "Zmiana statusu lub terminu": 10,
+        "Kupon zapisany · oczekiwanie na wynik": 1
+      },
+      "nhl": {
+        "Prognoza · ponad 24 h do startu": 36
+      },
+      "tennis": {
+        "Brak spotkań w skanie": 1
+      },
+      "dota": {
+        "Brak spotkań w skanie": 1
+      }
+    },
+    "groups": {
+      "comparison": {
+        "B": {
+          "count": 0,
+          "n": 0,
+          "open": 0,
+          "void": 0,
+          "stake": 0,
+          "net": 0,
+          "roi": null,
+          "wins": 0,
+          "prob": null,
+          "brier": null
+        },
+        "C": {
+          "count": 0,
+          "n": 0,
+          "open": 0,
+          "void": 0,
+          "stake": 0,
+          "net": 0,
+          "roi": null,
+          "wins": 0,
+          "prob": null,
+          "brier": null
+        },
+        "D": {
+          "count": 0,
+          "n": 0,
+          "open": 0,
+          "void": 0,
+          "stake": 0,
+          "net": 0,
+          "roi": null,
+          "wins": 0,
+          "prob": null,
+          "brier": null
+        },
+        "E": {
+          "count": 0,
+          "n": 0,
+          "open": 0,
+          "void": 0,
+          "stake": 0,
+          "net": 0,
+          "roi": null,
+          "wins": 0,
+          "prob": null,
+          "brier": null
+        },
+        "F": {
+          "count": 0,
+          "n": 0,
+          "open": 0,
+          "void": 0,
+          "stake": 0,
+          "net": 0,
+          "roi": null,
+          "wins": 0,
+          "prob": null,
+          "brier": null
+        }
       }
     }
   }
