@@ -232,7 +232,7 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],**calibrated,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
-        if demo:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version='3.8',control=edge is not None and edge<0,quoted=e.get('quoted') or d['updated'])
+        if demo:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version=d.get('engine','3.8'),control=edge is not None and edge<=0,quoted=e.get('quoted') or d['updated'])
         if demo and top(e['p'])!=k:risks.append('Rozbieżność kierunku prognoz')
         if paused:reason='Pauza'
         elif demo and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'
@@ -261,7 +261,12 @@ def process(d,state,leagues,now,settle,paused=False):
             if stats[r['phase']].get('Poisson',{}).get('n',0)>=100 and (r['edge'] or 0)>=.1:
                 level=5 if r['edge']>=.2 and any(v['weight'] for k,v in stats[r['phase']].items() if k!='Poisson') else 3
         stake=a['value']*level//100
-        if demo:stake=stake38(r)
+        if demo:
+            stake=stake38(r)
+            if d.get('engine')=='3.9':
+                r['proposedStake']=stake
+                stake=min(20000,stake)
+                r['weights']=dict((k,stats[r['phase']].get(k,{}).get('weight',int(k=='Poisson'))) for k in r['models'])
         reserve=sum(b['stake']-(b.get('ret') or 0) for sport in ('nba','cs2','nhl','tennis','dota') for b in d.get(sport,{}).get('bets',[])) if demo else 0
         if 0<stake<=a['free']-max(0,reserve) and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if demo else 'Próba badawcza')
@@ -283,6 +288,6 @@ def process(d,state,leagues,now,settle,paused=False):
                         ('Pozostałe',[t for t in trials if not t.get('control') and t['book']!=MODEL_LIVE])]:
         done=[t for t in group if 'ret' in t]
         report['segments'].append(dict(label=label,n=len(group),closed=len(done),net=sum(t['ret']-t['stake'] for t in done)))
-    report['calibration']=calibration(trials,'3.8')
+    report['calibration']=calibration(trials,d.get('engine','3.8'))
     d['lab']=report
     return state
