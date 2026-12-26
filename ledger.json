@@ -5293,16 +5293,16 @@
       }
     },
     "forward": {
-      "n": 55,
+      "n": 56,
       "base": {
-        "brier": 0.642246,
-        "logLoss": 1.063614,
-        "hits": 25
+        "brier": 0.638641,
+        "logLoss": 1.058511,
+        "hits": 26
       },
       "ensemble": {
-        "brier": 0.643963,
-        "logLoss": 1.06493,
-        "hits": 27
+        "brier": 0.639373,
+        "logLoss": 1.058563,
+        "hits": 28
       }
     },
     "active": false,
@@ -10360,7 +10360,7 @@
       "result": "0:3"
     }
   ],
-  "updated": "2026-12-26T20:56:20+01:00",
+  "updated": "2026-12-26T21:20:38+01:00",
   "paused": false,
   "reasons": {
     "Mniej niż 8 meczów historii": 2
@@ -10373,54 +10373,83 @@
         "home": "Newcastle United",
         "away": "Manchester City",
         "start": "21:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Newcastle United – Manchester City",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.8,
-            3.8,
-            1.91
+        "eventId": "401878732",
+        "observed": "2026-12-26T21:20:35+01:00",
+        "stats": {
+          "shots": [
+            1.0,
+            2.0
+          ],
+          "target": [
+            0.0,
+            2.0
+          ],
+          "possession": [
+            32.8,
+            67.2
+          ],
+          "corners": [
+            0.0,
+            1.0
+          ],
+          "fouls": [
+            3.0,
+            3.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          1
+        ],
+        "minute": 20,
+        "summaryState": "missing",
         "shape": {
-          "home": "4-2-3-1",
+          "home": "4-1-4-1",
           "away": "4-2-3-1"
         },
         "lineups": {
           "home": [
             "Lukás Hornícek",
             "Dan Burn",
+            "Malick Thiaw",
+            "Nico González",
             "Lewis Hall",
             "Lewis Miley",
-            "Malick Thiaw",
-            "Harvey Barnes",
-            "Jacob Murphy",
-            "Nico González",
             "Jacob Ramsey",
             "Joelinton",
+            "Harvey Barnes",
+            "Jacob Murphy",
             "Matias Fernandez-Pardo"
           ],
           "away": [
             "Gianluigi Donnarumma",
+            "Marc Guéhi",
+            "Rúben Dias",
             "Josko Gvardiol",
             "Abdukodir Khusanov",
-            "Rúben Dias",
-            "Marc Guéhi",
-            "Ayyoub Bouaddi",
-            "Antoine Semenyo",
-            "Elliot Anderson",
-            "Jérémy Doku",
             "Enzo Fernández",
-            "Erling Haaland"
+            "Elliot Anderson",
+            "Ayyoub Bouaddi",
+            "Erling Haaland",
+            "Jérémy Doku",
+            "Antoine Semenyo"
           ]
+        },
+        "weather": {
+          "city": "Newcastle-upon-Tyne",
+          "temp": 5.7,
+          "wind": 19.4,
+          "rain": 0.03
         }
       },
       "prices": {},
       "home": "Newcastle United",
       "away": "Manchester City",
       "action": "held",
-      "reason": "Kupon demo",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -10506,6 +10535,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": -0.26,
+        "against": false,
+        "direction": 2,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -10534,71 +10570,34 @@
           }
         ],
         "rates": [
-          1.5766666666666667,
-          1.08
+          1.2262962962962962,
+          0.8400000000000001
         ],
-        "over": 0.49570147268745396,
-        "both": 0.5239234184280561,
+        "over": 0.6116412997104754,
+        "both": 0.7066228499891343,
         "score": "1:1",
-        "exact": 0.11950552053944616,
-        "models": {
-          "elo": [
-            0.40461613040269384,
-            0.25845663895790816,
-            0.336927230639398
-          ],
-          "dc": [
-            0.47887858603036226,
-            0.27040450043910597,
-            0.2507169135305317
-          ],
-          "calibrated": [
-            0.5169619213421041,
-            0.2365237794316534,
-            0.24651429922624246
-          ],
-          "temperature": 0.85,
-          "samples": 80
-        },
-        "poisson": [
-          0.4884390276735178,
-          0.2512836171527945,
-          0.26027735517368733
-        ],
-        "ensemble": [
-          0.463862977790348,
-          0.25453056573516797,
-          0.28160645647448396
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.12,
-          1.57
-        ]
+        "exact": 0.15531533478181075
       },
       "p": [
-        0.488439,
-        0.2512836,
-        0.2602774
+        0.2014028,
+        0.2502849,
+        0.5483122
       ],
       "evidence": {
-        "support": [],
+        "support": [
+          "Presja w grze +0.26"
+        ],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          3.8,
-          3.8,
-          1.91
-        ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "odds": null,
+        "quoted": "2026-12-26T21:20:38+01:00",
         "players": [
           {
             "team": "Newcastle United",
-            "shape": "4-2-3-1",
+            "shape": "4-1-4-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -10614,55 +10613,35 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.85607,
-        "reason": "Kupon demo",
-        "side": 0,
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
+        "side": 2,
         "p": [
-          0.488439,
-          0.2512836,
-          0.2602774
+          0.2014028,
+          0.2502849,
+          0.5483122
         ],
         "models": {
           "Poisson": [
-            0.4884390276735178,
-            0.2512836171527945,
-            0.26027735517368733
-          ],
-          "elo": [
-            0.40461613040269384,
-            0.25845663895790816,
-            0.336927230639398
-          ],
-          "dc": [
-            0.47887858603036226,
-            0.27040450043910597,
-            0.2507169135305317
-          ],
-          "calibrated": [
-            0.5169619213421041,
-            0.2365237794316534,
-            0.24651429922624246
-          ],
-          "Ensemble": [
-            0.463862977790348,
-            0.25453056573516797,
-            0.28160645647448396
-          ],
-          "Rynek": [
-            0.2506562,
-            0.2506562,
-            0.4986877
+            0.2014028484173645,
+            0.2502849277134688,
+            0.5483122238691663
           ],
           "Forma": [
-            0.5217834,
-            0.2455548,
-            0.2326618
+            0.2265076,
+            0.2574875,
+            0.5160049
           ],
           "Ustawienie": [
-            0.488439,
-            0.2512836,
-            0.2602774
+            0.2014028,
+            0.2502849,
+            0.5483122
+          ],
+          "Presja": [
+            0.1796661,
+            0.2426435,
+            0.5776904
           ]
         }
       },
@@ -10670,21 +10649,18 @@
       "stake": 15000,
       "coverage": {
         "missing": [
-          "pogoda"
+          "kurs",
+          "dynamika"
         ],
-        "n": 4
+        "n": 6
       },
-      "shadow094": [
-        0.5166018026472528,
-        0.25466850962375986,
-        0.22872968772898744
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +8.8 p.p."
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.26"
         ],
         "risks": [
-          "Brak pogody"
+          "Różnica względem progu -0.2 p.p."
         ]
       }
     },
@@ -10698,27 +10674,27 @@
         "state": "in",
         "teams": "RAAL La Louvière – Waasland-Beveren",
         "eventId": "401878899",
-        "observed": "2026-12-26T20:56:17+01:00",
+        "observed": "2026-12-26T21:20:36+01:00",
         "stats": {
           "shots": [
-            0.0,
-            1.0
+            3.0,
+            6.0
           ],
           "target": [
             0.0,
-            1.0
+            2.0
           ],
           "possession": [
-            31.6,
-            68.4
+            37.8,
+            62.2
           ],
           "corners": [
-            0.0,
-            0.0
+            2.0,
+            3.0
           ],
           "fouls": [
-            1.0,
-            1.0
+            4.0,
+            3.0
           ]
         },
         "phase": "STATUS_IN_PROGRESS",
@@ -10726,7 +10702,7 @@
           0,
           0
         ],
-        "minute": 11,
+        "minute": 35,
         "summaryState": "missing",
         "shape": {
           "home": "3-4-3",
@@ -10815,7 +10791,7 @@
         ]
       },
       "pressure": {
-        "index": -0.171,
+        "index": -0.272,
         "against": false,
         "direction": 2,
         "red": null,
@@ -10864,27 +10840,27 @@
         "state": "in",
         "teams": "Standard Liege – Union St.-Gilloise",
         "eventId": "401878898",
-        "observed": "2026-12-26T20:56:17+01:00",
+        "observed": "2026-12-26T21:20:36+01:00",
         "stats": {
           "shots": [
-            0.0,
-            1.0
+            1.0,
+            7.0
           ],
           "target": [
             0.0,
-            0.0
+            1.0
           ],
           "possession": [
-            34.8,
-            65.2
+            32.9,
+            67.1
           ],
           "corners": [
             0.0,
-            0.0
+            3.0
           ],
           "fouls": [
-            1.0,
-            2.0
+            3.0,
+            3.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
@@ -10892,7 +10868,7 @@
           0,
           0
         ],
-        "minute": 11,
+        "minute": 35,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -10925,6 +10901,12 @@
             "Besfort Zeneli",
             "Relebohile Mofokeng"
           ]
+        },
+        "weather": {
+          "city": "Liege",
+          "temp": 9.7,
+          "wind": 23.8,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -10944,9 +10926,9 @@
         ]
       },
       "pressure": {
-        "index": -0.057,
+        "index": -0.318,
         "against": false,
-        "direction": 1,
+        "direction": 2,
         "red": null,
         "recent": false
       },
@@ -10956,48 +10938,45 @@
         "missing": [
           "prognoza",
           "kurs",
-          "pogoda",
           "dynamika"
         ],
         "n": 6
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak pogody"
-        ]
+        "risks": []
       }
     }
   ],
   "leagues": [
-    "nl.1",
     "de.1",
-    "pt.1",
+    "nl.1",
     "fr.1",
-    "de.2",
-    "es.1",
+    "pt.1",
     "en.2",
-    "fr.2",
     "it.1",
+    "es.1",
+    "es.2",
+    "de.2",
     "tr.1",
+    "fr.2",
     "gr.1",
     "en.1",
-    "es.2",
     "sc.3",
     "sc.4",
     "at.1",
     "ch.1",
     "dk.1",
-    "us.1",
-    "br.1",
-    "mx.1",
-    "it.2",
-    "ar.1",
-    "en.3",
     "sc.1",
+    "us.1",
+    "it.2",
+    "br.1",
+    "en.3",
+    "mx.1",
+    "ar.1",
     "en.4",
-    "en.5",
     "sc.2",
+    "en.5",
     "be.1"
   ],
   "cap": 20000,
@@ -11009,7 +10988,7 @@
       "held": 25000,
       "free": 970910
     },
-    "samples": 122,
+    "samples": 123,
     "finished": 120,
     "trials": 40,
     "stats": {
@@ -11726,7 +11705,7 @@
       "Prognoza poniżej 40%": 6,
       "Ostrzeżenie modelu": 1,
       "Mecz już na kuponie": 6,
-      "Prognoza poniżej 55%": 23,
+      "Prognoza poniżej 55%": 24,
       "Brak kursu i potwierdzenia LIVE": 1
     },
     "segments": [
@@ -12046,10 +12025,10 @@
     },
     "quality": {
       "total": 3,
-      "pogoda": 3,
+      "kurs": 3,
+      "dynamika": 3,
       "prognoza": 2,
-      "kurs": 2,
-      "dynamika": 2
+      "pogoda": 1
     },
     "history": [
       {
@@ -12592,9 +12571,9 @@
     }
   },
   "memory": {
-    "decisions": 1332,
-    "live": 247,
-    "skipped": 583,
+    "decisions": 1335,
+    "live": 250,
+    "skipped": 585,
     "day": "2026-12-26"
   },
   "review": {
@@ -16184,7 +16163,7 @@
       ],
       "20261224": []
     },
-    "updated": "2026-12-26T20:56:21+01:00",
+    "updated": "2026-12-26T21:20:39+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -18462,12 +18441,12 @@
         "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          95,
-          84
+          112,
+          99
         ],
-        "period": 3,
-        "clock": "2.6",
-        "seconds": 2.6,
+        "period": 4,
+        "clock": "4:18",
+        "seconds": 258.0,
         "starters": [
           [
             "AJ Dybantsa",
@@ -18540,8 +18519,8 @@
           66
         ],
         "p": [
-          0.94936,
-          0.05064
+          0.99609,
+          0.00391
         ],
         "side": 0,
         "models": {
@@ -18555,8 +18534,8 @@
           ]
         },
         "rawP": [
-          0.94936,
-          0.05064
+          0.99609,
+          0.00391
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -18611,11 +18590,11 @@
           ],
           [
             [
-              "Grayson Allen",
+              "Coby White",
               "Out"
             ],
             [
-              "Coby White",
+              "Grayson Allen",
               "Out"
             ],
             [
@@ -18628,7 +18607,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-26T20:56:20+01:00",
+        "changed": "2026-12-26T21:20:38+01:00",
         "n": [
           10,
           10
@@ -18665,12 +18644,12 @@
           0.4611
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.46296,
           2.8
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -18701,20 +18680,20 @@
         "absent": [
           [
             [
-              "Lauri Markkanen",
-              "Day-To-Day"
-            ],
-            [
-              "Jusuf Nurkic",
-              "Day-To-Day"
-            ],
-            [
               "Josh Green",
               "Out"
             ],
             [
               "Darryn Peterson",
               "Out"
+            ],
+            [
+              "Lauri Markkanen",
+              "Day-To-Day"
+            ],
+            [
+              "Jusuf Nurkic",
+              "Day-To-Day"
             ]
           ],
           [
@@ -18732,7 +18711,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-26T04:33:08+01:00",
+        "changed": "2026-12-26T21:20:38+01:00",
         "n": [
           10,
           10
@@ -18769,12 +18748,12 @@
           0.57105
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.25,
           1.67568
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -18848,12 +18827,12 @@
           0.3018
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.76923,
           2.1
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -18972,12 +18951,12 @@
           0.32187
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.62112,
           2.36
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -19076,12 +19055,12 @@
           0.38084
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          2.55,
-          1.54054
+          2.5,
+          1.55866
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -19196,12 +19175,12 @@
           0.36794
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.71429,
           2.19
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -19312,12 +19291,12 @@
           0.57169
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           3.95,
           1.26882
         ],
-        "quoted": "2026-12-26T20:56:20+01:00",
+        "quoted": "2026-12-26T21:20:38+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -19333,14 +19312,14 @@
     "initial": 1000000,
     "equity": 925111,
     "profit": -74889,
-    "open": 31,
-    "held": 315000,
-    "free": 610111,
+    "open": 32,
+    "held": 325000,
+    "free": 600111,
     "closed": 73,
-    "updated": "2026-12-26T20:56:28+01:00"
+    "updated": "2026-12-26T21:20:49+01:00"
   },
   "cs2": {
-    "updated": "2026-12-26T20:56:27.715135+01:00",
+    "updated": "2026-12-26T21:20:48.480454+01:00",
     "events": [
       {
         "id": "87bf8466-b884-4b3b-877b-8dd99cbc0523",
@@ -19357,7 +19336,48 @@
         "event": "2026 MaceMedia VOID Masters",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 4,
+        "n": [
+          4,
+          3
+        ],
+        "wins": [
+          2,
+          1
+        ],
+        "book": "1xBet",
+        "quoted": "2026-12-26T21:08:07.425000+01:00",
+        "opening": [
+          2.093,
+          1.61
+        ],
+        "odds": [
+          2.093,
+          1.61
+        ],
+        "od": 1.61,
+        "p": [
+          0.43478,
+          0.56522
+        ],
+        "side": 1,
+        "rawP": [
+          0.43478,
+          0.56522
+        ],
+        "power": 1.0,
+        "edge": -0.09,
+        "tracking": {
+          "first": 1.61,
+          "low": 1.61,
+          "high": 1.61,
+          "last": 1.61,
+          "changes": 0,
+          "at": "2026-12-26T21:08:07.425000+01:00",
+          "book": "1xBet",
+          "team": "Kaleido Gaming"
+        }
       },
       {
         "id": "08bb7dc4-729a-439f-9451-bdc3a8431f7b",
@@ -19374,7 +19394,48 @@
         "event": "European Pro League Regular Season 8 (Group Stage)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 3,
+        "n": [
+          4,
+          8
+        ],
+        "wins": [
+          2,
+          3
+        ],
+        "book": "Thunderpick",
+        "quoted": "2026-12-26T21:07:35.608000+01:00",
+        "opening": [
+          2.4,
+          1.5
+        ],
+        "odds": [
+          2.4,
+          1.5
+        ],
+        "od": 1.5,
+        "p": [
+          0.39046,
+          0.60954
+        ],
+        "side": 1,
+        "rawP": [
+          0.39046,
+          0.60954
+        ],
+        "power": 1.0,
+        "edge": -0.08569,
+        "tracking": {
+          "first": 1.5,
+          "low": 1.5,
+          "high": 1.5,
+          "last": 1.5,
+          "changes": 0,
+          "at": "2026-12-26T21:07:35.608000+01:00",
+          "book": "Thunderpick",
+          "team": "Passion Academy"
+        }
       },
       {
         "id": "dbde3612-82aa-4343-a952-c5a86dec1ce5",
@@ -19391,7 +19452,48 @@
         "event": "United21 Season 60 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 4,
+        "n": [
+          8,
+          5
+        ],
+        "wins": [
+          4,
+          4
+        ],
+        "book": "1xBet",
+        "quoted": "2026-12-26T21:08:07.425000+01:00",
+        "opening": [
+          1.46,
+          2.559
+        ],
+        "odds": [
+          1.43,
+          2.489
+        ],
+        "od": 1.43,
+        "p": [
+          0.63511,
+          0.36489
+        ],
+        "side": 0,
+        "rawP": [
+          0.63511,
+          0.36489
+        ],
+        "power": 1.0,
+        "edge": -0.09179,
+        "tracking": {
+          "first": 1.46,
+          "low": 1.43,
+          "high": 1.46,
+          "last": 1.43,
+          "changes": 1,
+          "at": "2026-12-26T21:08:15.282000+01:00",
+          "book": "1xBit",
+          "team": "EAC"
+        }
       },
       {
         "id": "e3f85b3d-71fd-4c6d-a4d7-4d5f129761f5",
@@ -19408,7 +19510,39 @@
         "event": "CyberClash Season 3 (Playoffs)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon demo",
+        "books": 8,
+        "n": [
+          9,
+          10
+        ],
+        "wins": [
+          7,
+          6
+        ],
+        "form": true,
+        "book": "1xBit",
+        "quoted": "2026-12-26T21:08:20.373000+01:00",
+        "opening": [
+          2.279,
+          1.61
+        ],
+        "odds": [
+          2.26,
+          1.62
+        ],
+        "od": 1.62,
+        "p": [
+          0.42717,
+          0.57283
+        ],
+        "side": 1,
+        "rawP": [
+          0.42717,
+          0.57283
+        ],
+        "power": 1.0,
+        "edge": -0.07202
       }
     ],
     "bets": [
@@ -21099,6 +21233,61 @@
         "at": "2026-12-26T17:52:31.579405+01:00",
         "category": "Kontrolna",
         "stakeReason": "Próba kontrolna"
+      },
+      {
+        "id": "e3f85b3d-71fd-4c6d-a4d7-4d5f129761f5",
+        "slug": "luntiki-vs-team-nemesis-2026-12-27-2026-cis-esports-league-cyberclash-season-3",
+        "kick": "2026-12-27T13:00:00+01:00",
+        "teams": [
+          "LUNTIKI",
+          "Nemesis"
+        ],
+        "ids": [
+          "b199a802-9898-43b1-a098-0f12c04d668e",
+          "34bb65e4-da93-40ce-9944-f75f790e32c1"
+        ],
+        "event": "CyberClash Season 3 (Playoffs)",
+        "bo": 3,
+        "state": "upcoming",
+        "reason": "Kupon demo",
+        "books": 8,
+        "n": [
+          9,
+          10
+        ],
+        "wins": [
+          7,
+          6
+        ],
+        "form": true,
+        "book": "1xBit",
+        "quoted": "2026-12-26T21:08:20.373000+01:00",
+        "opening": [
+          2.279,
+          1.61
+        ],
+        "odds": [
+          2.26,
+          1.62
+        ],
+        "od": 1.62,
+        "p": [
+          0.42717,
+          0.57283
+        ],
+        "side": 1,
+        "rawP": [
+          0.42717,
+          0.57283
+        ],
+        "power": 1.0,
+        "edge": -0.07202,
+        "stake": 10000,
+        "phase": "pre",
+        "control": true,
+        "at": "2026-12-26T21:20:48.479115+01:00",
+        "category": "Kontrolna",
+        "stakeReason": "Próba kontrolna"
       }
     ],
     "tracks": {
@@ -21308,7 +21497,7 @@
         "high": 1.5,
         "last": 1.5,
         "changes": 0,
-        "at": "2026-12-26T19:07:17.950000+01:00"
+        "at": "2026-12-26T21:07:35.608000+01:00"
       },
       "87bf8466-b884-4b3b-877b-8dd99cbc0523": {
         "first": 1.61,
@@ -21316,15 +21505,15 @@
         "high": 1.61,
         "last": 1.61,
         "changes": 0,
-        "at": "2026-12-26T18:38:05.752000+01:00"
+        "at": "2026-12-26T21:08:07.425000+01:00"
       },
       "dbde3612-82aa-4343-a952-c5a86dec1ce5": {
         "first": 1.46,
-        "low": 1.46,
+        "low": 1.43,
         "high": 1.46,
-        "last": 1.46,
-        "changes": 0,
-        "at": "2026-12-26T18:38:03.825000+01:00"
+        "last": 1.43,
+        "changes": 1,
+        "at": "2026-12-26T21:08:15.282000+01:00"
       }
     },
     "history": {
@@ -25393,7 +25582,7 @@
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-26T20:56:27+01:00",
+    "updated": "2026-12-26T21:20:48+01:00",
     "errors": [],
     "bets": [
       {
@@ -25998,7 +26187,7 @@
           "Jacob Markstrom",
           "Andrei Vasilevskiy"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.90909,
           1.90909
@@ -26022,7 +26211,7 @@
           0.36629
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.63278,
           0.36722
@@ -26049,7 +26238,7 @@
           "Michael DiPietro",
           "Semyon Varlamov"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.76923,
           2.1
@@ -26073,7 +26262,7 @@
           0.52292
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.46627,
           0.53373
@@ -26100,7 +26289,7 @@
           "Colten Ellis",
           "Connor Hellebuyck"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.2,
           1.70423
@@ -26124,7 +26313,7 @@
           0.4453
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.5425,
           0.4575
@@ -26151,10 +26340,10 @@
           "Jakub Dobes",
           "Anthony Stolarz"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          1.64516,
-          2.3
+          1.67568,
+          2.24
         ],
         "n": [
           10,
@@ -26175,7 +26364,7 @@
           0.38933
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.58638,
           0.41362
@@ -26202,10 +26391,10 @@
           "Pyotr Kochetkov",
           "Arturs Silovs"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          1.27778,
-          3.85
+          1.26667,
+          3.95
         ],
         "n": [
           10,
@@ -26226,7 +26415,7 @@
           0.38195
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.60547,
           0.39453
@@ -26253,7 +26442,7 @@
           "Juuse Saros",
           "Michal Postava"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.74074,
           2.14
@@ -26277,7 +26466,7 @@
           0.40839
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.57003,
           0.42997
@@ -26304,7 +26493,7 @@
           "Jesper Wallstedt",
           "Stuart Skinner"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.45872,
           2.8
@@ -26328,7 +26517,7 @@
           0.4705
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.52847,
           0.47153
@@ -26355,7 +26544,7 @@
           "Logan Thompson",
           "Jet Greaves"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.52083,
           2.6
@@ -26379,7 +26568,7 @@
           0.47618
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.55331,
           0.44669
@@ -26406,7 +26595,7 @@
           "Dustin Wolf",
           "Leevi Merilainen"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.55556,
           2.5
@@ -26430,7 +26619,7 @@
           0.4342
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.58324,
           0.41676
@@ -26457,7 +26646,7 @@
           "Anton Forsberg",
           "Karel Vejmelka"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.1,
           1.76923
@@ -26481,7 +26670,7 @@
           0.48274
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.52948,
           0.47052
@@ -26506,9 +26695,9 @@
         "timed": true,
         "goalies": [
           "Alex Nedeljkovic",
-          "Carter Hart"
+          "Adin Hill"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.4,
           1.60241
@@ -26532,7 +26721,7 @@
           0.38895
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.60642,
           0.39358
@@ -26559,7 +26748,7 @@
           "Spencer Knight",
           "Joseph Woll"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.3,
           1.64516
@@ -26583,12 +26772,12 @@
           0.50228
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.51402,
           0.48598
         ],
-        "reason": "Prognoza · ponad 24 h do startu"
+        "reason": "Rozbieżność modeli"
       },
       {
         "id": "nhl:401893007",
@@ -26610,7 +26799,7 @@
           "Joel Hofer",
           "Joonas Korpisalo"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.76923,
           2.1
@@ -26634,7 +26823,7 @@
           0.37751
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.60867,
           0.39133
@@ -26661,7 +26850,7 @@
           "Cam Talbot",
           "Devon Levi"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.36,
           1.61728
@@ -26685,7 +26874,7 @@
           0.48713
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.4854,
           0.5146
@@ -26709,10 +26898,10 @@
         "status": "STATUS_SCHEDULED",
         "timed": true,
         "goalies": [
-          "Jakub Dobes",
+          "Jacob Fowler",
           "Jake Oettinger"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.92593,
           1.89286
@@ -26736,7 +26925,7 @@
           0.54348
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.45505,
           0.54495
@@ -26761,9 +26950,9 @@
         "timed": true,
         "goalies": [
           "Jake Allen",
-          "Michael DiPietro"
+          "Jeremy Swayman"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.4878,
           2.7
@@ -26787,7 +26976,7 @@
           0.32959
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.69375,
           0.30625
@@ -26814,7 +27003,7 @@
           "Ilya Sorokin",
           "Linus Ullmark"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.5,
           1.55556
@@ -26838,7 +27027,7 @@
           0.48474
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.51007,
           0.48993
@@ -26865,7 +27054,7 @@
           "Ville Husso",
           "Scott Wedgewood"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.45,
           1.57143
@@ -26889,7 +27078,7 @@
           0.52003
         ],
         "power": 1.0,
-        "quoted": "2026-12-26T20:56:27+01:00",
+        "quoted": "2026-12-26T21:20:48+01:00",
         "first": [
           0.49415,
           0.50585
@@ -28000,7 +28189,7 @@
     "latest": []
   },
   "tennis": {
-    "updated": "2026-12-26T20:56:28+01:00",
+    "updated": "2026-12-26T21:20:49+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -28026,7 +28215,7 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-26T20:56:28+01:00",
+    "updated": "2026-12-26T21:20:49+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -28785,7 +28974,7 @@
     ]
   },
   "ai": {
-    "updated": "2026-12-26T20:56:28.187650+01:00",
+    "updated": "2026-12-26T21:20:49.303469+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -28874,17 +29063,17 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-26T20:56:20+01:00",
+        "updated": "2026-12-26T21:20:38+01:00",
         "errors": [],
         "total": 3,
         "missing": 2,
-        "noOdds": 2,
+        "noOdds": 3,
         "stale": 0,
         "late": 0,
         "partial": 2
       },
       "nba": {
-        "updated": "2026-12-26T20:56:21+01:00",
+        "updated": "2026-12-26T21:20:39+01:00",
         "errors": [],
         "total": 8,
         "missing": 0,
@@ -28894,17 +29083,17 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-26T20:56:27.715135+01:00",
+        "updated": "2026-12-26T21:20:48.480454+01:00",
         "errors": [],
         "total": 4,
         "missing": 0,
-        "noOdds": 4,
+        "noOdds": 0,
         "stale": 0,
         "late": 10,
-        "partial": 4
+        "partial": 0
       },
       "nhl": {
-        "updated": "2026-12-26T20:56:27+01:00",
+        "updated": "2026-12-26T21:20:48+01:00",
         "errors": [],
         "total": 41,
         "missing": 0,
@@ -28914,7 +29103,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-26T20:56:28+01:00",
+        "updated": "2026-12-26T21:20:49+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -28924,7 +29113,7 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-26T20:56:28+01:00",
+        "updated": "2026-12-26T21:20:49+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -29665,6 +29854,160 @@
     "tracks": [
       {
         "s": "nhl",
+        "name": "Boston Bruins – New York Islanders",
+        "first": 2.05,
+        "book": "DraftKings",
+        "last": 2.1,
+        "min": 2.05,
+        "max": 2.1,
+        "changes": 1,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Buffalo Sabres – New Jersey Devils",
+        "first": 2.2,
+        "book": "DraftKings",
+        "last": 2.2,
+        "min": 2.2,
+        "max": 2.24,
+        "changes": 2,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Montreal Canadiens – Toronto Maple Leafs",
+        "first": 1.52083,
+        "book": "DraftKings",
+        "last": 1.67568,
+        "min": 1.52083,
+        "max": 1.67568,
+        "changes": 3,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Carolina Hurricanes – Pittsburgh Penguins",
+        "first": 1.30769,
+        "book": "DraftKings",
+        "last": 1.26667,
+        "min": 1.26667,
+        "max": 1.30769,
+        "changes": 3,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Nashville Predators – Detroit Red Wings",
+        "first": 1.67568,
+        "book": "DraftKings",
+        "last": 1.74074,
+        "min": 1.67568,
+        "max": 1.74074,
+        "changes": 2,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Minnesota Wild – Winnipeg Jets",
+        "first": 1.50505,
+        "book": "DraftKings",
+        "last": 1.45872,
+        "min": 1.45872,
+        "max": 1.50505,
+        "changes": 2,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Calgary Flames – Vancouver Canucks",
+        "first": 1.55556,
+        "book": "DraftKings",
+        "last": 1.55556,
+        "min": 1.55556,
+        "max": 1.55556,
+        "changes": 0,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "San Jose Sharks – Vegas Golden Knights",
+        "first": 2.4,
+        "book": "DraftKings",
+        "last": 2.4,
+        "min": 2.4,
+        "max": 2.4,
+        "changes": 0,
+        "at": "2026-12-26T21:20:48+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "LA Clippers – Memphis Grizzlies",
+        "first": 1.2907,
+        "book": "DraftKings",
+        "last": 1.26882,
+        "min": 1.26882,
+        "max": 1.2907,
+        "changes": 2,
+        "at": "2026-12-26T21:20:38+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Chicago Bulls – Detroit Pistons",
+        "first": 2.35,
+        "book": "DraftKings",
+        "last": 2.5,
+        "min": 2.35,
+        "max": 2.6,
+        "changes": 5,
+        "at": "2026-12-26T21:20:38+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "LUNTIKI – Nemesis",
+        "first": 1.62,
+        "book": "1xBit",
+        "last": 1.62,
+        "min": 1.62,
+        "max": 1.62,
+        "changes": 0,
+        "at": "2026-12-26T21:08:20.373000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "EAC – SD Invicta",
+        "first": 1.46,
+        "book": "1xBit",
+        "last": 1.43,
+        "min": 1.43,
+        "max": 1.46,
+        "changes": 1,
+        "at": "2026-12-26T21:08:15.282000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Morningstar – Kaleido Gaming",
+        "first": 1.61,
+        "book": "1xBet",
+        "last": 1.61,
+        "min": 1.61,
+        "max": 1.61,
+        "changes": 0,
+        "at": "2026-12-26T21:08:07.425000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Vasteras – Passion Academy",
+        "first": 1.5,
+        "book": "Thunderpick",
+        "last": 1.5,
+        "min": 1.5,
+        "max": 1.5,
+        "changes": 0,
+        "at": "2026-12-26T21:07:35.608000+01:00"
+      },
+      {
+        "s": "nhl",
         "name": "Florida Panthers – Tampa Bay Lightning",
         "first": 1.8,
         "book": "Draft Kings",
@@ -29730,138 +30073,6 @@
         "at": "2026-12-26T20:56:20+01:00"
       },
       {
-        "s": "nhl",
-        "name": "Boston Bruins – New York Islanders",
-        "first": 2.05,
-        "book": "DraftKings",
-        "last": 2.1,
-        "min": 2.05,
-        "max": 2.1,
-        "changes": 1,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Buffalo Sabres – New Jersey Devils",
-        "first": 2.2,
-        "book": "DraftKings",
-        "last": 2.2,
-        "min": 2.2,
-        "max": 2.24,
-        "changes": 2,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Montreal Canadiens – Toronto Maple Leafs",
-        "first": 1.52083,
-        "book": "DraftKings",
-        "last": 1.64516,
-        "min": 1.52083,
-        "max": 1.64516,
-        "changes": 2,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Carolina Hurricanes – Pittsburgh Penguins",
-        "first": 1.30769,
-        "book": "DraftKings",
-        "last": 1.27778,
-        "min": 1.27778,
-        "max": 1.30769,
-        "changes": 2,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Nashville Predators – Detroit Red Wings",
-        "first": 1.67568,
-        "book": "DraftKings",
-        "last": 1.74074,
-        "min": 1.67568,
-        "max": 1.74074,
-        "changes": 2,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Minnesota Wild – Winnipeg Jets",
-        "first": 1.50505,
-        "book": "DraftKings",
-        "last": 1.45872,
-        "min": 1.45872,
-        "max": 1.50505,
-        "changes": 2,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Calgary Flames – Vancouver Canucks",
-        "first": 1.55556,
-        "book": "DraftKings",
-        "last": 1.55556,
-        "min": 1.55556,
-        "max": 1.55556,
-        "changes": 0,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "San Jose Sharks – Vegas Golden Knights",
-        "first": 2.4,
-        "book": "DraftKings",
-        "last": 2.4,
-        "min": 2.4,
-        "max": 2.4,
-        "changes": 0,
-        "at": "2026-12-26T20:25:58+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "LA Clippers – Memphis Grizzlies",
-        "first": 1.2907,
-        "book": "DraftKings",
-        "last": 1.26882,
-        "min": 1.26882,
-        "max": 1.2907,
-        "changes": 2,
-        "at": "2026-12-26T20:25:48+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "Chicago Bulls – Detroit Pistons",
-        "first": 2.35,
-        "book": "DraftKings",
-        "last": 2.55,
-        "min": 2.35,
-        "max": 2.6,
-        "changes": 4,
-        "at": "2026-12-26T20:25:48+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "Morningstar – Kaleido Gaming",
-        "first": 1.61,
-        "book": "1xBet",
-        "last": 1.61,
-        "min": 1.61,
-        "max": 1.61,
-        "changes": 0,
-        "at": "2026-12-26T18:38:05.752000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "EAC – SD Invicta",
-        "first": 1.46,
-        "book": "1xBit",
-        "last": 1.46,
-        "min": 1.46,
-        "max": 1.46,
-        "changes": 0,
-        "at": "2026-12-26T18:38:03.825000+01:00"
-      },
-      {
         "s": "football",
         "name": "Kilmarnock – Rangers",
         "first": 1.3,
@@ -29893,17 +30104,6 @@
         "max": 1.87,
         "changes": 1,
         "at": "2026-12-26T16:50:04+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "Vasteras – Passion Academy",
-        "first": 1.5,
-        "book": "Thunderpick",
-        "last": 1.5,
-        "min": 1.5,
-        "max": 1.5,
-        "changes": 0,
-        "at": "2026-12-26T16:08:18.444000+01:00"
       },
       {
         "s": "football",
@@ -30201,17 +30401,6 @@
         "max": 1.39,
         "changes": 0,
         "at": "2026-12-26T11:38:36.850000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "Beast Gaming – The Huns Esports",
-        "first": 1.31,
-        "book": "1xBet",
-        "last": 1.28,
-        "min": 1.28,
-        "max": 1.31,
-        "changes": 1,
-        "at": "2026-12-26T09:38:00.764000+01:00"
       }
     ],
     "undated": 0,
@@ -30720,7 +30909,7 @@
     },
     "total": {
       "n": 73,
-      "open": 31,
+      "open": 32,
       "net": -74889,
       "drawdown": 129233,
       "last20": -55090,
@@ -30748,7 +30937,7 @@
       },
       "Kontrolna": {
         "n": 49,
-        "open": 20,
+        "open": 21,
         "net": -80053,
         "drawdown": 115583,
         "last20": -59600,
@@ -30768,7 +30957,7 @@
     "s": {
       "cs2": {
         "n": 17,
-        "open": 13,
+        "open": 14,
         "net": 8020,
         "drawdown": 28300,
         "last20": null,
@@ -30851,7 +31040,7 @@
       },
       "Kontrolna · CS2 · Przed meczem": {
         "n": 16,
-        "open": 13,
+        "open": 14,
         "net": -800,
         "drawdown": 28300,
         "last20": null,
@@ -31015,7 +31204,7 @@
       },
       "Kontrolna · CyberClash Season 3 (Playoffs)": {
         "n": 3,
-        "open": 1,
+        "open": 2,
         "net": -3400,
         "drawdown": 10000,
         "last20": null,
@@ -31278,7 +31467,7 @@
       },
       "Kontrolna · 1,50–1,99": {
         "n": 18,
-        "open": 10,
+        "open": 11,
         "net": -37140,
         "drawdown": 65850,
         "last20": null,
@@ -31320,13 +31509,13 @@
     "end": "2026-12-28T11:03:43.419245+01:00",
     "days": [
       48,
-      8,
+      9,
       0
     ],
     "total": {
-      "count": 56,
+      "count": 57,
       "n": 32,
-      "open": 24,
+      "open": 25,
       "void": 0,
       "stake": 340000,
       "net": 5560,
@@ -31385,33 +31574,33 @@
     "reasons": {
       "football": {},
       "nba": {
-        "Kupon zapisany": 235,
-        "Rozbieżność modeli": 70,
+        "Kupon zapisany": 241,
+        "Rozbieżność modeli": 72,
         "Brak kursu na zwycięstwo": 21,
         "Kupon demo": 6
       },
       "cs2": {
         "Zmiana statusu lub terminu": 157,
-        "Kupon zapisany": 89,
+        "Kupon zapisany": 92,
         "Mniej niż 3 aktualne pary kursów": 67,
         "Brak potwierdzonego rynku LIVE": 28,
         "Kupon zapisany · oczekiwanie na wynik": 27,
-        "Kupon demo": 11,
+        "Kupon demo": 12,
         "Rozbieżność wycen": 6,
         "Brak kursów": 3
       },
       "nhl": {
-        "Prognoza · ponad 24 h do startu": 1835,
-        "Kupon zapisany": 313,
-        "Rozbieżność modeli": 29,
+        "Prognoza · ponad 24 h do startu": 1864,
+        "Kupon zapisany": 323,
+        "Rozbieżność modeli": 31,
         "Kupon demo": 10
       },
       "tennis": {
-        "Brak spotkań w skanie": 57
+        "Brak spotkań w skanie": 58
       },
       "dota": {
         "Prognoza · brak kursu LIVE": 24,
-        "Brak spotkań w skanie": 21,
+        "Brak spotkań w skanie": 22,
         "Poniżej progu": 19,
         "Opóźniony odczyt LIVE": 11,
         "Za mało historii · minimum 8": 4
@@ -31530,9 +31719,9 @@
           "brier": null
         },
         "cs2": {
-          "count": 11,
+          "count": 12,
           "n": 5,
-          "open": 6,
+          "open": 7,
           "void": 0,
           "stake": 50000,
           "net": 5700,
@@ -31568,9 +31757,9 @@
           "brier": 0.26947
         },
         "Kontrolna": {
-          "count": 32,
+          "count": 33,
           "n": 19,
-          "open": 13,
+          "open": 14,
           "void": 0,
           "stake": 190000,
           "net": -49600,
@@ -31666,9 +31855,9 @@
           "brier": 0.10459
         },
         "1xBit": {
-          "count": 5,
+          "count": 6,
           "n": 3,
-          "open": 2,
+          "open": 3,
           "void": 0,
           "stake": 30000,
           "net": -1000,
@@ -31704,9 +31893,9 @@
           "brier": 0.25822
         },
         "100 zł": {
-          "count": 51,
+          "count": 52,
           "n": 28,
-          "open": 23,
+          "open": 24,
           "void": 0,
           "stake": 280000,
           "net": -1190,
@@ -31730,9 +31919,9 @@
           "brier": 0.25277
         },
         "50–<60%": {
-          "count": 18,
+          "count": 19,
           "n": 9,
-          "open": 9,
+          "open": 10,
           "void": 0,
           "stake": 95000,
           "net": -31600,
@@ -31768,9 +31957,9 @@
       },
       "phase": {
         "Przed meczem": {
-          "count": 53,
+          "count": 54,
           "n": 29,
-          "open": 24,
+          "open": 25,
           "void": 0,
           "stake": 310000,
           "net": -6350,
@@ -31806,9 +31995,9 @@
           "brier": 0.25822
         },
         "Próba kontrolna": {
-          "count": 32,
+          "count": 33,
           "n": 19,
-          "open": 13,
+          "open": 14,
           "void": 0,
           "stake": 190000,
           "net": -49600,
