@@ -6095,15 +6095,15 @@
       }
     },
     "forward": {
-      "n": 57,
+      "n": 58,
       "base": {
-        "brier": 0.64233,
-        "logLoss": 1.063555,
+        "brier": 0.645938,
+        "logLoss": 1.069057,
         "hits": 26
       },
       "ensemble": {
-        "brier": 0.642122,
-        "logLoss": 1.062224,
+        "brier": 0.645598,
+        "logLoss": 1.06758,
         "hits": 28
       }
     },
@@ -12186,12 +12186,12 @@
       }
     }
   ],
-  "updated": "2026-12-27T14:27:06+01:00",
+  "updated": "2026-12-27T15:05:06+01:00",
   "paused": false,
   "reasons": {
-    "Strategia wstrzymana po 20 próbach": 4,
-    "Prognoza poniżej 40%": 2,
-    "Mniej niż 8 meczów historii": 6
+    "Strategia wstrzymana po 20 próbach": 2,
+    "Prognoza poniżej 55%": 4,
+    "Mniej niż 8 meczów historii": 5
   },
   "events": [
     {
@@ -12362,9 +12362,9 @@
           0.24708818283735298
         ],
         "ensemble": [
-          0.5028204666243864,
-          0.2583573879788756,
-          0.23882214539673802
+          0.5028066346029751,
+          0.2583701660233312,
+          0.23882319937369367
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -12390,7 +12390,7 @@
           3.4,
           4.0
         ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Santa Clara",
@@ -12441,9 +12441,9 @@
             0.2318598712080275
           ],
           "Ensemble": [
-            0.5028204666243864,
-            0.2583573879788756,
-            0.23882214539673802
+            0.5028066346029751,
+            0.2583701660233312,
+            0.23882319937369367
           ],
           "Rynek": [
             0.4851944,
@@ -12486,16 +12486,39 @@
         "home": "Coventry City",
         "away": "Chelsea",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Coventry City – Chelsea",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            5.25,
-            4.2,
-            1.61
+        "eventId": "401878736",
+        "observed": "2026-12-27T15:04:59+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            6.2,
+            93.8
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 5,
+        "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
           "away": "4-2-3-1"
@@ -12503,35 +12526,35 @@
         "lineups": {
           "home": [
             "Carl Rushworth",
-            "Aurèle Amenda",
             "Bobby Thomas",
             "Ethan Pinnock",
+            "Aurèle Amenda",
             "Gustavo Hamer",
+            "Victor Torp",
             "Stephen Mfuni",
             "Milan van Ewijk",
-            "Tatsuhiro Sakamoto",
+            "Sidiki Cherif",
             "Yann Gboho",
-            "Victor Torp",
-            "Sidiki Cherif"
+            "Tatsuhiro Sakamoto"
           ],
           "away": [
             "Emiliano Martínez",
             "Maxence Lacroix",
-            "Malo Gusto",
             "Josh Acheampong",
             "Pep Chavarría",
-            "Moisés Caicedo",
-            "Cole Palmer",
+            "Malo Gusto",
             "Morgan Rogers",
-            "Pedro Neto",
+            "Moisés Caicedo",
             "Jordan Henderson",
-            "João Pedro"
+            "João Pedro",
+            "Pedro Neto",
+            "Cole Palmer"
           ]
         },
         "weather": {
           "city": "Coventry",
-          "temp": 8.1,
-          "wind": 13.0,
+          "temp": 8.5,
+          "wind": 14.0,
           "rain": 0.0
         }
       },
@@ -12539,7 +12562,7 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "action": "skip",
-      "reason": "Prognoza poniżej 40%",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -12625,6 +12648,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.0,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -12653,53 +12683,18 @@
           }
         ],
         "rates": [
-          1.4666666666666668,
-          1.5
+          1.3851851851851853,
+          1.4166666666666665
         ],
-        "over": 0.5693005269253792,
-        "both": 0.5976512642983074,
+        "over": 0.5309876357177482,
+        "both": 0.5678990331433483,
         "score": "1:1",
-        "exact": 0.11324413474374168,
-        "models": {
-          "elo": [
-            0.39139099499295826,
-            0.2589543069479344,
-            0.3496546980591072
-          ],
-          "dc": [
-            0.3613148713517774,
-            0.26263656999233714,
-            0.37604855865588543
-          ],
-          "calibrated": [
-            0.3758681575561426,
-            0.2306117415544167,
-            0.3935201008894408
-          ],
-          "temperature": 0.85,
-          "samples": 80
-        },
-        "poisson": [
-          0.37037440213127654,
-          0.2445175084333383,
-          0.3851080894353845
-        ],
-        "ensemble": [
-          0.3722164869319964,
-          0.25065031650282177,
-          0.37713319656518174
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.5,
-          1.0
-        ]
+        "exact": 0.11910958596505097
       },
       "p": [
-        0.3703744,
-        0.2445175,
-        0.3851081
+        0.3665264,
+        0.2526737,
+        0.3807999
       ],
       "evidence": {
         "support": [],
@@ -12708,14 +12703,10 @@
         ],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          5.25,
-          4.2,
-          1.61
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Coventry City",
@@ -12735,73 +12726,50 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.37998,
-        "reason": "Prognoza poniżej 40%",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 2,
         "p": [
-          0.3703744,
-          0.2445175,
-          0.3851081
+          0.3665264,
+          0.2526737,
+          0.3807999
         ],
         "models": {
           "Poisson": [
-            0.37037440213127654,
-            0.2445175084333383,
-            0.3851080894353845
-          ],
-          "elo": [
-            0.39139099499295826,
-            0.2589543069479344,
-            0.3496546980591072
-          ],
-          "dc": [
-            0.3613148713517774,
-            0.26263656999233714,
-            0.37604855865588543
-          ],
-          "calibrated": [
-            0.3758681575561426,
-            0.2306117415544167,
-            0.3935201008894408
-          ],
-          "Ensemble": [
-            0.3722164869319964,
-            0.25065031650282177,
-            0.37713319656518174
-          ],
-          "Rynek": [
-            0.1814596,
-            0.2268245,
-            0.591716
+            0.36652643873764695,
+            0.25267367211763947,
+            0.3807998891447134
           ],
           "Forma": [
-            0.3155055,
-            0.2419301,
-            0.4425644
+            0.3122773,
+            0.2500397,
+            0.437683
           ],
           "Ustawienie": [
-            0.3703744,
-            0.2445175,
-            0.3851081
+            0.3665264,
+            0.2526737,
+            0.3807999
+          ],
+          "Presja": [
+            0.3665264,
+            0.2526737,
+            0.3807999
           ]
         }
       },
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.3379615780635487,
-        0.24773544427505886,
-        0.41430297766139246
-      ],
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -1.5 p.p.",
+          "Różnica względem progu -16.9 p.p.",
           "Dwa zbliżone typy",
-          "Forma domowa / wyjazdowa: przewaga rywala",
           "Dom i wyjazd · różnica pkt/mecz -0.50"
         ]
       }
@@ -12822,6 +12790,12 @@
             3.65,
             3.45
           ]
+        },
+        "weather": {
+          "city": "Manchester",
+          "temp": 8.1,
+          "wind": 13.3,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -12974,9 +12948,9 @@
           0.4075953603173189
         ],
         "ensemble": [
-          0.3436821084341024,
-          0.24935014282799667,
-          0.4069677487379009
+          0.3436791439651642,
+          0.2493582009462945,
+          0.4069626550885413
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -13004,7 +12978,7 @@
           3.65,
           3.45
         ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Manchester United",
@@ -13055,9 +13029,9 @@
             0.4206270344106098
           ],
           "Ensemble": [
-            0.3436821084341024,
-            0.24935014282799667,
-            0.4069677487379009
+            0.3436791439651642,
+            0.2493582009462945,
+            0.4069626550885413
           ],
           "Rynek": [
             0.4638549,
@@ -13075,8 +13049,7 @@
       "stake": 10000,
       "coverage": {
         "missing": [
-          "składy",
-          "pogoda"
+          "składy"
         ],
         "n": 4
       },
@@ -13092,8 +13065,7 @@
         ],
         "risks": [
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
-          "Brak pogody"
+          "Brak potwierdzonych składów"
         ]
       }
     },
@@ -13265,9 +13237,9 @@
           0.4755637898161149
         ],
         "ensemble": [
-          0.26037853536007205,
-          0.24213858367390145,
-          0.49748288096602644
+          0.2603763492234973,
+          0.24214691937733338,
+          0.4974767313991693
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -13296,7 +13268,7 @@
           4.9,
           1.39
         ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Crystal Palace",
@@ -13347,9 +13319,9 @@
             0.5016248194662134
           ],
           "Ensemble": [
-            0.26037853536007205,
-            0.24213858367390145,
-            0.49748288096602644
+            0.2603763492234973,
+            0.24214691937733338,
+            0.4974767313991693
           ],
           "Rynek": [
             0.1192172,
@@ -13389,160 +13361,6 @@
       }
     },
     {
-      "name": "Heart of Midlothian – Hibernian",
-      "league": "sc.1",
-      "ctx": {
-        "home": "Heart of Midlothian",
-        "away": "Hibernian",
-        "start": "13:00",
-        "state": "in",
-        "teams": "Heart of Midlothian – Hibernian",
-        "eventId": "401878299",
-        "observed": "2026-12-27T14:26:59+01:00",
-        "stats": {
-          "shots": [
-            12.0,
-            7.0
-          ],
-          "target": [
-            4.0,
-            1.0
-          ],
-          "possession": [
-            57.1,
-            42.9
-          ],
-          "corners": [
-            5.0,
-            4.0
-          ],
-          "fouls": [
-            13.0,
-            11.0
-          ]
-        },
-        "phase": "STATUS_IN_PROGRESS",
-        "score": [
-          0,
-          0
-        ],
-        "minute": 66,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Beau Reus",
-            "Jamie McCart",
-            "Malachi Walcott",
-            "Christian Borchgrevink",
-            "Jordi Altena",
-            "Cláudio Braga",
-            "Tómas Magnússon",
-            "Laurent Mendy",
-            "Pierre Landry Kabore",
-            "Joshua McPake",
-            "Sabah Kerjota"
-          ],
-          "away": [
-            "Raphael Sallinger",
-            "Jordan Obita",
-            "Marko Ivezic",
-            "Adam Major",
-            "Josh Mulligan",
-            "Jamie McGrath",
-            "Joe Newell",
-            "Miguel Chaiwa",
-            "Owen Elding",
-            "Martin Boyle",
-            "Callum Wright"
-          ]
-        },
-        "weather": {
-          "city": "Edinburgh",
-          "temp": 8.7,
-          "wind": 29.9,
-          "rain": 0.03
-        }
-      },
-      "prices": {},
-      "home": "Heart of Midlothian",
-      "away": "Hibernian",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 7,
-                "ga": 9
-              },
-              {
-                "n": 10,
-                "points": 11,
-                "gf": 14,
-                "ga": 18
-              },
-              {
-                "n": 18,
-                "points": 18,
-                "gf": 22,
-                "ga": 30
-              },
-              {
-                "n": 18,
-                "points": 18,
-                "gf": 22,
-                "ga": 30
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 13,
-              "gf": 12,
-              "ga": 10
-            },
-            "gap": 8,
-            "load": 1,
-            "opposition": 1.4,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.264,
-        "against": false,
-        "direction": 0,
-        "red": null,
-        "recent": false
-      },
-      "metrics": {},
-      "threshold": 0.55,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "kurs",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": []
-      }
-    },
-    {
       "name": "Anderlecht – Sint-Truidense",
       "league": "be.1",
       "ctx": {
@@ -13552,35 +13370,35 @@
         "state": "in",
         "teams": "Anderlecht – Sint-Truidense",
         "eventId": "401878901",
-        "observed": "2026-12-27T14:26:59+01:00",
+        "observed": "2026-12-27T15:04:59+01:00",
         "stats": {
           "shots": [
-            9.0,
-            7.0
+            13.0,
+            13.0
           ],
           "target": [
-            6.0,
+            7.0,
             2.0
           ],
           "possession": [
-            50.5,
-            49.5
+            54.1,
+            45.9
           ],
           "corners": [
-            2.0,
-            2.0
+            4.0,
+            3.0
           ],
           "fouls": [
-            4.0,
-            7.0
+            6.0,
+            10.0
           ]
         },
-        "phase": "STATUS_HALFTIME",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           2,
           1
         ],
-        "minute": 45,
+        "minute": 74,
         "summaryState": "missing",
         "shape": {
           "home": "4-4-2",
@@ -13616,7 +13434,7 @@
         },
         "weather": {
           "city": "Brussels",
-          "temp": 8.8,
+          "temp": 8.7,
           "wind": 13.7,
           "rain": 0.0
         }
@@ -13675,7 +13493,7 @@
         ]
       },
       "pressure": {
-        "index": 0.219,
+        "index": 0.233,
         "against": false,
         "direction": 0,
         "red": null,
@@ -13948,16 +13766,39 @@
         "home": "Arezzo",
         "away": "Vicenza",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Arezzo – Vicenza",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.2,
-            3.1,
-            3.6
+        "eventId": "401899479",
+        "observed": "2026-12-27T15:04:59+01:00",
+        "stats": {
+          "shots": [
+            3.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            40.0,
+            60.0
+          ],
+          "corners": [
+            2.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 3,
+        "summaryState": "missing",
         "shape": {
           "home": "3-5-2",
           "away": "3-5-2"
@@ -13979,13 +13820,13 @@
           "away": [
             "Riccardo Gagno",
             "Niccolò Brighenti",
-            "Andrea Papetti",
             "Riccardo Marchizza",
+            "Andrea Papetti",
             "Loris Zonta",
             "Alessandro Pietrelli",
+            "Alessandro Bellemo",
             "Tommaso Corazza",
             "Lorenzo Caferri",
-            "Alessandro Bellemo",
             "Nicola Rauti",
             "Gabriele Moncini"
           ]
@@ -13995,7 +13836,7 @@
       "home": "Arezzo",
       "away": "Vicenza",
       "action": "held",
-      "reason": "Kupon demo",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -14081,6 +13922,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.17,
+        "against": false,
+        "direction": 0,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -14109,69 +13957,31 @@
           }
         ],
         "rates": [
-          1.466666666666667,
-          0.9900000000000001
+          1.417777777777778,
+          0.9570000000000001
         ],
-        "over": 0.44502403002233754,
-        "both": 0.4834503360266362,
+        "over": 0.42368787575024547,
+        "both": 0.46674011559476447,
         "score": "1:0",
-        "exact": 0.12572297364534568,
-        "models": {
-          "elo": [
-            0.5104055471199166,
-            0.24654758287802966,
-            0.24304687000205366
-          ],
-          "dc": [
-            0.4716867950627043,
-            0.2832722613358443,
-            0.24504094360145146
-          ],
-          "calibrated": [
-            0.48164405457541565,
-            0.2633577423104216,
-            0.2549982031141628
-          ],
-          "temperature": 1.0,
-          "samples": 100
-        },
-        "poisson": [
-          0.48164405457541554,
-          0.2633577423104215,
-          0.25499820311416277
-        ],
-        "ensemble": [
-          0.49771885023072626,
-          0.2593762542093027,
-          0.24290489555997105
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.12,
-          0.88
-        ]
+        "exact": 0.13190318437635232
       },
       "p": [
-        0.4816441,
-        0.2633577,
-        0.2549982
+        0.476649,
+        0.269118,
+        0.254233
       ],
       "evidence": {
         "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.60"
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Presja w grze +0.17"
         ],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          2.2,
-          3.1,
-          3.6
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Arezzo",
@@ -14191,55 +14001,35 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.05962,
-        "reason": "Kupon demo",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.4816441,
-          0.2633577,
-          0.2549982
+          0.476649,
+          0.269118,
+          0.254233
         ],
         "models": {
           "Poisson": [
-            0.48164405457541554,
-            0.2633577423104215,
-            0.25499820311416277
-          ],
-          "elo": [
-            0.5104055471199166,
-            0.24654758287802966,
-            0.24304687000205366
-          ],
-          "dc": [
-            0.4716867950627043,
-            0.2832722613358443,
-            0.24504094360145146
-          ],
-          "calibrated": [
-            0.48164405457541565,
-            0.2633577423104216,
-            0.2549982031141628
-          ],
-          "Ensemble": [
-            0.49771885023072626,
-            0.2593762542093027,
-            0.24290489555997105
-          ],
-          "Rynek": [
-            0.430888,
-            0.3057915,
-            0.2633205
+            0.4766490377650016,
+            0.26911799211692455,
+            0.2542329701180733
           ],
           "Forma": [
-            0.5562964,
-            0.2479704,
-            0.1957332
+            0.5510413,
+            0.2536307,
+            0.195328
           ],
           "Ustawienie": [
-            0.4816441,
-            0.2633577,
-            0.2549982
+            0.476649,
+            0.269118,
+            0.254233
+          ],
+          "Presja": [
+            0.4967463,
+            0.2656153,
+            0.2376384
           ]
         }
       },
@@ -14247,21 +14037,19 @@
       "stake": 15000,
       "coverage": {
         "missing": [
-          "pogoda"
+          "kurs",
+          "pogoda",
+          "dynamika"
         ],
-        "n": 4
+        "n": 6
       },
-      "shadow094": [
-        0.5094043327206746,
-        0.267177236007038,
-        0.22341843127228736
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +8.2 p.p.",
-          "Forma z 5 meczów · różnica pkt/mecz +1.60"
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Presja w grze +0.17"
         ],
         "risks": [
+          "Różnica względem progu -7.3 p.p.",
           "Brak pogody"
         ]
       }
@@ -14273,52 +14061,75 @@
         "home": "Catanzaro",
         "away": "Empoli",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Catanzaro – Empoli",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.77,
-            3.8,
-            4.3
+        "eventId": "401899477",
+        "observed": "2026-12-27T15:05:00+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            64.1,
+            35.9
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            1.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 3,
+        "summaryState": "missing",
         "shape": {
           "home": "3-5-2",
-          "away": "3-5-2"
+          "away": "4-2-3-1"
         },
         "lineups": {
           "home": [
             "Mirko Pigliacelli",
             "Matias Antonini Lui",
-            "Ruggero Frosinini",
             "Marco Imperiale",
-            "Emile Dorval",
-            "Jacopo Petriccione",
-            "Nicola Mosti",
+            "Ruggero Frosinini",
             "Federico Di Francesco",
+            "Nicola Mosti",
+            "Jacopo Petriccione",
+            "Emile Dorval",
             "Antonio Candela",
-            "Emanuele Pecorino",
-            "Pietro Iemmello"
+            "Pietro Iemmello",
+            "Emanuele Pecorino"
           ],
           "away": [
             "Samuele Perisan",
-            "Dawid Bembnista",
             "Simone Romagnoli",
+            "Dawid Bembnista",
             "Niccolò Corrado",
             "Karim Zedadka",
-            "Luca Belardinelli",
-            "Gerard Yepes",
-            "Lapo Deli",
             "Edoardo Saporiti",
+            "Gerard Yepes",
+            "Luca Belardinelli",
             "Steven Shpendi",
-            "Filippo Distefano"
+            "Filippo Distefano",
+            "Lapo Deli"
           ]
         },
         "weather": {
           "city": "Catanzaro",
-          "temp": 13.6,
-          "wind": 24.9,
+          "temp": 13.0,
+          "wind": 23.8,
           "rain": 0.0
         }
       },
@@ -14326,7 +14137,7 @@
       "home": "Catanzaro",
       "away": "Empoli",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -14412,6 +14223,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.0,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -14440,53 +14258,18 @@
           }
         ],
         "rates": [
-          1.7600000000000002,
-          1.0499999999999998
+          1.7013333333333336,
+          1.015
         ],
-        "over": 0.5329266587703463,
-        "both": 0.5382223794581673,
+        "over": 0.5103680811448766,
+        "both": 0.5212742003927346,
         "score": "1:1",
-        "exact": 0.11125882594110631,
-        "models": {
-          "elo": [
-            0.4941191148398049,
-            0.24926281089709557,
-            0.2566180742630995
-          ],
-          "dc": [
-            0.5312384773463648,
-            0.2525352218999015,
-            0.21622630075373367
-          ],
-          "calibrated": [
-            0.5401391834216532,
-            0.23473380974932453,
-            0.22512700682902217
-          ],
-          "temperature": 1.0,
-          "samples": 100
-        },
-        "poisson": [
-          0.5401391834216533,
-          0.2347338097493246,
-          0.22512700682902223
-        ],
-        "ensemble": [
-          0.5316180764083962,
-          0.2402229347353106,
-          0.2281589888562932
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.75,
-          0.75
-        ]
+        "exact": 0.11417391036990676
       },
       "p": [
-        0.5401392,
-        0.2347338,
-        0.225127
+        0.5346301,
+        0.2401333,
+        0.2252366
       ],
       "evidence": {
         "support": [
@@ -14496,14 +14279,10 @@
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          1.77,
-          3.8,
-          4.3
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Catanzaro",
@@ -14515,7 +14294,7 @@
           },
           {
             "team": "Empoli",
-            "shape": "3-5-2",
+            "shape": "4-2-3-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -14523,75 +14302,53 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.04395,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.5401392,
-          0.2347338,
-          0.225127
+          0.5346301,
+          0.2401333,
+          0.2252366
         ],
         "models": {
           "Poisson": [
-            0.5401391834216533,
-            0.2347338097493246,
-            0.22512700682902223
-          ],
-          "elo": [
-            0.4941191148398049,
-            0.24926281089709557,
-            0.2566180742630995
-          ],
-          "dc": [
-            0.5312384773463648,
-            0.2525352218999015,
-            0.21622630075373367
-          ],
-          "calibrated": [
-            0.5401391834216532,
-            0.23473380974932453,
-            0.22512700682902217
-          ],
-          "Ensemble": [
-            0.5316180764083962,
-            0.2402229347353106,
-            0.2281589888562932
-          ],
-          "Rynek": [
-            0.5326466,
-            0.2481012,
-            0.2192522
+            0.5346301287908748,
+            0.24013326532097673,
+            0.2252366058881478
           ],
           "Forma": [
-            0.5745773,
-            0.2271839,
-            0.1982388
+            0.5690231,
+            0.2325348,
+            0.1984421
           ],
           "Ustawienie": [
-            0.5401392,
-            0.2347338,
-            0.225127
+            0.5493148,
+            0.2370546,
+            0.2136305
+          ],
+          "Presja": [
+            0.5346301,
+            0.2401333,
+            0.2252366
           ]
         }
       },
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.5939919929547696,
-        0.22426270758512024,
-        0.18174529946011017
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +14.0 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +0.60",
           "Dom i wyjazd · różnica pkt/mecz +1.08"
         ],
-        "risks": []
+        "risks": [
+          "Różnica względem progu -1.5 p.p."
+        ]
       }
     },
     {
@@ -14601,18 +14358,41 @@
         "home": "Cremonese",
         "away": "Ascoli",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Cremonese – Ascoli",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.87,
-            3.65,
-            4.0
+        "eventId": "401899475",
+        "observed": "2026-12-27T15:05:01+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            0.0,
+            100.0
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 3,
+        "summaryState": "missing",
         "shape": {
-          "home": "4-2-3-1",
+          "home": "4-4-2",
           "away": "4-2-3-1"
         },
         "lineups": {
@@ -14622,12 +14402,12 @@
             "Matteo Bianchetti",
             "Giuseppe Pezzella",
             "Federico Baschirotto",
-            "Federico Bonazzoli",
             "Simone Pontisso",
             "Tommaso Berti",
-            "Manuel De Luca",
             "Adrian Lickunas",
-            "Adin Licina"
+            "Adin Licina",
+            "Manuel De Luca",
+            "Federico Bonazzoli"
           ],
           "away": [
             "Samuele Vitale",
@@ -14645,8 +14425,8 @@
         },
         "weather": {
           "city": "Cremona",
-          "temp": 4.0,
-          "wind": 3.4,
+          "temp": 3.8,
+          "wind": 3.3,
           "rain": 0.0
         }
       },
@@ -14654,7 +14434,7 @@
       "home": "Cremonese",
       "away": "Ascoli",
       "action": "held",
-      "reason": "Kupon demo",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -14740,6 +14520,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.0,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -14768,71 +14555,32 @@
           }
         ],
         "rates": [
-          1.6500000000000001,
-          1.11
+          1.5950000000000002,
+          1.0730000000000002
         ],
-        "over": 0.5209572636395509,
-        "both": 0.541682898663697,
+        "over": 0.49850442260816596,
+        "both": 0.5245013059918563,
         "score": "1:1",
-        "exact": 0.11591887375068197,
-        "models": {
-          "elo": [
-            0.4182085743836951,
-            0.2577058839961998,
-            0.3240855416201051
-          ],
-          "dc": [
-            0.49029024557304185,
-            0.26296679836231684,
-            0.2467429560646413
-          ],
-          "calibrated": [
-            0.4995637554730964,
-            0.2444197785622077,
-            0.25601646596469585
-          ],
-          "temperature": 1.0,
-          "samples": 100
-        },
-        "poisson": [
-          0.49956375547309617,
-          0.2444197785622076,
-          0.25601646596469574
-        ],
-        "ensemble": [
-          0.4717786594150967,
-          0.25221491562779885,
-          0.27600642495710437
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.12,
-          1.25
-        ]
+        "exact": 0.11875796078621617
       },
       "p": [
-        0.4995638,
-        0.2444198,
-        0.2560165
+        0.4946849,
+        0.2497305,
+        0.2555845
       ],
       "evidence": {
         "support": [],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          1.87,
-          3.65,
-          4.0
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Cremonese",
-            "shape": "4-2-3-1",
+            "shape": "4-4-2",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -14848,74 +14596,52 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.06582,
-        "reason": "Kupon demo",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.4995638,
-          0.2444198,
-          0.2560165
+          0.4946849,
+          0.2497305,
+          0.2555845
         ],
         "models": {
           "Poisson": [
-            0.49956375547309617,
-            0.2444197785622076,
-            0.25601646596469574
-          ],
-          "elo": [
-            0.4182085743836951,
-            0.2577058839961998,
-            0.3240855416201051
-          ],
-          "dc": [
-            0.49029024557304185,
-            0.26296679836231684,
-            0.2467429560646413
-          ],
-          "calibrated": [
-            0.4995637554730964,
-            0.2444197785622077,
-            0.25601646596469585
-          ],
-          "Ensemble": [
-            0.4717786594150967,
-            0.25221491562779885,
-            0.27600642495710437
-          ],
-          "Rynek": [
-            0.5050942,
-            0.2587743,
-            0.2361315
+            0.49468492998005903,
+            0.24973053656861346,
+            0.2555845334513269
           ],
           "Forma": [
-            0.5066944,
-            0.2432671,
-            0.2500384
+            0.5017884,
+            0.2485739,
+            0.2496377
           ],
           "Ustawienie": [
-            0.4995638,
-            0.2444198,
-            0.2560165
+            0.5096914,
+            0.2472171,
+            0.2430914
+          ],
+          "Presja": [
+            0.4946849,
+            0.2497305,
+            0.2555845
           ]
         }
       },
       "ticketAt": "2026-12-27T09:33:58+01:00",
       "stake": 15000,
       "coverage": {
-        "missing": [],
-        "n": 4
-      },
-      "shadow094": [
-        0.5279165007462806,
-        0.24761313898490853,
-        0.22447036026881093
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +10.0 p.p."
+        "missing": [
+          "kurs",
+          "dynamika"
         ],
-        "risks": []
+        "n": 6
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -5.5 p.p."
+        ]
       }
     },
     {
@@ -14925,16 +14651,39 @@
         "home": "Mantova",
         "away": "Padova",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Mantova – Padova",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.43,
-            4.7,
-            7.0
+        "eventId": "401899474",
+        "observed": "2026-12-27T15:05:02+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            16.7,
+            83.3
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 3,
+        "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
           "away": "3-5-2"
@@ -14972,7 +14721,7 @@
       "home": "Mantova",
       "away": "Padova",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -15058,6 +14807,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.0,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -15086,53 +14842,18 @@
           }
         ],
         "rates": [
-          1.5766666666666667,
-          1.08
+          1.5241111111111112,
+          1.044
         ],
-        "over": 0.49570147268745396,
-        "both": 0.5239234184280561,
+        "over": 0.4735357651620014,
+        "both": 0.5068219782810255,
         "score": "1:1",
-        "exact": 0.11950552053944616,
-        "models": {
-          "elo": [
-            0.5334028420966127,
-            0.24218559854813432,
-            0.224411559355253
-          ],
-          "dc": [
-            0.47887858603036226,
-            0.27040450043910597,
-            0.2507169135305317
-          ],
-          "calibrated": [
-            0.488439027673518,
-            0.2512836171527946,
-            0.26027735517368744
-          ],
-          "temperature": 1.0,
-          "samples": 100
-        },
-        "poisson": [
-          0.4884390276735178,
-          0.2512836171527945,
-          0.26027735517368733
-        ],
-        "ensemble": [
-          0.5110793310283147,
-          0.2502278431350592,
-          0.23869282583662607
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.25,
-          0.62
-        ]
+        "exact": 0.12201146545923201
       },
       "p": [
-        0.488439,
-        0.2512836,
-        0.2602774
+        0.4836195,
+        0.2567181,
+        0.2596625
       ],
       "evidence": {
         "support": [
@@ -15142,14 +14863,10 @@
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          1.43,
-          4.7,
-          7.0
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Mantova",
@@ -15169,77 +14886,53 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.30153,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.488439,
-          0.2512836,
-          0.2602774
+          0.4836195,
+          0.2567181,
+          0.2596625
         ],
         "models": {
           "Poisson": [
-            0.4884390276735178,
-            0.2512836171527945,
-            0.26027735517368733
-          ],
-          "elo": [
-            0.5334028420966127,
-            0.24218559854813432,
-            0.224411559355253
-          ],
-          "dc": [
-            0.47887858603036226,
-            0.27040450043910597,
-            0.2507169135305317
-          ],
-          "calibrated": [
-            0.488439027673518,
-            0.2512836171527946,
-            0.26027735517368744
-          ],
-          "Ensemble": [
-            0.5110793310283147,
-            0.2502278431350592,
-            0.23869282583662607
-          ],
-          "Rynek": [
-            0.6628921,
-            0.2016885,
-            0.1354194
+            0.4836194600976977,
+            0.25671806130088426,
+            0.25966247860141817
           ],
           "Forma": [
-            0.573477,
-            0.2341087,
-            0.1924143
+            0.5684153,
+            0.2394231,
+            0.1921616
           ],
           "Ustawienie": [
-            0.4733244,
-            0.2534455,
-            0.2732301
+            0.4685766,
+            0.2588839,
+            0.2725396
+          ],
+          "Presja": [
+            0.4836195,
+            0.2567181,
+            0.2596625
           ]
         }
       },
       "coverage": {
         "missing": [
-          "pogoda"
+          "kurs",
+          "pogoda",
+          "dynamika"
         ],
-        "n": 4
+        "n": 6
       },
-      "shadow094": [
-        0.5164239634857072,
-        0.2547039120963072,
-        0.2288721244179855
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +8.8 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +1.40",
           "Dom i wyjazd · różnica pkt/mecz +0.56"
         ],
         "risks": [
+          "Różnica względem progu -6.6 p.p.",
           "Brak pogody"
         ]
       }
@@ -15251,16 +14944,39 @@
         "home": "Sudtirol",
         "away": "Carrarese",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Sudtirol – Carrarese",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.25,
-            2.85,
-            2.5
+        "eventId": "401899471",
+        "observed": "2026-12-27T15:05:02+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            1.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            55.0,
+            45.0
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            0.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 3,
+        "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
           "away": "3-5-2"
@@ -15281,13 +14997,13 @@
           ],
           "away": [
             "Semuel Pizzignacco",
-            "Fabio Ruggeri",
-            "Filippo Reale",
             "Filippo Oliana",
+            "Filippo Reale",
+            "Fabio Ruggeri",
             "Nicholas Schiavi",
             "Gabriele Parlanti",
-            "Jonas Rouhi",
             "Matthias Braunöder",
+            "Jonas Rouhi",
             "Niccolò Belloni",
             "Tommaso Rubino",
             "Fabio Abiuso"
@@ -15298,7 +15014,7 @@
       "home": "Sudtirol",
       "away": "Carrarese",
       "action": "skip",
-      "reason": "Prognoza poniżej 40%",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -15384,6 +15100,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": -0.057,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -15412,67 +15135,28 @@
           }
         ],
         "rates": [
-          1.1366666666666667,
-          1.14
+          1.0987777777777779,
+          1.1019999999999999
         ],
-        "over": 0.397764320734322,
-        "both": 0.4619198371619157,
+        "over": 0.3774947987889343,
+        "both": 0.4452328299436892,
         "score": "1:1",
-        "exact": 0.1329824117970023,
-        "models": {
-          "elo": [
-            0.445877298751258,
-            0.2554490023694252,
-            0.2986736988793167
-          ],
-          "dc": [
-            0.34582465723362965,
-            0.3066968105559732,
-            0.34747853221039704
-          ],
-          "calibrated": [
-            0.35646325017738983,
-            0.28541962466845283,
-            0.3581171251541572
-          ],
-          "temperature": 1.0,
-          "samples": 100
-        },
-        "poisson": [
-          0.3564632501773898,
-          0.2854196246684528,
-          0.35811712515415717
-        ],
-        "ensemble": [
-          0.38459011720489833,
-          0.2764623217037161,
-          0.33894756109138546
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.62,
-          1.38
-        ]
+        "exact": 0.13406203798983332
       },
       "p": [
-        0.3564633,
-        0.2854196,
-        0.3581171
+        0.3535615,
+        0.2912552,
+        0.3551833
       ],
       "evidence": {
         "support": [],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          3.25,
-          2.85,
-          2.5
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Sudtirol",
@@ -15492,73 +15176,50 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.10471,
-        "reason": "Prognoza poniżej 40%",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 2,
         "p": [
-          0.3564633,
-          0.2854196,
-          0.3581171
+          0.3535615,
+          0.2912552,
+          0.3551833
         ],
         "models": {
           "Poisson": [
-            0.3564632501773898,
-            0.2854196246684528,
-            0.35811712515415717
-          ],
-          "elo": [
-            0.445877298751258,
-            0.2554490023694252,
-            0.2986736988793167
-          ],
-          "dc": [
-            0.34582465723362965,
-            0.3066968105559732,
-            0.34747853221039704
-          ],
-          "calibrated": [
-            0.35646325017738983,
-            0.28541962466845283,
-            0.3581171251541572
-          ],
-          "Ensemble": [
-            0.38459011720489833,
-            0.2764623217037161,
-            0.33894756109138546
-          ],
-          "Rynek": [
-            0.290668,
-            0.3314635,
-            0.3778684
+            0.3535614653982837,
+            0.291255228554278,
+            0.35518330604743803
           ],
           "Forma": [
-            0.3410344,
-            0.2852062,
-            0.3737594
+            0.3382605,
+            0.2910395,
+            0.3707
           ],
           "Ustawienie": [
-            0.3422678,
-            0.2852377,
-            0.3724945
+            0.3394836,
+            0.2910713,
+            0.3694451
+          ],
+          "Presja": [
+            0.3471198,
+            0.2912123,
+            0.361668
           ]
         }
       },
       "coverage": {
         "missing": [
-          "pogoda"
+          "kurs",
+          "pogoda",
+          "dynamika"
         ],
-        "n": 4
+        "n": 6
       },
-      "shadow094": [
-        0.3235892526817405,
-        0.28999352076536355,
-        0.386417226552896
-      ],
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -4.2 p.p.",
+          "Różnica względem progu -19.5 p.p.",
           "Dwa zbliżone typy",
           "Brak pogody"
         ]
@@ -15571,60 +15232,83 @@
         "home": "Virtus Entella",
         "away": "Benevento",
         "start": "15:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Virtus Entella – Benevento",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.0,
-            3.05,
-            2.5
+        "eventId": "401899470",
+        "observed": "2026-12-27T15:05:03+01:00",
+        "stats": {
+          "shots": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            8.7,
+            91.3
+          ],
+          "corners": [
+            0.0,
+            0.0
+          ],
+          "fouls": [
+            0.0,
+            1.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 3,
+        "summaryState": "missing",
         "shape": {
           "home": "3-5-2",
-          "away": "4-1-4-1"
+          "away": "4-2-3-1"
         },
         "lineups": {
           "home": [
             "Edoardo Torrielli",
             "Andrea Tiritiello",
-            "Luca Parodi",
             "Ivan Marconi",
-            "Francesco Mezzoni",
+            "Luca Parodi",
+            "Andrea Franzoni",
             "Tommaso Annoni",
             "Niccolò Squizzato",
-            "Andrea Franzoni",
             "Stefano Di Mario",
+            "Francesco Mezzoni",
             "Bernat Guiu",
             "Luigi Cuppone"
           ],
           "away": [
             "Gianmarco Vannucchi",
+            "Pietro Saio",
             "Luca Caldirola",
             "Leonardo Sernicola",
             "Raffaele Romano",
-            "Pietro Saio",
             "David Okereke",
-            "Pier Luigi Simonetti",
             "Christian Kouan",
-            "Luigi Cherubini",
             "Antonio Prisco",
-            "Francesco Salvemini"
+            "Francesco Salvemini",
+            "Pier Luigi Simonetti",
+            "Luigi Cherubini"
           ]
         },
         "weather": {
           "city": "Chiavari",
-          "temp": 13.6,
-          "wind": 1.1,
+          "temp": 13.7,
+          "wind": 1.8,
           "rain": 0.0
         }
       },
       "prices": {},
       "home": "Virtus Entella",
       "away": "Benevento",
-      "action": "demo",
-      "reason": "Kupon demo",
+      "action": "held",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -15710,6 +15394,13 @@
           0
         ]
       },
+      "pressure": {
+        "index": 0.0,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -15738,53 +15429,18 @@
           }
         ],
         "rates": [
-          1.1733333333333333,
-          1.4400000000000002
+          1.1342222222222222,
+          1.3920000000000001
         ],
-        "over": 0.4849125130983698,
-        "both": 0.5270279708656278,
+        "over": 0.46289544196283006,
+        "both": 0.5097106581058334,
         "score": "1:1",
-        "exact": 0.12383050806953913,
-        "models": {
-          "elo": [
-            0.3516141380816669,
-            0.2590096354659986,
-            0.3893762264523346
-          ],
-          "dc": [
-            0.29776711497564284,
-            0.28016924807083504,
-            0.42206363695352206
-          ],
-          "calibrated": [
-            0.307673555621206,
-            0.2603563667797088,
-            0.43197007759908523
-          ],
-          "temperature": 1.0,
-          "samples": 100
-        },
-        "poisson": [
-          0.3076735556212059,
-          0.2603563667797087,
-          0.43197007759908507
-        ],
-        "ensemble": [
-          0.31262564788516384,
-          0.25795931877492856,
-          0.42941503333990766
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          0.88,
-          0.88
-        ]
+        "exact": 0.12624465971053814
       },
       "p": [
-        0.3076736,
-        0.2603564,
-        0.4319701
+        0.3061726,
+        0.2656961,
+        0.4281313
       ],
       "evidence": {
         "support": [
@@ -15793,14 +15449,10 @@
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          3.0,
-          3.05,
-          2.5
-        ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "odds": null,
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Virtus Entella",
@@ -15812,7 +15464,7 @@
           },
           {
             "team": "Benevento",
-            "shape": "4-1-4-1",
+            "shape": "4-2-3-1",
             "reports": [],
             "changed": null,
             "missing": [],
@@ -15820,75 +15472,54 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.07993,
-        "reason": "Kupon demo",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 2,
         "p": [
-          0.3076736,
-          0.2603564,
-          0.4319701
+          0.3061726,
+          0.2656961,
+          0.4281313
         ],
         "models": {
           "Poisson": [
-            0.3076735556212059,
-            0.2603563667797087,
-            0.43197007759908507
-          ],
-          "elo": [
-            0.3516141380816669,
-            0.2590096354659986,
-            0.3893762264523346
-          ],
-          "dc": [
-            0.29776711497564284,
-            0.28016924807083504,
-            0.42206363695352206
-          ],
-          "calibrated": [
-            0.307673555621206,
-            0.2603563667797088,
-            0.43197007759908523
-          ],
-          "Ensemble": [
-            0.31262564788516384,
-            0.25795931877492856,
-            0.42941503333990766
-          ],
-          "Rynek": [
-            0.3141092,
-            0.3089598,
-            0.376931
+            0.3061725558182974,
+            0.2656961451110935,
+            0.42813129907060893
           ],
           "Forma": [
-            0.236371,
-            0.2490652,
-            0.5145638
+            0.2353632,
+            0.2543305,
+            0.5103063
           ],
           "Ustawienie": [
-            0.3216392,
-            0.2615021,
-            0.4168587
+            0.3200414,
+            0.2668415,
+            0.4131172
+          ],
+          "Presja": [
+            0.3061726,
+            0.2656961,
+            0.4281313
           ]
         }
       },
       "ticketAt": "2026-12-27T14:27:06+01:00",
       "stake": 15000,
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.24949300629742724,
-        0.24119788749836057,
-        0.5093091062042121
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +3.2 p.p.",
           "Forma z 5 meczów · różnica pkt/mecz +1.20"
         ],
-        "risks": []
+        "risks": [
+          "Różnica względem progu -12.2 p.p."
+        ]
       }
     },
     {
@@ -16059,9 +15690,9 @@
           0.2568571289858004
         ],
         "ensemble": [
-          0.46286363416455983,
-          0.26122364607454607,
-          0.27591271976089404
+          0.46284977709849523,
+          0.2612363997475538,
+          0.27591382315395097
         ],
         "blendVersion": "1.0",
         "blendActive": false,
@@ -16089,7 +15720,7 @@
           3.35,
           2.2
         ],
-        "quoted": "2026-12-27T14:27:06+01:00",
+        "quoted": "2026-12-27T15:05:06+01:00",
         "players": [
           {
             "team": "Cesena",
@@ -16140,9 +15771,9 @@
             0.2568571289858005
           ],
           "Ensemble": [
-            0.46286363416455983,
-            0.26122364607454607,
-            0.27591271976089404
+            0.46284977709849523,
+            0.2612363997475538,
+            0.27591382315395097
           ],
           "Rynek": [
             0.2900718,
@@ -16288,33 +15919,33 @@
     }
   ],
   "leagues": [
+    "fr.1",
     "it.1",
     "de.1",
     "es.1",
-    "fr.1",
-    "de.2",
-    "fr.2",
     "es.2",
     "nl.1",
-    "en.4",
+    "de.2",
+    "fr.2",
     "en.3",
+    "en.4",
     "en.2",
     "gr.1",
     "tr.1",
     "sc.2",
-    "sc.3",
     "sc.4",
+    "sc.3",
     "at.1",
-    "dk.1",
     "ch.1",
     "us.1",
+    "dk.1",
     "br.1",
-    "ar.1",
     "mx.1",
+    "ar.1",
     "pt.1",
+    "sc.1",
     "en.1",
     "en.5",
-    "sc.1",
     "be.1",
     "it.2"
   ],
@@ -16327,7 +15958,7 @@
       "held": 75000,
       "free": 890910
     },
-    "samples": 136,
+    "samples": 143,
     "finished": 124,
     "trials": 46,
     "stats": {
@@ -17038,7 +16669,7 @@
       "Prognoza poniżej 40%": 2,
       "Strategia wstrzymana po 20 próbach": 6,
       "Kupon demo": 6,
-      "Prognoza poniżej 55%": 1
+      "Prognoza poniżej 55%": 8
     },
     "segments": [
       {
@@ -17420,12 +17051,12 @@
       }
     },
     "quality": {
-      "total": 17,
+      "total": 16,
       "składy": 8,
-      "pogoda": 11,
-      "prognoza": 6,
-      "kurs": 2,
-      "dynamika": 2
+      "pogoda": 10,
+      "kurs": 8,
+      "dynamika": 8,
+      "prognoza": 5
     },
     "history": [
       {
@@ -17970,9 +17601,9 @@
     }
   },
   "memory": {
-    "decisions": 293,
-    "live": 6,
-    "skipped": 196,
+    "decisions": 305,
+    "live": 14,
+    "skipped": 203,
     "day": "2026-12-27"
   },
   "review": {
@@ -21501,7 +21132,7 @@
         ]
       ]
     },
-    "updated": "2026-12-27T14:27:07+01:00",
+    "updated": "2026-12-27T15:05:07+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -24983,7 +24614,7 @@
           1.08475,
           8.4
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25087,7 +24718,7 @@
           1.19569,
           4.89
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25178,7 +24809,7 @@
           1.25445,
           4.1
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -25270,7 +24901,7 @@
           1.19157,
           4.96
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -25399,10 +25030,10 @@
         "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          1.33557,
-          3.42
+          1.32362,
+          3.5
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25502,7 +25133,7 @@
           2.14,
           1.74627
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25606,7 +25237,7 @@
           1.66225,
           2.27
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25726,7 +25357,7 @@
           1.44053,
           2.88
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25827,10 +25458,10 @@
         "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          1.24691,
-          4.19
+          1.23697,
+          4.3
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25954,7 +25585,7 @@
           2.0,
           1.84034
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -26054,7 +25685,7 @@
           3.79,
           1.28736
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -26162,7 +25793,7 @@
           1.76336,
           2.11
         ],
-        "quoted": "2026-12-27T14:27:07+01:00",
+        "quoted": "2026-12-27T15:05:07+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -26182,10 +25813,10 @@
     "held": 345000,
     "free": 600146,
     "closed": 93,
-    "updated": "2026-12-27T14:27:15+01:00"
+    "updated": "2026-12-27T15:05:16+01:00"
   },
   "cs2": {
-    "updated": "2026-12-27T14:27:14.433636+01:00",
+    "updated": "2026-12-27T15:05:14.904388+01:00",
     "events": [
       {
         "id": "e3f85b3d-71fd-4c6d-a4d7-4d5f129761f5",
@@ -26201,8 +25832,25 @@
         ],
         "event": "CyberClash Season 3 (Playoffs)",
         "bo": 3,
-        "state": "upcoming",
+        "state": "live",
         "reason": "Kupon zapisany · oczekiwanie na wynik"
+      },
+      {
+        "id": "feab5dec-5dec-4ee9-9a50-71264d7563de",
+        "slug": "team-aunkere-vs-team-shadowkek-2026-12-27",
+        "kick": "2026-12-27T14:45:00+01:00",
+        "teams": [
+          "Team Aunkere",
+          "Team Shadowkek"
+        ],
+        "ids": [
+          "f4433765-68f7-46d9-935e-96e76e2e5750",
+          "fdcb97f3-6047-4e3b-9810-a021154672cf"
+        ],
+        "event": "Streamers Battle #7",
+        "bo": 5,
+        "state": "upcoming",
+        "reason": "Brak potwierdzonego rynku LIVE"
       },
       {
         "id": "3d93690d-2e73-4409-a742-a16c7e94d7a7",
@@ -32361,7 +32009,7 @@
     "errors": []
   },
   "nhl": {
-    "updated": "2026-12-27T14:27:14+01:00",
+    "updated": "2026-12-27T15:05:15+01:00",
     "errors": [],
     "bets": [
       {
@@ -33280,8 +32928,8 @@
         ],
         "book": "Draft Kings",
         "odds": [
-          2.14,
-          1.74074
+          2.24,
+          1.67568
         ],
         "n": [
           10,
@@ -33302,7 +32950,7 @@
           0.50228
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.51402,
           0.48598
@@ -33353,7 +33001,7 @@
           0.37751
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.60867,
           0.39133
@@ -33382,8 +33030,8 @@
         ],
         "book": "Draft Kings",
         "odds": [
-          2.45,
-          1.57143
+          2.5,
+          1.55556
         ],
         "n": [
           10,
@@ -33404,7 +33052,7 @@
           0.50771
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.4854,
           0.5146
@@ -33455,7 +33103,7 @@
           0.5249
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.45505,
           0.54495
@@ -33506,7 +33154,7 @@
           0.35891
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.69375,
           0.30625
@@ -33557,7 +33205,7 @@
           0.50631
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.51007,
           0.48993
@@ -33608,7 +33256,7 @@
           0.52003
         ],
         "power": 1.0,
-        "quoted": "2026-12-27T14:27:14+01:00",
+        "quoted": "2026-12-27T15:05:14+01:00",
         "first": [
           0.49415,
           0.50585
@@ -35591,7 +35239,7 @@
     ]
   },
   "tennis": {
-    "updated": "2026-12-27T14:27:14+01:00",
+    "updated": "2026-12-27T15:05:15+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -35617,7 +35265,7 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-27T14:27:15+01:00",
+    "updated": "2026-12-27T15:05:16+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -35636,12 +35284,12 @@
         "league": "Dota 2",
         "event": "Mapa turniejowa",
         "score": [
-          1,
-          2
+          27,
+          33
         ],
-        "seconds": 289,
-        "lead": -611,
-        "observed": 1798378000,
+        "seconds": 2624,
+        "lead": -4055,
+        "observed": 1798380300,
         "heroes": [
           11,
           16,
@@ -35679,6 +35327,85 @@
         ],
         "reason": "Prognoza · brak kursu LIVE"
       },
+      {
+        "id": "dota:9172887103",
+        "teams": [
+          "Zero Tenacity",
+          "MODUS"
+        ],
+        "ids": [
+          "dota:9600141",
+          "dota:7299465"
+        ],
+        "kick": "2026-12-27T14:33:13+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          24,
+          7
+        ],
+        "seconds": 1807,
+        "lead": 6895,
+        "observed": 1798380300,
+        "heroes": [
+          21,
+          37,
+          121,
+          48,
+          155,
+          16,
+          123,
+          126,
+          97,
+          69
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          8,
+          5
+        ],
+        "p": [
+          0.55257,
+          0.44743
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.55257,
+          0.44743
+        ],
+        "power": 1.0,
+        "first": [
+          0.55257,
+          0.44743
+        ],
+        "reason": "Prognoza · brak kursu LIVE"
+      }
+    ],
+    "count": 1615,
+    "predicted": 63,
+    "stats": {
+      "noBet": {
+        "count": 61,
+        "hits": 37,
+        "brier": 0.23227
+      },
+      "bet": {
+        "count": 0,
+        "hits": 0,
+        "brier": null
+      }
+    },
+    "test": {
+      "count": 894,
+      "hits": 503,
+      "brier": 0.24014
+    },
+    "latest": [
       {
         "id": "dota:9172896819",
         "teams": [
@@ -35731,33 +35458,15 @@
           0.59453
         ],
         "power": 1.0,
-        "first": [
-          0.40547,
-          0.59453
-        ],
-        "reason": "Prognoza · brak kursu LIVE"
-      }
-    ],
-    "count": 1614,
-    "predicted": 62,
-    "stats": {
-      "noBet": {
-        "count": 60,
-        "hits": 37,
-        "brier": 0.23025
+        "at": "2026-12-27T14:27:15+01:00",
+        "phase": "in",
+        "settledAt": "2026-12-27T15:05:15+01:00",
+        "actual": 0,
+        "result": [
+          1,
+          0
+        ]
       },
-      "bet": {
-        "count": 0,
-        "hits": 0,
-        "brier": null
-      }
-    },
-    "test": {
-      "count": 893,
-      "hits": 503,
-      "brier": 0.24002
-    },
-    "latest": [
       {
         "id": "dota:9172712617",
         "teams": [
@@ -36428,72 +36137,11 @@
           0,
           1
         ]
-      },
-      {
-        "id": "dota:9170620714",
-        "teams": [
-          "Kalmychata",
-          "Yellow Submarine"
-        ],
-        "ids": [
-          "dota:10370704",
-          "dota:2576071"
-        ],
-        "kick": "2026-12-26T17:25:34+01:00",
-        "state": "in",
-        "league": "Dota 2",
-        "event": "Mapa turniejowa",
-        "score": [
-          24,
-          6
-        ],
-        "seconds": 1515,
-        "lead": 17714,
-        "observed": 1798303900,
-        "heroes": [
-          23,
-          65,
-          73,
-          110,
-          86,
-          30,
-          91,
-          126,
-          131,
-          155
-        ],
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          6,
-          7
-        ],
-        "p": [
-          0.42501,
-          0.57499
-        ],
-        "side": 1,
-        "agreement": true,
-        "rawP": [
-          0.42501,
-          0.57499
-        ],
-        "power": 1.0,
-        "at": "2026-12-26T17:52:32+01:00",
-        "phase": "in",
-        "settledAt": "2026-12-26T18:17:18+01:00",
-        "actual": 0,
-        "result": [
-          1,
-          0
-        ]
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-27T14:27:15.272572+01:00",
+    "updated": "2026-12-27T15:05:16.115547+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -36577,9 +36225,9 @@
       },
       "dota/in": {
         "power": 1.0,
-        "n": 60,
+        "n": 61,
         "current": {
-          "brier": 0.460504,
+          "brier": 0.464543,
           "n": 0,
           "units": 0,
           "roi": null
@@ -36588,19 +36236,19 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-27T14:27:06+01:00",
+        "updated": "2026-12-27T15:05:06+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
-        "total": 17,
-        "missing": 6,
-        "noOdds": 6,
+        "total": 16,
+        "missing": 5,
+        "noOdds": 12,
         "stale": 0,
         "late": 1,
-        "partial": 6
+        "partial": 5
       },
       "nba": {
-        "updated": "2026-12-27T14:27:07+01:00",
+        "updated": "2026-12-27T15:05:07+01:00",
         "errors": [],
         "total": 12,
         "missing": 0,
@@ -36610,17 +36258,17 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-27T14:27:14.433636+01:00",
+        "updated": "2026-12-27T15:05:14.904388+01:00",
         "errors": [],
-        "total": 2,
+        "total": 3,
         "missing": 0,
-        "noOdds": 2,
+        "noOdds": 3,
         "stale": 0,
         "late": 10,
-        "partial": 2
+        "partial": 3
       },
       "nhl": {
-        "updated": "2026-12-27T14:27:14+01:00",
+        "updated": "2026-12-27T15:05:15+01:00",
         "errors": [],
         "total": 38,
         "missing": 0,
@@ -36630,7 +36278,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-27T14:27:14+01:00",
+        "updated": "2026-12-27T15:05:15+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -36640,7 +36288,7 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-27T14:27:15+01:00",
+        "updated": "2026-12-27T15:05:16+01:00",
         "errors": [],
         "total": 2,
         "missing": 0,
@@ -37373,7 +37021,7 @@
         "min": 1.86957,
         "max": 1.95238,
         "changes": 1,
-        "at": "2026-12-27T14:27:14+01:00"
+        "at": "2026-12-27T15:05:14+01:00"
       },
       {
         "s": "nhl",
@@ -37384,7 +37032,7 @@
         "min": 1.4878,
         "max": 1.4878,
         "changes": 0,
-        "at": "2026-12-27T14:27:14+01:00"
+        "at": "2026-12-27T15:05:14+01:00"
       },
       {
         "s": "football",
@@ -37395,18 +37043,7 @@
         "min": 3.35,
         "max": 3.45,
         "changes": 1,
-        "at": "2026-12-27T14:27:06+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Arezzo – Vicenza",
-        "first": 2.2,
-        "book": "ESPN · DraftKings",
-        "last": 2.2,
-        "min": 2.15,
-        "max": 2.2,
-        "changes": 2,
-        "at": "2026-12-27T14:27:06+01:00"
+        "at": "2026-12-27T15:05:06+01:00"
       },
       {
         "s": "football",
@@ -37417,6 +37054,17 @@
         "min": 3.25,
         "max": 3.3,
         "changes": 1,
+        "at": "2026-12-27T15:05:06+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Arezzo – Vicenza",
+        "first": 2.2,
+        "book": "ESPN · DraftKings",
+        "last": 2.2,
+        "min": 2.15,
+        "max": 2.2,
+        "changes": 2,
         "at": "2026-12-27T14:27:06+01:00"
       },
       {
@@ -39236,35 +38884,35 @@
     "reasons": {
       "football": {},
       "nba": {
-        "Kupon zapisany": 443,
-        "Rozbieżność modeli": 125,
+        "Kupon zapisany": 453,
+        "Rozbieżność modeli": 127,
         "Brak kursu na zwycięstwo": 42,
         "Kupon demo": 16
       },
       "cs2": {
-        "Zmiana statusu lub terminu": 230,
+        "Zmiana statusu lub terminu": 231,
         "Kupon zapisany": 122,
         "Mniej niż 3 aktualne pary kursów": 76,
-        "Kupon zapisany · oczekiwanie na wynik": 33,
-        "Brak potwierdzonego rynku LIVE": 29,
+        "Kupon zapisany · oczekiwanie na wynik": 34,
+        "Brak potwierdzonego rynku LIVE": 30,
         "Kupon demo": 13,
         "Rozbieżność wycen": 6,
         "Brak kursów": 4
       },
       "nhl": {
-        "Prognoza · ponad 24 h do startu": 2626,
-        "Kupon zapisany": 515,
-        "Rozbieżność modeli": 111,
+        "Prognoza · ponad 24 h do startu": 2657,
+        "Kupon zapisany": 519,
+        "Rozbieżność modeli": 114,
         "Kupon demo": 14,
         "Poniżej progu": 4,
         "Niepotwierdzony start": 3
       },
       "tennis": {
-        "Brak spotkań w skanie": 85
+        "Brak spotkań w skanie": 86
       },
       "dota": {
         "Brak spotkań w skanie": 43,
-        "Prognoza · brak kursu LIVE": 30,
+        "Prognoza · brak kursu LIVE": 32,
         "Poniżej progu": 20,
         "Opóźniony odczyt LIVE": 11,
         "Za mało historii · minimum 8": 4
