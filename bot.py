@@ -645,4 +645,6 @@ if __name__=='__main__':
  if d.get('trial39'):
   d['trial39']=snapshot(d,comparison,now,clock(),d.get('trial39',{}))
  d['trial40']=evaluate(d,clock())
+ from forma42 import evaluate42
+ evaluate42(d,leagues,clock())
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
