@@ -907,7 +907,7 @@ function trialPanel42(){
  const rows=t.rows.filter(x=>x.levels.includes(k)).reverse()
  const cards=rows.map(x=>'<div class="t42row">'+line(esc(x.name),x.ret==null?'Otwarty':x.void?'Zwrot':gain(x.ret-10000))+
  '<small>'+esc(when(x.at))+' · '+esc(x.book)+'</small><br>Typ <b>'+esc(x.pick)+'</b> · kurs '+esc(x.od)+' · '+pct(k?x.prob:x.base)+
- '<br><small>Baza '+pct(x.base)+' · 4.1 '+pct(x.candidate)+(x.rollback?' · przywrócono bazę':'')+
+ '<br><small>Baza '+pct(x.base)+' · Progi '+pct(x.prob)+(x.rollback?' · przywrócono bazę':'')+
  (x.notes.length?' · '+esc(x.notes.join(' · ')):'')+'</small></div>').join('')
  return '<section id="trial42"><div class="between"><h2>FORMA 4.2 · 72 h</h2><b class="eyebrow">'+(finished?'Koniec okna':'Test demo')+'</b></div>'+
  '<small>'+esc(when(t.start))+' – '+esc(when(t.end))+' · czas polski<br>Start 10 000 zł na wariant · 100 zł za kupon</small>'+
@@ -916,7 +916,10 @@ function trialPanel42(){
  line('Wynik',gain(a.net))+line('Trafność · '+a.wins+' z '+n,n?pct(a.wins/n):'—')+
  line('ROI rozliczonych',a.roi==null?'—':a.roi+'%')+line('Otwarte / zwroty',a.open+' / '+a.void)+
  '<details><summary>Kupony · '+a.count+'</summary>'+(cards||'<p>Brak kuponów spełniających warunki.</p>')+'</details></div></div>'+
- '<small>'+(k?'Próg dotyczy prognozy w chwili wyboru. Kupon może trafić do kilku wariantów.':'Baza obejmuje dotychczasowe kupony demo bez dodatkowego progu.')+' Kursy modelowe i zewnętrzne są oznaczone przy kuponach.</small>'+
+ '<small>'+(k?'Próg dotyczy prognozy w chwili wyboru. Kupon może trafić do kilku wariantów.':'Baza · zasady 4.0 bez progów 70/80/90%. Piłka nożna od 40% przed meczem i od 55% LIVE. Pozostałe warunki kwalifikacji pozostają w mocy.')+' Kursy modelowe i zewnętrzne są oznaczone przy kuponach.</small>'+
+ (t.issues?.length?'<p class="red">Niepełny skan · '+esc(t.issues.join(', '))+'</p>':'')+
+ (t.independentSince?'<details><summary>Jak baza wybiera mecze?</summary><p>Od '+esc(when(t.independentSince))+' osobna historia decyzji. Wcześniej baza przejmowała wyłącznie nowe kupony testu 4.0. Oceniane są aktualne kursy. Poniżej decyzje z ostatniego skanu.</p>'+
+ Object.entries(t.reasons||{}).map(([id,counts])=>'<b>'+esc(({football:'Piłka nożna',nba:'NBA',cs2:'CS2',nhl:'NHL',tennis:'Tenis',dota:'Dota 2'})[id]||id)+'</b>'+Object.entries(counts).map(([r,n])=>line(esc(r),n)).join('')).join('')+'</details>':'')+
  '<details><summary>Porównanie prognoz i jakość danych</summary><p>Błąd Briera · im niższy, tym lepiej. Ta sama próba dla obu prognoz.</p>'+
  line('Historia · '+t.history.n+' ocen',score(t.history.base)+' → '+score(t.history.candidate))+
  line('Test · '+t.audit.n+' ocen',score(t.audit.base)+' → '+score(t.audit.candidate))+

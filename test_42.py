@@ -53,3 +53,42 @@ def check():
     assert t['rows'][-1]['rollback'] and t['rows'][-1]['prob']==.9
     print('FORMA 4.2 OK')
 check()
+
+def separate():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from bot import settle
+    from trial_source import independent,football,finish,shared
+    from forma_lab import strategy
+    from datetime import timedelta
+    with TemporaryDirectory() as tmp:
+        path=Path(tmp)/'trial.json'
+        now=START+timedelta(hours=1)
+        old=pick(2,at=START-timedelta(hours=1))
+        saved=pick(1,.74)
+        d=dict(round='football-continuous',updated=now.isoformat(),bets=[],nba={'bets':[old,saved]})
+        evaluate42(d,{},now)
+        trial=independent(d,now,path)
+        assert trial['nba']['bets']==[saved]
+        ctx=dict(home='X',away='Y',state='pre',start='18:00',reference=dict(book='Test',odds=[2,3,3]))
+        d['events']=[dict(name='X – Y',home='X',away='Y',league='en.1',ctx=ctx,p=[.45,.31,.24],profile=dict(teams=[None,None]))]
+        lab=dict(rows=[dict(phase='pre',fixture='2026-12-27',league='en.1',home='C',away='D',actual=2,
+                            models={'Poisson':[.45,.31,.24]},ret=0,stake=UNIT,book='ESPN · Test',edge=-.1)
+                       for _ in range(20)])
+        assert strategy(lab['rows'],'pre','ESPN · Test',True)
+        before=deepcopy(lab)
+        for _ in range(2):football(trial,d,lab,{},now,settle,False)
+        assert lab==before and len(trial['bets'])==1 and not d['bets']
+        finish(trial,d,{},now,[],path)
+        assert [x['levels'] for x in d['trial42']['rows']]==[[0,70],[0]]
+        reopened=independent(d,now,path)
+        result=dict(date='2026-12-28',team1='X',team2='Y',score=[2,1],confirmed=True)
+        football(reopened,d,lab,{'en.1':[result]},now,settle,False)
+        finish(reopened,d,{},now,[],path)
+        assert d['trial42']['accounts']['0']['net']==UNIT
+        assert d['trial42']['accounts']['70']['net']==0
+        calls=[]
+        fetch=shared(lambda k:calls.append(k) or {'a':[]})
+        fetch('a')['a'].append(1)
+        assert not fetch('a')['a'] and calls==['a']
+separate()

@@ -488,6 +488,20 @@ if __name__=='__main__':
  from forma_round import resume,finish_round
  d,lab,comparison=resume(d,lab,comparison,clock())
  pending=[r for r in lab.get('rows',[]) if 'actual' not in r]
+ import trial_source as ts
+ from copy import deepcopy
+ issues42=[]
+ trial=None
+ def attempt42(label,fn,*args):
+  try:return fn(*args)
+  except Exception as exc:
+   import traceback
+   traceback.print_exc()
+   issues42.append(label)
+   errors42.append('Test 72 h · '+label)
+ errors42=[]
+ trial=attempt42('Historia',ts.independent,d,clock())
+ if trial is not None:pending.extend(r for r in trial['bets'] if 'ret' not in r)
  pending.extend(r for rows in comparison.get('wallets',{}).values() for r in rows if 'actual' not in r)
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()
  def load(c):
@@ -564,6 +578,7 @@ if __name__=='__main__':
  from forma40 import budget,evaluate
  d.setdefault('trial40',dict(start=d['updated']))
  paused=os.getenv('PAUSE')=='1'
+ if trial is not None:attempt42('Piłka nożna',ts.football,trial,d,lab,leagues,now,settle,paused)
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)
  d["cap"]=10000
@@ -602,8 +617,11 @@ if __name__=='__main__':
  save_reports(dashboard)
  d['dashboard']={**dashboard,'days':dict(list(dashboard['days'].items())[:31])}
  try:
-  from forma_nba import scan
-  nba=scan(d.get('nba',{}),os.getenv('PAUSE')=='1',reserved=budget(d,'nba'))
+  from forma_nba import scan,read
+  nba_read=ts.shared(read)
+  prior_nba=d.get('nba',{})
+  nba=scan(prior_nba,paused,fetch=nba_read,reserved=budget(d,'nba'))
+  if trial is not None:attempt42('NBA',ts.extra,trial,'nba',prior_nba,nba_read,paused)
   json.dumps(nba,allow_nan=False)
   d['nba']=nba
  except Exception as exc:
@@ -611,8 +629,11 @@ if __name__=='__main__':
   errors.append('NBA · nie udało się odświeżyć danych')
   if 'nba' in d:d['nba']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
  try:
-  from forma_cs2 import scan as scan_cs2
-  cs2=scan_cs2(d.get('cs2',{}),budget(d,'cs2'),os.getenv('PAUSE')=='1')
+  from forma_cs2 import scan as scan_cs2,fetch
+  cs_read=ts.shared(fetch)
+  prior_cs=d.get('cs2',{})
+  cs2=scan_cs2(prior_cs,budget(d,'cs2'),paused,get=cs_read)
+  if trial is not None:attempt42('CS2',ts.extra,trial,'cs2',prior_cs,cs_read,paused)
   json.dumps(cs2,allow_nan=False)
   d['cs2']=cs2
  except Exception as exc:
@@ -624,7 +645,11 @@ if __name__=='__main__':
    from forma_sports import scan as analyse
    cache=Path('memory')/(sport+'.json')
    state=json.loads(cache.read_text()) if cache.exists() else {}
-   result=analyse(sport,state,d.get(sport,{}),budget(d,sport),os.getenv('PAUSE')=='1')
+   from forma_sports import read as sport_read
+   fetch_sport=ts.shared(sport_read)
+   archive42=deepcopy(state) if trial is not None else None
+   result=analyse(sport,state,d.get(sport,{}),budget(d,sport),paused,get=fetch_sport)
+   if trial is not None:attempt42(sport.upper(),ts.extra,trial,sport,{},fetch_sport,paused,archive42)
    json.dumps(result,allow_nan=False)
    cache.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
    d[sport]=result
@@ -645,6 +670,9 @@ if __name__=='__main__':
  if d.get('trial39'):
   d['trial39']=snapshot(d,comparison,now,clock(),d.get('trial39',{}))
  d['trial40']=evaluate(d,clock())
- from forma42 import evaluate42
- evaluate42(d,leagues,clock())
+ if not d.get('trial42',{}).get('closed'):
+  attempt42('Rozliczenie',ts.finish,trial,d,leagues,clock(),issues42)
+ if errors42:
+  errors.extend(errors42)
+  if d.get('trial42'):d['trial42']['issues']=issues42
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))

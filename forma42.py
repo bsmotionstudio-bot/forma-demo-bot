@@ -64,13 +64,13 @@ def audit(rows):
     return dict(n=len(paid),**{k:mean((x[k]-int(x['ret']>0))**2 for x in paid) if paid else None
                                for k in ('base','candidate','prob')})
 
-def evaluate42(d,leagues,now):
+def evaluate42(d,leagues,now,independent=None):
     if now<START:return
-    source=list(tickets(d))
+    source=list(tickets(independent if independent is not None else d))
     t=d.get('trial42')
     if not t:
         t=dict(start=START.isoformat(),end=END.isoformat(),first=now.isoformat(),
-               history=validate(source),rows=[],maxGap=0,scans=0,excluded=0)
+               history=validate(list(tickets(d))),rows=[],maxGap=0,scans=0,excluded=0)
     if t.get('closed'):return
     rows=t['rows']
     byid={x['id']:x for x in rows}
