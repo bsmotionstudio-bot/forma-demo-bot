@@ -548,7 +548,7 @@ function portfolioPanel(){
  '<div><small>Wynik od startu</small><strong class="'+tone+'">'+gain(a.profit)+'</strong><small>Rozliczone · '+a.closed+'</small></div></div>'+
  '<div class="fundBase">Start '+fmt(a.initial)+' · Kapitał '+fmt(a.equity)+'</div>'+
  (robot.ai?.category?'<button class="link" onclick="go(16)">Strategie · Rozwój AI →</button>'+Object.entries(robot.ai.category).map(([k,v])=>line(esc(k)+' · '+v.open+' otw.',v.n?gain(v.net):'Brak rozliczeń')).join(''):'')+
- '<details><summary>Jak liczymy bilans?</summary><p>Wspólny bilans symulacji od jednej wpłaty. Wynik to zwroty z rozliczonych kuponów minus ich stawki. Otwarte stawki obniżają tylko wolne środki. Bez kuponów ręcznych i portfeli porównawczych.</p>'+
+ '<details><summary>Jak liczymy bilans?</summary><p>Suma czterech portfeli od jednej wpłaty, łącznie z kursami modelowymi. Wynik to zwroty z rozliczonych kuponów minus ich stawki. Otwarte stawki obniżają tylko wolne środki. Bez kuponów ręcznych i portfeli porównawczych.</p>'+
  line('⚽ Piłka nożna',gain(sumB(all().filter(paid),net)))+line('🏀 NBA',gain(sumB((robot.nba?.bets||[]).filter(paid),net)))+line('🎮 CS2',gain(sumB((robot.cs2?.bets||[]).filter(paid),net)))+addedSports.map(s=>line(s.icon+' '+s.short,gain(sumB((robot[s.id]?.bets||[]).filter(paid),net)))).join('')+
  '<small>Aktualizacja '+esc(when(a.updated))+'</small></details></section>'
 }
@@ -557,7 +557,7 @@ function sportBoard(historyMode=false){
  const choices=[{id:'all',title:'Wszystkie'},...sports]
  let html='<div class="betHead"><div><small class="eyebrow">FORMA · DEMO</small><h1>'+(historyMode?'Historia kuponów':'Moje kupony')+'</h1></div><button class="link" onclick="go('+(historyMode?1:2)+')">'+(historyMode?'← Start':'Ręczne typy →')+'</button></div>'+
  '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.short?s.short:s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
- if(!historyMode)html+=portfolioPanel()
+ if(!historyMode)html+=trialPanel40()+portfolioPanel()
  for(const s of sports.filter(s=>sportFilter==='all'||sportFilter===s.id)){
   const bets=s.rows(),open=bets.filter(openB).sort((a,b)=>(a.kick||a.at||'').localeCompare(b.kick||b.at||''))
   const closed=bets.filter(paid).sort((a,b)=>settledDay(b).localeCompare(settledDay(a))||(Date.parse(b.settledAt)||0)-(Date.parse(a.settledAt)||0))
@@ -862,4 +862,27 @@ function trialView(){
  line('Betclic',esc(robot.betclicStatus||'Brak informacji'))+parts+
  '<details><summary>Historia wag piłki nożnej</summary>'+t.weights.slice().reverse().map(w=>'<p>'+when(w.at)+' · '+esc(w.reason)+'</p>'+Object.entries(w.value).map(([phase,m])=>'<small>'+(phase==='in'?'LIVE':'Przed meczem')+' · '+esc(Object.entries(m).map(([k,v])=>k+' '+v).join(' · '))+'</small><br>').join('')).join('')+'</details>'+
  '<details><summary>Decyzje ze skanów · z powtórzeniami</summary>'+Object.entries(t.reasons).map(([s,g])=>'<h3>'+esc(aiSport(s))+'</h3>'+Object.entries(g).map(([k,v])=>line(esc(sourceMessage(k)),v)).join('')).join('')+'</details></section>'
+}
+
+function trialPanel40(){
+ const t=robot?.trial40
+ if(!t)return ''
+ const metric=(name,x)=>'<div class="aiRow">'+line(esc(name),x.n?gain(x.net):'—')+
+ '<small>'+x.count+' kuponów · '+x.open+' otw. · '+x.void+' zwrotów'+
+ (x.n?'<br>'+x.wins+'/'+x.n+' trafionych · ROI '+x.roi+'% · Brier '+x.brier:'')+'</small></div>'
+ const list=(obj,fn)=>Object.entries(obj).map(([k,x])=>fn(k,x)).join('')
+ const stale=Date.now()-Date.parse(t.updated)>900000
+ return '<section><h2>FORMA 4.0 · test demo</h2><small>'+esc(when(t.start))+' – '+esc(when(t.end))+
+ ' · 100 zł za kupon</small>'+metric('Portfel główny',t.pools['Główna'])+
+ '<p class="'+(stale?'red':'')+'">'+(stale?'Dane sprzed ponad 15 minut · ':'')+'Skan '+esc(when(t.updated))+'</p>'+
+ '<small>Betclic · '+esc(robot.betclicStatus||'Brak odczytu')+' · '+t.betclic.count+' kuponów</small>'+
+ (t.late.length?'<details><summary>Bez wyniku ponad 6 h od startu · '+t.late.length+'</summary>'+t.late.map(n=>'<p>'+esc(n)+'</p>').join('')+'</details>':'')+
+ '<details><summary>Portfele i dostępne środki</summary><small>Salda obejmują całą historię. Wyniki poniżej dotyczą testu 4.0.</small>'+
+ list(t.accounts,(k,x)=>metric(k,t.pools[k])+line('Wolne',fmt(x.free))+line('W grze',fmt(x.held)))+'</details>'+
+ '<details><summary>Kursy rynkowe · '+t.market.n+' z 300 rozliczeń</summary><small>W tym próby kontrolne i diagnostyczne. Próg 60% służy do porównania.</small>'+
+ metric('Wszystkie rynkowe',t.market)+metric('Od 60%',t.high)+metric('Poniżej 60%',t.low)+metric('Tylko Betclic',t.betclic)+'</details>'+
+ '<details><summary>Mecze i dyscypliny</summary><p>Cel 20–50 na dobę · '+t.days.join(' / ')+'</p>'+
+ list(t.sports,(k,x)=>metric(aiSport(k),x))+'<small>Najdłuższa przerwa między skanami · '+t.maxGap+' min</small></details>'+
+ '<details><summary>Wagi modeli piłkarskich</summary><small>Wagi względne. Ostatnie zmiany wag lub powodów decyzji.</small>'+
+ t.audit.slice(-5).reverse().map(a=>'<h3>'+esc(when(a.at))+'</h3>'+list(a.models,(p,m)=>'<p>'+(p==='in'?'LIVE':'Przed meczem')+'</p>'+list(m,(k,v)=>line(esc(k),v[0])+'<small>'+esc(v[1]||'Brak uzasadnienia')+'</small>'))).join('')+'</details></section>'
 }

@@ -123,7 +123,7 @@ def load(sport,state,now,get):
     else:
         for league in (['nhl'] if sport=='nhl' else ['atp','wta']):
             base=urls[league].split('?')[0]+'?dates='
-            shifts=list(range(-1,5)) if sport=='nhl' else [0,4]
+            shifts=list(range(-1,5)) if sport=='nhl' else list(range(-1,5))
             if league=='nhl':
                 fresh=[i for i in range(-2,-36,-1) if league+(day+timedelta(days=i)).strftime('%Y%m%d') not in seen]
             else:
@@ -157,7 +157,7 @@ def load(sport,state,now,get):
                 valid+=1;league=key[:3]
                 if len(key)>3 and key[3:]<(day-timedelta(days=1)).strftime('%Y%m%d'):seen.add(key)
                 for ev in data['events']:
-                    groups=[ev] if league=='nhl' else [g for g in ev.get('groupings',[]) if g['grouping']['slug'] in ('mens-singles','womens-singles')]
+                    groups=[ev] if league=='nhl' else [g for g in ev.get('groupings',[]) if (g.get('grouping') or {}).get('slug') in ('mens-singles','womens-singles')]
                     for group in groups:
                         for c in group.get('competitions',[]):
                             try:e=espn(league,ev,c)
@@ -191,6 +191,9 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
     found,errors=load(sport,state,now,get)
     hist=state.setdefault('history',{});pred=state.setdefault('predictions',{})
     bets=deepcopy(old.get('bets',[]));tickets={b['id']:b for b in bets}
+    for key,b in tickets.items():
+        if 'ret' not in b and key not in pred:
+            pred[key]=deepcopy(b)
     for key,e in found.items():
         if 'actual' not in e and not e.get('void'):continue
         if stamp(e['kick'])>=now:continue
@@ -203,11 +206,13 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
             f['actual']=f['ids'].index(e['ids'][e['actual']])
             f['result']=[e['score'][e['ids'].index(i)] for i in f['ids']]
         b=tickets.get(key)
-        if b and 'ret' not in b:
-            b.update(settledAt=f['settledAt'],result=f.get('result'),void=f.get('void',False))
-            if not f.get('void'):b['actual']=f['actual']
-            b['ret']=b['stake'] if b['void'] else round(b['stake']*b['od']) if b['side']==f['actual'] else 0
-            free+=b['ret']
+        if b and 'ret' not in b and set(b['ids'])==set(e['ids']):
+            b.update(settledAt=f['settledAt'],void=f.get('void',False))
+            if not b['void']:
+                b['actual']=b['ids'].index(e['ids'][e['actual']])
+                b['result']=[e['score'][e['ids'].index(i)] for i in b['ids']]
+            b['ret']=b['stake'] if b['void'] else round(b['stake']*b['od']) if b['side']==b['actual'] else 0
+            if not callable(free):free+=b['ret']
     model=ratings(hist)
     events=[]
     for key,e in sorted(found.items(),key=lambda x:x[1]['kick']):
@@ -225,6 +230,9 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
         if e.get('odds'):e['quoted']=now.isoformat()
         if key not in pred:
             pred[key]=dict(deepcopy(e),at=at.isoformat(),phase='in' if live else 'pre')
+        if pred[key]['ids']!=e['ids']:
+            e['reason']='Zmiana uczestników lub kolejności drużyn'
+            continue
         e['first']=pred[key]['p']
         k=e['side'];p=e['p'][k]
         if key in tickets:reason='Kupon zapisany'
@@ -237,12 +245,13 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
         elif not e['agreement'] or p<=.5:reason='Rozbieżność modeli'
         elif (at-now).total_seconds()>900:reason='Nieaktualny odczyt'
         elif strategy(bets,'pre',e['book'],p*e['odds'][k]<=1):reason='Pauza po 20 próbach'
-        elif free<10000:reason='Brak wolnych środków'
+        elif (free(bets,dict(e,edge=round(p*e['odds'][k]-1,5),control=p*e['odds'][k]<=1)) if callable(free) else free)<10000:reason='Brak wolnych środków'
         else:
             od=e['odds'][k]
             b=dict(deepcopy(e),phase='pre',od=od,at=at.isoformat(),quoted=now.isoformat(),stake=10000,
                    edge=round(p*od-1,5),control=p*od<=1)
-            bets.append(b);free-=b['stake'];tickets[key]=b
+            bets.append(b);tickets[key]=b
+            if not callable(free):free-=b['stake']
             reason='Kupon demo'
         e['reason']=reason
     stats=dict(noBet=metrics(pred,tickets,False),bet=metrics(tickets,tickets,True))

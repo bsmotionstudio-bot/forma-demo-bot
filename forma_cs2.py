@@ -135,12 +135,22 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
         if 'ret' in b:continue
         try:
             m=matches.get(b['id'])
-            if not m and valid_slug(b['slug']):
+            if m:settle(b,m,now)
+            saved=hist.get(b['id'])
+            if not m and saved and saved[1:3]==b['ids'] and ts(saved[0])<now:
+                score=saved[3:]
+                if len(score)==2 and all(type(x)==int and 0<=x<=3 for x in score) and score[0]!=score[1]:
+                    win=score[b['side']]>score[1-b['side']]
+                    b.update(result=score,ret=round(b['stake']*b['od']) if win else 0,settledAt=now.isoformat())
+            if 'ret' not in b and (not m or ts(b['kick'])<=now) and valid_slug(b.get('slug')):
                 res=get('/'+b['slug'])
-                m=res.get('match',res)
-            if m:
-                settle(b,m,now)
-                free+=b.get('ret',0)
+                detail=res.get('match',res)
+                if detail.get('id')==b['id']:
+                    settle(b,detail,now)
+                    if sides(detail)!=b['ids']:errors.append('Zmieniono uczestników · weryfikacja serii')
+            if 'ret' not in b and ts(b['kick'])+timedelta(hours=6)<now:
+                errors.append('Brak potwierdzenia po 6 h · '+' – '.join(b['teams']))
+            if not callable(free):free+=b.get('ret',0)
         except Exception:errors.append('Oczekiwanie na potwierdzenie wyniku')
     for m in matches.values():
         if m.get('displayState') not in ('upcoming','live') or not valid_slug(m.get('slug')):continue
@@ -180,11 +190,12 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             if paused:reason='Pauza'
             elif kick-at<timedelta(minutes=5):reason='Za blisko startu'
             elif not reason and strategy(bets,'pre',e['book'],e['edge']<=0):reason='Pauza po 20 próbach'
-            elif free<10000:reason='Brak wolnych środków'
+            elif not reason and (free(bets,e) if callable(free) else free)<10000:reason='Brak wolnych środków'
             if reason:e['reason']=reason;continue
             e['reason']='Kupon demo'
             bets.append(dict(e,stake=10000,phase='pre',control=e['edge']<=0,at=at.isoformat()))
-            free-=10000;known[e['id']]=bets[-1]
+            if not callable(free):free-=10000
+            known[e['id']]=bets[-1]
         except Exception as exc:
             print('CS2 series',type(exc).__name__,str(exc)[:65])
             errors.append('Niepełny odczyt serii')

@@ -114,11 +114,14 @@ def training(rows):
             recent=sum(b-a for a,b in v[-30:])/30
             fit=sum(b-a for a,b in v[:-30])/max(1,n-30)
             weight=1 if k=='Poisson' else min(1,5*fit) if n>=100 and fit>.005 and recent>.005 and k!='Rynek' else 0
-            results[phase][k]=dict(n=n,brier=round(loss,5),gain=round(diff,5),weight=round(weight,4))
+            results[phase][k]=dict(n=n,brier=round(loss,5),gain=round(diff,5),weight=round(weight,4),
+                why=('Model bazowy' if k=='Poisson' else 'Punkt odniesienia' if k=='Rynek' else
+                     'Mniej niż 100 wyników' if n<100 else 'Brak poprawy na starszych wynikach' if fit<=.005 else
+                     'Brak poprawy na ostatnich 30 wynikach' if recent<=.005 else 'Poprawa w obu okresach'))
     return results
 
 def strategy(rows,phase,book,control=None):
-    done=[r for r in rows if r['phase']==phase and r.get('book')==book and 'ret' in r and (control is None or ((r.get('edge') or 0)<=0)==control)]
+    done=[r for r in rows if r['phase']==phase and r.get('book')==book and 'ret' in r and not r.get('void') and (control is None or ((r.get('edge') or 0)<=0)==control)]
     done.sort(key=lambda r:r.get('settledAt') or r.get('closed') or r.get('at',''))
     return len(done)>=20 and sum(r['ret']-r['stake'] for r in done[-20:])<0
 
@@ -263,12 +266,17 @@ def process(d,state,leagues,now,settle,paused=False):
         stake=a['value']*level//100
         if demo:
             stake=stake38(r)
-            if d.get('engine')=='3.9':
+            if d.get('engine') in ('3.9','4.0'):
                 r['proposedStake']=stake
-                stake=min(20000,stake)
+                stake=10000 if d['engine']=='4.0' else min(20000,stake)
                 r['weights']=dict((k,stats[r['phase']].get(k,{}).get('weight',int(k=='Poisson'))) for k in r['models'])
         reserve=sum(b['stake']-(b.get('ret') or 0) for sport in ('nba','cs2','nhl','tennis','dota') for b in d.get(sport,{}).get('bets',[])) if demo else 0
-        if 0<stake<=a['free']-max(0,reserve) and identity(r) not in used:
+        available=a['free']-max(0,reserve)
+        if demo and d.get('engine')=='4.0':
+            from forma40 import budget
+            available=budget(d,'football')(rows,r)
+            r['stakeReason']='Stała stawka 100 zł'
+        if 0<stake<=available and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if demo else 'Próba badawcza')
             used.add(identity(r))
         else:

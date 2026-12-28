@@ -133,8 +133,8 @@ def decide(m,bets,now,paused,reserved=0):
         'Zgłoszone absencje' if any(m.get('absent') or []) else 'Bez absencji' if m.get('absent')==[[],[]] else 'Brak informacji o absencjach',
         'Odpoczynek poniżej 32 h' if min(m.get('rest') or [99])<32 else 'Odpoczynek od 32 h' if m.get('rest') else 'Brak danych o odpoczynku']
     b['diagnostic']=bool(risks)
-    b['stake']=10000 if risks else stake38(b)
-    if wallet(bets,1000000)['free']-reserved<b['stake']:return 'Brak wolnych środków'
+    b['stake']=10000
+    if (reserved(bets,b) if callable(reserved) else wallet(bets,1000000)['free']-reserved)<b['stake']:return 'Brak wolnych środków'
     b['absentAtPick']=m.get('absent')
     bets.append(b)
     return 'Kupon demo'

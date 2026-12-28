@@ -501,7 +501,7 @@ if __name__=='__main__':
     except Exception as exc:
      errors.append('ESPN '+c)
      print('Schedule unavailable',c,type(exc).__name__,getattr(exc,'code',None))
-   if not ctx and not any(l['league']==c for l in pending):
+   if not ctx and not any(l['league']==c for b in pending+d['bets'] if b.get('ret') is None for l in legs(b)):
     contexts[c]={};leagues[c]=[];return
   try:
    if c in additional and c[:2] not in ('en','sc'):
@@ -560,15 +560,17 @@ if __name__=='__main__':
  if date!=now.date().isoformat():raise RuntimeError('Zmiana dnia')
  run(d,leagues,market,now,True,contexts,feed,demo=not(api or url),ensemble=ensemble)
  from forma_lab import process
- d['engine']='3.9'
+ d['engine']='4.0'
+ from forma40 import budget,evaluate
+ d.setdefault('trial40',dict(start=d['updated']))
  paused=os.getenv('PAUSE')=='1'
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)
- d["cap"]=20000
+ d["cap"]=10000
  from forma_compare import publish
  publish(d,lab,comparison,leagues,now,settle,paused)
  labfile.write_text(json.dumps(lab,ensure_ascii=False,allow_nan=False))
- d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any(e['prices'] for e in d['events']),offers=len(feed),matched=sum(bool(e['prices']) for e in d['events']),external=bool(feed))
+ d.update(modelDemo=not(api or url),errors=errors,provider="Betclic",connected=any('Betclic' in e['prices'] for e in d['events']),offers=len(feed),matched=sum('Betclic' in e['prices'] for e in d['events']),external=bool(feed))
  report=Path('backtests/0.9.2.json')
  if report.exists():
   stats=json.loads(report.read_text())
@@ -601,8 +603,7 @@ if __name__=='__main__':
  d['dashboard']={**dashboard,'days':dict(list(dashboard['days'].items())[:31])}
  try:
   from forma_nba import scan
-  reserved=sum(b['stake']-(b.get('ret') or 0) for a in [d]+[d.get(k,{}) for k in ('cs2','nhl','tennis','dota')] for b in a.get('bets',[]))
-  nba=scan(d.get('nba',{}),os.getenv('PAUSE')=='1',reserved=max(0,reserved))
+  nba=scan(d.get('nba',{}),os.getenv('PAUSE')=='1',reserved=budget(d,'nba'))
   json.dumps(nba,allow_nan=False)
   d['nba']=nba
  except Exception as exc:
@@ -611,7 +612,7 @@ if __name__=='__main__':
   if 'nba' in d:d['nba']['errors']=['Ostatni skan nieudany · pokazano poprzednie dane']
  try:
   from forma_cs2 import scan as scan_cs2
-  cs2=scan_cs2(d.get('cs2',{}),portfolio(d)['free'],os.getenv('PAUSE')=='1')
+  cs2=scan_cs2(d.get('cs2',{}),budget(d,'cs2'),os.getenv('PAUSE')=='1')
   json.dumps(cs2,allow_nan=False)
   d['cs2']=cs2
  except Exception as exc:
@@ -623,7 +624,7 @@ if __name__=='__main__':
    from forma_sports import scan as analyse
    cache=Path('memory')/(sport+'.json')
    state=json.loads(cache.read_text()) if cache.exists() else {}
-   result=analyse(sport,state,d.get(sport,{}),portfolio(d)['free'],os.getenv('PAUSE')=='1')
+   result=analyse(sport,state,d.get(sport,{}),budget(d,sport),os.getenv('PAUSE')=='1')
    json.dumps(result,allow_nan=False)
    cache.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
    d[sport]=result
@@ -641,6 +642,7 @@ if __name__=='__main__':
   d['ai']={'error':True}
  d['betclicStatus']=('Kursy dopasowane' if d['connected'] else 'Brak konfiguracji źródła' if not (api or url.startswith('https://')) else 'Błąd pobierania oferty' if any('odczytać oferty' in e or 'źródła kursów' in e for e in errors) else 'Brak dopasowań' if feed else 'Brak oferty dla tych spotkań')
  from forma_trial import snapshot
- if not paused or d.get('trial39'):
+ if d.get('trial39'):
   d['trial39']=snapshot(d,comparison,now,clock(),d.get('trial39',{}))
+ d['trial40']=evaluate(d,clock())
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
