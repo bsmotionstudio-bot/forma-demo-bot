@@ -500,7 +500,8 @@ if __name__=='__main__':
    issues42.append(label)
    errors42.append('Test 72 h · '+label)
  errors42=[]
- trial=attempt42('Historia',ts.independent,d,clock())
+ attempt42('Archiwum',ts.rotate,d,clock())
+ if not issues42:trial=attempt42('Historia',ts.independent,d,clock())
  if trial is not None:pending.extend(r for r in trial['bets'] if 'ret' not in r)
  pending.extend(r for rows in comparison.get('wallets',{}).values() for r in rows if 'actual' not in r)
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()

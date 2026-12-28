@@ -70,7 +70,7 @@ def separate():
         evaluate42(d,{},now)
         trial=independent(d,now,path)
         assert trial['nba']['bets']==[saved]
-        ctx=dict(home='X',away='Y',state='pre',start='18:00',reference=dict(book='Test',odds=[2,3,3]))
+        ctx=dict(home='X',away='Y',state='pre',start='20:00',reference=dict(book='Test',odds=[2,3,3]))
         d['events']=[dict(name='X – Y',home='X',away='Y',league='en.1',ctx=ctx,p=[.45,.31,.24],profile=dict(teams=[None,None]))]
         lab=dict(rows=[dict(phase='pre',fixture='2026-12-27',league='en.1',home='C',away='D',actual=2,
                             models={'Poisson':[.45,.31,.24]},ret=0,stake=UNIT,book='ESPN · Test',edge=-.1)
@@ -92,3 +92,24 @@ def separate():
         fetch('a')['a'].append(1)
         assert not fetch('a')['a'] and calls==['a']
 separate()
+
+def restart():
+    from tempfile import TemporaryDirectory
+    from trial_source import rotate, independent, finish
+    from pathlib import Path
+    with TemporaryDirectory() as tmp:
+        folder=Path(tmp)
+        path=folder/'now.json'
+        old={'start':'2026-12-28T12:00:00+01:00','closed':True,'rows':[{'name':'Stary'}]}
+        d={'trial42':old,'trial40':{'active':True},'bets':[]}
+        rotate(d,START,folder)
+        assert not d.get('trial42') and json.loads(next(folder.iterdir()).read_text())==old
+        t=independent(d,START,path)
+        finish(t,d,{},START,[],path)
+        rotate(d,START,folder)
+        assert d['trial42']['scans']==1 and d['trial40']['active']
+        assert all(a['balance']==INITIAL and not a['count'] for a in d['trial42']['accounts'].values())
+        finish(None,d,{},END,[],path)
+        assert d['trial42']['closed'] and d['trial42']['lastScan']==START.isoformat()
+        assert scan([pick(1),dict(pick(2),side=-1),dict(pick(3),p=[.9,.9])])['excluded']==2
+restart()

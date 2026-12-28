@@ -5,7 +5,19 @@ from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
 from forma42 import START, END, INITIAL, dt
-from forma_ai import SPORTS
+FILE=Path('memory')/('trial42-'+START.strftime('%Y%m%d-%H%M%S')+'.json')
+
+def rotate(d,now,folder=Path('memory')):
+    old=d.get('trial42')
+    if not old or now<START or old['start']==START.isoformat():return
+    if dt(old['start'])>=START:raise ValueError('Nowszy test już istnieje')
+    archive=folder/('trial42-archive-'+dt(old['start']).strftime('%Y%m%d-%H%M%S')+'.json')
+    folder.mkdir(parents=True,exist_ok=True)
+    if not archive.exists():
+        archive.write_text(json.dumps(old,ensure_ascii=False,allow_nan=False))
+    elif json.loads(archive.read_text())!=old:raise ValueError('Konflikt archiwum')
+    del d['trial42']
+
 from forma40 import tickets
 
 def shared(read):
@@ -15,7 +27,7 @@ def shared(read):
         return deepcopy(cached(*args))
     return fetch
 
-def independent(d,now,path=Path('memory/trial42.json')):
+def independent(d,now,path=FILE):
     if not START<=now<END:return None
     if path.exists():
         state=json.loads(path.read_text())
@@ -70,13 +82,15 @@ def unlimited(rows,candidate):
     # Kwalifikacja do porównania. Saldo sprawdzamy osobno dla każdego progu w evaluate42.
     return INITIAL
 
-def finish(state,d,leagues,now,issues,path=Path('memory/trial42.json')):
+def finish(state,d,leagues,now,issues,path=FILE):
     from forma42 import evaluate42
-    if state is None and d.get('trial42',{}).get('independentSince'):
-        if now<END:return
+    if state is None:
+        if now<END or not d.get('trial42'):return
         state=json.loads(path.read_text())
+    if state['start']!=START.isoformat():raise ValueError('Inna seria')
+    if d.get('trial42',{}).get('closed'):return
     evaluate42(d,leagues,now,state)
     if state is not None:
         d['trial42'].update(independentSince=state['since'],reasons=state.get('reasons',{}),issues=issues)
-        if now<END or not path.exists():
+        if now<=END or not path.exists():
             path.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
