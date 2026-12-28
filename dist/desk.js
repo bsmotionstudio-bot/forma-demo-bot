@@ -557,7 +557,7 @@ function sportBoard(historyMode=false){
  const choices=[{id:'all',title:'Wszystkie'},...sports]
  let html='<div class="betHead"><div><small class="eyebrow">FORMA · DEMO</small><h1>'+(historyMode?'Historia kuponów':'Moje kupony')+'</h1></div><button class="link" onclick="go('+(historyMode?1:2)+')">'+(historyMode?'← Start':'Ręczne typy →')+'</button></div>'+
  '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.short?s.short:s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
- if(!historyMode)html+=trialPanel40()+portfolioPanel()
+ if(!historyMode)html+=trialPanel42()+trialPanel40()+portfolioPanel()
  for(const s of sports.filter(s=>sportFilter==='all'||sportFilter===s.id)){
   const bets=s.rows(),open=bets.filter(openB).sort((a,b)=>(a.kick||a.at||'').localeCompare(b.kick||b.at||''))
   const closed=bets.filter(paid).sort((a,b)=>settledDay(b).localeCompare(settledDay(a))||(Date.parse(b.settledAt)||0)-(Date.parse(a.settledAt)||0))
@@ -885,4 +885,42 @@ function trialPanel40(){
  list(t.sports,(k,x)=>metric(aiSport(k),x))+'<small>Najdłuższa przerwa między skanami · '+t.maxGap+' min</small></details>'+
  '<details><summary>Wagi modeli piłkarskich</summary><small>Wagi względne. Ostatnie zmiany wag lub powodów decyzji.</small>'+
  t.audit.slice(-5).reverse().map(a=>'<h3>'+esc(when(a.at))+'</h3>'+list(a.models,(p,m)=>'<p>'+(p==='in'?'LIVE':'Przed meczem')+'</p>'+list(m,(k,v)=>line(esc(k),v[0])+'<small>'+esc(v[1]||'Brak uzasadnienia')+'</small>'))).join('')+'</details></section>'
+}
+
+var level42=0
+function switch42(n){
+ level42=n
+ const panel=document.getElementById('trial42')
+ if(panel){
+  panel.outerHTML=trialPanel42()
+  document.querySelector('#trial42 [aria-pressed=true]')?.focus({preventScroll:true})
+ }
+}
+function trialPanel42(){
+ const t=robot?.trial42
+ if(!t)return ''
+ const k=level42||0,a=t.accounts[k],n=a.wins+a.losses
+ const pct=p=>(p*100).toLocaleString('pl',{maximumFractionDigits:2})+'%'
+ const score=p=>p==null?'—':p.toFixed(4).replace('.',',')
+ const finished=Date.now()>=Date.parse(t.end)
+ const tabs=[0,70,80,90].map(i=>'<button aria-pressed="'+(k===i)+'" onclick="switch42('+i+')">'+(i?'≥ '+i+'%':'Baza')+'<small>'+gain(t.accounts[i].net)+'</small></button>').join('')
+ const rows=t.rows.filter(x=>x.levels.includes(k)).reverse()
+ const cards=rows.map(x=>'<div class="t42row">'+line(esc(x.name),x.ret==null?'Otwarty':x.void?'Zwrot':gain(x.ret-10000))+
+ '<small>'+esc(when(x.at))+' · '+esc(x.book)+'</small><br>Typ <b>'+esc(x.pick)+'</b> · kurs '+esc(x.od)+' · '+pct(k?x.prob:x.base)+
+ '<br><small>Baza '+pct(x.base)+' · 4.1 '+pct(x.candidate)+(x.rollback?' · przywrócono bazę':'')+
+ (x.notes.length?' · '+esc(x.notes.join(' · ')):'')+'</small></div>').join('')
+ return '<section id="trial42"><div class="between"><h2>FORMA 4.2 · 72 h</h2><b class="eyebrow">'+(finished?'Koniec okna':'Test demo')+'</b></div>'+
+ '<small>'+esc(when(t.start))+' – '+esc(when(t.end))+' · czas polski<br>Start 10 000 zł na wariant · 100 zł za kupon</small>'+
+ '<div class="t42grid"><div class="t42tabs" role="group" aria-label="Wariant testu">'+tabs+'</div><div aria-live="polite">'+
+ '<div class="fundNumbers">'+[['Saldo',fmt(a.balance)],['Wolne',fmt(a.free)],['W grze',fmt(a.held)]].map(([l,v])=>'<div><small>'+l+'</small><strong>'+v+'</strong></div>').join('')+'</div>'+
+ line('Wynik',gain(a.net))+line('Trafność · '+a.wins+' z '+n,n?pct(a.wins/n):'—')+
+ line('ROI rozliczonych',a.roi==null?'—':a.roi+'%')+line('Otwarte / zwroty',a.open+' / '+a.void)+
+ '<details><summary>Kupony · '+a.count+'</summary>'+(cards||'<p>Brak kuponów spełniających warunki.</p>')+'</details></div></div>'+
+ '<small>'+(k?'Próg dotyczy prognozy w chwili wyboru. Kupon może trafić do kilku wariantów.':'Baza obejmuje dotychczasowe kupony demo bez dodatkowego progu.')+' Kursy modelowe i zewnętrzne są oznaczone przy kuponach.</small>'+
+ '<details><summary>Porównanie prognoz i jakość danych</summary><p>Błąd Briera · im niższy, tym lepiej. Ta sama próba dla obu prognoz.</p>'+
+ line('Historia · '+t.history.n+' ocen',score(t.history.base)+' → '+score(t.history.candidate))+
+ line('Test · '+t.audit.n+' ocen',score(t.audit.base)+' → '+score(t.audit.candidate))+
+ '<small>Po co najmniej 20 rozliczonych zmianach oceny wracamy do bazy, gdy błąd korekty przewyższa bazowy o ponad 0,002. Otwarte stawki zmniejszają wolne środki. Saldo uwzględnia wyłącznie rozliczenia przed końcem testu.</small>'+
+ line('Pierwszy skan',esc(when(t.first)))+line('Liczba skanów',t.scans)+line('Najdłuższa przerwa',t.maxGap+' min')+line('Pominięte wpisy',t.excluded)+'</details>'+
+ '<small class="'+(!finished&&Date.now()-Date.parse(t.updated)>900000?'red':'')+'">Ostatni skan '+esc(when(t.lastScan||t.updated))+(finished&&!t.closed?' · trwa zamykanie raportu':'')+'</small></section>'
 }

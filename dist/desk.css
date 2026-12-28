@@ -201,3 +201,13 @@ nav button{min-height:52px}
 .aiView .line{gap:12px;flex-wrap:wrap}
 .aiView .line b{margin-left:auto}
 @media(max-width:820px){nav{grid-template-columns:repeat(6,minmax(0,1fr))}nav button{font-size:clamp(9px,2.52vw,12px);padding-inline:0;white-space:normal}}
+#trial42{border-top:3px solid var(--accent)}
+#trial42 h2{margin:0}
+.t42grid{display:grid;grid-template-columns:150px 1fr;gap:22px;margin:16px 0}
+.t42tabs{display:grid;align-content:start;gap:6px}
+.t42tabs button{padding:9px 5px;font-weight:700}
+.t42tabs small{display:block;color:inherit;font-weight:400}
+.t42tabs [aria-pressed=true]{background:var(--shade);border-color:var(--accent);color:var(--accent)}
+.t42row{border-top:1px solid var(--line);padding:10px 0}
+#trial42 .fundNumbers{text-align:center}
+@media(max-width:720px){.t42grid{grid-template-columns:1fr;gap:6px}.t42tabs{grid-template-columns:repeat(4,1fr)}.t42tabs button{font-size:13px;padding:8px 1px}.t42tabs small{font-size:10px;white-space:normal}}
