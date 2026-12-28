@@ -13259,7 +13259,7 @@
       }
     }
   ],
-  "updated": "2026-12-28T11:32:20+01:00",
+  "updated": "2026-12-28T11:42:33+01:00",
   "paused": false,
   "reasons": {
     "Strategia wstrzymana po 20 próbach": 5,
@@ -13466,7 +13466,7 @@
           4.0,
           1.62
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "players": [
           {
             "team": "Maritimo",
@@ -13756,7 +13756,7 @@
           3.25,
           3.75
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "players": [
           {
             "team": "Gil Vicente",
@@ -14045,7 +14045,7 @@
           10.5,
           21.0
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "players": [
           {
             "team": "FC Porto",
@@ -14336,7 +14336,7 @@
           5.25,
           7.0
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "players": [
           {
             "team": "AFC Fylde",
@@ -14626,7 +14626,7 @@
           4.3,
           1.53
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "players": [
           {
             "team": "AFC Hornchurch",
@@ -14915,7 +14915,7 @@
           3.55,
           2.45
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "players": [
           {
             "team": "Altrincham",
@@ -15134,9 +15134,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.62,
-            4.2,
-            4.4
+            1.59,
+            4.3,
+            4.6
           ]
         }
       },
@@ -15638,9 +15638,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.61,
-            4.3,
-            4.5
+            1.57,
+            4.4,
+            4.6
           ]
         }
       },
@@ -15764,39 +15764,39 @@
     }
   ],
   "leagues": [
-    "pt.1",
-    "fr.1",
+    "de.1",
+    "en.1",
     "it.1",
+    "es.1",
+    "fr.1",
+    "pt.1",
+    "nl.1",
     "de.2",
-    "it.2",
     "es.2",
-    "fr.2",
-    "en.3",
-    "sc.1",
     "en.4",
+    "en.3",
+    "it.2",
     "be.1",
-    "tr.1",
+    "sc.1",
+    "fr.2",
     "gr.1",
+    "tr.1",
     "sc.2",
-    "sc.3",
     "en.2",
+    "sc.3",
+    "dk.1",
     "ch.1",
     "at.1",
-    "sc.4",
-    "dk.1",
     "us.1",
-    "br.1",
     "mx.1",
+    "br.1",
     "ar.1",
-    "es.1",
-    "en.1",
-    "nl.1",
-    "en.5",
-    "de.1"
+    "sc.4",
+    "en.5"
   ],
-  "cap": 20000,
+  "cap": 10000,
   "minimum": 10000,
-  "engine": "3.9",
+  "engine": "4.0",
   "lab": {
     "account": {
       "value": 938370,
@@ -15812,49 +15812,57 @@
           "n": 69,
           "brier": 0.64892,
           "gain": 0.0,
-          "weight": 1
+          "weight": 1,
+          "why": "Model bazowy"
         },
         "elo": {
           "n": 69,
           "brier": 0.65477,
           "gain": -0.00586,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "dc": {
           "n": 69,
           "brier": 0.64484,
           "gain": 0.00408,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "calibrated": {
           "n": 69,
           "brier": 0.65135,
           "gain": -0.00243,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "Ensemble": {
           "n": 69,
           "brier": 0.64862,
           "gain": 0.0003,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "Rynek": {
           "n": 69,
           "brier": 0.60735,
           "gain": 0.04157,
-          "weight": 0
+          "weight": 0,
+          "why": "Punkt odniesienia"
         },
         "Forma": {
           "n": 69,
           "brier": 0.6382,
           "gain": 0.01072,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "Ustawienie": {
           "n": 1,
           "brier": 0.40804,
           "gain": -0.0,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         }
       },
       "in": {
@@ -15862,31 +15870,36 @@
           "n": 77,
           "brier": 0.59091,
           "gain": 0.0,
-          "weight": 1
+          "weight": 1,
+          "why": "Model bazowy"
         },
         "Forma": {
           "n": 77,
           "brier": 0.5776,
           "gain": 0.01331,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "Ustawienie": {
           "n": 77,
           "brier": 0.59087,
           "gain": 4e-05,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "Presja": {
           "n": 77,
           "brier": 0.58613,
           "gain": 0.00478,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         },
         "Rotacja": {
           "n": 4,
           "brier": 0.64171,
           "gain": -0.00389,
-          "weight": 0
+          "weight": 0,
+          "why": "Mniej niż 100 wyników"
         }
       }
     },
@@ -16540,44 +16553,7 @@
         "net": -18750
       }
     ],
-    "calibration": [
-      {
-        "phase": "in",
-        "book": "FORMA LIVE · kurs modelowy",
-        "band": "55–69%",
-        "n": 1,
-        "prob": 0.6858035,
-        "hit": 1.0,
-        "net": 4580
-      },
-      {
-        "phase": "in",
-        "book": "FORMA LIVE · kurs modelowy",
-        "band": "70%+",
-        "n": 5,
-        "prob": 0.8179439399999999,
-        "hit": 1.0,
-        "net": 11790
-      },
-      {
-        "phase": "pre",
-        "book": "ESPN · DraftKings",
-        "band": "55–69%",
-        "n": 3,
-        "prob": 0.566275,
-        "hit": 0.3333333333333333,
-        "net": -16900
-      },
-      {
-        "phase": "pre",
-        "book": "ESPN · DraftKings",
-        "band": "< 55%",
-        "n": 28,
-        "prob": 0.4656657035714286,
-        "hit": 0.35714285714285715,
-        "net": -57150
-      }
-    ]
+    "calibration": []
   },
   "comparison": {
     "started": "2026-12-20T15:03:33+01:00",
@@ -17430,9 +17406,9 @@
     }
   },
   "memory": {
-    "decisions": 103,
+    "decisions": 115,
     "live": 0,
-    "skipped": 103,
+    "skipped": 115,
     "day": "2026-12-28"
   },
   "review": {
@@ -21000,7 +20976,7 @@
         ]
       ]
     },
-    "updated": "2026-12-28T11:32:20+01:00",
+    "updated": "2026-12-28T11:42:34+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -24915,7 +24891,7 @@
           1.54348,
           2.55
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -24998,7 +24974,7 @@
           1.25381,
           4.11
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25114,7 +25090,7 @@
           1.25126,
           4.14
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -25234,7 +25210,7 @@
           1.46512,
           2.79
         ],
-        "quoted": "2026-12-28T11:32:20+01:00",
+        "quoted": "2026-12-28T11:42:33+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -25250,14 +25226,14 @@
     "initial": 1000000,
     "equity": 876873,
     "profit": -123127,
-    "open": 22,
-    "held": 220000,
-    "free": 656873,
+    "open": 23,
+    "held": 230000,
+    "free": 646873,
     "closed": 117,
-    "updated": "2026-12-28T11:32:30+01:00"
+    "updated": "2026-12-28T11:42:41+01:00"
   },
   "cs2": {
-    "updated": "2026-12-28T11:32:29.193390+01:00",
+    "updated": "2026-12-28T11:42:40.654729+01:00",
     "events": [
       {
         "id": "47f3184a-1872-46c7-a178-2ba17be9dd27",
@@ -25291,7 +25267,16 @@
         "event": "2026 MaceMedia VOID Masters",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Mniej niż 3 aktualne pary kursów",
+        "books": 2,
+        "n": [
+          3,
+          7
+        ],
+        "wins": [
+          3,
+          4
+        ]
       },
       {
         "id": "a45daad1-51e7-4bd6-82cb-0e413221f1f0",
@@ -25308,7 +25293,38 @@
         "event": "2026 MaceMedia VOID Masters",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon demo",
+        "books": 4,
+        "n": [
+          6,
+          2
+        ],
+        "wins": [
+          3,
+          0
+        ],
+        "book": "1xBit",
+        "quoted": "2026-12-28T11:37:57.511000+01:00",
+        "opening": [
+          1.75,
+          1.96
+        ],
+        "odds": [
+          1.75,
+          1.96
+        ],
+        "od": 1.75,
+        "p": [
+          0.54762,
+          0.45238
+        ],
+        "side": 0,
+        "rawP": [
+          0.54762,
+          0.45238
+        ],
+        "power": 1.0,
+        "edge": -0.04167
       }
     ],
     "bets": [
@@ -27187,6 +27203,59 @@
         "at": "2026-12-27T18:41:47.756047+01:00",
         "category": "Kontrolna",
         "stakeReason": "Próba kontrolna"
+      },
+      {
+        "id": "a45daad1-51e7-4bd6-82cb-0e413221f1f0",
+        "slug": "morningstar-vs-wept-xyloid-melancholy-2026-12-29-2026-macemedia-void-masters",
+        "kick": "2026-12-29T06:00:00+01:00",
+        "teams": [
+          "Morningstar",
+          "Wept Xyloid Melancholy"
+        ],
+        "ids": [
+          "78eacf42-c7c7-45c9-bdf9-73a7452428d0",
+          "b4496a3a-8275-4d9d-b1a5-94df77068e06"
+        ],
+        "event": "2026 MaceMedia VOID Masters",
+        "bo": 3,
+        "state": "upcoming",
+        "reason": "Kupon demo",
+        "books": 4,
+        "n": [
+          6,
+          2
+        ],
+        "wins": [
+          3,
+          0
+        ],
+        "book": "1xBit",
+        "quoted": "2026-12-28T11:37:57.511000+01:00",
+        "opening": [
+          1.75,
+          1.96
+        ],
+        "odds": [
+          1.75,
+          1.96
+        ],
+        "od": 1.75,
+        "p": [
+          0.54762,
+          0.45238
+        ],
+        "side": 0,
+        "rawP": [
+          0.54762,
+          0.45238
+        ],
+        "power": 1.0,
+        "edge": -0.04167,
+        "stake": 10000,
+        "phase": "pre",
+        "control": true,
+        "at": "2026-12-28T11:42:40.653575+01:00",
+        "category": "Kontrolna"
       }
     ],
     "tracks": {
@@ -31565,10 +31634,23 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "errors": []
+    "errors": [
+      "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
+      "Brak potwierdzenia po 6 h · EAC – SD Invicta",
+      "Brak potwierdzenia po 6 h · M33 – JUMBO TEAM",
+      "Brak potwierdzenia po 6 h · Nemesis – Young27",
+      "Brak potwierdzenia po 6 h · No more pain – Avtostopom Po Galaktike",
+      "Brak potwierdzenia po 6 h · RCSF x crazytime 97z – YATOROGOD",
+      "Brak potwierdzenia po 6 h · Rejected By All – Lunacy",
+      "Brak potwierdzenia po 6 h · Synergy – VP.Prodigy",
+      "Brak potwierdzenia po 6 h · The Huns Esports – Wept Xyloid Melancholy",
+      "Brak potwierdzenia po 6 h · mskLANERS – Rejected By All",
+      "Brak potwierdzenia po 6 h · word.exe – WinX",
+      "Zmieniono uczestników · weryfikacja serii"
+    ]
   },
   "nhl": {
-    "updated": "2026-12-28T11:32:29+01:00",
+    "updated": "2026-12-28T11:42:40+01:00",
     "errors": [],
     "bets": [
       {
@@ -32831,7 +32913,7 @@
           0.44512
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.56775,
           0.43225
@@ -32882,7 +32964,7 @@
           0.31724
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.66602,
           0.33398
@@ -32933,7 +33015,7 @@
           0.43422
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.56657,
           0.43343
@@ -32984,7 +33066,7 @@
           0.50502
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.49651,
           0.50349
@@ -33035,7 +33117,7 @@
           0.30963
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.67652,
           0.32348
@@ -33086,7 +33168,7 @@
           0.49002
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.50644,
           0.49356
@@ -33137,7 +33219,7 @@
           0.6102
         ],
         "power": 1.0,
-        "quoted": "2026-12-28T11:32:29+01:00",
+        "quoted": "2026-12-28T11:42:40+01:00",
         "first": [
           0.41958,
           0.58042
@@ -35071,7 +35153,7 @@
     ]
   },
   "tennis": {
-    "updated": "2026-12-28T11:32:29+01:00",
+    "updated": "2026-12-28T11:42:41+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -35097,12 +35179,71 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-28T11:32:30+01:00",
+    "updated": "2026-12-28T11:42:41+01:00",
     "errors": [],
     "bets": [],
-    "events": [],
+    "events": [
+      {
+        "id": "dota:9175023548",
+        "teams": [
+          "Legends Gaming",
+          "ggsel"
+        ],
+        "ids": [
+          "dota:10371179",
+          "dota:10282730"
+        ],
+        "kick": "2026-12-28T11:39:18+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          1,
+          0
+        ],
+        "seconds": 330,
+        "lead": 453,
+        "observed": 1798454500,
+        "heroes": [
+          18,
+          74,
+          112,
+          126,
+          23,
+          129,
+          65,
+          21,
+          105,
+          131
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          4,
+          2
+        ],
+        "p": [
+          0.59628,
+          0.40372
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.59628,
+          0.40372
+        ],
+        "power": 1.0,
+        "first": [
+          0.59628,
+          0.40372
+        ],
+        "reason": "Prognoza · brak kursu LIVE"
+      }
+    ],
     "count": 1631,
-    "predicted": 72,
+    "predicted": 73,
     "stats": {
       "noBet": {
         "count": 72,
@@ -35856,7 +35997,7 @@
     ]
   },
   "ai": {
-    "updated": "2026-12-28T11:32:30.346394+01:00",
+    "updated": "2026-12-28T11:42:41.657039+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -35951,7 +36092,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-28T11:32:20+01:00",
+        "updated": "2026-12-28T11:42:33+01:00",
         "errors": [],
         "total": 12,
         "missing": 6,
@@ -35961,7 +36102,7 @@
         "partial": 6
       },
       "nba": {
-        "updated": "2026-12-28T11:32:20+01:00",
+        "updated": "2026-12-28T11:42:34+01:00",
         "errors": [],
         "total": 4,
         "missing": 0,
@@ -35971,17 +36112,30 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-28T11:32:29.193390+01:00",
-        "errors": [],
+        "updated": "2026-12-28T11:42:40.654729+01:00",
+        "errors": [
+          "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
+          "Brak potwierdzenia po 6 h · EAC – SD Invicta",
+          "Brak potwierdzenia po 6 h · M33 – JUMBO TEAM",
+          "Brak potwierdzenia po 6 h · Nemesis – Young27",
+          "Brak potwierdzenia po 6 h · No more pain – Avtostopom Po Galaktike",
+          "Brak potwierdzenia po 6 h · RCSF x crazytime 97z – YATOROGOD",
+          "Brak potwierdzenia po 6 h · Rejected By All – Lunacy",
+          "Brak potwierdzenia po 6 h · Synergy – VP.Prodigy",
+          "Brak potwierdzenia po 6 h · The Huns Esports – Wept Xyloid Melancholy",
+          "Brak potwierdzenia po 6 h · mskLANERS – Rejected By All",
+          "Brak potwierdzenia po 6 h · word.exe – WinX",
+          "Zmieniono uczestników · weryfikacja serii"
+        ],
         "total": 3,
         "missing": 0,
-        "noOdds": 3,
+        "noOdds": 2,
         "stale": 0,
         "late": 11,
-        "partial": 3
+        "partial": 2
       },
       "nhl": {
-        "updated": "2026-12-28T11:32:29+01:00",
+        "updated": "2026-12-28T11:42:40+01:00",
         "errors": [],
         "total": 36,
         "missing": 0,
@@ -35991,7 +36145,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-28T11:32:29+01:00",
+        "updated": "2026-12-28T11:42:41+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -36001,11 +36155,11 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-28T11:32:30+01:00",
+        "updated": "2026-12-28T11:42:41+01:00",
         "errors": [],
-        "total": 0,
+        "total": 1,
         "missing": 0,
-        "noOdds": 0,
+        "noOdds": 1,
         "stale": 0,
         "late": 0,
         "partial": 0
@@ -36727,7 +36881,7 @@
         "min": 1.70423,
         "max": 1.74074,
         "changes": 1,
-        "at": "2026-12-28T11:32:29+01:00"
+        "at": "2026-12-28T11:42:40+01:00"
       },
       {
         "s": "nhl",
@@ -36738,7 +36892,7 @@
         "min": 1.57143,
         "max": 1.57143,
         "changes": 0,
-        "at": "2026-12-28T11:32:29+01:00"
+        "at": "2026-12-28T11:42:40+01:00"
       },
       {
         "s": "nhl",
@@ -36749,7 +36903,7 @@
         "min": 1.45872,
         "max": 1.52083,
         "changes": 1,
-        "at": "2026-12-28T11:32:29+01:00"
+        "at": "2026-12-28T11:42:40+01:00"
       },
       {
         "s": "nhl",
@@ -36760,7 +36914,7 @@
         "min": 1.42017,
         "max": 1.42017,
         "changes": 0,
-        "at": "2026-12-28T11:32:29+01:00"
+        "at": "2026-12-28T11:42:40+01:00"
       },
       {
         "s": "nba",
@@ -36771,7 +36925,7 @@
         "min": 1.42373,
         "max": 1.54348,
         "changes": 2,
-        "at": "2026-12-28T11:32:20+01:00"
+        "at": "2026-12-28T11:42:33+01:00"
       },
       {
         "s": "nba",
@@ -36782,7 +36936,7 @@
         "min": 1.24038,
         "max": 1.25381,
         "changes": 1,
-        "at": "2026-12-28T11:32:20+01:00"
+        "at": "2026-12-28T11:42:33+01:00"
       },
       {
         "s": "nba",
@@ -36793,7 +36947,7 @@
         "min": 1.25126,
         "max": 1.2551,
         "changes": 1,
-        "at": "2026-12-28T11:32:20+01:00"
+        "at": "2026-12-28T11:42:33+01:00"
       },
       {
         "s": "nba",
@@ -36804,7 +36958,18 @@
         "min": 1.46512,
         "max": 1.5102,
         "changes": 2,
-        "at": "2026-12-28T11:32:20+01:00"
+        "at": "2026-12-28T11:42:33+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Morningstar – Wept Xyloid Melancholy",
+        "first": 1.75,
+        "book": "1xBit",
+        "last": 1.75,
+        "min": 1.75,
+        "max": 1.75,
+        "changes": 0,
+        "at": "2026-12-28T11:37:57.511000+01:00"
       },
       {
         "s": "cs2",
@@ -37256,17 +37421,6 @@
         "max": 1.90909,
         "changes": 2,
         "at": "2026-12-26T20:56:27+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Newcastle United – Manchester City",
-        "first": 3.65,
-        "book": "ESPN · DraftKings",
-        "last": 3.8,
-        "min": 3.4,
-        "max": 3.8,
-        "changes": 7,
-        "at": "2026-12-26T20:56:20+01:00"
       }
     ],
     "undated": 0,
@@ -38092,7 +38246,7 @@
     },
     "total": {
       "n": 117,
-      "open": 22,
+      "open": 23,
       "net": -123127,
       "drawdown": 151544,
       "last20": -23913,
@@ -38120,7 +38274,7 @@
       },
       "Kontrolna": {
         "n": 61,
-        "open": 16,
+        "open": 17,
         "net": -112147,
         "drawdown": 132177,
         "last20": -37094,
@@ -38140,7 +38294,7 @@
     "s": {
       "cs2": {
         "n": 21,
-        "open": 12,
+        "open": 13,
         "net": -19880,
         "drawdown": 48800,
         "last20": -25580,
@@ -38223,7 +38377,7 @@
       },
       "Kontrolna · CS2 · Przed meczem": {
         "n": 20,
-        "open": 12,
+        "open": 13,
         "net": -28700,
         "drawdown": 48800,
         "last20": -28700,
@@ -38369,7 +38523,7 @@
       },
       "Kontrolna · 2026 MaceMedia VOID Masters": {
         "n": 5,
-        "open": 1,
+        "open": 2,
         "net": -12000,
         "drawdown": 13300,
         "last20": null,
@@ -38686,7 +38840,7 @@
       },
       "Kontrolna · 1,50–1,99": {
         "n": 27,
-        "open": 6,
+        "open": 7,
         "net": -64411,
         "drawdown": 77021,
         "last20": -53921,
@@ -39464,5 +39618,290 @@
         }
       }
     }
+  },
+  "trial40": {
+    "start": "2026-12-28T11:42:33+01:00",
+    "end": "2027-01-11T11:42:33+01:00",
+    "updated": "2026-12-28T11:42:41.669099+01:00",
+    "gap": null,
+    "maxGap": 0,
+    "late": [
+      "Barrow – AFC Fylde",
+      "The Huns Esports – Wept Xyloid Melancholy",
+      "Nemesis – Young27",
+      "M33 – JUMBO TEAM",
+      "Rejected By All – Lunacy",
+      "word.exe – WinX",
+      "Synergy – VP.Prodigy",
+      "No more pain – Avtostopom Po Galaktike",
+      "RCSF x crazytime 97z – YATOROGOD",
+      "Beast Gaming – The Huns Esports",
+      "mskLANERS – Rejected By All",
+      "EAC – SD Invicta"
+    ],
+    "accounts": {
+      "Główna": {
+        "initial": 350000,
+        "net": -57666,
+        "held": 20000,
+        "free": 272334
+      },
+      "Kontrolna": {
+        "initial": 400000,
+        "net": -112147,
+        "held": 170000,
+        "free": 117853
+      },
+      "Diagnostyczna NBA": {
+        "initial": 150000,
+        "net": 37396,
+        "held": 40000,
+        "free": 147396
+      },
+      "Modelowa": {
+        "initial": 100000,
+        "net": 9290,
+        "held": 0,
+        "free": 109290
+      }
+    },
+    "days": [
+      1
+    ],
+    "market": {
+      "count": 1,
+      "n": 0,
+      "open": 1,
+      "void": 0,
+      "stake": 0,
+      "net": 0,
+      "roi": null,
+      "wins": 0,
+      "prob": null,
+      "brier": null
+    },
+    "high": {
+      "count": 0,
+      "n": 0,
+      "open": 0,
+      "void": 0,
+      "stake": 0,
+      "net": 0,
+      "roi": null,
+      "wins": 0,
+      "prob": null,
+      "brier": null
+    },
+    "low": {
+      "count": 1,
+      "n": 0,
+      "open": 1,
+      "void": 0,
+      "stake": 0,
+      "net": 0,
+      "roi": null,
+      "wins": 0,
+      "prob": null,
+      "brier": null
+    },
+    "betclic": {
+      "count": 0,
+      "n": 0,
+      "open": 0,
+      "void": 0,
+      "stake": 0,
+      "net": 0,
+      "roi": null,
+      "wins": 0,
+      "prob": null,
+      "brier": null
+    },
+    "pools": {
+      "Główna": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "Kontrolna": {
+        "count": 1,
+        "n": 0,
+        "open": 1,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "Diagnostyczna NBA": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "Modelowa": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      }
+    },
+    "sports": {
+      "football": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "nba": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "cs2": {
+        "count": 1,
+        "n": 0,
+        "open": 1,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "nhl": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "tennis": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      },
+      "dota": {
+        "count": 0,
+        "n": 0,
+        "open": 0,
+        "void": 0,
+        "stake": 0,
+        "net": 0,
+        "roi": null,
+        "wins": 0,
+        "prob": null,
+        "brier": null
+      }
+    },
+    "audit": [
+      {
+        "at": "2026-12-28T11:42:41.669099+01:00",
+        "models": {
+          "pre": {
+            "Poisson": [
+              1,
+              "Model bazowy"
+            ],
+            "elo": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "dc": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "calibrated": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "Ensemble": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "Rynek": [
+              0,
+              "Punkt odniesienia"
+            ],
+            "Forma": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "Ustawienie": [
+              0,
+              "Mniej niż 100 wyników"
+            ]
+          },
+          "in": {
+            "Poisson": [
+              1,
+              "Model bazowy"
+            ],
+            "Forma": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "Ustawienie": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "Presja": [
+              0,
+              "Mniej niż 100 wyników"
+            ],
+            "Rotacja": [
+              0,
+              "Mniej niż 100 wyników"
+            ]
+          }
+        }
+      }
+    ]
   }
 }
