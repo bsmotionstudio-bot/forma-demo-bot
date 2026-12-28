@@ -9,7 +9,9 @@ def clamp(x,n=1):
     return min(n,max(-n,x))
 
 def context(b,rows):
+    from bot import norm
     day=dt(b['at']).date()
+    venues=defaultdict(list)
     games=defaultdict(list)
     table=defaultdict(int)
     for m in rows:
@@ -17,7 +19,9 @@ def context(b,rows):
         score=m.get('score')
         if isinstance(score,dict):score=score.get('ft')
         if not isinstance(score,list) or len(score)!=2 or not all(type(v)==int for v in score):continue
-        a,c=m['team1'],m['team2']
+        a,c=norm(m['team1']),norm(m['team2'])
+        venues[a].append((m['date'],False))
+        venues[c].append((m['date'],True))
         for team,opp,g in ((a,c,score[0]-score[1]),(c,a,score[1]-score[0])):
             games[team].append((m['date'],opp,clamp(g,3)))
             table[team]+=3 if g>0 else int(g==0)
@@ -29,14 +33,22 @@ def context(b,rows):
         form=mean(g+.55*strength(o) for _,o,g in recent)
         rest=(day-date.fromisoformat(recent[0][0])).days
         return form, max(0,4-rest)
-    a,c=b['home'],b['away']
+    a,c=norm(b['home']),norm(b['away'])
     if min(len(games[a]),len(games[c]))<3:return 0,[]
     x,r=side(a);y,s=side(c)
     notes=['Forma rywali i odpoczynek']
     # Informacja o bliskości miejsc jest opisowa, bez zgadywania motywacji.
     if min(len(games[a]),len(games[c]))>=10 and abs(table[a]-table[c])<=3:
         notes.append('Do 3 pkt różnicy w dostępnej historii')
-    return .055*clamp(x-y,2)-.035*(r-s),notes
+    def load(t):
+        return sum(1+int(away)*.5 for stamp,away in venues[t]
+                   if (day-date.fromisoformat(stamp)).days<=10)
+    fatigue=clamp(load(a)-load(c),2)
+    if fatigue:notes.append('Mecze i wyjazdy w ostatnich 10 dniach')
+    if min(len(games[a]),len(games[c]))>=10 and len(table)>=8:
+        rank=lambda team:1+sum(v>table[team] for v in table.values())
+        notes.append(f'Miejsca według zebranych punktów: {rank(a)} i {rank(c)}')
+    return .055*clamp(x-y,2)-.035*(r-s)-.02*fatigue,notes
 
 def features(s,b,rows=()):
     k=b['side']
@@ -48,6 +60,7 @@ def features(s,b,rows=()):
         players=b.get('players') or []
         if len(players)==2 and all(isinstance(a,dict) for a in players):
             x+=.025*clamp(len(players[1].get('missing') or [])-len(players[0].get('missing') or []),3)
+            if any(a.get('missing') for a in players):notes.append('Brak regularnych zawodników w składzie')
         if b.get('phase')=='in':
             x*=.35
             for key in ('5','10','15'):

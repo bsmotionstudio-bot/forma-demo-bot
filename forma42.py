@@ -77,6 +77,7 @@ def evaluate42(d,leagues,now):
     previous=dt(t.get('updated',START.isoformat()))
     stop=min(now,END)
     t['maxGap']=max(t['maxGap'],round((stop-previous).total_seconds()/60,1))
+    t['lastScan']=now.isoformat() if now<END else previous.isoformat()
     t.update(updated=stop.isoformat(),closed=now>=END,scans=t['scans']+int(now<END))
     def identity(s,b):
         return s+':'+str(b.get('id') or (b.get('fixture'),b.get('league'),b.get('home'),b.get('away')))
@@ -117,7 +118,10 @@ def evaluate42(d,leagues,now):
             if cash>=UNIT:x['levels'].append(level)
         close(x,b)
         rows.append(x);byid[ident]=x
-    t['excluded']=len(stream)-len(rows)
+    t['excluded']=max(0,len(stream)-len(rows))
+    t['mistakes']=dict(Counter(reason for x in rows if x.get('ret')==0
+                                for reason in x['notes'] or ['Bez dodatkowych sygnałów']))
+    t['bySport']={s:audit([x for x in rows if x['sport']==s]) for s in sorted({x['sport'] for x in rows})}
     t['accounts']={str(k):account(rows,k) for k in LEVELS}
     t['audit']=audit(rows)
     d['trial42']=t
