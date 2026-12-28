@@ -93,12 +93,21 @@ def evaluate42(d,leagues,now,independent=None):
     t.update(updated=stop.isoformat(),closed=now>=END,scans=t['scans']+int(now<END and (not t['scans'] or now>previous)))
     def identity(s,b):
         return s+':'+str(b.get('id') or (b.get('fixture'),b.get('league'),b.get('home'),b.get('away')))
-    stream=sorted([(dt(b['at']),s,b) for s,b in source if START<=dt(b['at'])<END and dt(b['at'])<=now],
-                  key=lambda r:r[0])
+    stream=[]
+    malformed=0
+    for s,b in source:
+        try:at=dt(b['at'])
+        except (AttributeError,TypeError,KeyError,ValueError):
+            malformed+=1
+            continue
+        if START<=at<END and at<=now:stream.append((at,s,b))
+    stream.sort(key=lambda r:r[0])
     # Zapisanie momentu pierwszego potwierdzenia rozliczenia.
     def close(x,b):
         if b.get('ret') is None or x.get('ret') is not None:return
-        at=dt(b['settledAt']) if b.get('settledAt') else now
+        try:at=dt(b['settledAt']) if b.get('settledAt') else now
+        except (AttributeError,TypeError,ValueError):return
+        if type(b['ret'])!=int or b['ret']<0:return
         if dt(x['at'])<=at<END and at<=now:
             void=bool(b.get('void') or b['ret']==b['stake'])
             x.update(ret=UNIT if void else round(UNIT*x['od']) if b['ret']>0 else 0,
@@ -132,11 +141,14 @@ def evaluate42(d,leagues,now,independent=None):
             if cash>=UNIT:x['levels'].append(level)
         close(x,b)
         rows.append(x);byid[ident]=x
-    t['excluded']=max(0,len(stream)-len(rows))
+    t['excluded']=malformed+max(0,len(stream)-len(rows))
     t['noFunds']=sum(not x['levels'] for x in rows)
     t['mistakes']=dict(Counter(reason for x in rows if x.get('ret')==0
                                 for reason in x['notes'] or ['Bez dodatkowych sygnałów']))
     t['bySport']={s:audit([x for x in rows if x['sport']==s]) for s in sorted({x['sport'] for x in rows})}
     t['accounts']={str(k):account(rows,k) for k in LEVELS}
-    t['audit']=audit(rows)
+    t['audit']=audit([x for x in rows if x['levels']])
+    for a in t['accounts'].values():
+        if a['free']<0 or a['balance']!=a['free']+a['held'] or a['count']!=a['wins']+a['losses']+a['open']+a['void']:
+            raise ValueError('Niespójne saldo testu')
     d['trial42']=t

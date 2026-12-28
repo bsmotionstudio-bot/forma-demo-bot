@@ -25,6 +25,10 @@ result=test(s,out,now=t+timedelta(hours=6))
 assert result['bets'][0]['ret']==16667 and result['stats']['bet']['hits']==1
 assert test(no,now=t+timedelta(hours=6))['stats']['noBet']['hits']==1
 assert test(s,result,now=t+timedelta(hours=7))['bets']==result['bets']
+# Brak meczu w następnym skanie, wynik trafił do prognoz wcześniej niż do osobnej serii.
+recovered=scan('nhl',deepcopy(s),out,0,False,lambda url:{'events':[]},lambda:t+timedelta(hours=7))
+assert recovered['bets'][0]['ret']==16667
+assert recovered['bets'][0]['settledAt']==result['bets'][0]['settledAt']
 for x in [a,b]:
     x['athlete']=x['team']
     x['linescores']=[dict(winner=x==a)]*2

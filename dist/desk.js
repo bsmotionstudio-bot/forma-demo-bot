@@ -896,6 +896,22 @@ function switch42(n){
   document.querySelector('#trial42 [aria-pressed=true]')?.focus({preventScroll:true})
  }
 }
+function clock42(end,now=Date.now()){
+ const left=Math.ceil((Date.parse(end)-now)/1000)
+ if(!Number.isFinite(left))return 'Oczekiwanie na dane'
+ if(left<=0)return 'Test zakończony'
+ const pad=n=>String(n).padStart(2,'0')
+ return 'Pozostało '+[Math.floor(left/3600),Math.floor(left/60)%60,left%60].map(pad).join(':')
+}
+function timestamp42(s){
+ return new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})
+}
+function tick42(){
+ const target=document.getElementById('clock42')
+ if(target&&robot?.trial42)target.textContent=clock42(robot.trial42.end)
+}
+setInterval(()=>{if(!document.hidden)tick42()},1000)
+document.addEventListener('visibilitychange',tick42)
 function trialPanel42(){
  const t=robot?.trial42
  if(!t)return ''
@@ -909,8 +925,8 @@ function trialPanel42(){
  '<small>'+esc(when(x.at))+' · '+esc(x.book)+'</small><br>Typ <b>'+esc(x.pick)+'</b> · kurs '+esc(x.od)+' · '+pct(k?x.prob:x.base)+
  '<br><small>Baza '+pct(x.base)+' · Progi '+pct(x.prob)+(x.rollback?' · przywrócono bazę':'')+
  (x.notes.length?' · '+esc(x.notes.join(' · ')):'')+'</small></div>').join('')
- return '<section id="trial42"><div class="between"><h2>FORMA 4.2 · 72 h</h2><b class="eyebrow">'+(finished?'Koniec okna':'Test demo')+'</b></div>'+
- '<small>'+esc(when(t.start))+' – '+esc(when(t.end))+' · czas polski<br>Start 10 000 zł na wariant · 100 zł za kupon</small>'+
+ return '<section id="trial42"><div class="between"><h2>FORMA 4.2 · 72 h</h2><b class="eyebrow" id="clock42" role="timer">'+clock42(t.end)+'</b></div>'+
+ '<small>'+esc(timestamp42(t.start))+' – '+esc(timestamp42(t.end))+' · czas polski<br>Start 10 000 zł na wariant · 100 zł za kupon</small>'+
  '<div class="t42grid"><div class="t42tabs" role="group" aria-label="Wariant testu">'+tabs+'</div><div aria-live="polite">'+
  '<div class="fundNumbers">'+[['Saldo',fmt(a.balance)],['Wolne',fmt(a.free)],['W grze',fmt(a.held)]].map(([l,v])=>'<div><small>'+l+'</small><strong>'+v+'</strong></div>').join('')+'</div>'+
  line('Wynik',gain(a.net))+line('Trafność · '+a.wins+' z '+n,n?pct(a.wins/n):'—')+
@@ -918,12 +934,12 @@ function trialPanel42(){
  '<details><summary>Kupony · '+a.count+'</summary>'+(cards||'<p>Brak kuponów spełniających warunki.</p>')+'</details></div></div>'+
  '<small>'+(k?'Próg dotyczy prognozy w chwili wyboru. Kupon może trafić do kilku wariantów.':'Baza · zasady 4.0 bez progów 70/80/90%. Piłka nożna od 40% przed meczem i od 55% LIVE. Pozostałe warunki kwalifikacji pozostają w mocy.')+' Kursy modelowe i zewnętrzne są oznaczone przy kuponach.</small>'+
  (t.issues?.length?'<p class="red">Niepełny skan · '+esc(t.issues.join(', '))+'</p>':'')+
- (t.independentSince?'<details><summary>Jak baza wybiera mecze?</summary><p>Od '+esc(when(t.independentSince))+' osobna historia decyzji. Wcześniej baza przejmowała wyłącznie nowe kupony testu 4.0. Oceniane są aktualne kursy. Poniżej decyzje z ostatniego skanu.</p>'+
+ (t.independentSince?'<details><summary>Jak baza wybiera mecze?</summary><p>Osobna historia decyzji od pierwszego skanu. Oceniane są aktualne kursy. Poniżej decyzje z ostatniego skanu.</p>'+
  Object.entries(t.reasons||{}).map(([id,counts])=>'<b>'+esc(({football:'Piłka nożna',nba:'NBA',cs2:'CS2',nhl:'NHL',tennis:'Tenis',dota:'Dota 2'})[id]||id)+'</b>'+Object.entries(counts).map(([r,n])=>line(esc(r),n)).join('')).join('')+'</details>':'')+
  '<details><summary>Porównanie prognoz i jakość danych</summary><p>Błąd Briera · im niższy, tym lepiej. Ta sama próba dla obu prognoz.</p>'+
  line('Historia · '+t.history.n+' ocen',score(t.history.base)+' → '+score(t.history.candidate))+
  line('Test · '+t.audit.n+' ocen',score(t.audit.base)+' → '+score(t.audit.candidate))+
  '<small>Po co najmniej 20 rozliczonych zmianach oceny wracamy do bazy, gdy błąd korekty przewyższa bazowy o ponad 0,002. Otwarte stawki zmniejszają wolne środki. Saldo uwzględnia wyłącznie rozliczenia przed końcem testu.</small>'+
- line('Pierwszy skan',esc(when(t.first)))+line('Liczba skanów',t.scans)+line('Najdłuższa przerwa',t.maxGap+' min')+line('Pominięte wpisy',t.excluded)+'</details>'+
- '<small class="'+(!finished&&Date.now()-Date.parse(t.updated)>900000?'red':'')+'">Ostatni skan '+esc(when(t.lastScan||t.updated))+(finished&&!t.closed?' · trwa zamykanie raportu':'')+'</small></section>'
+ line('Pierwszy skan',esc(timestamp42(t.first)))+line('Liczba skanów',t.scans)+line('Najdłuższa przerwa',t.maxGap+' min')+line('Pominięte wpisy',t.excluded)+line('Bez środków we wszystkich wariantach',t.noFunds||0)+'</details>'+
+ '<small class="'+(!finished&&Date.now()-Date.parse(t.updated)>900000?'red':'')+'">Ostatni skan '+esc(timestamp42(t.lastScan||t.updated))+(finished&&!t.closed?' · oczekiwanie na końcowy zapis':!finished&&Date.now()-Date.parse(t.updated)>900000?' · dane sprzed ponad 15 minut':'')+'</small></section>'
 }

@@ -55,7 +55,7 @@ def final(m):
 
 def settle(b,m):
     if 'ret' in b or b['id']!=m['id'] or b['ids']!=m['ids']:return
-    if m['status']=='STATUS_CANCELED':
+    if m['status'] in ('STATUS_CANCELED','STATUS_CANCELLED'):
         b.update(ret=b['stake'],void=True)
     elif final(m):
         win=m['score'][b['side']]>m['score'][1-b['side']]
@@ -196,7 +196,7 @@ def scan(old,paused=False,fetch=read,clock=lambda:datetime.now(PL).replace(micro
             from forma_ai import apply
             apply('nba',m['state'],m)
             if m['state']=='pre':
-                m['book'],m['odds']=prices(market+(s.get('pickcenter') or []))
+                m['book'],m['odds']=prices([o for o in market+(s.get('pickcenter') or []) if not o.get('isLive')])
                 m['quoted']=now.isoformat()
             else:
                 # A pre-game closing price is never a live price.

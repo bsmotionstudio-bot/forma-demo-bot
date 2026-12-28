@@ -50,15 +50,18 @@ def football(state,d,lab,leagues,now,settle,paused):
     from forma_lab import process
     # Zachowaj historię uczącą i składy. Nie przenoś ekspozycji i pauz innego portfela.
     research=deepcopy(lab)
-    samples=research['rows']
+    samples=research.setdefault('rows',[])
     for r in samples:
         r['stake']=0
         r.pop('ret',None)
     samples.extend(dict(deepcopy(b),retry=True) for b in state['bets'])
-    shadow=dict(round=d['round'],engine='4.0',initial=INITIAL,updated=d['updated'],
+    shadow=dict(round=d['round'],engine='4.0',qualifyOnly42=True,initial=INITIAL,updated=d['updated'],
                 events=deepcopy(d['events']),bets=[])
     process(shadow,research,leagues,now,settle,paused)
     state['bets']=[r for r in samples if r.get('stake')]
+    for b in state['bets']:
+        if b.get('ret') is not None and not b.get('settledAt'):
+            b['settledAt']=now.isoformat()
     reasons(state,'football',shadow['events'])
 
 def reasons(state,sport,events):
@@ -90,7 +93,7 @@ def finish(state,d,leagues,now,issues,path=FILE):
     if state['start']!=START.isoformat():raise ValueError('Inna seria')
     if d.get('trial42',{}).get('closed'):return
     evaluate42(d,leagues,now,state)
-    if state is not None:
-        d['trial42'].update(independentSince=state['since'],reasons=state.get('reasons',{}),issues=issues)
-        if now<=END or not path.exists():
-            path.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
+    d['trial42'].update(independentSince=state['since'],reasons=state.get('reasons',{}),issues=issues)
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
+    tmp.replace(path)

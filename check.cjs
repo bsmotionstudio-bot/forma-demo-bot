@@ -18,6 +18,10 @@ for(let m of read('dist/index.html').matchAll(/<script([^>]*)>(.*?)<\/script>/gs
 ctx.assert=assert
 vm.runInContext(`(async()=>{
  await pull();assert(robot)
+ const until='2026-12-31T17:27:42+01:00'
+ assert.equal(clock42(until,Date.parse(until)-72*3600000),'Pozostało 72:00:00')
+ assert.equal(clock42(until,Date.parse(until)-1),'Pozostało 00:00:01')
+ assert.equal(clock42(until,Date.parse(until)),'Test zakończony')
  const trialAccount={balance:1000000,free:990000,held:10000,net:0,count:1,wins:0,losses:0,open:1,void:0,roi:null}
  robot.trial42={accounts:{0:trialAccount,70:trialAccount,80:trialAccount,90:trialAccount},history:{n:0},audit:{n:0},rows:[{name:'A < B',pick:'B',book:'Demo',od:1.2,base:.8,candidate:.91,prob:.91,notes:[],levels:[0,70,80,90]}]}
  for(const level of [0,70,80,90]){

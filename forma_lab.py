@@ -111,7 +111,7 @@ def training(rows):
         results[phase]={}
         for k,v in stats.items():
             n=len(v);loss=sum(a for a,b in v)/n;diff=sum(b-a for a,b in v)/n
-            recent=sum(b-a for a,b in v[-30:])/30
+            recent=sum(b-a for a,b in v[-30:])/min(30,n)
             fit=sum(b-a for a,b in v[:-30])/max(1,n-30)
             weight=1 if k=='Poisson' else min(1,5*fit) if n>=100 and fit>.005 and recent>.005 and k!='Rynek' else 0
             results[phase][k]=dict(n=n,brier=round(loss,5),gain=round(diff,5),weight=round(weight,4),
@@ -274,7 +274,7 @@ def process(d,state,leagues,now,settle,paused=False):
         available=a['free']-max(0,reserve)
         if demo and d.get('engine')=='4.0':
             from forma40 import budget
-            available=budget(d,'football')(rows,r)
+            available=10000 if d.get('qualifyOnly42') else budget(d,'football')(rows,r)
             r['stakeReason']='Stała stawka 100 zł'
         if 0<stake<=available and identity(r) not in used:
             r.update(stake=stake,od=r['odds'][r['side']],reason='Kupon demo' if demo else 'Próba badawcza')

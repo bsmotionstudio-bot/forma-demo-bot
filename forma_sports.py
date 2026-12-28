@@ -194,6 +194,18 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
     for key,b in tickets.items():
         if 'ret' not in b and key not in pred:
             pred[key]=deepcopy(b)
+    # Rozlicz kupon testu także wtedy, gdy główny dziennik już zna wynik.
+    for key,b in tickets.items():
+        f=pred.get(key)
+        if 'ret' in b or not f or not f.get('settledAt') or not (f.get('void') or 'actual' in f):continue
+        if set(b['ids'])!=set(f['ids']) or stamp(f['settledAt'])<stamp(b['at']) or stamp(f['settledAt'])>now:continue
+        if f.get('void'):
+            b.update(void=True,ret=b['stake'],settledAt=f['settledAt'])
+        elif f.get('result') and f['actual'] in (0,1):
+            actual=b['ids'].index(f['ids'][f['actual']])
+            b.update(actual=actual,result=[f['result'][f['ids'].index(i)] for i in b['ids']],
+                     settledAt=f['settledAt'],ret=round(b['stake']*b['od']) if b['side']==actual else 0)
+        if not callable(free):free+=b.get('ret',0)
     for key,e in found.items():
         if 'actual' not in e and not e.get('void'):continue
         if stamp(e['kick'])>=now:continue
@@ -235,7 +247,8 @@ def scan(sport,state,old,free,paused=False,get=read,clock=lambda:datetime.now(PL
             continue
         e['first']=pred[key]['p']
         k=e['side'];p=e['p'][k]
-        if key in tickets:reason='Kupon zapisany'
+        if 'actual' in pred[key] or pred[key].get('void'):reason='Spotkanie już rozliczone'
+        elif key in tickets:reason='Kupon zapisany'
         elif paused:reason='Pauza'
         elif p<threshold(e['state']):reason='Poniżej progu'
         elif live:reason='Prognoza · brak kursu LIVE'
