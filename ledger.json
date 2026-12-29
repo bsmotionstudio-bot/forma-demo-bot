@@ -16710,16 +16710,1530 @@
       }
     }
   ],
-  "updated": "2026-12-29T18:58:08+01:00",
+  "updated": "2026-12-29T19:39:22+01:00",
   "paused": false,
   "reasons": {
-    "Ostrzeżenie modelu": 1,
-    "Strategia wstrzymana po 20 próbach": 7,
     "Prognoza poniżej 40%": 5,
     "Mniej niż 8 meczów historii": 24,
-    "Za blisko startu": 1
+    "Strategia wstrzymana po 20 próbach": 7,
+    "Ostrzeżenie modelu": 1,
+    "Prognoza poniżej 55%": 1
   },
   "events": [
+    {
+      "name": "Hull City – Leeds United",
+      "league": "en.1",
+      "ctx": {
+        "home": "Hull City",
+        "away": "Leeds United",
+        "start": "20:30",
+        "state": "pre",
+        "teams": "Hull City – Leeds United",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            5.0,
+            3.55,
+            1.77
+          ]
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Konstantinos Tzolakis",
+            "Paddy McNair",
+            "Semi Ajayi",
+            "Ryan Giles",
+            "John Egan",
+            "Joe Gelhardt",
+            "Regan Slater",
+            "Matt Crooks",
+            "Ilyas Ansah",
+            "Sorba Thomas",
+            "Mohamed Belloumi"
+          ],
+          "away": [
+            "James Trafford",
+            "Nico Elvedi",
+            "Tarik Muharemovic",
+            "Joe Rodon",
+            "Ao Tanaka",
+            "Ethan Ampadu",
+            "James Justin",
+            "Jayden Bogle",
+            "Dominic Calvert-Lewin",
+            "Noah Okafor",
+            "Sean Longstaff"
+          ]
+        },
+        "weather": {
+          "city": "Hull",
+          "temp": 10.1,
+          "wind": 18.0,
+          "rain": 0.03
+        }
+      },
+      "prices": {},
+      "home": "Hull City",
+      "away": "Leeds United",
+      "action": "held",
+      "reason": "Kupon demo",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 8,
+                "gf": 7,
+                "ga": 4
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 15,
+                "ga": 10
+              },
+              {
+                "n": 17,
+                "points": 25,
+                "gf": 23,
+                "ga": 17
+              },
+              {
+                "n": 17,
+                "points": 25,
+                "gf": 23,
+                "ga": 17
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 15,
+              "gf": 13,
+              "ga": 7
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.48,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 5,
+                "ga": 5
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 13,
+                "ga": 8
+              },
+              {
+                "n": 17,
+                "points": 27,
+                "gf": 22,
+                "ga": 14
+              },
+              {
+                "n": 17,
+                "points": 27,
+                "gf": 22,
+                "ga": 14
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 9,
+              "gf": 7,
+              "ga": 10
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.31,
+            "clean": 5
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "P",
+              "W",
+              "W",
+              "R"
+            ],
+            "gf": 15,
+            "ga": 10,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "R",
+              "W",
+              "P"
+            ],
+            "gf": 13,
+            "ga": 8,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.2833333333333332,
+          1.0499999999999998
+        ],
+        "over": 0.41278086126554697,
+        "both": 0.4699221663647473,
+        "score": "1:1",
+        "exact": 0.13066972669728583,
+        "models": {
+          "elo": [
+            0.4273793128413567,
+            0.25706493423790305,
+            0.31555575292074023
+          ],
+          "dc": [
+            0.4072691378827061,
+            0.2997450195680174,
+            0.29298584254927645
+          ],
+          "calibrated": [
+            0.4332495636867627,
+            0.269292826454395,
+            0.29745760985884234
+          ],
+          "temperature": 0.85,
+          "samples": 90
+        },
+        "poisson": [
+          0.41772271601848904,
+          0.2788378632964517,
+          0.30343942068505936
+        ],
+        "ensemble": [
+          0.42324408224826304,
+          0.268641843894712,
+          0.308114073857025
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.5,
+          0.75
+        ]
+      },
+      "p": [
+        0.4177227,
+        0.2788379,
+        0.3034394
+      ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +0.67"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          5.0,
+          3.55,
+          1.77
+        ],
+        "quoted": "2026-12-29T19:39:22+01:00",
+        "players": [
+          {
+            "team": "Hull City",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": 3,
+            "missing": [],
+            "sample": 1
+          },
+          {
+            "team": "Leeds United",
+            "shape": "3-4-2-1",
+            "reports": [],
+            "changed": 3,
+            "missing": [],
+            "sample": 1
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 1.08861,
+        "reason": "Kupon demo",
+        "side": 0,
+        "p": [
+          0.4177227,
+          0.2788379,
+          0.3034394
+        ],
+        "models": {
+          "Poisson": [
+            0.41772271601848904,
+            0.2788378632964517,
+            0.30343942068505936
+          ],
+          "elo": [
+            0.4273793128413567,
+            0.25706493423790305,
+            0.31555575292074023
+          ],
+          "dc": [
+            0.4072691378827061,
+            0.2997450195680174,
+            0.29298584254927645
+          ],
+          "calibrated": [
+            0.4332495636867627,
+            0.269292826454395,
+            0.29745760985884234
+          ],
+          "Ensemble": [
+            0.42324408224826304,
+            0.268641843894712,
+            0.308114073857025
+          ],
+          "Rynek": [
+            0.1910837,
+            0.2691319,
+            0.5397844
+          ],
+          "Forma": [
+            0.4351767,
+            0.2771239,
+            0.2876994
+          ],
+          "Rotacja": [
+            0.4177227,
+            0.2788379,
+            0.3034394
+          ],
+          "Ustawienie": [
+            0.4177227,
+            0.2788379,
+            0.3034394
+          ]
+        }
+      },
+      "ticketAt": "2026-12-29T00:39:54+01:00",
+      "stake": 10000,
+      "coverage": {
+        "missing": [],
+        "n": 4
+      },
+      "shadow094": [
+        0.41959800683830983,
+        0.26810882390061014,
+        0.31229316926108
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +1.8 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +0.67"
+        ],
+        "risks": []
+      }
+    },
+    {
+      "name": "Tottenham Hotspur – Brighton & Hove Albion",
+      "league": "en.1",
+      "ctx": {
+        "home": "Tottenham Hotspur",
+        "away": "Brighton & Hove Albion",
+        "start": "20:30",
+        "state": "pre",
+        "teams": "Tottenham Hotspur – Brighton & Hove Albion",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            3.35,
+            3.45,
+            2.15
+          ]
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Antonín Kinsky",
+            "Andy Robertson",
+            "Pedro Porro",
+            "Jan Paul van Hecke",
+            "Micky van de Ven",
+            "Conor Gallagher",
+            "Mateus Fernandes",
+            "Mathys Tel",
+            "Lucas Bergvall",
+            "Archie Gray",
+            "Omar Marmoush"
+          ],
+          "away": [
+            "Bart Verbruggen",
+            "Ferdi Kadioglu",
+            "Jaouen Hadjam",
+            "Pascal Struijk",
+            "Luka Vuskovic",
+            "Jack Hinshelwood",
+            "Diego Gómez",
+            "Chema Andrés",
+            "Pascal Gross",
+            "Maxim De Cuyper",
+            "Charalambos Kostoulas"
+          ]
+        },
+        "weather": {
+          "city": "London",
+          "temp": 11.1,
+          "wind": 20.9,
+          "rain": 0.03
+        }
+      },
+      "prices": {},
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "action": "skip",
+      "reason": "Prognoza poniżej 40%",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 4,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 12,
+                "ga": 7
+              },
+              {
+                "n": 17,
+                "points": 23,
+                "gf": 18,
+                "ga": 17
+              },
+              {
+                "n": 17,
+                "points": 23,
+                "gf": 18,
+                "ga": 17
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 15,
+              "gf": 12,
+              "ga": 8
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.32,
+            "clean": 5
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 11,
+                "gf": 10,
+                "ga": 1
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 13,
+                "ga": 6
+              },
+              {
+                "n": 17,
+                "points": 33,
+                "gf": 36,
+                "ga": 11
+              },
+              {
+                "n": 17,
+                "points": 33,
+                "gf": 36,
+                "ga": 11
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 14,
+              "gf": 15,
+              "ga": 8
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.32,
+            "clean": 6
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "P",
+              "R",
+              "R"
+            ],
+            "gf": 12,
+            "ga": 7,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "R",
+              "R"
+            ],
+            "gf": 13,
+            "ga": 6,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.1,
+          0.96
+        ],
+        "over": 0.3395590187990179,
+        "both": 0.4116900002216294,
+        "score": "1:0",
+        "exact": 0.14019936688430285,
+        "models": {
+          "elo": [
+            0.3755666698813384,
+            0.25924042618614357,
+            0.365192903932518
+          ],
+          "dc": [
+            0.37440143922102753,
+            0.3235683473586718,
+            0.30203021342030056
+          ],
+          "calibrated": [
+            0.3946261456836928,
+            0.2964529186418697,
+            0.30892093567443746
+          ],
+          "temperature": 0.85,
+          "samples": 90
+        },
+        "poisson": [
+          0.38516875059774214,
+          0.302033724605243,
+          0.3127975247970151
+        ],
+        "ensemble": [
+          0.3771531332396928,
+          0.28357079269538704,
+          0.3392760740649203
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.88,
+          1.75
+        ]
+      },
+      "p": [
+        0.3851688,
+        0.3020337,
+        0.3127975
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -1.20"
+        ],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          3.35,
+          3.45,
+          2.15
+        ],
+        "quoted": "2026-12-29T19:39:22+01:00",
+        "players": [
+          {
+            "team": "Tottenham Hotspur",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": 6,
+            "missing": [],
+            "sample": 1
+          },
+          {
+            "team": "Brighton & Hove Albion",
+            "shape": "4-2-3-1",
+            "reports": [],
+            "changed": 1,
+            "missing": [],
+            "sample": 2
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.29032,
+        "reason": "Prognoza poniżej 40%",
+        "side": 0,
+        "p": [
+          0.3851688,
+          0.3020337,
+          0.3127975
+        ],
+        "models": {
+          "Poisson": [
+            0.38516875059774214,
+            0.302033724605243,
+            0.3127975247970151
+          ],
+          "elo": [
+            0.3755666698813384,
+            0.25924042618614357,
+            0.365192903932518
+          ],
+          "dc": [
+            0.37440143922102753,
+            0.3235683473586718,
+            0.30203021342030056
+          ],
+          "calibrated": [
+            0.3946261456836928,
+            0.2964529186418697,
+            0.30892093567443746
+          ],
+          "Ensemble": [
+            0.3771531332396928,
+            0.28357079269538704,
+            0.3392760740649203
+          ],
+          "Rynek": [
+            0.283354,
+            0.2751409,
+            0.4415051
+          ],
+          "Forma": [
+            0.312169,
+            0.3019924,
+            0.3858386
+          ],
+          "Rotacja": [
+            0.3411418,
+            0.303128,
+            0.3557302
+          ],
+          "Ustawienie": [
+            0.3851688,
+            0.3020337,
+            0.3127975
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [],
+        "n": 4
+      },
+      "shadow094": [
+        0.362585434614197,
+        0.2887239549899775,
+        0.3486906103958255
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -1.5 p.p.",
+          "Dwa zbliżone typy",
+          "Forma z 5 meczów · różnica pkt/mecz -1.20"
+        ]
+      }
+    },
+    {
+      "name": "Everton – Manchester City",
+      "league": "en.1",
+      "ctx": {
+        "home": "Everton",
+        "away": "Manchester City",
+        "start": "21:15",
+        "state": "pre",
+        "teams": "Everton – Manchester City",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            5.5,
+            4.2,
+            1.61
+          ]
+        },
+        "weather": {
+          "city": "Liverpool",
+          "temp": 10.6,
+          "wind": 24.8,
+          "rain": 0.05
+        }
+      },
+      "prices": {},
+      "home": "Everton",
+      "away": "Manchester City",
+      "action": "skip",
+      "reason": "Prognoza poniżej 40%",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 1,
+                "gf": 5,
+                "ga": 10
+              },
+              {
+                "n": 10,
+                "points": 8,
+                "gf": 10,
+                "ga": 18
+              },
+              {
+                "n": 17,
+                "points": 18,
+                "gf": 18,
+                "ga": 25
+              },
+              {
+                "n": 17,
+                "points": 18,
+                "gf": 18,
+                "ga": 25
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 12,
+              "gf": 11,
+              "ga": 10
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.44,
+            "clean": 1
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 11,
+                "gf": 10,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 13,
+                "gf": 15,
+                "ga": 15
+              },
+              {
+                "n": 17,
+                "points": 34,
+                "gf": 34,
+                "ga": 22
+              },
+              {
+                "n": 17,
+                "points": 34,
+                "gf": 34,
+                "ga": 22
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 14,
+              "gf": 15,
+              "ga": 10
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.52,
+            "clean": 1
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "P",
+              "R",
+              "P"
+            ],
+            "gf": 10,
+            "ga": 18,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "R",
+              "R",
+              "W"
+            ],
+            "gf": 15,
+            "ga": 15,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.356666666666667,
+          1.35
+        ],
+        "over": 0.5080071890726988,
+        "both": 0.5500009651292451,
+        "score": "1:1",
+        "exact": 0.12226904646841971,
+        "models": {
+          "elo": [
+            0.3272720505636097,
+            0.257915929038637,
+            0.4148120203977534
+          ],
+          "dc": [
+            0.3628483804403237,
+            0.2773724299441314,
+            0.35977918961554495
+          ],
+          "calibrated": [
+            0.37898354431328857,
+            0.24570261639459415,
+            0.37531383929211726
+          ],
+          "temperature": 0.85,
+          "samples": 90
+        },
+        "poisson": [
+          0.3726299041577973,
+          0.2578093825091843,
+          0.36956071333301854
+        ],
+        "ensemble": [
+          0.34797574236587586,
+          0.2587401680386614,
+          0.3932840895954628
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.5,
+          1.75
+        ]
+      },
+      "p": [
+        0.3726299,
+        0.2578094,
+        0.3695607
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -2.00"
+        ],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          5.5,
+          4.2,
+          1.61
+        ],
+        "quoted": "2026-12-29T19:39:22+01:00",
+        "players": [
+          {
+            "team": "Everton",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 2
+          },
+          {
+            "team": "Manchester City",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 1
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 1.04946,
+        "reason": "Prognoza poniżej 40%",
+        "side": 0,
+        "p": [
+          0.3726299,
+          0.2578094,
+          0.3695607
+        ],
+        "models": {
+          "Poisson": [
+            0.3726299041577973,
+            0.2578093825091843,
+            0.36956071333301854
+          ],
+          "elo": [
+            0.3272720505636097,
+            0.257915929038637,
+            0.4148120203977534
+          ],
+          "dc": [
+            0.3628483804403237,
+            0.2773724299441314,
+            0.35977918961554495
+          ],
+          "calibrated": [
+            0.37898354431328857,
+            0.24570261639459415,
+            0.37531383929211726
+          ],
+          "Ensemble": [
+            0.34797574236587586,
+            0.2587401680386614,
+            0.3932840895954628
+          ],
+          "Rynek": [
+            0.174652,
+            0.2287109,
+            0.5966371
+          ],
+          "Forma": [
+            0.2684773,
+            0.2498351,
+            0.4816876
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.34020033412868367,
+        0.2615487679661335,
+        0.39825089790518287
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -2.7 p.p.",
+          "Dwa zbliżone typy",
+          "Brak potwierdzonych składów",
+          "Forma z 5 meczów · różnica pkt/mecz -2.00"
+        ]
+      }
+    },
+    {
+      "name": "Forest Green Rovers – Solihull Moors",
+      "league": "en.5",
+      "ctx": {
+        "home": "Forest Green Rovers",
+        "away": "Solihull Moors",
+        "start": "20:00",
+        "state": "pre",
+        "teams": "Forest Green Rovers – Solihull Moors",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.69,
+            4.2,
+            3.95
+          ]
+        },
+        "shape": {
+          "home": "5-3-2",
+          "away": "3-4-1-2"
+        },
+        "lineups": {
+          "home": [
+            "Luke McNicholas",
+            "Jacob Mazionis",
+            "Gabriel Kircough",
+            "Tate Campbell",
+            "Max Robson",
+            "Rico Browne",
+            "Kyle Kelly",
+            "Jayden Clarke",
+            "Kyle McAllister",
+            "Will Grigg",
+            "Kairo Mitchell"
+          ],
+          "away": [
+            "Sam Johnson",
+            "Tyler French",
+            "Alex Whitmore",
+            "Jevon Mills",
+            "Jamie Andrews",
+            "Scott High",
+            "Florent Hoti",
+            "Marvin Johnson",
+            "Tyrell Warren",
+            "Ben Wodskou",
+            "Jacob Wakeling"
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Forest Green Rovers",
+      "away": "Solihull Moors",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 4,
+                "ga": 0
+              },
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 4,
+                "ga": 0
+              },
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 4,
+                "ga": 0
+              },
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 4,
+                "ga": 0
+              }
+            ],
+            "venue": null,
+            "gap": 3,
+            "load": 1,
+            "opposition": 0.0,
+            "clean": 1
+          },
+          {
+            "form": [
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 3,
+                "ga": 1
+              },
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 3,
+                "ga": 1
+              },
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 3,
+                "ga": 1
+              },
+              {
+                "n": 1,
+                "points": 3,
+                "gf": 3,
+                "ga": 1
+              }
+            ],
+            "venue": null,
+            "gap": 3,
+            "load": 1,
+            "opposition": 0.88,
+            "clean": 0
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Boston United – Harrogate Town",
+      "league": "en.5",
+      "ctx": {
+        "home": "Boston United",
+        "away": "Harrogate Town",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "Boston United – Harrogate Town",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            3.6,
+            3.6,
+            1.91
+          ]
+        }
+      },
+      "prices": {},
+      "home": "Boston United",
+      "away": "Harrogate Town",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              },
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              },
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              },
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              }
+            ],
+            "venue": null,
+            "gap": 3,
+            "load": 1,
+            "opposition": 3.0,
+            "clean": 0
+          },
+          {
+            "form": [
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              },
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              },
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              },
+              {
+                "n": 1,
+                "points": 0,
+                "gf": 1,
+                "ga": 3
+              }
+            ],
+            "venue": null,
+            "gap": 3,
+            "load": 1,
+            "opposition": 3.0,
+            "clean": 0
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Wealdstone – Eastleigh",
+      "league": "en.5",
+      "ctx": {
+        "home": "Wealdstone",
+        "away": "Eastleigh",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "Wealdstone – Eastleigh",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.77,
+            3.95,
+            3.85
+          ]
+        },
+        "weather": {
+          "city": "Ruislip",
+          "temp": 10.7,
+          "wind": 21.6,
+          "rain": 0.0
+        }
+      },
+      "prices": {},
+      "home": "Wealdstone",
+      "away": "Eastleigh",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 7,
+                "ga": 9
+              },
+              {
+                "n": 10,
+                "points": 13,
+                "gf": 17,
+                "ga": 18
+              },
+              {
+                "n": 20,
+                "points": 26,
+                "gf": 31,
+                "ga": 35
+              },
+              {
+                "n": 24,
+                "points": 28,
+                "gf": 35,
+                "ga": 42
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 14,
+              "gf": 18,
+              "ga": 19
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.55,
+            "clean": 1
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 8,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 13,
+                "gf": 14,
+                "ga": 16
+              },
+              {
+                "n": 20,
+                "points": 22,
+                "gf": 26,
+                "ga": 34
+              },
+              {
+                "n": 24,
+                "points": 31,
+                "gf": 32,
+                "ga": 38
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 7,
+              "gf": 11,
+              "ga": 20
+            },
+            "gap": 3,
+            "load": 2,
+            "opposition": 1.48,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "R",
+              "R",
+              "R",
+              "W",
+              "P"
+            ],
+            "gf": 17,
+            "ga": 18,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "P",
+              "W"
+            ],
+            "gf": 14,
+            "ga": 16,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.6500000000000001,
+          1.32
+        ],
+        "over": 0.570055172928868,
+        "both": 0.5921180997453143,
+        "score": "1:1",
+        "exact": 0.11173860990291981,
+        "models": {
+          "elo": [
+            0.43893450647390364,
+            0.2561056792321054,
+            0.304959814293991
+          ],
+          "dc": [
+            0.44325009339724747,
+            0.25867537863520035,
+            0.2980745279675522
+          ],
+          "calibrated": [
+            0.47380405026446154,
+            0.22575405120524275,
+            0.30044189853029574
+          ],
+          "temperature": 0.85,
+          "samples": 191
+        },
+        "poisson": [
+          0.45218918218948084,
+          0.24079720105073307,
+          0.30701361675978567
+        ],
+        "ensemble": [
+          0.44945657913490106,
+          0.24447622353710932,
+          0.3060671973279896
+        ],
+        "blendVersion": "1.0",
+        "blendActive": false,
+        "venuePoints": [
+          1.62,
+          0.5
+        ]
+      },
+      "p": [
+        0.4521892,
+        0.2407972,
+        0.3070136
+      ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +0.70"
+        ],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -0.60"
+        ],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          1.77,
+          3.95,
+          3.85
+        ],
+        "quoted": "2026-12-29T19:39:22+01:00",
+        "players": [
+          {
+            "team": "Wealdstone",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 1
+          },
+          {
+            "team": "Eastleigh",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 1
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.19963,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
+        "p": [
+          0.4521892,
+          0.2407972,
+          0.3070136
+        ],
+        "models": {
+          "Poisson": [
+            0.45218918218948084,
+            0.24079720105073307,
+            0.30701361675978567
+          ],
+          "elo": [
+            0.43893450647390364,
+            0.2561056792321054,
+            0.304959814293991
+          ],
+          "dc": [
+            0.44325009339724747,
+            0.25867537863520035,
+            0.2980745279675522
+          ],
+          "calibrated": [
+            0.47380405026446154,
+            0.22575405120524275,
+            0.30044189853029574
+          ],
+          "Ensemble": [
+            0.44945657913490106,
+            0.24447622353710932,
+            0.3060671973279896
+          ],
+          "Rynek": [
+            0.5241525,
+            0.2348734,
+            0.240974
+          ],
+          "Forma": [
+            0.4182553,
+            0.2431908,
+            0.3385539
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.45329391168761746,
+        0.23091863071175375,
+        0.3157874576006289
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +5.2 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +0.70"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Forma z 5 meczów · różnica pkt/mecz -0.60"
+        ]
+      }
+    },
     {
       "name": "Casa Pia – FC Famalicao",
       "league": "pt.1",
@@ -16951,7 +18465,7 @@
           3.15,
           2.45
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Casa Pia",
@@ -17065,8 +18579,8 @@
         },
         "weather": {
           "city": "Lisbon",
-          "temp": 14.6,
-          "wind": 1.9,
+          "temp": 14.2,
+          "wind": 1.1,
           "rain": 0.0
         }
       },
@@ -17251,7 +18765,7 @@
           3.95,
           4.7
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Benfica",
@@ -17342,1429 +18856,45 @@
       }
     },
     {
-      "name": "Hull City – Leeds United",
-      "league": "en.1",
-      "ctx": {
-        "home": "Hull City",
-        "away": "Leeds United",
-        "start": "20:30",
-        "state": "pre",
-        "teams": "Hull City – Leeds United",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            4.6,
-            3.5,
-            1.83
-          ]
-        },
-        "weather": {
-          "city": "Hull",
-          "temp": 9.5,
-          "wind": 11.5,
-          "rain": 0.3
-        }
-      },
-      "prices": {},
-      "home": "Hull City",
-      "away": "Leeds United",
-      "action": "held",
-      "reason": "Kupon demo",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 8,
-                "gf": 7,
-                "ga": 4
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 15,
-                "ga": 10
-              },
-              {
-                "n": 17,
-                "points": 25,
-                "gf": 23,
-                "ga": 17
-              },
-              {
-                "n": 17,
-                "points": 25,
-                "gf": 23,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 15,
-              "gf": 13,
-              "ga": 7
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.48,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 5,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 13,
-                "ga": 8
-              },
-              {
-                "n": 17,
-                "points": 27,
-                "gf": 22,
-                "ga": 14
-              },
-              {
-                "n": 17,
-                "points": 27,
-                "gf": 22,
-                "ga": 14
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 9,
-              "gf": 7,
-              "ga": 10
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.31,
-            "clean": 5
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "W",
-              "W",
-              "R"
-            ],
-            "gf": 15,
-            "ga": 10,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "W",
-              "R",
-              "W",
-              "P"
-            ],
-            "gf": 13,
-            "ga": 8,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.2833333333333332,
-          1.0499999999999998
-        ],
-        "over": 0.41278086126554697,
-        "both": 0.4699221663647473,
-        "score": "1:1",
-        "exact": 0.13066972669728583,
-        "models": {
-          "elo": [
-            0.4273793128413567,
-            0.25706493423790305,
-            0.31555575292074023
-          ],
-          "dc": [
-            0.4072691378827061,
-            0.2997450195680174,
-            0.29298584254927645
-          ],
-          "calibrated": [
-            0.4332495636867627,
-            0.269292826454395,
-            0.29745760985884234
-          ],
-          "temperature": 0.85,
-          "samples": 90
-        },
-        "poisson": [
-          0.41772271601848904,
-          0.2788378632964517,
-          0.30343942068505936
-        ],
-        "ensemble": [
-          0.42324408224826304,
-          0.268641843894712,
-          0.308114073857025
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.5,
-          0.75
-        ]
-      },
-      "p": [
-        0.4177227,
-        0.2788379,
-        0.3034394
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.67"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          4.6,
-          3.5,
-          1.83
-        ],
-        "quoted": "2026-12-29T18:58:08+01:00",
-        "players": [
-          {
-            "team": "Hull City",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          },
-          {
-            "team": "Leeds United",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.92152,
-        "reason": "Kupon demo",
-        "side": 0,
-        "p": [
-          0.4177227,
-          0.2788379,
-          0.3034394
-        ],
-        "models": {
-          "Poisson": [
-            0.41772271601848904,
-            0.2788378632964517,
-            0.30343942068505936
-          ],
-          "elo": [
-            0.4273793128413567,
-            0.25706493423790305,
-            0.31555575292074023
-          ],
-          "dc": [
-            0.4072691378827061,
-            0.2997450195680174,
-            0.29298584254927645
-          ],
-          "calibrated": [
-            0.4332495636867627,
-            0.269292826454395,
-            0.29745760985884234
-          ],
-          "Ensemble": [
-            0.42324408224826304,
-            0.268641843894712,
-            0.308114073857025
-          ],
-          "Rynek": [
-            0.2071274,
-            0.2722246,
-            0.5206481
-          ],
-          "Forma": [
-            0.4351767,
-            0.2771239,
-            0.2876994
-          ]
-        }
-      },
-      "ticketAt": "2026-12-29T00:39:54+01:00",
-      "stake": 10000,
-      "coverage": {
-        "missing": [
-          "składy"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.41959800683830983,
-        0.26810882390061014,
-        0.31229316926108
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +1.8 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +0.67"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
-      }
-    },
-    {
-      "name": "Tottenham Hotspur – Brighton & Hove Albion",
-      "league": "en.1",
-      "ctx": {
-        "home": "Tottenham Hotspur",
-        "away": "Brighton & Hove Albion",
-        "start": "20:30",
-        "state": "pre",
-        "teams": "Tottenham Hotspur – Brighton & Hove Albion",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.05,
-            3.4,
-            2.35
-          ]
-        },
-        "weather": {
-          "city": "London",
-          "temp": 11.3,
-          "wind": 19.1,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "action": "skip",
-      "reason": "Prognoza poniżej 40%",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 4,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 12,
-                "ga": 7
-              },
-              {
-                "n": 17,
-                "points": 23,
-                "gf": 18,
-                "ga": 17
-              },
-              {
-                "n": 17,
-                "points": 23,
-                "gf": 18,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 15,
-              "gf": 12,
-              "ga": 8
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.32,
-            "clean": 5
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 11,
-                "gf": 10,
-                "ga": 1
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 13,
-                "ga": 6
-              },
-              {
-                "n": 17,
-                "points": 33,
-                "gf": 36,
-                "ga": 11
-              },
-              {
-                "n": 17,
-                "points": 33,
-                "gf": 36,
-                "ga": 11
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 14,
-              "gf": 15,
-              "ga": 8
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.32,
-            "clean": 6
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "R",
-              "R"
-            ],
-            "gf": 12,
-            "ga": 7,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "R",
-              "R"
-            ],
-            "gf": 13,
-            "ga": 6,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.1,
-          0.96
-        ],
-        "over": 0.3395590187990179,
-        "both": 0.4116900002216294,
-        "score": "1:0",
-        "exact": 0.14019936688430285,
-        "models": {
-          "elo": [
-            0.3755666698813384,
-            0.25924042618614357,
-            0.365192903932518
-          ],
-          "dc": [
-            0.37440143922102753,
-            0.3235683473586718,
-            0.30203021342030056
-          ],
-          "calibrated": [
-            0.3946261456836928,
-            0.2964529186418697,
-            0.30892093567443746
-          ],
-          "temperature": 0.85,
-          "samples": 90
-        },
-        "poisson": [
-          0.38516875059774214,
-          0.302033724605243,
-          0.3127975247970151
-        ],
-        "ensemble": [
-          0.3771531332396928,
-          0.28357079269538704,
-          0.3392760740649203
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.88,
-          1.75
-        ]
-      },
-      "p": [
-        0.3851688,
-        0.3020337,
-        0.3127975
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -1.20"
-        ],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          3.05,
-          3.4,
-          2.35
-        ],
-        "quoted": "2026-12-29T18:58:08+01:00",
-        "players": [
-          {
-            "team": "Tottenham Hotspur",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          },
-          {
-            "team": "Brighton & Hove Albion",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 2
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.17476,
-        "reason": "Prognoza poniżej 40%",
-        "side": 0,
-        "p": [
-          0.3851688,
-          0.3020337,
-          0.3127975
-        ],
-        "models": {
-          "Poisson": [
-            0.38516875059774214,
-            0.302033724605243,
-            0.3127975247970151
-          ],
-          "elo": [
-            0.3755666698813384,
-            0.25924042618614357,
-            0.365192903932518
-          ],
-          "dc": [
-            0.37440143922102753,
-            0.3235683473586718,
-            0.30203021342030056
-          ],
-          "calibrated": [
-            0.3946261456836928,
-            0.2964529186418697,
-            0.30892093567443746
-          ],
-          "Ensemble": [
-            0.3771531332396928,
-            0.28357079269538704,
-            0.3392760740649203
-          ],
-          "Rynek": [
-            0.3129958,
-            0.2807756,
-            0.4062286
-          ],
-          "Forma": [
-            0.312169,
-            0.3019924,
-            0.3858386
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.362585434614197,
-        0.2887239549899775,
-        0.3486906103958255
-      ],
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -1.5 p.p.",
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
-          "Forma z 5 meczów · różnica pkt/mecz -1.20"
-        ]
-      }
-    },
-    {
-      "name": "Everton – Manchester City",
-      "league": "en.1",
-      "ctx": {
-        "home": "Everton",
-        "away": "Manchester City",
-        "start": "21:15",
-        "state": "pre",
-        "teams": "Everton – Manchester City",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            5.5,
-            4.2,
-            1.61
-          ]
-        },
-        "weather": {
-          "city": "Liverpool",
-          "temp": 10.5,
-          "wind": 23.0,
-          "rain": 0.38
-        }
-      },
-      "prices": {},
-      "home": "Everton",
-      "away": "Manchester City",
-      "action": "skip",
-      "reason": "Prognoza poniżej 40%",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 1,
-                "gf": 5,
-                "ga": 10
-              },
-              {
-                "n": 10,
-                "points": 8,
-                "gf": 10,
-                "ga": 18
-              },
-              {
-                "n": 17,
-                "points": 18,
-                "gf": 18,
-                "ga": 25
-              },
-              {
-                "n": 17,
-                "points": 18,
-                "gf": 18,
-                "ga": 25
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 12,
-              "gf": 11,
-              "ga": 10
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.44,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 11,
-                "gf": 10,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 15,
-                "ga": 15
-              },
-              {
-                "n": 17,
-                "points": 34,
-                "gf": 34,
-                "ga": 22
-              },
-              {
-                "n": 17,
-                "points": 34,
-                "gf": 34,
-                "ga": 22
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 14,
-              "gf": 15,
-              "ga": 10
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.52,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "P",
-              "R",
-              "P"
-            ],
-            "gf": 10,
-            "ga": 18,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "R",
-              "R",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 15,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.356666666666667,
-          1.35
-        ],
-        "over": 0.5080071890726988,
-        "both": 0.5500009651292451,
-        "score": "1:1",
-        "exact": 0.12226904646841971,
-        "models": {
-          "elo": [
-            0.3272720505636097,
-            0.257915929038637,
-            0.4148120203977534
-          ],
-          "dc": [
-            0.3628483804403237,
-            0.2773724299441314,
-            0.35977918961554495
-          ],
-          "calibrated": [
-            0.37898354431328857,
-            0.24570261639459415,
-            0.37531383929211726
-          ],
-          "temperature": 0.85,
-          "samples": 90
-        },
-        "poisson": [
-          0.3726299041577973,
-          0.2578093825091843,
-          0.36956071333301854
-        ],
-        "ensemble": [
-          0.34797574236587586,
-          0.2587401680386614,
-          0.3932840895954628
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.5,
-          1.75
-        ]
-      },
-      "p": [
-        0.3726299,
-        0.2578094,
-        0.3695607
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -2.00"
-        ],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          5.5,
-          4.2,
-          1.61
-        ],
-        "quoted": "2026-12-29T18:58:08+01:00",
-        "players": [
-          {
-            "team": "Everton",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 2
-          },
-          {
-            "team": "Manchester City",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 1.04946,
-        "reason": "Prognoza poniżej 40%",
-        "side": 0,
-        "p": [
-          0.3726299,
-          0.2578094,
-          0.3695607
-        ],
-        "models": {
-          "Poisson": [
-            0.3726299041577973,
-            0.2578093825091843,
-            0.36956071333301854
-          ],
-          "elo": [
-            0.3272720505636097,
-            0.257915929038637,
-            0.4148120203977534
-          ],
-          "dc": [
-            0.3628483804403237,
-            0.2773724299441314,
-            0.35977918961554495
-          ],
-          "calibrated": [
-            0.37898354431328857,
-            0.24570261639459415,
-            0.37531383929211726
-          ],
-          "Ensemble": [
-            0.34797574236587586,
-            0.2587401680386614,
-            0.3932840895954628
-          ],
-          "Rynek": [
-            0.174652,
-            0.2287109,
-            0.5966371
-          ],
-          "Forma": [
-            0.2684773,
-            0.2498351,
-            0.4816876
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.34020033412868367,
-        0.2615487679661335,
-        0.39825089790518287
-      ],
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -2.7 p.p.",
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
-          "Forma z 5 meczów · różnica pkt/mecz -2.00"
-        ]
-      }
-    },
-    {
-      "name": "Forest Green Rovers – Solihull Moors",
-      "league": "en.5",
-      "ctx": {
-        "home": "Forest Green Rovers",
-        "away": "Solihull Moors",
-        "start": "20:00",
-        "state": "pre",
-        "teams": "Forest Green Rovers – Solihull Moors",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.67,
-            4.4,
-            3.95
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Forest Green Rovers",
-      "away": "Solihull Moors",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 4,
-                "ga": 0
-              },
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 4,
-                "ga": 0
-              },
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 4,
-                "ga": 0
-              },
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 4,
-                "ga": 0
-              }
-            ],
-            "venue": null,
-            "gap": 3,
-            "load": 1,
-            "opposition": 0.0,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 3,
-                "ga": 1
-              },
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 3,
-                "ga": 1
-              },
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 3,
-                "ga": 1
-              },
-              {
-                "n": 1,
-                "points": 3,
-                "gf": 3,
-                "ga": 1
-              }
-            ],
-            "venue": null,
-            "gap": 3,
-            "load": 1,
-            "opposition": 0.88,
-            "clean": 0
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Boston United – Harrogate Town",
-      "league": "en.5",
-      "ctx": {
-        "home": "Boston United",
-        "away": "Harrogate Town",
-        "start": "20:45",
-        "state": "pre",
-        "teams": "Boston United – Harrogate Town",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.6,
-            3.6,
-            1.91
-          ]
-        }
-      },
-      "prices": {},
-      "home": "Boston United",
-      "away": "Harrogate Town",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              },
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              },
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              },
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              }
-            ],
-            "venue": null,
-            "gap": 3,
-            "load": 1,
-            "opposition": 3.0,
-            "clean": 0
-          },
-          {
-            "form": [
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              },
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              },
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              },
-              {
-                "n": 1,
-                "points": 0,
-                "gf": 1,
-                "ga": 3
-              }
-            ],
-            "venue": null,
-            "gap": 3,
-            "load": 1,
-            "opposition": 3.0,
-            "clean": 0
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Wealdstone – Eastleigh",
-      "league": "en.5",
-      "ctx": {
-        "home": "Wealdstone",
-        "away": "Eastleigh",
-        "start": "20:45",
-        "state": "pre",
-        "teams": "Wealdstone – Eastleigh",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.74,
-            4.0,
-            3.95
-          ]
-        },
-        "weather": {
-          "city": "Ruislip",
-          "temp": 10.8,
-          "wind": 22.0,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Wealdstone",
-      "away": "Eastleigh",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 7,
-                "ga": 9
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 17,
-                "ga": 18
-              },
-              {
-                "n": 20,
-                "points": 26,
-                "gf": 31,
-                "ga": 35
-              },
-              {
-                "n": 24,
-                "points": 28,
-                "gf": 35,
-                "ga": 42
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 14,
-              "gf": 18,
-              "ga": 19
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.55,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 8,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 14,
-                "ga": 16
-              },
-              {
-                "n": 20,
-                "points": 22,
-                "gf": 26,
-                "ga": 34
-              },
-              {
-                "n": 24,
-                "points": 31,
-                "gf": 32,
-                "ga": 38
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 7,
-              "gf": 11,
-              "ga": 20
-            },
-            "gap": 3,
-            "load": 2,
-            "opposition": 1.48,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "R",
-              "R",
-              "W",
-              "P"
-            ],
-            "gf": 17,
-            "ga": 18,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 14,
-            "ga": 16,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.6500000000000001,
-          1.32
-        ],
-        "over": 0.570055172928868,
-        "both": 0.5921180997453143,
-        "score": "1:1",
-        "exact": 0.11173860990291981,
-        "models": {
-          "elo": [
-            0.43893450647390364,
-            0.2561056792321054,
-            0.304959814293991
-          ],
-          "dc": [
-            0.44325009339724747,
-            0.25867537863520035,
-            0.2980745279675522
-          ],
-          "calibrated": [
-            0.47380405026446154,
-            0.22575405120524275,
-            0.30044189853029574
-          ],
-          "temperature": 0.85,
-          "samples": 191
-        },
-        "poisson": [
-          0.45218918218948084,
-          0.24079720105073307,
-          0.30701361675978567
-        ],
-        "ensemble": [
-          0.44945657913490106,
-          0.24447622353710932,
-          0.3060671973279896
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          1.62,
-          0.5
-        ]
-      },
-      "p": [
-        0.4521892,
-        0.2407972,
-        0.3070136
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +0.70"
-        ],
-        "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -0.60"
-        ],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          1.74,
-          4.0,
-          3.95
-        ],
-        "quoted": "2026-12-29T18:58:08+01:00",
-        "players": [
-          {
-            "team": "Wealdstone",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          },
-          {
-            "team": "Eastleigh",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.21319,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
-        "p": [
-          0.4521892,
-          0.2407972,
-          0.3070136
-        ],
-        "models": {
-          "Poisson": [
-            0.45218918218948084,
-            0.24079720105073307,
-            0.30701361675978567
-          ],
-          "elo": [
-            0.43893450647390364,
-            0.2561056792321054,
-            0.304959814293991
-          ],
-          "dc": [
-            0.44325009339724747,
-            0.25867537863520035,
-            0.2980745279675522
-          ],
-          "calibrated": [
-            0.47380405026446154,
-            0.22575405120524275,
-            0.30044189853029574
-          ],
-          "Ensemble": [
-            0.44945657913490106,
-            0.24447622353710932,
-            0.3060671973279896
-          ],
-          "Rynek": [
-            0.5331893,
-            0.2319374,
-            0.2348733
-          ],
-          "Forma": [
-            0.4182553,
-            0.2431908,
-            0.3385539
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.45329391168761746,
-        0.23091863071175375,
-        0.3157874576006289
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +5.2 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +0.70"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Forma z 5 meczów · różnica pkt/mecz -0.60"
-        ]
-      }
-    },
-    {
       "name": "Wrexham – Blackburn Rovers",
       "league": "en.2",
       "ctx": {
         "home": "Wrexham",
         "away": "Blackburn Rovers",
         "start": "19:00",
-        "state": "pre",
+        "state": "in",
         "teams": "Wrexham – Blackburn Rovers",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.77,
-            3.55,
-            4.9
+        "eventId": "401879666",
+        "observed": "2026-12-29T19:38:47+01:00",
+        "stats": {
+          "shots": [
+            4.0,
+            1.0
+          ],
+          "target": [
+            0.0,
+            0.0
+          ],
+          "possession": [
+            45.8,
+            54.2
+          ],
+          "corners": [
+            4.0,
+            0.0
+          ],
+          "fouls": [
+            7.0,
+            3.0
           ]
         },
+        "phase": "STATUS_FIRST_HALF",
+        "score": [
+          0,
+          0
+        ],
+        "minute": 39,
+        "summaryState": "missing",
         "shape": {
           "home": "3-5-2",
           "away": "4-2-3-1"
@@ -18772,43 +18902,43 @@
         "lineups": {
           "home": [
             "Anthony Patterson",
-            "Callum Doyle",
             "Joe Worrall",
+            "Callum Doyle",
             "Dominic Hyam",
+            "George Thomason",
+            "George Dobson",
             "Benjamin Whiteman",
             "Jacques Ekomie",
             "Danny Imray",
-            "George Thomason",
-            "George Dobson",
             "Kieffer Moore",
             "Nathan Broadhead"
           ],
           "away": [
             "Aynsley Pears",
+            "Sean McLoughlin",
             "Hayden Carter",
             "Yuri Ribeiro",
-            "Sean McLoughlin",
             "Gady Beyuku",
-            "Sam Morsy",
             "Kristi Montgomery",
             "Moussa Baradji",
-            "Jayden Fevrier",
+            "Sam Morsy",
+            "Andri Gudjohnsen",
             "Oladapo Afolayan",
-            "Andri Gudjohnsen"
+            "Jayden Fevrier"
           ]
         },
         "weather": {
           "city": "Wrexham",
-          "temp": 10.5,
-          "wind": 22.0,
-          "rain": 0.23
+          "temp": 10.4,
+          "wind": 25.6,
+          "rain": 0.45
         }
       },
       "prices": {},
       "home": "Wrexham",
       "away": "Blackburn Rovers",
       "action": "skip",
-      "reason": "Za blisko startu",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -18894,6 +19024,13 @@
           1
         ]
       },
+      "pressure": {
+        "index": 0.167,
+        "against": false,
+        "direction": 0,
+        "red": null,
+        "recent": false
+      },
       "metrics": {
         "form": [
           {
@@ -18922,70 +19059,32 @@
           }
         ],
         "rates": [
-          1.5033333333333334,
-          0.9
+          0.8518888888888889,
+          0.51
         ],
-        "over": 0.4311619032649534,
-        "both": 0.4614587726165543,
-        "score": "1:0",
-        "exact": 0.13592548218980388,
-        "models": {
-          "elo": [
-            0.5112498229927072,
-            0.24639834214378245,
-            0.2423518348635104
-          ],
-          "dc": [
-            0.5036663666004204,
-            0.28047764585334767,
-            0.21585598754623192
-          ],
-          "calibrated": [
-            0.5134530013180862,
-            0.2609043764180159,
-            0.22564262226389784
-          ],
-          "temperature": 1.0,
-          "samples": 179
-        },
-        "poisson": [
-          0.513453001318086,
-          0.2609043764180158,
-          0.22564262226389772
-        ],
-        "ensemble": [
-          0.5225050631591476,
-          0.25487075896811195,
-          0.22262417787274047
-        ],
-        "blendVersion": "1.0",
-        "blendActive": false,
-        "venuePoints": [
-          2.38,
-          1.0
-        ]
+        "over": 0.15736922535115164,
+        "both": 0.22907249739339017,
+        "score": "0:0",
+        "exact": 0.25617643084575364
       },
       "p": [
-        0.513453,
-        0.2609044,
-        0.2256426
+        0.4130832,
+        0.3801643,
+        0.2067525
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +1.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.10"
+          "Dom i wyjazd · różnica pkt/mecz +1.10",
+          "Presja w grze +0.17"
         ],
         "risks": [],
         "blocked": false
       },
-      "threshold": 0.4,
+      "threshold": 0.55,
       "lab": {
-        "odds": [
-          1.77,
-          3.55,
-          4.9
-        ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "odds": null,
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Wrexham",
@@ -19005,80 +19104,60 @@
           }
         ],
         "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.09119,
-        "reason": "Za blisko startu",
+        "book": null,
+        "edge": null,
+        "reason": "Prognoza poniżej 55%",
         "side": 0,
         "p": [
-          0.513453,
-          0.2609044,
-          0.2256426
+          0.4130832,
+          0.3801643,
+          0.2067525
         ],
         "models": {
           "Poisson": [
-            0.513453001318086,
-            0.2609043764180158,
-            0.22564262226389772
-          ],
-          "elo": [
-            0.5112498229927072,
-            0.24639834214378245,
-            0.2423518348635104
-          ],
-          "dc": [
-            0.5036663666004204,
-            0.28047764585334767,
-            0.21585598754623192
-          ],
-          "calibrated": [
-            0.5134530013180862,
-            0.2609043764180159,
-            0.22564262226389784
-          ],
-          "Ensemble": [
-            0.5225050631591476,
-            0.25487075896811195,
-            0.22262417787274047
-          ],
-          "Rynek": [
-            0.5376876,
-            0.2680865,
-            0.1942259
+            0.4130832332770204,
+            0.3801642587017903,
+            0.20675250802118933
           ],
           "Forma": [
-            0.6092722,
-            0.2356295,
-            0.1550983
+            0.5024198,
+            0.3519152,
+            0.145665
           ],
           "Rotacja": [
-            0.5316334,
-            0.2569675,
-            0.2113991
+            0.4294969,
+            0.3759923,
+            0.1945108
           ],
           "Ustawienie": [
-            0.5280148,
-            0.2577834,
-            0.2142017
+            0.4262115,
+            0.3768662,
+            0.1969223
+          ],
+          "Presja": [
+            0.4306272,
+            0.3756873,
+            0.1936856
           ]
         }
       },
       "coverage": {
-        "missing": [],
-        "n": 4
+        "missing": [
+          "kurs",
+          "dynamika"
+        ],
+        "n": 6
       },
-      "shadow094": [
-        0.568012984532984,
-        0.2499617229992971,
-        0.18202529246771895
-      ],
       "explanation": {
         "support": [
-          "Różnica względem progu +11.3 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +1.80",
-          "Dom i wyjazd · różnica pkt/mecz +1.10"
+          "Dom i wyjazd · różnica pkt/mecz +1.10",
+          "Presja w grze +0.17"
         ],
-        "risks": []
+        "risks": [
+          "Różnica względem progu -13.7 p.p.",
+          "Dwa zbliżone typy"
+        ]
       }
     },
     {
@@ -19101,7 +19180,7 @@
         "weather": {
           "city": "Bristol",
           "temp": 10.2,
-          "wind": 20.9,
+          "wind": 19.8,
           "rain": 0.0
         }
       },
@@ -19286,7 +19365,7 @@
           3.3,
           2.4
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Bristol City",
@@ -19397,9 +19476,9 @@
         },
         "weather": {
           "city": "Burnley",
-          "temp": 9.1,
-          "wind": 26.6,
-          "rain": 1.4
+          "temp": 9.2,
+          "wind": 22.3,
+          "rain": 0.68
         }
       },
       "prices": {},
@@ -19582,7 +19661,7 @@
           3.35,
           3.0
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Burnley",
@@ -19691,8 +19770,8 @@
         },
         "weather": {
           "city": "Derby",
-          "temp": 10.4,
-          "wind": 19.8,
+          "temp": 10.2,
+          "wind": 23.4,
           "rain": 0.03
         }
       },
@@ -19874,7 +19953,7 @@
           3.35,
           2.2
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Derby County",
@@ -19973,16 +20052,16 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.43,
-            5.0,
-            6.5
+            1.38,
+            5.5,
+            7.5
           ]
         },
         "weather": {
           "city": "Middlesbrough",
-          "temp": 8.7,
-          "wind": 14.0,
-          "rain": 0.03
+          "temp": 8.6,
+          "wind": 15.5,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -20161,11 +20240,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.43,
-          5.0,
-          6.5
+          1.38,
+          5.5,
+          7.5
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Middlesbrough",
@@ -20186,7 +20265,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.38913,
+        "edge": -0.41049,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
@@ -20221,9 +20300,9 @@
             0.28429900392868
           ],
           "Rynek": [
-            0.6640106,
-            0.189907,
-            0.1460823
+            0.6969083,
+            0.1748606,
+            0.1282311
           ],
           "Forma": [
             0.4086073,
@@ -20272,9 +20351,9 @@
         },
         "weather": {
           "city": "London",
-          "temp": 11.3,
-          "wind": 19.1,
-          "rain": 0.0
+          "temp": 11.1,
+          "wind": 20.9,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -20457,7 +20536,7 @@
           3.55,
           4.3
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Millwall",
@@ -20565,8 +20644,8 @@
         },
         "weather": {
           "city": "Norwich",
-          "temp": 10.8,
-          "wind": 22.0,
+          "temp": 11.0,
+          "wind": 23.4,
           "rain": 0.0
         }
       },
@@ -20750,7 +20829,7 @@
           4.4,
           5.75
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Norwich City",
@@ -20851,16 +20930,16 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.0,
-            3.75,
-            3.55
+            1.95,
+            3.8,
+            3.75
           ]
         },
         "weather": {
           "city": "Swansea",
           "temp": 10.9,
-          "wind": 27.4,
-          "rain": 0.0
+          "wind": 28.1,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -21039,11 +21118,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.0,
-          3.75,
-          3.55
+          1.95,
+          3.8,
+          3.75
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Swansea City",
@@ -21064,7 +21143,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.13414,
+        "edge": -0.15579,
         "reason": "Kupon demo",
         "side": 0,
         "p": [
@@ -21099,9 +21178,9 @@
             0.3049479284562824
           ],
           "Rynek": [
-            0.4769369,
-            0.2543663,
-            0.2686968
+            0.4918457,
+            0.2523945,
+            0.2557598
           ],
           "Forma": [
             0.4594792,
@@ -21332,7 +21411,7 @@
           4.0,
           1.74
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Watford",
@@ -21436,10 +21515,16 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.39,
-            5.0,
-            7.5
+            1.5,
+            4.4,
+            6.5
           ]
+        },
+        "weather": {
+          "city": "West Bromwich",
+          "temp": 9.5,
+          "wind": 23.8,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -21619,11 +21704,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.39,
-          5.0,
-          7.5
+          1.5,
+          4.4,
+          6.5
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "West Bromwich Albion",
@@ -21644,7 +21729,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.32367,
+        "edge": -0.27015,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
@@ -21679,9 +21764,9 @@
             0.2119943010903892
           ],
           "Rynek": [
-            0.6833713,
-            0.1899772,
-            0.1266515
+            0.6362625,
+            0.2169077,
+            0.1468298
           ],
           "Forma": [
             0.5430912,
@@ -21692,8 +21777,7 @@
       },
       "coverage": {
         "missing": [
-          "składy",
-          "pogoda"
+          "składy"
         ],
         "n": 4
       },
@@ -21710,8 +21794,7 @@
           "Dom i wyjazd · różnica pkt/mecz +1.20"
         ],
         "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
+          "Brak potwierdzonych składów"
         ]
       }
     },
@@ -21734,8 +21817,8 @@
         },
         "weather": {
           "city": "Birmingham",
-          "temp": 9.8,
-          "wind": 21.6,
+          "temp": 9.5,
+          "wind": 22.0,
           "rain": 0.0
         }
       },
@@ -21921,7 +22004,7 @@
           4.1,
           3.2
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Birmingham City",
@@ -22031,7 +22114,7 @@
         "weather": {
           "city": "Southampton",
           "temp": 11.2,
-          "wind": 18.0,
+          "wind": 17.3,
           "rain": 0.0
         }
       },
@@ -22217,7 +22300,7 @@
           3.65,
           2.65
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Southampton",
@@ -22329,9 +22412,9 @@
         },
         "weather": {
           "city": "London",
-          "temp": 11.3,
-          "wind": 19.1,
-          "rain": 0.0
+          "temp": 11.1,
+          "wind": 20.9,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -22430,9 +22513,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.61,
-            4.5,
-            4.7
+            1.62,
+            4.4,
+            4.6
           ]
         }
       },
@@ -22638,15 +22721,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            4.8,
-            4.1,
-            1.65
+            5.0,
+            4.3,
+            1.59
           ]
         },
         "weather": {
           "city": "Bromley",
-          "temp": 11.2,
-          "wind": 21.6,
+          "temp": 10.9,
+          "wind": 23.0,
           "rain": 0.0
         }
       },
@@ -22753,8 +22836,8 @@
         },
         "weather": {
           "city": "Cambridge",
-          "temp": 11.0,
-          "wind": 27.7,
+          "temp": 10.8,
+          "wind": 25.2,
           "rain": 0.0
         }
       },
@@ -22809,9 +22892,9 @@
         },
         "weather": {
           "city": "London",
-          "temp": 11.3,
-          "wind": 19.1,
-          "rain": 0.0
+          "temp": 11.1,
+          "wind": 20.9,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -23010,9 +23093,9 @@
         },
         "weather": {
           "city": "Sheffield",
-          "temp": 10.2,
+          "temp": 10.1,
           "wind": 22.7,
-          "rain": 0.4
+          "rain": 0.5
         }
       },
       "prices": {},
@@ -23156,8 +23239,8 @@
         "weather": {
           "city": "Wigan",
           "temp": 10.2,
-          "wind": 22.7,
-          "rain": 0.4
+          "wind": 22.3,
+          "rain": 0.25
         }
       },
       "prices": {},
@@ -23241,9 +23324,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.8,
-            3.65,
-            4.3
+            1.71,
+            3.8,
+            4.7
           ]
         }
       },
@@ -23337,8 +23420,8 @@
         },
         "weather": {
           "city": "Reading",
-          "temp": 10.6,
-          "wind": 21.2,
+          "temp": 10.5,
+          "wind": 20.2,
           "rain": 0.0
         }
       },
@@ -23445,9 +23528,9 @@
         },
         "weather": {
           "city": "Accrington",
-          "temp": 9.2,
-          "wind": 27.0,
-          "rain": 0.75
+          "temp": 9.3,
+          "wind": 27.4,
+          "rain": 0.52
         }
       },
       "prices": {},
@@ -23495,14 +23578,14 @@
           "book": "DraftKings",
           "odds": [
             2.0,
-            3.55,
+            3.5,
             3.65
           ]
         },
         "weather": {
           "city": "Colchester",
-          "temp": 11.5,
-          "wind": 22.7,
+          "temp": 11.1,
+          "wind": 21.6,
           "rain": 0.0
         }
       },
@@ -23594,9 +23677,9 @@
         },
         "weather": {
           "city": "Crewe",
-          "temp": 10.3,
-          "wind": 21.2,
-          "rain": 0.05
+          "temp": 10.2,
+          "wind": 20.9,
+          "rain": 0.08
         }
       },
       "prices": {},
@@ -23827,7 +23910,7 @@
           3.7,
           1.95
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Gillingham",
@@ -23938,7 +24021,7 @@
           "city": "Grimsby",
           "temp": 10.7,
           "wind": 22.0,
-          "rain": 0.0
+          "rain": 0.08
         }
       },
       "prices": {},
@@ -23993,7 +24076,7 @@
         "weather": {
           "city": "Newport",
           "temp": 10.6,
-          "wind": 25.9,
+          "wind": 26.3,
           "rain": 0.0
         }
       },
@@ -24093,15 +24176,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.0,
-            3.55,
-            3.6
+            2.05,
+            3.5,
+            3.55
           ]
         },
         "weather": {
           "city": "Northampton",
-          "temp": 10.3,
-          "wind": 25.2,
+          "temp": 10.0,
+          "wind": 23.8,
           "rain": 0.0
         }
       },
@@ -24149,9 +24232,9 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.83,
-            3.55,
-            4.3
+            1.8,
+            3.6,
+            4.4
           ]
         }
       },
@@ -24253,16 +24336,16 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.5,
-            4.0,
-            1.91
+            3.2,
+            3.9,
+            2.05
           ]
         },
         "weather": {
           "city": "Rochdale",
           "temp": 9.2,
-          "wind": 18.4,
-          "rain": 0.25
+          "wind": 21.6,
+          "rain": 0.65
         }
       },
       "prices": {},
@@ -24413,15 +24496,15 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.5,
+            2.55,
             3.8,
-            2.5
+            2.45
           ]
         },
         "weather": {
           "city": "Walsall",
-          "temp": 9.9,
-          "wind": 21.2,
+          "temp": 9.8,
+          "wind": 23.0,
           "rain": 0.0
         }
       },
@@ -24601,11 +24684,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.5,
+          2.55,
           3.8,
-          2.5
+          2.45
         ],
-        "quoted": "2026-12-29T18:58:08+01:00",
+        "quoted": "2026-12-29T19:39:22+01:00",
         "players": [
           {
             "team": "Walsall",
@@ -24626,7 +24709,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.00161,
+        "edge": 0.02164,
         "reason": "Kupon demo",
         "side": 0,
         "p": [
@@ -24661,9 +24744,9 @@
             0.33772904661558717
           ],
           "Rynek": [
-            0.3762376,
-            0.2475248,
-            0.3762376
+            0.3687494,
+            0.2474502,
+            0.3838004
           ],
           "Forma": [
             0.3441188,
@@ -24715,9 +24798,9 @@
         },
         "weather": {
           "city": "York",
-          "temp": 8.3,
-          "wind": 13.3,
-          "rain": 0.6
+          "temp": 8.7,
+          "wind": 8.6,
+          "rain": 0.98
         }
       },
       "prices": {},
@@ -24791,32 +24874,32 @@
     }
   ],
   "leagues": [
-    "de.1",
-    "de.2",
-    "es.2",
     "fr.1",
+    "es.1",
+    "de.2",
     "it.1",
+    "nl.1",
+    "es.2",
     "fr.2",
     "it.2",
     "sc.1",
-    "nl.1",
-    "tr.1",
     "be.1",
+    "tr.1",
     "gr.1",
     "sc.2",
     "sc.3",
+    "de.1",
     "sc.4",
     "at.1",
     "ch.1",
-    "dk.1",
     "us.1",
+    "dk.1",
     "br.1",
     "mx.1",
     "ar.1",
-    "es.1",
-    "pt.1",
     "en.1",
     "en.5",
+    "pt.1",
     "en.2",
     "en.3",
     "en.4"
@@ -24830,7 +24913,7 @@
       "held": 70000,
       "free": 853610
     },
-    "samples": 179,
+    "samples": 180,
     "finished": 158,
     "trials": 60,
     "stats": {
@@ -25552,7 +25635,8 @@
       "Prognoza poniżej 40%": 5,
       "Strategia wstrzymana po 20 próbach": 9,
       "Kupon demo": 6,
-      "Ostrzeżenie modelu": 1
+      "Ostrzeżenie modelu": 1,
+      "Prognoza poniżej 55%": 1
     },
     "segments": [
       {
@@ -25987,9 +26071,11 @@
     },
     "quality": {
       "total": 44,
-      "pogoda": 12,
-      "składy": 42,
-      "prognoza": 24
+      "składy": 39,
+      "prognoza": 24,
+      "pogoda": 11,
+      "kurs": 1,
+      "dynamika": 1
     },
     "history": [
       {
@@ -26532,9 +26618,9 @@
     }
   },
   "memory": {
-    "decisions": 531,
-    "live": 0,
-    "skipped": 412,
+    "decisions": 570,
+    "live": 1,
+    "skipped": 445,
     "day": "2026-12-29"
   },
   "review": {
@@ -30138,7 +30224,7 @@
         ]
       ]
     },
-    "updated": "2026-12-29T18:58:10+01:00",
+    "updated": "2026-12-29T19:39:23+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -34632,12 +34718,12 @@
           0.45354
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.46296,
           2.8
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34752,12 +34838,12 @@
           0.40355
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.8547,
           1.9901
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34810,12 +34896,12 @@
           ],
           [
             [
-              "Isaiah Jackson",
-              "Out"
-            ],
-            [
               "Baba Miller",
               "Day-To-Day"
+            ],
+            [
+              "Isaiah Jackson",
+              "Out"
             ],
             [
               "Darius Garland",
@@ -34831,7 +34917,7 @@
             ]
           ]
         ],
-        "changed": null,
+        "changed": "2026-12-29T19:39:23+01:00",
         "n": [
           10,
           10
@@ -34868,12 +34954,12 @@
           0.22928
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.25381,
           4.11
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34963,12 +35049,12 @@
           0.36039
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.03,
           1.81967
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -35091,12 +35177,12 @@
           0.50353
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          2.35,
-          1.625
+          2.39,
+          1.60241
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -35153,6 +35239,10 @@
           ],
           [
             [
+              "Ryan Rollins",
+              "Out"
+            ],
+            [
               "Jaime Jaquez Jr.",
               "Out"
             ],
@@ -35166,7 +35256,7 @@
             ]
           ]
         ],
-        "changed": null,
+        "changed": "2026-12-29T19:39:23+01:00",
         "n": [
           10,
           10
@@ -35203,12 +35293,12 @@
           0.21045
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.16129,
           5.54
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -35239,12 +35329,12 @@
         "absent": [
           [
             [
-              "Donovan Clingan",
-              "Day-To-Day"
-            ],
-            [
               "Damian Lillard",
               "Out"
+            ],
+            [
+              "Donovan Clingan",
+              "Day-To-Day"
             ],
             [
               "Vit Krejci",
@@ -35262,7 +35352,7 @@
             ]
           ]
         ],
-        "changed": null,
+        "changed": "2026-12-29T19:39:23+01:00",
         "n": [
           10,
           10
@@ -35299,12 +35389,12 @@
           0.52198
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          1.29155,
-          3.75
+          1.2681,
+          3.96
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -35349,6 +35439,10 @@
           ],
           [
             [
+              "Jaylen Brown",
+              "Day-To-Day"
+            ],
+            [
               "Joel Embiid",
               "Day-To-Day"
             ],
@@ -35362,7 +35456,7 @@
             ]
           ]
         ],
-        "changed": null,
+        "changed": "2026-12-29T19:39:23+01:00",
         "n": [
           10,
           10
@@ -35399,12 +35493,12 @@
           0.48645
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          4.13,
-          1.25189
+          3.81,
+          1.28409
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -35482,12 +35576,12 @@
           0.45924
         ],
         "power": 1.0,
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          2.3,
-          1.64935
+          2.1,
+          1.76923
         ],
-        "quoted": "2026-12-29T18:58:10+01:00",
+        "quoted": "2026-12-29T19:39:23+01:00",
         "reason": "Rozbieżność modeli"
       }
     ],
@@ -35507,10 +35601,10 @@
     "held": 350000,
     "free": 512871,
     "closed": 135,
-    "updated": "2026-12-29T18:58:22+01:00"
+    "updated": "2026-12-29T19:39:38+01:00"
   },
   "cs2": {
-    "updated": "2026-12-29T18:58:21.742879+01:00",
+    "updated": "2026-12-29T19:39:30.293824+01:00",
     "events": [
       {
         "id": "bb11e509-1953-4130-860f-38069764a0af",
@@ -42150,7 +42244,7 @@
     ]
   },
   "nhl": {
-    "updated": "2026-12-29T18:58:21+01:00",
+    "updated": "2026-12-29T19:39:30+01:00",
     "errors": [],
     "bets": [
       {
@@ -43999,10 +44093,10 @@
           "Jakub Dobes",
           "Jet Greaves"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
-          1.67568,
-          2.24
+          1.74074,
+          2.14
         ],
         "n": [
           10,
@@ -44023,7 +44117,7 @@
           0.49961
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.4266,
           0.5734
@@ -44050,7 +44144,7 @@
           "Linus Ullmark",
           "Jake Oettinger"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.64516,
           2.3
@@ -44074,7 +44168,7 @@
           0.47256
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.52648,
           0.47352
@@ -44101,7 +44195,7 @@
           "Dennis Hildeby",
           "Juuse Saros"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.8,
           2.05
@@ -44125,7 +44219,7 @@
           0.54404
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.47028,
           0.52972
@@ -44152,7 +44246,7 @@
           "Dylan Garand",
           "Daniil Tarasov"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.64516,
           2.3
@@ -44176,7 +44270,7 @@
           0.44458
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.54778,
           0.45222
@@ -44203,7 +44297,7 @@
           "Sergei Murashov",
           "Brandon Bussi"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.85,
           1.44444
@@ -44227,7 +44321,7 @@
           0.58294
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.45892,
           0.54108
@@ -44254,7 +44348,7 @@
           "Spencer Knight",
           "Adin Hill"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.5,
           1.55556
@@ -44278,7 +44372,7 @@
           0.43125
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.52886,
           0.47114
@@ -44305,7 +44399,7 @@
           "Dustin Wolf",
           "Eric Comrie"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.8,
           2.05
@@ -44329,7 +44423,7 @@
           0.62116
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.39992,
           0.60008
@@ -44356,7 +44450,7 @@
           "Scott Wedgewood",
           "Joel Hofer"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.4878,
           2.7
@@ -44380,7 +44474,7 @@
           0.45483
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.54233,
           0.45767
@@ -44407,7 +44501,7 @@
           "Karel Vejmelka",
           "Connor Hellebuyck"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.95238,
           1.86957
@@ -44431,7 +44525,7 @@
           0.48171
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.49362,
           0.50638
@@ -44458,7 +44552,7 @@
           "Philipp Grubauer",
           "Dan Vladar"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.14,
           1.74074
@@ -44482,7 +44576,7 @@
           0.55101
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.43755,
           0.56245
@@ -44509,7 +44603,7 @@
           "Lukas Dostal",
           "Anthony Stolarz"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.89286,
           1.92593
@@ -44533,7 +44627,7 @@
           0.334
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.64613,
           0.35387
@@ -44560,7 +44654,7 @@
           "Ilya Sorokin",
           "Logan Thompson"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.14,
           1.74074
@@ -44584,7 +44678,7 @@
           0.54498
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.48783,
           0.51217
@@ -44611,7 +44705,7 @@
           "Jacob Markstrom",
           "Ukko-Pekka Luukkonen"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.61728,
           2.36
@@ -44635,7 +44729,7 @@
           0.47759
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.48795,
           0.51205
@@ -44662,7 +44756,7 @@
           "Michael DiPietro",
           "Devon Levi"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           2.1,
           1.76923
@@ -44686,7 +44780,7 @@
           0.57324
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.38151,
           0.61849
@@ -44713,7 +44807,7 @@
           "Leevi Merilainen",
           "Joey Daccord"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.92593,
           1.89286
@@ -44737,7 +44831,7 @@
           0.50222
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.51716,
           0.48284
@@ -44764,7 +44858,7 @@
           "Anton Forsberg",
           "Sergei Bobrovsky"
         ],
-        "book": "Draft Kings",
+        "book": "DraftKings",
         "odds": [
           1.52083,
           2.6
@@ -44788,7 +44882,7 @@
           0.31027
         ],
         "power": 1.0,
-        "quoted": "2026-12-29T18:58:21+01:00",
+        "quoted": "2026-12-29T19:39:30+01:00",
         "first": [
           0.65545,
           0.34455
@@ -46663,7 +46757,7 @@
     ]
   },
   "tennis": {
-    "updated": "2026-12-29T18:58:21+01:00",
+    "updated": "2026-12-29T19:39:31+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -46689,10 +46783,80 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-29T18:58:22+01:00",
+    "updated": "2026-12-29T19:39:38+01:00",
     "errors": [],
     "bets": [],
     "events": [
+      {
+        "id": "dota:9178552014",
+        "teams": [
+          "Yellow Submarine",
+          "Zero Tenacity"
+        ],
+        "ids": [
+          "dota:2576071",
+          "dota:9600141"
+        ],
+        "kick": "2026-12-29T19:30:01+01:00",
+        "state": "in",
+        "league": "Dota 2",
+        "event": "Mapa turniejowa",
+        "score": [
+          1,
+          12
+        ],
+        "seconds": 585,
+        "lead": -6002,
+        "observed": 1798569600,
+        "heroes": [
+          77,
+          43,
+          74,
+          62,
+          66,
+          5,
+          119,
+          49,
+          120,
+          65
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          7,
+          5
+        ],
+        "p": [
+          0.58521,
+          0.41479
+        ],
+        "side": 0,
+        "agreement": true,
+        "reason": "Opóźniony odczyt LIVE"
+      }
+    ],
+    "count": 1646,
+    "predicted": 81,
+    "stats": {
+      "noBet": {
+        "count": 81,
+        "hits": 52,
+        "brier": 0.2257
+      },
+      "bet": {
+        "count": 0,
+        "hits": 0,
+        "brier": null
+      }
+    },
+    "test": {
+      "count": 919,
+      "hits": 520,
+      "brier": 0.23987
+    },
+    "latest": [
       {
         "id": "dota:9178384530",
         "teams": [
@@ -46745,33 +46909,15 @@
           0.55539
         ],
         "power": 1.0,
-        "first": [
-          0.44461,
-          0.55539
-        ],
-        "reason": "Prognoza · brak kursu LIVE"
-      }
-    ],
-    "count": 1645,
-    "predicted": 81,
-    "stats": {
-      "noBet": {
-        "count": 80,
-        "hits": 51,
-        "brier": 0.22605
+        "at": "2026-12-29T18:58:22+01:00",
+        "phase": "in",
+        "settledAt": "2026-12-29T19:39:31+01:00",
+        "actual": 1,
+        "result": [
+          0,
+          1
+        ]
       },
-      "bet": {
-        "count": 0,
-        "hits": 0,
-        "brier": null
-      }
-    },
-    "test": {
-      "count": 918,
-      "hits": 519,
-      "brier": 0.23996
-    },
-    "latest": [
       {
         "id": "dota:9177909018",
         "teams": [
@@ -47442,72 +47588,11 @@
           0,
           1
         ]
-      },
-      {
-        "id": "dota:9173720784",
-        "teams": [
-          "gpk Club",
-          "Daxak Club"
-        ],
-        "ids": [
-          "dota:10241728",
-          "dota:10241769"
-        ],
-        "kick": "2026-12-27T19:41:29+01:00",
-        "state": "in",
-        "league": "Dota 2",
-        "event": "Mapa turniejowa",
-        "score": [
-          3,
-          1
-        ],
-        "seconds": 307,
-        "lead": 2210,
-        "observed": 1798397300,
-        "heroes": [
-          100,
-          126,
-          79,
-          43,
-          31,
-          109,
-          20,
-          37,
-          136,
-          60
-        ],
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          8,
-          6
-        ],
-        "p": [
-          0.56232,
-          0.43768
-        ],
-        "side": 0,
-        "agreement": true,
-        "rawP": [
-          0.56232,
-          0.43768
-        ],
-        "power": 1.0,
-        "at": "2026-12-27T19:49:07+01:00",
-        "phase": "in",
-        "settledAt": "2026-12-27T20:24:46+01:00",
-        "actual": 0,
-        "result": [
-          1,
-          0
-        ]
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-29T18:58:22.347940+01:00",
+    "updated": "2026-12-29T19:39:38.366459+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -47591,9 +47676,9 @@
       },
       "dota/in": {
         "power": 1.0,
-        "n": 80,
+        "n": 81,
         "current": {
-          "brier": 0.452096,
+          "brier": 0.451395,
           "n": 0,
           "units": 0,
           "roi": null
@@ -47602,17 +47687,17 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-29T18:58:08+01:00",
+        "updated": "2026-12-29T19:39:22+01:00",
         "errors": [],
         "total": 44,
         "missing": 24,
-        "noOdds": 24,
+        "noOdds": 25,
         "stale": 0,
         "late": 1,
         "partial": 24
       },
       "nba": {
-        "updated": "2026-12-29T18:58:10+01:00",
+        "updated": "2026-12-29T19:39:23+01:00",
         "errors": [],
         "total": 9,
         "missing": 0,
@@ -47622,7 +47707,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-29T18:58:21.742879+01:00",
+        "updated": "2026-12-29T19:39:30.293824+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · EAC – OLDMIX",
@@ -47646,7 +47731,7 @@
         "partial": 1
       },
       "nhl": {
-        "updated": "2026-12-29T18:58:21+01:00",
+        "updated": "2026-12-29T19:39:30+01:00",
         "errors": [],
         "total": 43,
         "missing": 0,
@@ -47656,7 +47741,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-29T18:58:21+01:00",
+        "updated": "2026-12-29T19:39:31+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -47666,7 +47751,7 @@
         "partial": 0
       },
       "dota": {
-        "updated": "2026-12-29T18:58:22+01:00",
+        "updated": "2026-12-29T19:39:38+01:00",
         "errors": [],
         "total": 1,
         "missing": 0,
@@ -48391,6 +48476,215 @@
     "tracks": [
       {
         "s": "nhl",
+        "name": "Montreal Canadiens – Columbus Blue Jackets",
+        "first": 1.64516,
+        "book": "DraftKings",
+        "last": 1.74074,
+        "min": 1.64516,
+        "max": 1.74074,
+        "changes": 2,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Ottawa Senators – Dallas Stars",
+        "first": 1.70423,
+        "book": "DraftKings",
+        "last": 1.64516,
+        "min": 1.64516,
+        "max": 1.70423,
+        "changes": 2,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Tampa Bay Lightning – Nashville Predators",
+        "first": 2.36,
+        "book": "DraftKings",
+        "last": 2.05,
+        "min": 2.05,
+        "max": 2.36,
+        "changes": 2,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "New York Rangers – Detroit Red Wings",
+        "first": 1.64516,
+        "book": "DraftKings",
+        "last": 1.64516,
+        "min": 1.64516,
+        "max": 1.64516,
+        "changes": 0,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Pittsburgh Penguins – Carolina Hurricanes",
+        "first": 1.4878,
+        "book": "DraftKings",
+        "last": 1.44444,
+        "min": 1.44444,
+        "max": 1.4878,
+        "changes": 2,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Chicago Blackhawks – Vegas Golden Knights",
+        "first": 2.54,
+        "book": "DraftKings",
+        "last": 2.5,
+        "min": 2.5,
+        "max": 2.54,
+        "changes": 1,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Calgary Flames – San Jose Sharks",
+        "first": 2.05,
+        "book": "DraftKings",
+        "last": 2.05,
+        "min": 2.05,
+        "max": 2.05,
+        "changes": 0,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Colorado Avalanche – St. Louis Blues",
+        "first": 1.4878,
+        "book": "DraftKings",
+        "last": 1.4878,
+        "min": 1.4878,
+        "max": 1.4878,
+        "changes": 0,
+        "at": "2026-12-29T19:39:30+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Atlanta Hawks – Chicago Bulls",
+        "first": 1.52632,
+        "book": "DraftKings",
+        "last": 1.46296,
+        "min": 1.46296,
+        "max": 1.52632,
+        "changes": 2,
+        "at": "2026-12-29T19:39:23+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Charlotte Hornets – Orlando Magic",
+        "first": 1.90909,
+        "book": "DraftKings",
+        "last": 1.8547,
+        "min": 1.8547,
+        "max": 1.90909,
+        "changes": 2,
+        "at": "2026-12-29T19:39:23+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Indiana Pacers – LA Clippers",
+        "first": 1.37879,
+        "book": "DraftKings",
+        "last": 1.25381,
+        "min": 1.25381,
+        "max": 1.37879,
+        "changes": 2,
+        "at": "2026-12-29T19:39:23+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Dallas Mavericks – Miami Heat",
+        "first": 1.9901,
+        "book": "DraftKings",
+        "last": 2.03,
+        "min": 1.9901,
+        "max": 2.03,
+        "changes": 1,
+        "at": "2026-12-29T19:39:23+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Oklahoma City Thunder – Milwaukee Bucks",
+        "first": 1.16393,
+        "book": "DraftKings",
+        "last": 1.16129,
+        "min": 1.15625,
+        "max": 1.1692,
+        "changes": 4,
+        "at": "2026-12-29T19:39:23+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Bristol City – Stoke City",
+        "first": 2.3,
+        "book": "ESPN · DraftKings",
+        "last": 2.4,
+        "min": 2.3,
+        "max": 2.4,
+        "changes": 1,
+        "at": "2026-12-29T19:39:22+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Burnley – Lincoln City",
+        "first": 2.3,
+        "book": "ESPN · DraftKings",
+        "last": 2.4,
+        "min": 2.25,
+        "max": 2.4,
+        "changes": 3,
+        "at": "2026-12-29T19:39:22+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Swansea City – Queens Park Rangers",
+        "first": 2.1,
+        "book": "ESPN · DraftKings",
+        "last": 1.95,
+        "min": 1.95,
+        "max": 2.1,
+        "changes": 5,
+        "at": "2026-12-29T19:39:22+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Southampton – West Ham United",
+        "first": 2.6,
+        "book": "ESPN · DraftKings",
+        "last": 2.55,
+        "min": 2.55,
+        "max": 2.6,
+        "changes": 1,
+        "at": "2026-12-29T19:39:22+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Walsall – Chesterfield",
+        "first": 2.55,
+        "book": "ESPN · DraftKings",
+        "last": 2.55,
+        "min": 2.5,
+        "max": 2.55,
+        "changes": 2,
+        "at": "2026-12-29T19:39:22+01:00"
+      },
+      {
+        "s": "football",
+        "name": "Hull City – Leeds United",
+        "first": 4.3,
+        "book": "ESPN · DraftKings",
+        "last": 5.0,
+        "min": 4.3,
+        "max": 5.0,
+        "changes": 10,
+        "at": "2026-12-29T19:39:22+01:00"
+      },
+      {
+        "s": "nhl",
         "name": "Seattle Kraken – Philadelphia Flyers",
         "first": 1.8,
         "book": "Draft Kings",
@@ -48410,215 +48704,6 @@
         "max": 1.89286,
         "changes": 2,
         "at": "2026-12-29T18:58:21+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Bristol City – Stoke City",
-        "first": 2.3,
-        "book": "ESPN · DraftKings",
-        "last": 2.4,
-        "min": 2.3,
-        "max": 2.4,
-        "changes": 1,
-        "at": "2026-12-29T18:58:08+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Burnley – Lincoln City",
-        "first": 2.3,
-        "book": "ESPN · DraftKings",
-        "last": 2.4,
-        "min": 2.25,
-        "max": 2.4,
-        "changes": 3,
-        "at": "2026-12-29T18:58:08+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Swansea City – Queens Park Rangers",
-        "first": 2.1,
-        "book": "ESPN · DraftKings",
-        "last": 2.0,
-        "min": 2.0,
-        "max": 2.1,
-        "changes": 4,
-        "at": "2026-12-29T18:58:08+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Southampton – West Ham United",
-        "first": 2.6,
-        "book": "ESPN · DraftKings",
-        "last": 2.55,
-        "min": 2.55,
-        "max": 2.6,
-        "changes": 1,
-        "at": "2026-12-29T18:58:08+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Walsall – Chesterfield",
-        "first": 2.55,
-        "book": "ESPN · DraftKings",
-        "last": 2.5,
-        "min": 2.5,
-        "max": 2.55,
-        "changes": 1,
-        "at": "2026-12-29T18:58:08+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Hull City – Leeds United",
-        "first": 4.3,
-        "book": "ESPN · DraftKings",
-        "last": 4.6,
-        "min": 4.3,
-        "max": 4.8,
-        "changes": 9,
-        "at": "2026-12-29T18:58:08+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Montreal Canadiens – Columbus Blue Jackets",
-        "first": 1.64516,
-        "book": "DraftKings",
-        "last": 1.67568,
-        "min": 1.64516,
-        "max": 1.67568,
-        "changes": 1,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Ottawa Senators – Dallas Stars",
-        "first": 1.70423,
-        "book": "DraftKings",
-        "last": 1.67568,
-        "min": 1.67568,
-        "max": 1.70423,
-        "changes": 1,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Tampa Bay Lightning – Nashville Predators",
-        "first": 2.36,
-        "book": "DraftKings",
-        "last": 2.2,
-        "min": 2.2,
-        "max": 2.36,
-        "changes": 1,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "New York Rangers – Detroit Red Wings",
-        "first": 1.64516,
-        "book": "DraftKings",
-        "last": 1.64516,
-        "min": 1.64516,
-        "max": 1.64516,
-        "changes": 0,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Pittsburgh Penguins – Carolina Hurricanes",
-        "first": 1.4878,
-        "book": "DraftKings",
-        "last": 1.44444,
-        "min": 1.44444,
-        "max": 1.4878,
-        "changes": 2,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Chicago Blackhawks – Vegas Golden Knights",
-        "first": 2.54,
-        "book": "DraftKings",
-        "last": 2.5,
-        "min": 2.5,
-        "max": 2.54,
-        "changes": 1,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Calgary Flames – San Jose Sharks",
-        "first": 2.05,
-        "book": "DraftKings",
-        "last": 2.05,
-        "min": 2.05,
-        "max": 2.05,
-        "changes": 0,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Colorado Avalanche – St. Louis Blues",
-        "first": 1.4878,
-        "book": "DraftKings",
-        "last": 1.4878,
-        "min": 1.4878,
-        "max": 1.4878,
-        "changes": 0,
-        "at": "2026-12-29T15:59:22+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "Atlanta Hawks – Chicago Bulls",
-        "first": 1.52632,
-        "book": "DraftKings",
-        "last": 1.46296,
-        "min": 1.46296,
-        "max": 1.52632,
-        "changes": 2,
-        "at": "2026-12-29T15:59:12+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "Charlotte Hornets – Orlando Magic",
-        "first": 1.90909,
-        "book": "DraftKings",
-        "last": 1.86957,
-        "min": 1.86957,
-        "max": 1.90909,
-        "changes": 1,
-        "at": "2026-12-29T15:59:12+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "Indiana Pacers – LA Clippers",
-        "first": 1.37879,
-        "book": "DraftKings",
-        "last": 1.36101,
-        "min": 1.36101,
-        "max": 1.37879,
-        "changes": 1,
-        "at": "2026-12-29T15:59:12+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "Dallas Mavericks – Miami Heat",
-        "first": 1.9901,
-        "book": "DraftKings",
-        "last": 2.03,
-        "min": 1.9901,
-        "max": 2.03,
-        "changes": 1,
-        "at": "2026-12-29T15:59:12+01:00"
-      },
-      {
-        "s": "nba",
-        "name": "Oklahoma City Thunder – Milwaukee Bucks",
-        "first": 1.16393,
-        "book": "DraftKings",
-        "last": 1.15625,
-        "min": 1.15625,
-        "max": 1.1692,
-        "changes": 3,
-        "at": "2026-12-29T15:59:12+01:00"
       },
       {
         "s": "cs2",
@@ -51307,8 +51392,8 @@
   "trial40": {
     "start": "2026-12-28T11:42:33+01:00",
     "end": "2027-01-11T11:42:33+01:00",
-    "updated": "2026-12-29T18:58:22.370945+01:00",
-    "gap": 40,
+    "updated": "2026-12-29T19:39:38.379462+01:00",
+    "gap": 41,
     "maxGap": 124,
     "late": [
       "Barrow – AFC Fylde",
@@ -52866,10 +52951,10 @@
       }
     ],
     "maxGap": 124.5,
-    "scans": 31,
+    "scans": 32,
     "excluded": 0,
-    "lastScan": "2026-12-29T18:58:22.371654+01:00",
-    "updated": "2026-12-29T18:58:22.371654+01:00",
+    "lastScan": "2026-12-29T19:39:38.379888+01:00",
+    "updated": "2026-12-29T19:39:38.379888+01:00",
     "closed": false,
     "noFunds": 0,
     "mistakes": {
@@ -52992,10 +53077,11 @@
     "independentSince": "2026-12-28T17:29:11.014204+01:00",
     "reasons": {
       "football": {
-        "Ostrzeżenie modelu": 1,
-        "Mecz już na kuponie": 13,
+        "Mecz już na kuponie": 12,
         "Prognoza poniżej 40%": 6,
-        "Mniej niż 8 meczów historii": 24
+        "Mniej niż 8 meczów historii": 24,
+        "Ostrzeżenie modelu": 1,
+        "Prognoza poniżej 55%": 1
       },
       "nba": {
         "Kupon zapisany": 5,
@@ -53011,7 +53097,7 @@
       },
       "tennis": {},
       "dota": {
-        "Prognoza · brak kursu LIVE": 1
+        "Opóźniony odczyt LIVE": 1
       }
     },
     "issues": []
