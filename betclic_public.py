@@ -8,7 +8,7 @@ PL=ZoneInfo('Europe/Warsaw')
 URL='https://www.betclic.pl/pilka-nozna-s1'
 SCRIPT=r"""
 if(![...document.querySelectorAll('[aria-pressed=true]')].some(n=>
- n.textContent.trim()==='Wynik meczu (z wyłączeniem dogrywki)'))return null;
+ n.textContent.trim().replace(/\s+/g,' ')==='Wynik meczu (z wyłączeniem dogrywki)'))return null;
 let today=false,rows=[];
 for(const a of document.querySelectorAll('h2,a[aria-label][href*="-m"]')){
  if(a.tagName==='H2'){today=a.textContent.trim()==='Dzisiaj';continue}
@@ -43,7 +43,17 @@ def read():
             data=call(base+'/execute/sync',{'script':SCRIPT,'args':[]})
             if data:break
             time.sleep(1)
-        if data is None:raise ValueError('Brak potwierdzenia rynku')
+        if data is None:
+            diagnosis=call(base+'/execute/sync',{'script':"""
+              const text=document.body.innerText;
+              const blocked=/not available in your country|lokalizacj|niedostępna w|region|territory|country|geographic|kraju/i.test(text);
+              const challenge=/access denied|blocked|captcha|attention required|forbidden|403|just a moment|weryfikacja użytkownika/i.test(text+' '+document.title);
+              return {region:blocked,verification:challenge,title:document.title.slice(0,90),
+                      market:text.includes('Wynik meczu'),links:document.querySelectorAll('a[href*="-m"]').length,
+                      labels:[...document.querySelectorAll('[aria-pressed=true]')].map(x=>x.textContent.trim().slice(0,60)).slice(0,6)};
+            """,'args':[]})
+            print('Betclic · diagnostyka',diagnosis)
+            raise ValueError('Brak potwierdzenia rynku')
         return data
     finally:
         proc.terminate()
