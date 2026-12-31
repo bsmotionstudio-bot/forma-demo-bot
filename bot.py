@@ -582,6 +582,15 @@ if __name__=='__main__':
    if not isinstance(z,list):raise ValueError()
    feed.extend(x for x in z if isinstance(x,dict) and x.get("book")=="Betclic")
   except Exception:errors.append('Błąd źródła kursów')
+ public_count=None
+ if not api and not url and os.getenv('GITHUB_ACTIONS')=='true':
+  try:
+   from betclic_public import match
+   public=json.loads(Path('/tmp/forma-public.json').read_text())
+   public=[o for o in public if 0<=(clock()-datetime.fromisoformat(o['at'])).total_seconds()<=900]
+   feed=list(match(public,contexts,norm))
+   public_count=len(public)
+  except Exception:public_count=-1
  from forma_ensemble import prepare
  try:
   ensemble=prepare(d)
@@ -691,6 +700,11 @@ if __name__=='__main__':
   errors.append('Rozwój AI · brak aktualizacji')
   d['ai']={'error':True}
  d['betclicStatus']=('Kursy dopasowane' if d['connected'] else 'Brak konfiguracji źródła' if not (api or url.startswith('https://')) else 'Błąd pobierania oferty' if any('odczytać oferty' in e or 'źródła kursów' in e for e in errors) else 'Brak dopasowań' if feed else 'Brak oferty dla tych spotkań')
+ if public_count is not None:
+  d['betclicPublic']=dict(count=max(0,public_count),available=public_count>=0)
+  if not d['connected']:
+   d['betclicStatus']=('Odczyt strony niedostępny' if public_count<0 else
+        f'Odczytano {public_count} ofert 1X2 · brak dopasowań' if public_count else 'Brak potwierdzonych kursów na dziś')
  from forma_trial import snapshot
  if d.get('trial39'):
   d['trial39']=snapshot(d,comparison,now,clock(),d.get('trial39',{}))

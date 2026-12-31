@@ -2,7 +2,7 @@ name: FORMA
 on:
   push:
     branches: [main]
-    paths: ['forma43.py', 'forma_cs2.py', 'test_43.py', 'forma_round.py', 'test_round.py', 'forma_compare.py', 'test_compare.py', 'forma_lab.py', 'test_lab.py', 'forma_core.py', 'test_core.py', 'forma_review.py', 'test_review.py', 'forma_ensemble.py', 'test_ensemble.py', 'forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
+    paths: ['betclic_public.py', 'forma43.py', 'forma_cs2.py', 'test_43.py', 'forma_round.py', 'test_round.py', 'forma_compare.py', 'test_compare.py', 'forma_lab.py', 'test_lab.py', 'forma_core.py', 'test_core.py', 'forma_review.py', 'test_review.py', 'forma_ensemble.py', 'test_ensemble.py', 'forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
   workflow_dispatch:
   schedule:
     - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
@@ -44,6 +44,10 @@ jobs:
               if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then exit 0; fi
             fi
             next=$((SECONDS+300))
+            rm -f /tmp/forma-public.json
+            if [[ -z "$ARBISCAN_API_KEY" && -z "$ODDS_URL" ]]; then
+              timeout 55s python3 betclic_public.py || echo 'Brak odczytu Betclic'
+            fi
             python3 bot.py
             git add -A -- ledger.json comparison.json research.json memory reports
             if [ -f backtests/0.9.2.json ]; then git add backtests/0.9.2.json backtests/0.9.2.jsonl.gz; fi

@@ -44,3 +44,12 @@ def read(path=''):
 result=scan(dict(bets=[ticket],noPage=True),0,True,read,lambda:t+timedelta(hours=1))
 assert result['bets'][0]['ret']==13000 and result['bets'][0]['result']==[2,0]
 print('FORMA 4.3 OK')
+from betclic_public import parse,match
+row=['/pilka-nozna-sfootball/liga-c123/a-b-m123','A - B','21:00',['A1,78','Remis 3,27','B3,68']]
+feed=parse([row,row],t)
+assert len(feed)==1 and feed[0]['odds']==[1.78,3.27,3.68]
+assert not parse([[*row[:3],['B1,78','Remis 3,27','A3,68']]],t)
+ctx={('A','B'):dict(start='21:00',state='pre',home='A',away='B')}
+assert len(list(match(feed,{'en':ctx},str)))==1
+assert not list(match(feed,{'en':ctx,'es':ctx},str))
+assert not parse([row],t+timedelta(hours=3))
