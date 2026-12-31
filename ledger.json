@@ -20081,38 +20081,38 @@
       "result": "3:0"
     }
   ],
-  "updated": "2026-12-31T01:32:47+01:00",
+  "updated": "2026-12-31T02:37:04+01:00",
   "paused": false,
   "reasons": {},
   "events": [],
   "leagues": [
-    "de.1",
     "en.1",
-    "fr.1",
     "es.1",
-    "it.1",
-    "nl.1",
-    "fr.2",
     "pt.1",
+    "fr.1",
+    "nl.1",
     "de.2",
+    "it.1",
+    "de.1",
+    "fr.2",
+    "be.1",
+    "en.3",
+    "sc.1",
     "es.2",
     "it.2",
-    "en.4",
-    "gr.1",
-    "be.1",
-    "sc.1",
-    "en.3",
-    "tr.1",
     "sc.2",
     "en.2",
-    "ch.1",
-    "sc.3",
     "at.1",
-    "dk.1",
-    "br.1",
+    "gr.1",
     "sc.4",
-    "ar.1",
+    "tr.1",
     "us.1",
+    "dk.1",
+    "sc.3",
+    "br.1",
+    "ar.1",
+    "ch.1",
+    "en.4",
     "mx.1",
     "en.5"
   ],
@@ -25313,7 +25313,7 @@
         ]
       ]
     },
-    "updated": "2026-12-31T01:32:48+01:00",
+    "updated": "2026-12-31T02:37:05+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -30618,6 +30618,289 @@
           ]
         ],
         "category": "Diagnostyczna NBA"
+      },
+      {
+        "id": "401910229",
+        "kick": "2026-12-31T21:00:00+01:00",
+        "teams": [
+          "Indiana Pacers",
+          "Orlando Magic"
+        ],
+        "ids": [
+          "11",
+          "19"
+        ],
+        "p": [
+          0.59622,
+          0.40378
+        ],
+        "side": 0,
+        "book": "DraftKings",
+        "odds": [
+          1.71429,
+          2.18
+        ],
+        "models": {
+          "elo": [
+            0.6173772559619605,
+            0.38262274403803953
+          ],
+          "Forma": [
+            0.5750535485557879,
+            0.42494645144421206
+          ]
+        },
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "rawP": [
+          0.59622,
+          0.40378
+        ],
+        "power": 1.0,
+        "phase": "pre",
+        "at": "2026-12-31T02:37:05+01:00",
+        "od": 1.71429,
+        "edge": 0.02209,
+        "control": false,
+        "evidence": {
+          "risks": [
+            "Niepełne składy lub absencje"
+          ]
+        },
+        "ctx": {},
+        "players": [],
+        "restAtPick": [
+          44,
+          44
+        ],
+        "startersAtPick": [
+          null,
+          null
+        ],
+        "diagnostics": [
+          "Brak pełnych składów",
+          "Zgłoszone absencje",
+          "Odpoczynek od 32 h"
+        ],
+        "diagnostic": true,
+        "stake": 10000,
+        "absentAtPick": [
+          [
+            [
+              "Tyrese Haliburton",
+              "Out"
+            ],
+            [
+              "Quenton Jackson",
+              "Out"
+            ],
+            [
+              "Ben Sheppard",
+              "Out"
+            ]
+          ],
+          [
+            [
+              "Franz Wagner",
+              "Out"
+            ],
+            [
+              "Noah Penda",
+              "Out"
+            ],
+            [
+              "Jonathan Isaac",
+              "Out"
+            ],
+            [
+              "Paolo Banchero",
+              "Out"
+            ],
+            [
+              "Goga Bitadze",
+              "Out"
+            ],
+            [
+              "Izaiyah Nelson",
+              "Out"
+            ]
+          ]
+        ],
+        "category": "Diagnostyczna NBA"
+      },
+      {
+        "id": "401910232",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "teams": [
+          "New Orleans Pelicans",
+          "Los Angeles Lakers"
+        ],
+        "ids": [
+          "3",
+          "13"
+        ],
+        "p": [
+          0.39477,
+          0.60523
+        ],
+        "side": 1,
+        "book": "DraftKings",
+        "odds": [
+          5.47,
+          1.16393
+        ],
+        "models": {
+          "elo": [
+            0.36459339373508237,
+            0.6354066062649176
+          ],
+          "Forma": [
+            0.424946451444212,
+            0.5750535485557879
+          ]
+        },
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "rawP": [
+          0.39477,
+          0.60523
+        ],
+        "power": 1.0,
+        "phase": "pre",
+        "at": "2026-12-31T02:37:05+01:00",
+        "od": 1.16393,
+        "edge": -0.29555,
+        "control": true,
+        "evidence": {
+          "risks": [
+            "Niepełne składy lub absencje"
+          ]
+        },
+        "ctx": {},
+        "players": [],
+        "restAtPick": [
+          72,
+          46
+        ],
+        "startersAtPick": [
+          null,
+          null
+        ],
+        "diagnostics": [
+          "Brak pełnych składów",
+          "Zgłoszone absencje",
+          "Odpoczynek od 32 h"
+        ],
+        "diagnostic": true,
+        "stake": 10000,
+        "absentAtPick": [
+          [
+            [
+              "Michael Porter Jr.",
+              "Out"
+            ],
+            [
+              "Saddiq Bey",
+              "Out"
+            ]
+          ],
+          [
+            [
+              "Cameron Carr",
+              "Day-To-Day"
+            ]
+          ]
+        ],
+        "category": "Diagnostyczna NBA"
+      },
+      {
+        "id": "401910233",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "teams": [
+          "Oklahoma City Thunder",
+          "Miami Heat"
+        ],
+        "ids": [
+          "25",
+          "14"
+        ],
+        "p": [
+          0.67864,
+          0.32136
+        ],
+        "side": 0,
+        "book": "DraftKings",
+        "odds": [
+          1.72993,
+          2.16
+        ],
+        "models": {
+          "elo": [
+            0.6214639368731202,
+            0.3785360631268798
+          ],
+          "Forma": [
+            0.7358239199109031,
+            0.2641760800890969
+          ]
+        },
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "rawP": [
+          0.67864,
+          0.32136
+        ],
+        "power": 1.0,
+        "phase": "pre",
+        "at": "2026-12-31T02:37:05+01:00",
+        "od": 1.72993,
+        "edge": 0.174,
+        "control": false,
+        "evidence": {
+          "risks": [
+            "Niepełne składy lub absencje"
+          ]
+        },
+        "ctx": {},
+        "players": [],
+        "restAtPick": [
+          48,
+          48
+        ],
+        "startersAtPick": [
+          null,
+          null
+        ],
+        "diagnostics": [
+          "Brak pełnych składów",
+          "Zgłoszone absencje",
+          "Odpoczynek od 32 h"
+        ],
+        "diagnostic": true,
+        "stake": 10000,
+        "absentAtPick": [
+          [
+            [
+              "Chet Holmgren",
+              "Out"
+            ],
+            [
+              "Ajay Mitchell",
+              "Out"
+            ],
+            [
+              "Jalen Williams",
+              "Out"
+            ],
+            [
+              "Thomas Sorber",
+              "Out"
+            ],
+            [
+              "Cason Wallace",
+              "Out"
+            ]
+          ],
+          null
+        ],
+        "category": "Diagnostyczna NBA"
       }
     ],
     "events": [
@@ -30636,12 +30919,12 @@
         "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          22,
-          16
+          60,
+          57
         ],
-        "period": 1,
-        "clock": "2:49",
-        "seconds": 169.0,
+        "period": 3,
+        "clock": "9:00",
+        "seconds": 540.0,
         "starters": [
           [
             "Duncan Robinson",
@@ -30706,8 +30989,8 @@
           48
         ],
         "p": [
-          0.81035,
-          0.18965
+          0.7353,
+          0.2647
         ],
         "side": 0,
         "models": {
@@ -30721,8 +31004,8 @@
           ]
         },
         "rawP": [
-          0.81035,
-          0.18965
+          0.7353,
+          0.2647
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -30738,19 +31021,31 @@
           "Toronto Raptors",
           "Washington Wizards"
         ],
-        "state": "pre",
-        "status": "STATUS_SCHEDULED",
+        "state": "in",
+        "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          0,
-          0
+          57,
+          44
         ],
-        "period": 0,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 2,
+        "clock": "4:04",
+        "seconds": 244.0,
         "starters": [
-          null,
-          null
+          [
+            "RJ Barrett",
+            "Collin Murray-Boyles",
+            "Jakob Poeltl",
+            "Jamal Shead",
+            "Ja'Kobe Walter"
+          ],
+          [
+            "AJ Dybantsa",
+            "Alex Sarr",
+            "Trae Young",
+            "Bilal Coulibaly",
+            "Tre Johnson"
+          ]
         ],
         "absent": [
           [
@@ -30794,7 +31089,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-31T00:56:38+01:00",
+        "changed": "2026-12-31T02:37:05+01:00",
         "n": [
           10,
           10
@@ -30812,8 +31107,8 @@
           74
         ],
         "p": [
-          0.57502,
-          0.42498
+          0.91468,
+          0.08532
         ],
         "side": 0,
         "models": {
@@ -30827,16 +31122,10 @@
           ]
         },
         "rawP": [
-          0.57502,
-          0.42498
+          0.91468,
+          0.08532
         ],
         "power": 1.0,
-        "book": "DraftKings",
-        "odds": [
-          1.34483,
-          3.36
-        ],
-        "quoted": "2026-12-31T01:32:48+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -30850,19 +31139,31 @@
           "Chicago Bulls",
           "Boston Celtics"
         ],
-        "state": "pre",
-        "status": "STATUS_SCHEDULED",
+        "state": "in",
+        "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          0,
-          0
+          26,
+          28
         ],
-        "period": 0,
-        "clock": "0.0",
-        "seconds": 0.0,
+        "period": 1,
+        "clock": "25.7",
+        "seconds": 25.7,
         "starters": [
-          null,
-          null
+          [
+            "Isaac Okoro",
+            "Matas Buzelis",
+            "Nic Claxton",
+            "Norman Powell",
+            "Josh Giddey"
+          ],
+          [
+            "Paul George",
+            "Jayson Tatum",
+            "Neemias Queta",
+            "Derrick White",
+            "Jordan Walsh"
+          ]
         ],
         "absent": [
           [
@@ -30878,7 +31179,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-31T00:25:28+01:00",
+        "changed": "2026-12-31T02:37:05+01:00",
         "n": [
           10,
           10
@@ -30896,8 +31197,8 @@
           48
         ],
         "p": [
-          0.3871,
-          0.6129
+          0.30924,
+          0.69076
         ],
         "side": 1,
         "models": {
@@ -30911,16 +31212,10 @@
           ]
         },
         "rawP": [
-          0.3871,
-          0.6129
+          0.30924,
+          0.69076
         ],
         "power": 1.0,
-        "book": "DraftKings",
-        "odds": [
-          5.45,
-          1.16667
-        ],
-        "quoted": "2026-12-31T01:32:48+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -31020,7 +31315,7 @@
           1.5988,
           2.4
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
+        "quoted": "2026-12-31T02:37:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -31052,7 +31347,7 @@
           [
             [
               "Jaxson Hayes",
-              "Day-To-Day"
+              "Out"
             ],
             [
               "Jusuf Nurkic",
@@ -31069,11 +31364,11 @@
           ],
           [
             [
-              "Mohamed Diawara",
+              "Miles McBride",
               "Out"
             ],
             [
-              "Miles McBride",
+              "Mohamed Diawara",
               "Out"
             ],
             [
@@ -31082,7 +31377,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-31T00:56:38+01:00",
+        "changed": "2026-12-31T02:37:05+01:00",
         "n": [
           10,
           10
@@ -31121,10 +31416,10 @@
         "power": 1.0,
         "book": "DraftKings",
         "odds": [
-          2.77,
-          1.46948
+          2.86,
+          1.44643
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
+        "quoted": "2026-12-31T02:37:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -31155,19 +31450,15 @@
         "absent": [
           [
             [
+              "Stephen Curry",
+              "Out"
+            ],
+            [
               "Gary Payton II",
               "Out"
             ],
             [
-              "Will Richard",
-              "Day-To-Day"
-            ],
-            [
               "De'Anthony Melton",
-              "Out"
-            ],
-            [
-              "Stephen Curry",
               "Out"
             ],
             [
@@ -31202,7 +31493,7 @@
             ]
           ]
         ],
-        "changed": "2026-12-31T00:56:38+01:00",
+        "changed": "2026-12-31T02:37:05+01:00",
         "n": [
           10,
           10
@@ -31244,7 +31535,7 @@
           2.55,
           1.54054
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
+        "quoted": "2026-12-31T02:37:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -31344,8 +31635,8 @@
           3.89,
           1.27548
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
-        "reason": "Kupon demo"
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "reason": "Kupon zapisany"
       },
       {
         "id": "401910227",
@@ -31456,8 +31747,8 @@
           1.23474,
           4.33
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
-        "reason": "Kupon demo"
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "reason": "Kupon zapisany"
       },
       {
         "id": "401910228",
@@ -31560,8 +31851,8 @@
           1.18553,
           5.07
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
-        "reason": "Kupon demo"
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "reason": "Kupon zapisany"
       },
       {
         "id": "401910229",
@@ -31623,10 +31914,14 @@
             [
               "Goga Bitadze",
               "Out"
+            ],
+            [
+              "Izaiyah Nelson",
+              "Out"
             ]
           ]
         ],
-        "changed": "2026-12-30T23:55:53+01:00",
+        "changed": "2026-12-31T02:37:05+01:00",
         "n": [
           10,
           10
@@ -31663,10 +31958,13 @@
           0.40378
         ],
         "power": 1.0,
-        "book": null,
-        "odds": null,
-        "quoted": "2026-12-31T01:32:48+01:00",
-        "reason": "Brak kursu na zwycięstwo"
+        "book": "DraftKings",
+        "odds": [
+          1.71429,
+          2.18
+        ],
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "reason": "Kupon demo"
       },
       {
         "id": "401910230",
@@ -31778,10 +32076,10 @@
         "power": 1.0,
         "book": "DraftKings",
         "odds": [
-          2.03,
-          1.81967
+          1.96154,
+          1.88496
         ],
-        "quoted": "2026-12-31T01:32:48+01:00",
+        "quoted": "2026-12-31T02:37:05+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -31812,12 +32110,16 @@
         "absent": [
           [
             [
-              "Gabe Vincent",
-              "Day-To-Day"
-            ],
-            [
               "Leaky Black",
               "Out"
+            ],
+            [
+              "Gabe Vincent",
+              "Out"
+            ],
+            [
+              "De'Andre Hunter",
+              "Day-To-Day"
             ],
             [
               "Keegan Murray",
@@ -31835,7 +32137,7 @@
             ]
           ]
         ],
-        "changed": null,
+        "changed": "2026-12-31T02:37:05+01:00",
         "n": [
           10,
           10
@@ -31874,15 +32176,196 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2026-12-31T01:32:48+01:00",
+        "quoted": "2026-12-31T02:37:05+01:00",
         "reason": "Brak kursu na zwycięstwo"
+      },
+      {
+        "id": "401910232",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "ids": [
+          "3",
+          "13"
+        ],
+        "teams": [
+          "New Orleans Pelicans",
+          "Los Angeles Lakers"
+        ],
+        "state": "pre",
+        "status": "STATUS_SCHEDULED",
+        "complete": false,
+        "score": [
+          0,
+          0
+        ],
+        "period": 0,
+        "clock": "0.0",
+        "seconds": 0.0,
+        "starters": [
+          null,
+          null
+        ],
+        "absent": [
+          [
+            [
+              "Michael Porter Jr.",
+              "Out"
+            ],
+            [
+              "Saddiq Bey",
+              "Out"
+            ]
+          ],
+          [
+            [
+              "Cameron Carr",
+              "Day-To-Day"
+            ]
+          ]
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          1,
+          7
+        ],
+        "margin": [
+          -6.4,
+          2.0
+        ],
+        "rest": [
+          72,
+          46
+        ],
+        "p": [
+          0.39477,
+          0.60523
+        ],
+        "side": 1,
+        "models": {
+          "elo": [
+            0.36459339373508237,
+            0.6354066062649176
+          ],
+          "Forma": [
+            0.424946451444212,
+            0.5750535485557879
+          ]
+        },
+        "rawP": [
+          0.39477,
+          0.60523
+        ],
+        "power": 1.0,
+        "book": "DraftKings",
+        "odds": [
+          5.47,
+          1.16393
+        ],
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "reason": "Kupon demo"
+      },
+      {
+        "id": "401910233",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "ids": [
+          "25",
+          "14"
+        ],
+        "teams": [
+          "Oklahoma City Thunder",
+          "Miami Heat"
+        ],
+        "state": "pre",
+        "status": "STATUS_SCHEDULED",
+        "complete": false,
+        "score": [
+          0,
+          0
+        ],
+        "period": 0,
+        "clock": "0.0",
+        "seconds": 0.0,
+        "starters": [
+          null,
+          null
+        ],
+        "absent": [
+          [
+            [
+              "Chet Holmgren",
+              "Out"
+            ],
+            [
+              "Ajay Mitchell",
+              "Out"
+            ],
+            [
+              "Jalen Williams",
+              "Out"
+            ],
+            [
+              "Thomas Sorber",
+              "Out"
+            ],
+            [
+              "Cason Wallace",
+              "Out"
+            ]
+          ],
+          null
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          8,
+          5
+        ],
+        "margin": [
+          7.0,
+          -3.9
+        ],
+        "rest": [
+          48,
+          48
+        ],
+        "p": [
+          0.67864,
+          0.32136
+        ],
+        "side": 0,
+        "models": {
+          "elo": [
+            0.6214639368731202,
+            0.3785360631268798
+          ],
+          "Forma": [
+            0.7358239199109031,
+            0.2641760800890969
+          ]
+        },
+        "rawP": [
+          0.67864,
+          0.32136
+        ],
+        "power": 1.0,
+        "book": "DraftKings",
+        "odds": [
+          1.72993,
+          2.16
+        ],
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "reason": "Kupon demo"
       }
     ],
     "errors": [],
     "account": {
       "value": 987451,
-      "held": 90000,
-      "free": 897451
+      "held": 120000,
+      "free": 867451
     },
     "paused": false
   },
@@ -31890,14 +32373,14 @@
     "initial": 1000000,
     "equity": 871980,
     "profit": -128020,
-    "open": 36,
-    "held": 360000,
-    "free": 511980,
+    "open": 40,
+    "held": 400000,
+    "free": 471980,
     "closed": 171,
-    "updated": "2026-12-31T01:32:58+01:00"
+    "updated": "2026-12-31T02:37:20+01:00"
   },
   "cs2": {
-    "updated": "2026-12-31T01:32:57.948464+01:00",
+    "updated": "2026-12-31T02:37:14.988065+01:00",
     "events": [],
     "bets": [
       {
@@ -39047,7 +39530,7 @@
     ]
   },
   "nhl": {
-    "updated": "2026-12-31T01:32:58+01:00",
+    "updated": "2026-12-31T02:37:15+01:00",
     "errors": [],
     "bets": [
       {
@@ -41417,6 +41900,63 @@
         "edge": 0.10691,
         "control": false,
         "category": "Główna"
+      },
+      {
+        "id": "nhl:401893040",
+        "teams": [
+          "Calgary Flames",
+          "Winnipeg Jets"
+        ],
+        "ids": [
+          "nhl:3",
+          "nhl:28"
+        ],
+        "kick": "2027-01-01T02:00:00+01:00",
+        "state": "pre",
+        "league": "NHL",
+        "event": "Winnipeg Jets at Calgary Flames",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "goalies": [
+          "Dustin Wolf",
+          "Stuart Skinner"
+        ],
+        "book": "DraftKings",
+        "odds": [
+          2.14,
+          1.74074
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          4,
+          6
+        ],
+        "p": [
+          0.45817,
+          0.54183
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.45817,
+          0.54183
+        ],
+        "power": 1.0,
+        "quoted": "2026-12-31T02:37:14+01:00",
+        "first": [
+          0.4115,
+          0.5885
+        ],
+        "phase": "pre",
+        "od": 1.74074,
+        "at": "2026-12-31T02:37:15+01:00",
+        "stake": 10000,
+        "edge": -0.05681,
+        "control": true,
+        "category": "Kontrolna"
       }
     ],
     "events": [
@@ -41441,8 +41981,8 @@
           "Ukko-Pekka Luukkonen"
         ],
         "score": [
-          1,
-          2
+          2,
+          3
         ],
         "n": [
           10,
@@ -41480,19 +42020,18 @@
           "nhl:6"
         ],
         "kick": "2026-12-31T01:30:00+01:00",
-        "state": "pre",
+        "state": "in",
         "league": "NHL",
         "event": "Edmonton Oilers at Boston Bruins",
-        "status": "STATUS_SCHEDULED",
+        "status": "STATUS_END_PERIOD",
         "timed": true,
         "goalies": [
           "Michael DiPietro",
           "Devon Levi"
         ],
-        "book": "DraftKings",
-        "odds": [
-          2.2,
-          1.70423
+        "score": [
+          1,
+          2
         ],
         "n": [
           10,
@@ -41508,7 +42047,16 @@
         ],
         "side": 1,
         "agreement": true,
-        "reason": "Niepotwierdzony start"
+        "rawP": [
+          0.42676,
+          0.57324
+        ],
+        "power": 1.0,
+        "first": [
+          0.38151,
+          0.61849
+        ],
+        "reason": "Kupon zapisany"
       },
       {
         "id": "nhl:401893033",
@@ -41554,7 +42102,7 @@
           0.52447
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.51716,
           0.48284
@@ -41605,7 +42153,7 @@
           0.33304
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.65545,
           0.34455
@@ -41656,7 +42204,7 @@
           0.411
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.57977,
           0.42023
@@ -41707,7 +42255,7 @@
           0.61283
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.39672,
           0.60328
@@ -41758,7 +42306,7 @@
           0.52084
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.49769,
           0.50231
@@ -41809,7 +42357,7 @@
           0.51774
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.52471,
           0.47529
@@ -41838,8 +42386,8 @@
         ],
         "book": "DraftKings",
         "odds": [
-          1.60241,
-          2.4
+          1.64516,
+          2.3
         ],
         "n": [
           10,
@@ -41860,7 +42408,7 @@
           0.50155
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.46816,
           0.53184
@@ -41911,7 +42459,7 @@
           0.4729
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.51552,
           0.48448
@@ -41962,12 +42510,12 @@
           0.54183
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.4115,
           0.5885
         ],
-        "reason": "Prognoza · ponad 24 h do startu"
+        "reason": "Kupon demo"
       },
       {
         "id": "nhl:401893041",
@@ -42013,7 +42561,7 @@
           0.46327
         ],
         "power": 1.0,
-        "quoted": "2026-12-31T01:32:57+01:00",
+        "quoted": "2026-12-31T02:37:14+01:00",
         "first": [
           0.6124,
           0.3876
@@ -43772,7 +44320,7 @@
     ]
   },
   "tennis": {
-    "updated": "2026-12-31T01:32:58+01:00",
+    "updated": "2026-12-31T02:37:20+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -46871,7 +47419,7 @@
     "latest": []
   },
   "dota": {
-    "updated": "2026-12-31T01:32:58+01:00",
+    "updated": "2026-12-31T02:37:20+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -47630,7 +48178,7 @@
     ]
   },
   "ai": {
-    "updated": "2026-12-31T01:32:58.880213+01:00",
+    "updated": "2026-12-31T02:37:20.912046+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -47769,7 +48317,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2026-12-31T01:32:47+01:00",
+        "updated": "2026-12-31T02:37:04+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -47781,17 +48329,17 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2026-12-31T01:32:48+01:00",
+        "updated": "2026-12-31T02:37:05+01:00",
         "errors": [],
-        "total": 12,
+        "total": 14,
         "missing": 0,
-        "noOdds": 3,
+        "noOdds": 4,
         "stale": 0,
         "late": 0,
         "partial": 0
       },
       "cs2": {
-        "updated": "2026-12-31T01:32:57.948464+01:00",
+        "updated": "2026-12-31T02:37:14.988065+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · EAC – OLDMIX",
@@ -47816,17 +48364,17 @@
         "partial": 0
       },
       "nhl": {
-        "updated": "2026-12-31T01:32:58+01:00",
+        "updated": "2026-12-31T02:37:15+01:00",
         "errors": [],
         "total": 36,
         "missing": 0,
-        "noOdds": 25,
+        "noOdds": 26,
         "stale": 0,
         "late": 0,
         "partial": 0
       },
       "tennis": {
-        "updated": "2026-12-31T01:32:58+01:00",
+        "updated": "2026-12-31T02:37:20+01:00",
         "errors": [],
         "total": 96,
         "missing": 96,
@@ -47836,7 +48384,7 @@
         "partial": 96
       },
       "dota": {
-        "updated": "2026-12-31T01:32:58+01:00",
+        "updated": "2026-12-31T02:37:20+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -48571,7 +49119,7 @@
         "min": 1.4878,
         "max": 1.4878,
         "changes": 0,
-        "at": "2026-12-31T01:32:57+01:00"
+        "at": "2026-12-31T02:37:14+01:00"
       },
       {
         "s": "nhl",
@@ -48582,7 +49130,7 @@
         "min": 1.35971,
         "max": 1.35971,
         "changes": 0,
-        "at": "2026-12-31T01:32:57+01:00"
+        "at": "2026-12-31T02:37:14+01:00"
       },
       {
         "s": "nhl",
@@ -48593,7 +49141,7 @@
         "min": 1.98039,
         "max": 2.14,
         "changes": 1,
-        "at": "2026-12-31T01:32:57+01:00"
+        "at": "2026-12-31T02:37:14+01:00"
       },
       {
         "s": "nhl",
@@ -48604,7 +49152,18 @@
         "min": 2.1,
         "max": 2.1,
         "changes": 0,
-        "at": "2026-12-31T01:32:57+01:00"
+        "at": "2026-12-31T02:37:14+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Calgary Flames – Winnipeg Jets",
+        "first": 1.74074,
+        "book": "DraftKings",
+        "last": 1.74074,
+        "min": 1.74074,
+        "max": 1.74074,
+        "changes": 0,
+        "at": "2026-12-31T02:37:14+01:00"
       },
       {
         "s": "nba",
@@ -48615,7 +49174,7 @@
         "min": 1.5814,
         "max": 1.67568,
         "changes": 7,
-        "at": "2026-12-31T01:32:48+01:00"
+        "at": "2026-12-31T02:37:05+01:00"
       },
       {
         "s": "nba",
@@ -48626,7 +49185,7 @@
         "min": 2.46,
         "max": 3.61,
         "changes": 6,
-        "at": "2026-12-31T01:32:48+01:00"
+        "at": "2026-12-31T02:37:05+01:00"
       },
       {
         "s": "nba",
@@ -48637,7 +49196,7 @@
         "min": 3.89,
         "max": 3.89,
         "changes": 0,
-        "at": "2026-12-31T01:32:48+01:00"
+        "at": "2026-12-31T02:37:05+01:00"
       },
       {
         "s": "nba",
@@ -48648,7 +49207,7 @@
         "min": 1.23474,
         "max": 1.23474,
         "changes": 0,
-        "at": "2026-12-31T01:32:48+01:00"
+        "at": "2026-12-31T02:37:05+01:00"
       },
       {
         "s": "nba",
@@ -48659,7 +49218,40 @@
         "min": 1.18553,
         "max": 1.18553,
         "changes": 0,
-        "at": "2026-12-31T01:32:48+01:00"
+        "at": "2026-12-31T02:37:05+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Indiana Pacers – Orlando Magic",
+        "first": 1.71429,
+        "book": "DraftKings",
+        "last": 1.71429,
+        "min": 1.71429,
+        "max": 1.71429,
+        "changes": 0,
+        "at": "2026-12-31T02:37:05+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "New Orleans Pelicans – Los Angeles Lakers",
+        "first": 1.16393,
+        "book": "DraftKings",
+        "last": 1.16393,
+        "min": 1.16393,
+        "max": 1.16393,
+        "changes": 0,
+        "at": "2026-12-31T02:37:05+01:00"
+      },
+      {
+        "s": "nba",
+        "name": "Oklahoma City Thunder – Miami Heat",
+        "first": 1.72993,
+        "book": "DraftKings",
+        "last": 1.72993,
+        "min": 1.72993,
+        "max": 1.72993,
+        "changes": 0,
+        "at": "2026-12-31T02:37:05+01:00"
       },
       {
         "s": "nba",
@@ -49067,50 +49659,6 @@
         "max": 2.9,
         "changes": 3,
         "at": "2026-12-29T20:30:53+01:00"
-      },
-      {
-        "s": "football",
-        "name": "Hull City – Leeds United",
-        "first": 4.3,
-        "book": "ESPN · DraftKings",
-        "last": 5.0,
-        "min": 4.3,
-        "max": 5.0,
-        "changes": 10,
-        "at": "2026-12-29T19:39:22+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "NEXT – EAC",
-        "first": 1.09,
-        "book": "BC.Game",
-        "last": 1.04,
-        "min": 1.04,
-        "max": 1.09,
-        "changes": 1,
-        "at": "2026-12-29T14:07:23.663000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "EAC – OLDMIX",
-        "first": 1.48,
-        "book": "Thunderpick",
-        "last": 1.48,
-        "min": 1.48,
-        "max": 1.48,
-        "changes": 0,
-        "at": "2026-12-29T11:37:13.470000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "Morningstar – Wept Xyloid Melancholy",
-        "first": 1.75,
-        "book": "1xBit",
-        "last": 1.71,
-        "min": 1.71,
-        "max": 1.75,
-        "changes": 1,
-        "at": "2026-12-29T05:07:54.937000+01:00"
       }
     ],
     "undated": 0,
@@ -50197,7 +50745,7 @@
     },
     "total": {
       "n": 171,
-      "open": 36,
+      "open": 40,
       "net": -128020,
       "drawdown": 171963,
       "last20": -27595,
@@ -50207,7 +50755,7 @@
     "category": {
       "Diagnostyczna NBA": {
         "n": 25,
-        "open": 9,
+        "open": 12,
         "net": 66270,
         "drawdown": 22096,
         "last20": 38948,
@@ -50225,7 +50773,7 @@
       },
       "Kontrolna": {
         "n": 77,
-        "open": 24,
+        "open": 25,
         "net": -103532,
         "drawdown": 133719,
         "last20": -19285,
@@ -50263,7 +50811,7 @@
       },
       "nba": {
         "n": 43,
-        "open": 9,
+        "open": 12,
         "net": -12549,
         "drawdown": 87083,
         "last20": 38948,
@@ -50272,7 +50820,7 @@
       },
       "nhl": {
         "n": 30,
-        "open": 7,
+        "open": 8,
         "net": 6229,
         "drawdown": 42958,
         "last20": -33577,
@@ -50283,7 +50831,7 @@
     "segment": {
       "Diagnostyczna NBA · NBA · Przed meczem": {
         "n": 25,
-        "open": 9,
+        "open": 12,
         "net": 66270,
         "drawdown": 22096,
         "last20": 38948,
@@ -50355,7 +50903,7 @@
       },
       "Kontrolna · NHL · Przed meczem": {
         "n": 18,
-        "open": 4,
+        "open": 5,
         "net": 23421,
         "drawdown": 20000,
         "last20": null,
@@ -50375,7 +50923,7 @@
     "competition": {
       "Diagnostyczna NBA · NBA": {
         "n": 25,
-        "open": 9,
+        "open": 12,
         "net": 66270,
         "drawdown": 22096,
         "last20": 38948,
@@ -50573,7 +51121,7 @@
       },
       "Kontrolna · NHL": {
         "n": 18,
-        "open": 4,
+        "open": 5,
         "net": 23421,
         "drawdown": 20000,
         "last20": null,
@@ -50791,7 +51339,7 @@
     "band": {
       "Diagnostyczna NBA · 1,50–1,99": {
         "n": 8,
-        "open": 1,
+        "open": 3,
         "net": 57998,
         "drawdown": 0,
         "last20": null,
@@ -50818,7 +51366,7 @@
       },
       "Diagnostyczna NBA · <1,50": {
         "n": 12,
-        "open": 5,
+        "open": 6,
         "net": 9172,
         "drawdown": 10000,
         "last20": null,
@@ -50854,7 +51402,7 @@
       },
       "Kontrolna · 1,50–1,99": {
         "n": 37,
-        "open": 8,
+        "open": 9,
         "net": -62254,
         "drawdown": 82271,
         "last20": -16414,
@@ -51714,8 +52262,8 @@
   "trial40": {
     "start": "2026-12-28T11:42:33+01:00",
     "end": "2027-01-11T11:42:33+01:00",
-    "updated": "2026-12-31T01:32:58.899884+01:00",
-    "gap": 36,
+    "updated": "2026-12-31T02:37:20.924934+01:00",
+    "gap": 64,
     "maxGap": 124,
     "late": [
       "Barrow – AFC Fylde",
@@ -51743,14 +52291,14 @@
       "Kontrolna": {
         "initial": 400000,
         "net": -103532,
-        "held": 240000,
-        "free": 56468
+        "held": 250000,
+        "free": 46468
       },
       "Diagnostyczna NBA": {
         "initial": 150000,
         "net": 66270,
-        "held": 90000,
-        "free": 126270
+        "held": 120000,
+        "free": 96270
       },
       "Modelowa": {
         "initial": 100000,
@@ -51762,12 +52310,12 @@
     "days": [
       28,
       18,
-      22
+      26
     ],
     "market": {
-      "count": 51,
+      "count": 55,
       "n": 27,
-      "open": 24,
+      "open": 28,
       "void": 0,
       "stake": 270000,
       "net": 7939,
@@ -51777,9 +52325,9 @@
       "brier": 0.23022
     },
     "high": {
-      "count": 20,
+      "count": 22,
       "n": 8,
-      "open": 12,
+      "open": 14,
       "void": 0,
       "stake": 80000,
       "net": -12172,
@@ -51789,9 +52337,9 @@
       "brier": 0.20611
     },
     "low": {
-      "count": 31,
+      "count": 33,
       "n": 19,
-      "open": 12,
+      "open": 14,
       "void": 0,
       "stake": 190000,
       "net": 20111,
@@ -51826,9 +52374,9 @@
         "brier": 0.28531
       },
       "Kontrolna": {
-        "count": 24,
+        "count": 25,
         "n": 12,
-        "open": 12,
+        "open": 13,
         "void": 0,
         "stake": 120000,
         "net": -16843,
@@ -51838,9 +52386,9 @@
         "brier": 0.23051
       },
       "Diagnostyczna NBA": {
-        "count": 14,
+        "count": 17,
         "n": 5,
-        "open": 9,
+        "open": 12,
         "void": 0,
         "stake": 50000,
         "net": 29682,
@@ -51876,9 +52424,9 @@
         "brier": 0.26219
       },
       "nba": {
-        "count": 14,
+        "count": 17,
         "n": 5,
-        "open": 9,
+        "open": 12,
         "void": 0,
         "stake": 50000,
         "net": 29682,
@@ -51900,9 +52448,9 @@
         "brier": 0.24241
       },
       "nhl": {
-        "count": 18,
+        "count": 19,
         "n": 11,
-        "open": 7,
+        "open": 8,
         "void": 0,
         "stake": 110000,
         "net": -5743,
@@ -54519,13 +55067,105 @@
           0,
           70
         ]
+      },
+      {
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "kick": "2026-12-31T21:00:00+01:00",
+        "phase": "pre",
+        "id": "nba:401910229",
+        "at": "2026-12-31T02:37:05+01:00",
+        "sport": "nba",
+        "name": "Indiana Pacers – Orlando Magic",
+        "pick": "Indiana Pacers",
+        "book": "DraftKings",
+        "od": 1.71429,
+        "base": 0.59622,
+        "candidate": 0.5995692486412236,
+        "prob": 0.59622,
+        "notes": [
+          "Czas od ostatniego meczu",
+          "Zgłoszone absencje"
+        ],
+        "offset": -0.04606891891891893,
+        "rollback": true,
+        "levels": [
+          0
+        ]
+      },
+      {
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "phase": "pre",
+        "id": "nba:401910232",
+        "at": "2026-12-31T02:37:05+01:00",
+        "sport": "nba",
+        "name": "New Orleans Pelicans – Los Angeles Lakers",
+        "pick": "Los Angeles Lakers",
+        "book": "DraftKings",
+        "od": 1.16393,
+        "base": 0.60523,
+        "candidate": 0.590549227442884,
+        "prob": 0.60523,
+        "notes": [
+          "Czas od ostatniego meczu",
+          "Zgłoszone absencje"
+        ],
+        "offset": -0.04606891891891893,
+        "rollback": true,
+        "levels": [
+          0
+        ]
+      },
+      {
+        "quoted": "2026-12-31T02:37:05+01:00",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "phase": "pre",
+        "id": "nba:401910233",
+        "at": "2026-12-31T02:37:05+01:00",
+        "sport": "nba",
+        "name": "Oklahoma City Thunder – Miami Heat",
+        "pick": "Oklahoma City Thunder",
+        "book": "DraftKings",
+        "od": 1.72993,
+        "base": 0.67864,
+        "candidate": 0.6685113682936433,
+        "prob": 0.67864,
+        "notes": [
+          "Czas od ostatniego meczu"
+        ],
+        "offset": -0.04606891891891893,
+        "rollback": true,
+        "levels": [
+          0
+        ]
+      },
+      {
+        "quoted": "2026-12-31T02:37:15+01:00",
+        "kick": "2027-01-01T02:00:00+01:00",
+        "phase": "pre",
+        "id": "nhl:nhl:401893040",
+        "at": "2026-12-31T02:37:15+01:00",
+        "sport": "nhl",
+        "name": "Calgary Flames – Winnipeg Jets",
+        "pick": "Winnipeg Jets",
+        "book": "DraftKings",
+        "od": 1.74074,
+        "base": 0.54183,
+        "candidate": 0.5407426503415035,
+        "prob": 0.54183,
+        "notes": [],
+        "offset": -0.004379259259259251,
+        "rollback": true,
+        "levels": [
+          0
+        ]
       }
     ],
     "maxGap": 124.5,
-    "scans": 73,
+    "scans": 74,
     "excluded": 0,
-    "lastScan": "2026-12-31T01:32:58.900983+01:00",
-    "updated": "2026-12-31T01:32:58.900983+01:00",
+    "lastScan": "2026-12-31T02:37:20.925601+01:00",
+    "updated": "2026-12-31T02:37:20.925601+01:00",
     "closed": false,
     "noFunds": 0,
     "mistakes": {
@@ -54582,11 +55222,11 @@
     "accounts": {
       "0": {
         "balance": 963396,
-        "free": 723396,
-        "held": 240000,
+        "free": 683396,
+        "held": 280000,
         "net": -36604,
-        "count": 87,
-        "open": 24,
+        "count": 91,
+        "open": 28,
         "void": 0,
         "wins": 38,
         "losses": 25,
@@ -54594,7 +55234,7 @@
         "books": {
           "FORMA LIVE · kurs modelowy": 7,
           "ESPN · DraftKings": 26,
-          "DraftKings": 33,
+          "DraftKings": 37,
           "1xBet": 3,
           "Draft Kings": 8,
           "Thunderpick": 1,
@@ -54667,18 +55307,18 @@
     "reasons": {
       "football": {},
       "nba": {
-        "Kupon zapisany": 6,
+        "Kupon zapisany": 9,
         "Kupon demo": 3,
-        "Brak kursu na zwycięstwo": 2,
-        "Rozbieżność modeli": 1
+        "Rozbieżność modeli": 1,
+        "Brak kursu na zwycięstwo": 1
       },
       "cs2": {},
       "nhl": {
         "Poniżej progu": 1,
-        "Niepotwierdzony start": 1,
-        "Kupon zapisany": 6,
+        "Kupon zapisany": 7,
         "Rozbieżność modeli": 2,
-        "Prognoza · ponad 24 h do startu": 26
+        "Kupon demo": 1,
+        "Prognoza · ponad 24 h do startu": 25
       },
       "tennis": {
         "Za mało historii · minimum 8": 96
