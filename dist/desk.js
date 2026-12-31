@@ -290,6 +290,7 @@ async function pull(manual=false){
  refreshView(manual||previous!==robot||oldProblem!==problem)
  paintStatus()
  notify2().catch(()=>{})
+ notify50().catch(()=>{})
  showDemoWins()
 }
 try{localStorage.removeItem('forma-last')}catch{}
@@ -557,7 +558,7 @@ function sportBoard(historyMode=false){
  const choices=[{id:'all',title:'Wszystkie'},...sports]
  let html='<div class="betHead"><div><small class="eyebrow">FORMA · DEMO</small><h1>'+(historyMode?'Historia kuponów':'Moje kupony')+'</h1></div><button class="link" onclick="go('+(historyMode?1:2)+')">'+(historyMode?'← Start':'Ręczne typy →')+'</button></div>'+
  '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.short?s.short:s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
- if(!historyMode)html+=trialPanel43()+trialPanel42()+trialPanel40()+portfolioPanel()
+ if(!historyMode)html+=trialPanel50()+trialPanel43()+trialPanel42()+trialPanel40()+portfolioPanel()
  for(const s of sports.filter(s=>sportFilter==='all'||sportFilter===s.id)){
   const bets=s.rows(),open=bets.filter(openB).sort((a,b)=>(a.kick||a.at||'').localeCompare(b.kick||b.at||''))
   const closed=bets.filter(paid).sort((a,b)=>settledDay(b).localeCompare(settledDay(a))||(Date.parse(b.settledAt)||0)-(Date.parse(a.settledAt)||0))
@@ -907,6 +908,7 @@ function timestamp42(s){
  return new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})
 }
 function tick42(){
+ const timer=document.getElementById("clock50");if(timer&&robot?.trial50)timer.textContent=clock42(robot.trial50.end)
  const target=document.getElementById('clock42')
  if(target&&robot?.trial42)target.textContent=clock42(robot.trial42.end)
 }
@@ -967,4 +969,72 @@ function trialPanel43(){
  '<small>Betclic · '+esc(robot.betclicStatus||'brak potwierdzenia')+'</small>'+
  groups+'<small>Start '+esc(timestamp42(t.start))+' · skany '+t.scans+' · najdłuższa przerwa '+t.maxGap+' min<br>Ostatni skan '+esc(timestamp42(t.lastScan))+'</small>'+
  (t.issues.length?'<p class="red">Niepełny skan · '+esc(t.issues.join(', '))+'</p>':'')+'</section>'
+}
+
+async function notify50(){
+ const t=robot?.trial50
+ if(!t||!localStorage.alerts2||!window.Notification||Notification.permission!=='granted')return
+ const count=t.audit.n,old=Number(localStorage.last50||0)
+ if(count<=old)return
+ const reg=await navigator.serviceWorker.ready
+ if(!localStorage.alerts2)return
+ await reg.showNotification('FORMA 5.0 · rozliczenia demo',{body:'Rozstrzygnięte mecze: '+count+' · wynik bazy '+gain(t.accounts.A.net),tag:'forma-50'})
+ localStorage.last50=String(count)
+}
+function graph50(a){
+ if(a.curve.length<2)return '<small>Wykres pojawi się po pierwszym rozstrzygnięciu.</small>'
+ const lo=Math.min(...a.curve),hi=Math.max(...a.curve)
+ const y=v=>hi===lo?36:64-56*(v-lo)/(hi-lo)
+ const pts=a.curve.map((v,i)=>[i*318/(a.curve.length-1)+1,y(v)].join(',')).join(' ')
+ return '<svg viewBox="0 0 320 72" style="width:100%;max-height:105px" role="img" aria-label="Saldo po kolejnych rozstrzygnięciach"><path stroke="currentColor" opacity=".3" stroke-dasharray="4 4" d="M0 '+y(1000000)+'h320"/><polyline fill="none" stroke="'+(a.net<0?'#e26f69':'#18aa88')+'" stroke-width="2.5" points="'+pts+'"/></svg><small>Zakres salda '+fmt(lo)+' – '+fmt(hi)+' · linia przerywana oznacza start</small>'
+}
+function trialPanel50(){
+ const t=robot?.trial50
+ if(!t)return '<section><h2>FORMA 5.0 · test 72 h</h2><small>Oczekiwanie na pierwszy skan nowej serii.</small></section>'
+ const labels={A:'Baza',B:'Prognoza ≥70%',C:'Prognoza ≥80%',D:'Prognoza ≥90%',E:'Przewaga ≥5%',F:'Przewaga ≥10%',G:'Tylko LIVE',H:'Stawka 100–300 zł',I:'AKO · 2 spotkania',J:'Wybór automatyczny'}
+ const pct=v=>v==null?'—':Number(v).toLocaleString('pl',{maximumFractionDigits:2})+'%'
+ const num=v=>v==null?'—':v.toFixed(4).replace('.',',')
+ const idx=new Map(t.rows.map(r=>[r.id,r]))
+ const ended=Date.now()>=Date.parse(t.end)
+ const gap=Math.max(0,Math.floor((Math.min(Date.now(),Date.parse(t.end))-Date.parse(t.lastScan))/60000))
+ const ranking=Object.entries(t.accounts).sort(([,a],[,b])=>(b.roi??-Infinity)-(a.roi??-Infinity)||a.count*-1+b.count)
+ const report=(title,obj)=>'<b>'+title+'</b>'+Object.entries(obj).map(([k,v])=>line(esc(k),gain(v))).join('')
+ const wallets=ranking.map(([k,a])=>{
+  const n=a.wins+a.losses
+  const cards=t.slips.filter(x=>x.k===k).reverse().map(x=>{
+   const legs=x.legs.map(i=>idx.get(i))
+   return '<div class="t42row">'+line(fmt(x.stake)+(k==='J'?' · '+esc(x.rule):''),x.ret==null?'Otwarty':x.void?'Zwrot':gain(x.ret-x.stake))+
+    legs.map(r=>'<b>'+esc(r.name)+'</b><br>Typ '+esc(r.pick)+' · kurs '+esc(r.od)+' · '+pct(r.p*100)+
+    '<br><small>'+esc(r.book)+' · '+esc(timestamp42(r.at))+' · '+(r.phase==='in'?'LIVE':'przed meczem')+
+    '<br>Przewaga singla '+pct(r.edge*100)+' · baza '+pct(r.base*100)+' · waga korekty '+pct(r.weight*100)+
+    (r.notes.length?'<br>'+esc(r.notes.join(' · ')):'')+
+    (r.outcome?'<br>'+({W:'Trafiony',L:'Nietrafiony',V:'Zwrot'})[r.outcome]+' · '+esc(Array.isArray(r.result)?r.result.join(' : '):r.result??'')+' · '+esc(timestamp42(r.settled)):'')+'</small>').join('<hr>')+'</div>'
+  }).join('')
+  return '<details><summary style="padding:10px 0">'+k+' · '+labels[k]+'<br><small>'+gain(a.net)+' · ROI '+pct(a.roi)+' · rozstrzygnięte '+n+' · otwarte '+a.open+'</small></summary>'+
+    '<div class="fundNumbers">'+[['Saldo',a.balance],['Wolne',a.free],['W grze',a.held]].map(([l,v])=>'<div><small>'+l+'</small><strong>'+fmt(v)+'</strong></div>').join('')+'</div>'+
+    graph50(a)+line('Trafione / przegrane / zwroty',[a.wins,a.losses,a.void].join(' / '))+line('Trafność',pct(n?100*a.wins/n:null))+
+    line('Obrót rozliczony',fmt(a.turnover))+line('Największy spadek',pct(a.drawdown))+
+    (n?report('Dni rozliczeń',a.days)+report('Tygodnie ISO',a.weeks):'')+
+    (cards||'<small>Brak kwalifikacji w tym wariancie.</small>')+'</details>'
+ }).join('')
+ const score=a=>'Baza '+num(a.base)+' · korekta '+num(a.candidate)+' · użyty '+num(a.used)
+ return '<section id="trial50"><div class="between"><h2>FORMA 5.0 · 72 h</h2><b id="clock50" role="timer" style="font-variant-numeric:tabular-nums">'+clock42(t.end)+'</b></div>'+
+ '<small>'+esc(timestamp42(t.start))+' – '+esc(timestamp42(t.end))+' · Warszawa<br>Demo · 10 000 zł na wariant · bez kursów modelowych</small>'+
+ line('Mecze / rozstrzygnięte',t.rows.length+' / '+t.audit.n)+
+ '<small>Ostatni skan '+esc(timestamp42(t.lastScan))+' · '+t.scans+' skanów</small>'+
+ (ended||gap>=15?'<p class="red">'+(ended?'Odstęp od ostatniego skanu do końca':'Od ostatniego skanu')+' · '+gap+' min. '+(ended&&!t.closed?'Oczekiwanie na zapis zamknięcia.':'')+'</p>':'')+
+ (t.issues.length?'<p class="red">Niepełny odczyt · '+esc(t.issues.join(', '))+'</p>':'')+
+ '<h3>Ranking według ROI</h3><small>Rozwiń wariant, aby zobaczyć kupony i wykres. Wyniki 72 h są wstępne.</small>'+wallets+
+ '<details><summary>Ocena prognoz i błędów</summary><p>Błąd Briera · im mniej, tym lepiej. '+score(t.audit)+'</p>'+
+ line('Średnie przeszacowanie',t.audit.bias==null?'—':pct(t.audit.bias*100))+
+ Object.entries(t.groups).map(([g,v])=>'<p>'+esc(g.replace('/pre/',' · przed meczem · ').replace('/in/',' · LIVE · ').replace('football','Piłka nożna').replace('tennis','Tenis'))+' · '+v.n+'<br><small>'+score(v)+'</small></p>').join('')+
+ '<small>Po co najmniej 20 wynikach w grupie korekta jest wycofywana, jeśli zwiększa błąd o ponad 0,002. Przy małej próbie ligowej używana jest dyscyplina i faza meczu.</small>'+
+ '<h3>Sygnały przy nietrafionych typach</h3><small>Współwystępowanie sygnałów nie przesądza o przyczynie porażki.</small>'+Object.entries(t.lossNotes).map(([label,n])=>line(esc(label),n)).join('')+
+ t.rows.filter(r=>r.outcome==='L').map(r=>line(esc(r.name),esc(r.pick)+' · '+pct(100*r.p))+'<small>'+esc(r.notes.join(' · ')||'Brak dodatkowych sygnałów')+'</small>').join('')+'</details>'+
+ '<details><summary>Źródła i zasady testu</summary>'+line('Betclic',esc(robot.betclicStatus||'Brak danych'))+
+ Object.entries(t.books).map(([b,n])=>line(esc(b),n)).join('')+line('Bez wyniku po 6 h',t.late)+line('Przerwy ponad 15 min',t.gaps)+line('Najdłuższa przerwa',t.maxGap+' min')+
+ line('Pominięte z braku środków',t.missed)+Object.entries(t.excluded).map(([k,n])=>line(esc(k),n)).join('')+
+ '<p>Kupony po 100 zł. Symulacja uwzględnia 12% od stawki i 10% od całej wygranej powyżej 2 280 zł. ROI liczymy od rozstrzygniętych stawek bez zwrotów.</p>'+
+ '<p>H wymaga 5% przewagi po kosztach. Stawka rośnie do 200 zł od 70% i do 300 zł od 80% przy przewadze co najmniej 10%. AKO łączy dwa mecze u tego samego źródła, przy założeniu niezależności zdarzeń.</p>'+
+ '<p>J wybiera najwyższe dodatnie ROI wśród B–G po co najmniej 20 rozstrzygnięciach na wariant. Do tego czasu stosuje E. Ostatni wybór · '+esc(t.auto)+'</p><small>Portfele mogą obejmować te same mecze. Pełniejsza ocena wymaga 30 dni i co najmniej 500 rozstrzygnięć na strategię.</small></details></section>'
 }

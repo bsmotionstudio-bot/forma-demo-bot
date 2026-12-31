@@ -256,6 +256,9 @@ def context(code,date):
      if info['reference']:info['reference']['at']=clock().isoformat()
     if state=='in':
      info['summaryState']=enrich(info,data,ids)
+     if info['summaryState']=='ok':
+      from forma50 import live_price
+      info['live50']=live_price(data.get('pickcenter'),clock())
      print('LIVE',code,info['summaryState'],list(info['stats']))
     from forma_lab import roster
     try:roster(data,info)
@@ -522,6 +525,22 @@ if __name__=='__main__':
    issues43.append(label)
  new43=attempt43('Historia',forma43.begin,d,clock())
  if new43 is not None:pending.extend(r for r in new43['bets'] if 'ret' not in r)
+ issues50=[]
+ def attempt50(label,fn,*args):
+  try:return fn(*args)
+  except Exception:
+   import traceback
+   traceback.print_exc()
+   issues50.append(label)
+ new50=None
+ if Path('trial50.enabled').exists() or d.get('trial50'):
+  import forma50
+  new50=attempt50('Historia',forma50.begin,d,clock())
+ if new50 is not None:
+  pending.extend(r for r in new50['bets'] if 'ret' not in r)
+  if clock()>=forma50.dt(new50['end']):
+   attempt50('Zamknięcie',forma50.finish,new50,d,{},clock(),issues50)
+   new50=None
  pending.extend(r for rows in comparison.get('wallets',{}).values() for r in rows if 'actual' not in r)
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()
  def load(c):
@@ -608,6 +627,7 @@ if __name__=='__main__':
  d.setdefault('trial40',dict(start=d['updated']))
  paused=os.getenv('PAUSE')=='1'
  if new43 is not None:attempt43('Piłka nożna',ts.football,new43,d,lab,leagues,now,settle,paused)
+ if new50 is not None:attempt50('Piłka nożna',forma50.football,new50,d,lab,leagues,now,settle,paused)
  if trial is not None:attempt42('Piłka nożna',ts.football,trial,d,lab,leagues,now,settle,paused)
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)
@@ -653,6 +673,7 @@ if __name__=='__main__':
   nba=scan(prior_nba,paused,fetch=nba_read,reserved=budget(d,'nba'))
   if trial is not None:attempt42('NBA',ts.extra,trial,'nba',prior_nba,nba_read,paused)
   if new43 is not None:attempt43('NBA',ts.extra,new43,'nba',prior_nba,nba_read,paused)
+  if new50 is not None:attempt50('NBA',ts.extra,new50,'nba',prior_nba,nba_read,paused)
   json.dumps(nba,allow_nan=False)
   d['nba']=nba
  except Exception as exc:
@@ -666,6 +687,7 @@ if __name__=='__main__':
   cs2=scan_cs2(prior_cs,budget(d,'cs2'),paused,get=cs_read)
   if trial is not None:attempt42('CS2',ts.extra,trial,'cs2',prior_cs,cs_read,paused)
   if new43 is not None:attempt43('CS2',ts.extra,new43,'cs2',prior_cs,cs_read,paused)
+  if new50 is not None:attempt50('CS2',ts.extra,new50,'cs2',prior_cs,cs_read,paused)
   json.dumps(cs2,allow_nan=False)
   d['cs2']=cs2
  except Exception as exc:
@@ -680,10 +702,12 @@ if __name__=='__main__':
    from forma_sports import read as sport_read
    fetch_sport=ts.shared(sport_read)
    archive43=deepcopy(state) if new43 is not None else None
+   archive50=deepcopy(state) if new50 is not None else None
    archive42=deepcopy(state) if trial is not None else None
    result=analyse(sport,state,d.get(sport,{}),budget(d,sport),paused,get=fetch_sport)
    if trial is not None:attempt42(sport.upper(),ts.extra,trial,sport,{},fetch_sport,paused,archive42)
    if new43 is not None:attempt43(sport.upper(),ts.extra,new43,sport,{},fetch_sport,paused,archive43)
+   if new50 is not None:attempt50(sport.upper(),ts.extra,new50,sport,{},fetch_sport,paused,archive50)
    json.dumps(result,allow_nan=False)
    cache.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
    d[sport]=result
@@ -712,6 +736,12 @@ if __name__=='__main__':
  if not d.get('trial42',{}).get('closed'):
   attempt42('Rozliczenie',ts.finish,trial,d,leagues,clock(),issues42)
  if new43 is not None:attempt43('Rozliczenie',forma43.finish,new43,d,clock(),issues43)
+ if new50 is not None:
+  issues50.extend(e for e in errors if 'nie udało się odświeżyć' in e or 'problem z odczytem' in e or e.startswith('ESPN '))
+  attempt50('Rozliczenie',forma50.finish,new50,d,leagues,clock(),issues50)
+ if issues50:
+  errors.append('Test 5.0 · '+', '.join(issues50))
+  if d.get('trial50'):d['trial50']['issues']=issues50
  if issues43:
   errors.append('Test 4.3 · '+', '.join(issues43))
   if d.get('trial43'):d['trial43']['issues']=issues43

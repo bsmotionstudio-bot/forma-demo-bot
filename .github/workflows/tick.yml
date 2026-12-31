@@ -2,7 +2,7 @@ name: FORMA
 on:
   push:
     branches: [main]
-    paths: ['betclic_public.py', 'forma43.py', 'forma_cs2.py', 'test_43.py', 'forma_round.py', 'test_round.py', 'forma_compare.py', 'test_compare.py', 'forma_lab.py', 'test_lab.py', 'forma_core.py', 'test_core.py', 'forma_review.py', 'test_review.py', 'forma_ensemble.py', 'test_ensemble.py', 'forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
+    paths: ['trial50.enabled', 'forma50.py', 'test_50.py', 'betclic_public.py', 'forma43.py', 'forma_cs2.py', 'test_43.py', 'forma_round.py', 'test_round.py', 'forma_compare.py', 'test_compare.py', 'forma_lab.py', 'test_lab.py', 'forma_core.py', 'test_core.py', 'forma_review.py', 'test_review.py', 'forma_ensemble.py', 'test_ensemble.py', 'forma_learning.py', 'test_learning.py', 'forma_live.py', 'test_live.py', 'forma_models.py', 'backtest.py', 'test_backtest.py', 'forma_memory.py', 'bot.py', 'test_bot.py', '.github/workflows/tick.yml']
   workflow_dispatch:
   schedule:
     - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
@@ -28,6 +28,7 @@ jobs:
           python3 test_lab.py
           python3 test_compare.py
           python3 test_bot.py
+          python3 test_50.py
           python3 test_live.py
           python3 test_learning.py
           python3 test_ensemble.py

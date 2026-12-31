@@ -35,6 +35,10 @@ vm.runInContext(`(async()=>{
  level42=0
  robot.trial43={start:until,lastScan:until,issues:[],maxGap:0,scans:1,accounts:Object.fromEntries(['base','value','70','80','90','model','betclic'].map(k=>[k,trialAccount])),rows:[{name:'A < B',pick:'B',book:'Demo',od:1.3,prob:.8,edge:.04,at:until,levels:['base','80']}]}
  assert(personal().includes('test rentowności')&&trialPanel43().includes('A &#60; B')&&trialPanel43().includes('Otwarty'))
+ const demo50={...trialAccount,turnover:0,curve:[1000000,990000],drawdown:1,days:{},weeks:{}}
+ robot.trial50={start:until,end:until,first:until,lastScan:until,scans:1,maxGap:0,gaps:0,closed:false,issues:[],groups:{},books:{},audit:{n:0},excluded:{},lossNotes:{},late:0,auto:'E',missed:0,accounts:Object.fromEntries([...'ABCDEFGHIJ'].map(k=>[k,demo50])),rows:[{...robot.trial43.rows[0],id:'abc',notes:[],base:.8,p:.8,weight:.5}],slips:[{k:'A',legs:['abc'],stake:10000}]}
+ assert(trialPanel50().includes('A &#60; B')&&trialPanel50().includes('Ranking według ROI')&&trialPanel50().includes('clock50')&&trialPanel50().includes('polyline'))
+ delete robot.trial50
  delete robot.trial43
  delete robot.trial42
  const before=robot
