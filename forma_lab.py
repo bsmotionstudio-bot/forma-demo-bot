@@ -235,7 +235,7 @@ def process(d,state,leagues,now,settle,paused=False):
                minute=c.get('minute'),at=d['updated'],**calibrated,side=k,models=models,book=book,odds=odds,
                evidence=dict(risks=risks),edge=edge,stake=0,score=c.get('score'),windows=w,players=players)
         key=identity(r)
-        if demo:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version=d.get('engine','3.8'),control=edge is not None and edge<=0,quoted=e.get('quoted') or d['updated'])
+        if demo:r.update(date=day,kick=day+'T'+c['start'],ctx=c,version=d.get('engine','3.8'),control=edge is not None and edge<=0,quoted=((c.get('reference') or {}).get('at') if book and book.startswith('ESPN · ') else e.get('quoted')) or d['updated'])
         if demo and top(e['p'])!=k:risks.append('Rozbieżność kierunku prognoz')
         if paused:reason='Pauza'
         elif demo and p[k]<threshold(phase):reason=f'Prognoza poniżej {threshold(phase):.0%}'

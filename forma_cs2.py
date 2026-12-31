@@ -99,11 +99,14 @@ def predict(e,books,hist):
     return ''
 
 def settle(b,m,now):
-    if 'ret' in b or b['id']!=m['id'] or b['ids']!=sides(m):return
+    if 'ret' in b or b['id']!=m['id']:return
+    ids=sides(m)
+    if len(set(ids))!=2 or set(ids)!=set(b['ids']):return
     if m.get('status') in ('canceled','cancelled'):
         b.update(void=True,ret=b['stake'])
     elif final(m):
         score=final(m)
+        if ids!=b['ids']:score=score[::-1]
         b.update(result=score,ret=round(b['stake']*b['od']) if score[b['side']]>score[1-b['side']] else 0)
     else:return
     b['settledAt']=now.isoformat()
@@ -128,6 +131,26 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             cursor=nxt
             if not nxt:break
         except Exception:break
+    # Historia treningowa ma własny kursor. Szukaj zaległych wyników od najnowszej strony.
+    missing={b['id'] for b in bets if 'ret' not in b and ts(b['kick'])<now
+             and b['id'] not in hist and not final(matches.get(b['id'],{}))}
+    recent=data.get('pagination',{}).get('past',{}).get('nextCursor')
+    recovery=old.get('recovery') or recent
+    for _ in range(3):
+        if not missing or not recovery:break
+        try:
+            page=get('?'+urlencode({'pastCursor':recovery}))
+            for item in listing(page):
+                if item['id'] in missing and (final(item) or item.get('status') in ('canceled','cancelled')):
+                    matches[item['id']]=item
+                    missing.discard(item['id'])
+            nxt=page['pagination']['past'].get('nextCursor')
+            recovery=nxt if nxt!=recovery else None
+            if not recovery:break
+        except Exception:
+            recovery=None
+            errors.append('Nie udało się odczytać archiwum wyników CS2')
+            break
     hist=dict(sorted(hist.items(),key=lambda x:x[1][0])[-600:])
     known={b['id']:b for b in bets}
     tracks=deepcopy(old.get('tracks',{}))
@@ -137,8 +160,9 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             m=matches.get(b['id'])
             if m:settle(b,m,now)
             saved=hist.get(b['id'])
-            if not m and saved and saved[1:3]==b['ids'] and ts(saved[0])<now:
-                score=saved[3:]
+            if ('ret' not in b and saved and set(saved[1:3])==set(b['ids']) and ts(saved[0])<now
+                and (not m or (not m.get('result') and set(sides(m))==set(b['ids']) and m.get('displayState')=='completed'))):
+                score=saved[3:] if saved[1:3]==b["ids"] else saved[3:][::-1]
                 if len(score)==2 and all(type(x)==int and 0<=x<=3 for x in score) and score[0]!=score[1]:
                     win=score[b['side']]>score[1-b['side']]
                     b.update(result=score,ret=round(b['stake']*b['od']) if win else 0,settledAt=now.isoformat())
@@ -147,7 +171,7 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
                 detail=res.get('match',res)
                 if detail.get('id')==b['id']:
                     settle(b,detail,now)
-                    if sides(detail)!=b['ids']:errors.append('Zmieniono uczestników · weryfikacja serii')
+                    if set(sides(detail))!=set(b['ids']):errors.append('Zmieniono uczestników · weryfikacja serii')
             if 'ret' not in b and ts(b['kick'])+timedelta(hours=6)<now:
                 errors.append('Brak potwierdzenia po 6 h · '+' – '.join(b['teams']))
             if not callable(free):free+=b.get('ret',0)
@@ -200,4 +224,4 @@ def scan(old,free,paused=False,get=fetch,clock=lambda:datetime.now(PL)):
             print('CS2 series',type(exc).__name__,str(exc)[:65])
             errors.append('Niepełny odczyt serii')
     print('CS2',len(hist),'history',len(events),'games',len(bets),'bets')
-    return dict(updated=clock().isoformat(),events=sorted(events,key=lambda e:e['kick']),bets=bets,tracks=tracks,history=hist,cursor=cursor,errors=sorted(set(errors)))
+    return dict(updated=clock().isoformat(),events=sorted(events,key=lambda e:e['kick']),bets=bets,tracks=tracks,history=hist,cursor=cursor,recovery=recovery if missing else None,errors=sorted(set(errors)))

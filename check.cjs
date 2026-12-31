@@ -33,6 +33,9 @@ vm.runInContext(`(async()=>{
  robot.trial42.rows[0].void=true
  assert(trialPanel42().includes('Zwrot'))
  level42=0
+ robot.trial43={start:until,lastScan:until,issues:[],maxGap:0,scans:1,accounts:Object.fromEntries(['base','value','70','80','90','model','betclic'].map(k=>[k,trialAccount])),rows:[{name:'A < B',pick:'B',book:'Demo',od:1.3,prob:.8,edge:.04,at:until,levels:['base','80']}]}
+ assert(personal().includes('test rentowności')&&trialPanel43().includes('A &#60; B')&&trialPanel43().includes('Otwarty'))
+ delete robot.trial43
  delete robot.trial42
  const before=robot
  robot.lab={account:{value:1000000,held:0},tickets:[],samples:0,finished:0,trials:0}

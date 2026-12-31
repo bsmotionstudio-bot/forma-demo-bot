@@ -557,7 +557,7 @@ function sportBoard(historyMode=false){
  const choices=[{id:'all',title:'Wszystkie'},...sports]
  let html='<div class="betHead"><div><small class="eyebrow">FORMA · DEMO</small><h1>'+(historyMode?'Historia kuponów':'Moje kupony')+'</h1></div><button class="link" onclick="go('+(historyMode?1:2)+')">'+(historyMode?'← Start':'Ręczne typy →')+'</button></div>'+
  '<div class="sportFilters">'+choices.map(s=>'<button aria-pressed="'+(s.id===sportFilter)+'" onclick="selectSport(\''+s.id+'\')">'+(s.icon?s.icon+' ':'')+(s.short?s.short:s.id==='cs2'?'CS2':s.id==='nba'?'NBA':s.title)+'</button>').join('')+'</div>'+statusText()
- if(!historyMode)html+=trialPanel42()+trialPanel40()+portfolioPanel()
+ if(!historyMode)html+=trialPanel43()+trialPanel42()+trialPanel40()+portfolioPanel()
  for(const s of sports.filter(s=>sportFilter==='all'||sportFilter===s.id)){
   const bets=s.rows(),open=bets.filter(openB).sort((a,b)=>(a.kick||a.at||'').localeCompare(b.kick||b.at||''))
   const closed=bets.filter(paid).sort((a,b)=>settledDay(b).localeCompare(settledDay(a))||(Date.parse(b.settledAt)||0)-(Date.parse(a.settledAt)||0))
@@ -942,4 +942,29 @@ function trialPanel42(){
  '<small>Po co najmniej 20 rozliczonych zmianach oceny wracamy do bazy, gdy błąd korekty przewyższa bazowy o ponad 0,002. Otwarte stawki zmniejszają wolne środki. Saldo uwzględnia wyłącznie rozliczenia przed końcem testu.</small>'+
  line('Pierwszy skan',esc(timestamp42(t.first)))+line('Liczba skanów',t.scans)+line('Najdłuższa przerwa',t.maxGap+' min')+line('Pominięte wpisy',t.excluded)+line('Bez środków we wszystkich wariantach',t.noFunds||0)+'</details>'+
  '<small class="'+(!finished&&Date.now()-Date.parse(t.updated)>900000?'red':'')+'">Ostatni skan '+esc(timestamp42(t.lastScan||t.updated))+(finished&&!t.closed?' · oczekiwanie na końcowy zapis':!finished&&Date.now()-Date.parse(t.updated)>900000?' · dane sprzed ponad 15 minut':'')+'</small></section>'
+}
+
+function trialPanel43(){
+ const t=robot?.trial43
+ if(!t)return ''
+ const pct=n=>Number(n).toLocaleString('pl',{maximumFractionDigits:2})+'%'
+ const labels={base:'Baza zewnętrzna',value:'Przewaga ≥ 3%',70:'≥ 70%',80:'≥ 80%',90:'≥ 90%',betclic:'Betclic · osobno',model:'Modelowe · osobno'}
+ const sample=t.accounts['80']
+ const groups=['base','value','70','80','90','betclic','model'].map(k=>{
+  const a=t.accounts[k],n=a.wins+a.losses
+  const rows=t.rows.filter(x=>x.levels.includes(k)).reverse()
+  return '<details><summary>'+esc(labels[k])+' · '+gain(a.net)+' · ROI '+(n?pct(a.roi):'—')+'</summary>'+
+   line('Saldo',fmt(a.balance))+line('Wolne / zamrożone',fmt(a.free)+' / '+fmt(a.held))+
+   line('Trafione / przegrane',a.wins+' / '+a.losses)+line('Otwarte / zwroty',a.open+' / '+a.void)+
+   line('Błąd Briera',a.brier==null?'—':a.brier.toFixed(4).replace('.',','))+
+   (rows.map(x=>'<div class="t42row">'+line(esc(x.name),x.ret==null?'Otwarty':x.void?'Zwrot':gain(x.ret-10000))+
+    'Typ <b>'+esc(x.pick)+'</b> · '+pct(x.prob*100)+' · kurs '+esc(x.od)+
+    '<br><small>'+esc(x.book)+' · '+esc(timestamp42(x.at))+(k==='model'?'':' · oczekiwana przewaga '+pct(x.edge*100))+'</small></div>').join('')||'<p>Brak zakwalifikowanych kuponów.</p>')+'</details>'
+ }).join('')
+ return '<section id="trial43"><h2>FORMA 4.3 · test rentowności</h2>'+
+ '<small>Demo · 10 000 zł na wariant · 100 zł za kupon. Wyniki przed kosztami. Progi i Betclic wymagają przewagi co najmniej 3% (prognoza × kurs − 1). Warianty mogą zawierać te same mecze.</small>'+
+ line('Próg 80% · rozliczone', (sample.wins+sample.losses)+' / 100')+
+ '<small>Betclic · '+esc(robot.betclicStatus||'brak potwierdzenia')+'</small>'+
+ groups+'<small>Start '+esc(timestamp42(t.start))+' · skany '+t.scans+' · najdłuższa przerwa '+t.maxGap+' min<br>Ostatni skan '+esc(timestamp42(t.lastScan))+'</small>'+
+ (t.issues.length?'<p class="red">Niepełny skan · '+esc(t.issues.join(', '))+'</p>':'')+'</section>'
 }

@@ -45,9 +45,13 @@ def demo_threshold(rows,m,ctx,p,metrics):
 def reference_odds(c):
  for item in c.get('odds') or []:
   try:
+   if item.get('isLive') or item.get('isSuspended'):continue
    book=item['provider']['name']
-   market=item['moneyline']
-   raw=[int(market[k]['close']['odds']) for k in ('home','draw','away')]
+   market=item.get('moneyline') or {}
+   if market:
+    raw=[int(market[k]['close']['odds']) for k in ('home','draw','away')]
+   else:
+    raw=[int(item[k]['moneyLine']) for k in ('homeTeamOdds','drawOdds','awayTeamOdds')]
    if not book or not all(abs(x)>=100 for x in raw):continue
    odds=[round(1+(x/100 if x>0 else -100/x),2) for x in raw]
    if 1<=sum(1/x for x in odds)<1.35:return dict(book=book,odds=odds)
@@ -235,6 +239,7 @@ def context(code,date):
   names=tuple(norm(t['team']['displayName']) for t in pair)
   info=dict(home=pair[0]['team']['displayName'],away=pair[1]['team']['displayName'],start=start.strftime('%H:%M'),state=state,teams=' – '.join(t['team']['displayName'] for t in pair))
   if state=='pre' and start>clock():info['reference']=reference_odds(c)
+  if info.get('reference'):info['reference']['at']=clock().isoformat()
   if state=='post':
    if is_final(c['status']) and all(str(t.get('score','')).isdigit() for t in pair):
     info['final']=[int(t['score']) for t in pair]
@@ -246,6 +251,9 @@ def context(code,date):
   if state!='post' and abs((start-clock()).total_seconds())<10800:
    try:
     data=json.loads(get(base+'summary?event='+str(int(e['id']))))
+    if state=='pre' and not info.get('reference') and start>clock():
+     info['reference']=reference_odds({'odds':data.get('pickcenter')})
+     if info['reference']:info['reference']['at']=clock().isoformat()
     if state=='in':
      info['summaryState']=enrich(info,data,ids)
      print('LIVE',code,info['summaryState'],list(info['stats']))
@@ -290,6 +298,7 @@ def quotes(feed,code,m,now,ctx):
    kick=datetime.fromisoformat(r['kick'])
    if not kick.tzinfo or kick.astimezone(zone).date()!=now.date():continue
    t=kick.astimezone(zone).strftime('%H:%M')
+   if not live and ctx.get('start') and t!=ctx['start']:continue
    if live and (type(r['minute']) is not int or r['score']!=ctx['score'] or abs(r['minute']-ctx['minute'])>1 or t!=ctx['start']):continue
    odds=r['odds']
    if isinstance(odds,list) and len(odds)==3 and all(type(x) in (float,int) and 1<x<1000 for x in odds):yield r['book'],str(r['id']),odds,t,r['at']
@@ -503,6 +512,16 @@ if __name__=='__main__':
  attempt42('Archiwum',ts.rotate,d,clock())
  if not issues42:trial=attempt42('Historia',ts.independent,d,clock())
  if trial is not None:pending.extend(r for r in trial['bets'] if 'ret' not in r)
+ import forma43
+ issues43=[]
+ def attempt43(label,fn,*args):
+  try:return fn(*args)
+  except Exception:
+   import traceback
+   traceback.print_exc()
+   issues43.append(label)
+ new43=attempt43('Historia',forma43.begin,d,clock())
+ if new43 is not None:pending.extend(r for r in new43['bets'] if 'ret' not in r)
  pending.extend(r for rows in comparison.get('wallets',{}).values() for r in rows if 'actual' not in r)
  leagues={};errors=[];market={};contexts={};date=clock().date().isoformat()
  def load(c):
@@ -579,6 +598,7 @@ if __name__=='__main__':
  from forma40 import budget,evaluate
  d.setdefault('trial40',dict(start=d['updated']))
  paused=os.getenv('PAUSE')=='1'
+ if new43 is not None:attempt43('Piłka nożna',ts.football,new43,d,lab,leagues,now,settle,paused)
  if trial is not None:attempt42('Piłka nożna',ts.football,trial,d,lab,leagues,now,settle,paused)
  process(d,lab,leagues,now,settle,paused)
  finish_round(d,lab,paused)
@@ -623,6 +643,7 @@ if __name__=='__main__':
   prior_nba=d.get('nba',{})
   nba=scan(prior_nba,paused,fetch=nba_read,reserved=budget(d,'nba'))
   if trial is not None:attempt42('NBA',ts.extra,trial,'nba',prior_nba,nba_read,paused)
+  if new43 is not None:attempt43('NBA',ts.extra,new43,'nba',prior_nba,nba_read,paused)
   json.dumps(nba,allow_nan=False)
   d['nba']=nba
  except Exception as exc:
@@ -635,6 +656,7 @@ if __name__=='__main__':
   prior_cs=d.get('cs2',{})
   cs2=scan_cs2(prior_cs,budget(d,'cs2'),paused,get=cs_read)
   if trial is not None:attempt42('CS2',ts.extra,trial,'cs2',prior_cs,cs_read,paused)
+  if new43 is not None:attempt43('CS2',ts.extra,new43,'cs2',prior_cs,cs_read,paused)
   json.dumps(cs2,allow_nan=False)
   d['cs2']=cs2
  except Exception as exc:
@@ -648,9 +670,11 @@ if __name__=='__main__':
    state=json.loads(cache.read_text()) if cache.exists() else {}
    from forma_sports import read as sport_read
    fetch_sport=ts.shared(sport_read)
+   archive43=deepcopy(state) if new43 is not None else None
    archive42=deepcopy(state) if trial is not None else None
    result=analyse(sport,state,d.get(sport,{}),budget(d,sport),paused,get=fetch_sport)
    if trial is not None:attempt42(sport.upper(),ts.extra,trial,sport,{},fetch_sport,paused,archive42)
+   if new43 is not None:attempt43(sport.upper(),ts.extra,new43,sport,{},fetch_sport,paused,archive43)
    json.dumps(result,allow_nan=False)
    cache.write_text(json.dumps(state,ensure_ascii=False,allow_nan=False,separators=(',',':')))
    d[sport]=result
@@ -673,6 +697,10 @@ if __name__=='__main__':
  d['trial40']=evaluate(d,clock())
  if not d.get('trial42',{}).get('closed'):
   attempt42('Rozliczenie',ts.finish,trial,d,leagues,clock(),issues42)
+ if new43 is not None:attempt43('Rozliczenie',forma43.finish,new43,d,clock(),issues43)
+ if issues43:
+  errors.append('Test 4.3 · '+', '.join(issues43))
+  if d.get('trial43'):d['trial43']['issues']=issues43
  if errors42:
   errors.extend(errors42)
   if d.get('trial42'):d['trial42']['issues']=issues42
