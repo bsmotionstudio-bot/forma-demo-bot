@@ -21730,12 +21730,372 @@
       "result": "0:2"
     }
   ],
-  "updated": "2027-01-01T19:36:05+01:00",
+  "updated": "2027-01-01T19:41:04+01:00",
   "paused": false,
   "reasons": {
     "Strategia wstrzymana po 20 próbach": 2
   },
   "events": [
+    {
+      "name": "Burnley – Sheffield United",
+      "league": "en.2",
+      "ctx": {
+        "home": "Burnley",
+        "away": "Sheffield United",
+        "start": "18:30",
+        "state": "in",
+        "teams": "Burnley – Sheffield United",
+        "eventId": "401879663",
+        "observed": "2027-01-01T19:41:02+01:00",
+        "stats": {
+          "shots": [
+            5.0,
+            6.0
+          ],
+          "target": [
+            0.0,
+            2.0
+          ],
+          "possession": [
+            66.0,
+            34.0
+          ],
+          "corners": [
+            3.0,
+            3.0
+          ],
+          "fouls": [
+            11.0,
+            4.0
+          ]
+        },
+        "phase": "STATUS_SECOND_HALF",
+        "score": [
+          0,
+          2
+        ],
+        "minute": 53,
+        "summaryState": "missing",
+        "shape": {
+          "home": "3-5-2",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Max Weiß",
+            "Anel Ahmedhodzic",
+            "Igor Julio",
+            "Max Alleyne",
+            "Aaron Ramsey",
+            "Ugo Raghouber",
+            "Josh Laurent",
+            "Oliver Sonne",
+            "Connor Roberts",
+            "Jaydon Banel",
+            "Largie Ramazani"
+          ],
+          "away": [
+            "Michael Cooper",
+            "Liam Kitching",
+            "Rhys Norrington-Davies",
+            "Japhet Tanganga",
+            "Oliver Arblaster",
+            "Sydie Peck",
+            "Harrison Burrows",
+            "Hamza Choudhury",
+            "Jordan Ayew",
+            "Ben Brereton Díaz",
+            "Romelle Donovan"
+          ]
+        },
+        "weather": {
+          "city": "Burnley",
+          "temp": 0.6,
+          "wind": 7.2,
+          "rain": 0.0
+        },
+        "trend": {
+          "since": 48,
+          "delta": {
+            "shots": [
+              1.0,
+              1.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              0.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "prices": {},
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 6,
+                "ga": 9
+              },
+              {
+                "n": 10,
+                "points": 10,
+                "gf": 14,
+                "ga": 19
+              },
+              {
+                "n": 20,
+                "points": 18,
+                "gf": 27,
+                "ga": 35
+              },
+              {
+                "n": 24,
+                "points": 20,
+                "gf": 32,
+                "ga": 45
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 9,
+              "gf": 12,
+              "ga": 15
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.36,
+            "clean": 2
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 8,
+                "gf": 8,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 14,
+                "gf": 16,
+                "ga": 11
+              },
+              {
+                "n": 20,
+                "points": 30,
+                "gf": 31,
+                "ga": 24
+              },
+              {
+                "n": 24,
+                "points": 36,
+                "gf": 36,
+                "ga": 28
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 12,
+              "gf": 15,
+              "ga": 17
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.35,
+            "clean": 3
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          1
+        ]
+      },
+      "pressure": {
+        "index": -0.133,
+        "against": false,
+        "direction": 1,
+        "red": null,
+        "recent": true
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "R",
+              "P",
+              "R"
+            ],
+            "gf": 14,
+            "ga": 19,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "W",
+              "P",
+              "W",
+              "R"
+            ],
+            "gf": 16,
+            "ga": 11,
+            "n": 10
+          }
+        ],
+        "rates": [
+          0.5577407407407409,
+          0.5796666666666667
+        ],
+        "over": 0.6793507419896998,
+        "both": 0.4274989678886263,
+        "score": "0:2",
+        "exact": 0.32064925801029986
+      },
+      "p": [
+        0.0115923,
+        0.0554696,
+        0.9329381
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +0.60"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.55,
+      "lab": {
+        "odds": [
+          86.264,
+          18.028,
+          1.072
+        ],
+        "quoted": "2027-01-01T19:41:04+01:00",
+        "players": [
+          {
+            "team": "Burnley",
+            "shape": "3-5-2",
+            "reports": [],
+            "changed": 1,
+            "missing": [],
+            "sample": 2
+          },
+          {
+            "team": "Sheffield United",
+            "shape": "3-4-2-1",
+            "reports": [],
+            "changed": 2,
+            "missing": [],
+            "sample": 2
+          }
+        ],
+        "windows": {
+          "5": {
+            "span": 5,
+            "delta": {
+              "shots": [
+                1.0,
+                1.0
+              ],
+              "target": [
+                0.0,
+                0.0
+              ],
+              "corners": [
+                0.0,
+                1.0
+              ]
+            }
+          },
+          "10": {
+            "span": 8,
+            "delta": {
+              "shots": [
+                1.0,
+                1.0
+              ],
+              "target": [
+                0.0,
+                0.0
+              ],
+              "corners": [
+                0.0,
+                1.0
+              ]
+            }
+          }
+        },
+        "book": "FORMA LIVE · kurs modelowy",
+        "edge": null,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 2,
+        "p": [
+          0.0115923,
+          0.0554696,
+          0.9329381
+        ],
+        "models": {
+          "Poisson": [
+            0.011592283882982142,
+            0.055469596633541354,
+            0.9329381194834767
+          ],
+          "Forma": [
+            0.0095302,
+            0.0504842,
+            0.9399856
+          ],
+          "Rotacja": [
+            0.0121623,
+            0.0567604,
+            0.9310773
+          ],
+          "Ustawienie": [
+            0.0125173,
+            0.0575475,
+            0.9299351
+          ],
+          "Presja": [
+            0.0106812,
+            0.0533321,
+            0.9359868
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "kurs"
+        ],
+        "n": 6
+      },
+      "shadow094": [
+        0.007646223374294792,
+        0.06161604444141664,
+        0.9307377321842886
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +38.3 p.p.",
+          "Typowana drużyna prowadzi",
+          "Forma z 5 meczów · różnica pkt/mecz +0.60"
+        ],
+        "risks": []
+      }
+    },
     {
       "name": "Leeds United – Everton",
       "league": "en.1",
@@ -21752,7 +22112,7 @@
             3.4,
             4.6
           ],
-          "at": "2027-01-01T19:36:03.538466+01:00"
+          "at": "2027-01-01T19:41:02.671129+01:00"
         }
       },
       "prices": {},
@@ -21936,7 +22296,7 @@
           3.4,
           4.6
         ],
-        "quoted": "2027-01-01T19:36:03.538466+01:00",
+        "quoted": "2027-01-01T19:41:02.671129+01:00",
         "players": [
           {
             "team": "Leeds United",
@@ -22027,381 +22387,38 @@
           "Brak pogody"
         ]
       }
-    },
-    {
-      "name": "Burnley – Sheffield United",
-      "league": "en.2",
-      "ctx": {
-        "home": "Burnley",
-        "away": "Sheffield United",
-        "start": "18:30",
-        "state": "in",
-        "teams": "Burnley – Sheffield United",
-        "eventId": "401879663",
-        "observed": "2027-01-01T19:36:03+01:00",
-        "stats": {
-          "shots": [
-            4.0,
-            5.0
-          ],
-          "target": [
-            0.0,
-            2.0
-          ],
-          "possession": [
-            64.0,
-            36.0
-          ],
-          "corners": [
-            3.0,
-            2.0
-          ],
-          "fouls": [
-            9.0,
-            3.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          0,
-          2
-        ],
-        "minute": 48,
-        "summaryState": "missing",
-        "shape": {
-          "home": "3-5-2",
-          "away": "3-4-2-1"
-        },
-        "lineups": {
-          "home": [
-            "Max Weiß",
-            "Anel Ahmedhodzic",
-            "Igor Julio",
-            "Max Alleyne",
-            "Aaron Ramsey",
-            "Ugo Raghouber",
-            "Josh Laurent",
-            "Oliver Sonne",
-            "Connor Roberts",
-            "Jaydon Banel",
-            "Largie Ramazani"
-          ],
-          "away": [
-            "Michael Cooper",
-            "Liam Kitching",
-            "Rhys Norrington-Davies",
-            "Japhet Tanganga",
-            "Oliver Arblaster",
-            "Sydie Peck",
-            "Harrison Burrows",
-            "Hamza Choudhury",
-            "Jordan Ayew",
-            "Ben Brereton Díaz",
-            "Romelle Donovan"
-          ]
-        },
-        "weather": {
-          "city": "Burnley",
-          "temp": 0.6,
-          "wind": 7.2,
-          "rain": 0.0
-        },
-        "trend": {
-          "since": 45,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
-        }
-      },
-      "prices": {},
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 6,
-                "ga": 9
-              },
-              {
-                "n": 10,
-                "points": 10,
-                "gf": 14,
-                "ga": 19
-              },
-              {
-                "n": 20,
-                "points": 18,
-                "gf": 27,
-                "ga": 35
-              },
-              {
-                "n": 24,
-                "points": 20,
-                "gf": 32,
-                "ga": 45
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 9,
-              "gf": 12,
-              "ga": 15
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.36,
-            "clean": 2
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 8,
-                "gf": 8,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 14,
-                "gf": 16,
-                "ga": 11
-              },
-              {
-                "n": 20,
-                "points": 30,
-                "gf": 31,
-                "ga": 24
-              },
-              {
-                "n": 24,
-                "points": 36,
-                "gf": 36,
-                "ga": 28
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 12,
-              "gf": 15,
-              "ga": 17
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.35,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          1
-        ]
-      },
-      "pressure": {
-        "index": -0.125,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": true
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "R",
-              "P",
-              "R"
-            ],
-            "gf": 14,
-            "ga": 19,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "W",
-              "P",
-              "W",
-              "R"
-            ],
-            "gf": 16,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.6331111111111112,
-          0.6579999999999999
-        ],
-        "over": 0.7250349034785819,
-        "both": 0.4690625764524592,
-        "score": "0:2",
-        "exact": 0.2749650965214176
-      },
-      "p": [
-        0.0151704,
-        0.0631691,
-        0.9216605
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.60"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "odds": [
-          65.918,
-          15.831,
-          1.085
-        ],
-        "quoted": "2027-01-01T19:36:05+01:00",
-        "players": [
-          {
-            "team": "Burnley",
-            "shape": "3-5-2",
-            "reports": [],
-            "changed": 1,
-            "missing": [],
-            "sample": 2
-          },
-          {
-            "team": "Sheffield United",
-            "shape": "3-4-2-1",
-            "reports": [],
-            "changed": 2,
-            "missing": [],
-            "sample": 2
-          }
-        ],
-        "windows": {
-          "5": {
-            "span": 3,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
-        "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 2,
-        "p": [
-          0.0151704,
-          0.0631691,
-          0.9216605
-        ],
-        "models": {
-          "Poisson": [
-            0.015170359584693352,
-            0.06316912866542779,
-            0.9216605117498793
-          ],
-          "Forma": [
-            0.0124894,
-            0.0575731,
-            0.9299374
-          ],
-          "Rotacja": [
-            0.0159103,
-            0.0646147,
-            0.919475
-          ],
-          "Ustawienie": [
-            0.016371,
-            0.0654955,
-            0.9181335
-          ],
-          "Presja": [
-            0.0140552,
-            0.0609142,
-            0.9250306
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs"
-        ],
-        "n": 6
-      },
-      "shadow094": [
-        0.011215185759898931,
-        0.06929588175394537,
-        0.9194889324861557
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +37.2 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +0.60"
-        ],
-        "risks": []
-      }
     }
   ],
   "leagues": [
-    "it.1",
-    "es.1",
-    "pt.1",
     "fr.1",
-    "nl.1",
-    "de.1",
-    "fr.2",
     "de.2",
+    "de.1",
+    "it.1",
+    "nl.1",
     "es.2",
+    "it.2",
+    "es.1",
+    "fr.2",
     "sc.1",
     "be.1",
-    "it.2",
     "tr.1",
     "gr.1",
-    "sc.3",
+    "pt.1",
     "sc.2",
-    "sc.4",
     "at.1",
     "ch.1",
+    "sc.4",
+    "sc.3",
     "us.1",
     "dk.1",
-    "br.1",
     "mx.1",
+    "br.1",
     "ar.1",
-    "en.1",
     "en.2",
+    "en.1",
     "en.3",
-    "en.4",
-    "en.5"
+    "en.5",
+    "en.4"
   ],
   "cap": 10000,
   "minimum": 10000,
@@ -23550,9 +23567,9 @@
     },
     "quality": {
       "total": 2,
+      "kurs": 1,
       "składy": 1,
-      "pogoda": 1,
-      "kurs": 1
+      "pogoda": 1
     },
     "history": [
       {
@@ -24102,9 +24119,9 @@
     }
   },
   "memory": {
-    "decisions": 2807,
-    "live": 269,
-    "skipped": 2807,
+    "decisions": 2809,
+    "live": 270,
+    "skipped": 2809,
     "day": "2027-01-01"
   },
   "review": {
@@ -27493,7 +27510,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T19:36:06+01:00",
+    "updated": "2027-01-01T19:41:06+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -34157,7 +34174,7 @@
           5.04,
           1.18727
         ],
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34273,7 +34290,7 @@
           1.3861,
           3.12
         ],
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34385,7 +34402,7 @@
           1.26178,
           4.02
         ],
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34489,7 +34506,7 @@
           6.03,
           1.14286
         ],
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34609,7 +34626,7 @@
           1.13333,
           6.31
         ],
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34725,7 +34742,7 @@
           3.93,
           1.271
         ],
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34822,7 +34839,7 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2027-01-01T19:36:06+01:00",
+        "quoted": "2027-01-01T19:41:05+01:00",
         "reason": "Brak kursu na zwycięstwo"
       }
     ],
@@ -34842,10 +34859,10 @@
     "held": 370000,
     "free": 562451,
     "closed": 193,
-    "updated": "2027-01-01T19:36:23+01:00"
+    "updated": "2027-01-01T19:41:27+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T19:36:21.563309+01:00",
+    "updated": "2027-01-01T19:41:26.162526+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -34862,7 +34879,38 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 4,
+        "n": [
+          3,
+          5
+        ],
+        "wins": [
+          1,
+          3
+        ],
+        "book": "SportsBetting",
+        "quoted": "2027-01-01T19:37:28.691000+01:00",
+        "opening": [
+          1.65,
+          2.19
+        ],
+        "odds": [
+          1.71,
+          2.09
+        ],
+        "od": 1.71,
+        "p": [
+          0.53994,
+          0.46006
+        ],
+        "side": 0,
+        "rawP": [
+          0.53994,
+          0.46006
+        ],
+        "power": 1.0,
+        "edge": -0.0767
       },
       {
         "id": "d6525c50-b855-4e5f-8617-120b7ab3cec2",
@@ -34879,7 +34927,48 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 4,
+        "n": [
+          5,
+          1
+        ],
+        "wins": [
+          4,
+          0
+        ],
+        "book": "SportsBetting",
+        "quoted": "2027-01-01T19:37:28.691000+01:00",
+        "opening": [
+          1.75,
+          2.04
+        ],
+        "odds": [
+          1.55,
+          2.4
+        ],
+        "od": 1.55,
+        "p": [
+          0.63511,
+          0.36489
+        ],
+        "side": 0,
+        "rawP": [
+          0.63511,
+          0.36489
+        ],
+        "power": 1.0,
+        "edge": -0.01558,
+        "tracking": {
+          "first": 1.43,
+          "low": 1.43,
+          "high": 1.43,
+          "last": 1.43,
+          "changes": 0,
+          "at": "2027-01-01T19:38:13.224000+01:00",
+          "book": "1xBet",
+          "team": "5star eSports"
+        }
       },
       {
         "id": "4f9cc9e3-6916-4d51-99a9-31d94294f86d",
@@ -34896,7 +34985,48 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 3,
+        "n": [
+          10,
+          1
+        ],
+        "wins": [
+          7,
+          0
+        ],
+        "book": "EGB",
+        "quoted": "2027-01-01T19:38:29.204000+01:00",
+        "opening": [
+          1.093,
+          5.66
+        ],
+        "odds": [
+          1.106,
+          5.361
+        ],
+        "od": 1.106,
+        "p": [
+          0.87028,
+          0.12972
+        ],
+        "side": 0,
+        "rawP": [
+          0.87028,
+          0.12972
+        ],
+        "power": 1.0,
+        "edge": -0.03747,
+        "tracking": {
+          "first": 1.106,
+          "low": 1.106,
+          "high": 1.106,
+          "last": 1.106,
+          "changes": 0,
+          "at": "2027-01-01T19:38:29.204000+01:00",
+          "book": "EGB",
+          "team": "TYLOO"
+        }
       },
       {
         "id": "afb752cc-177b-4c86-bd26-930c572a6743",
@@ -34913,7 +35043,48 @@
         "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 6,
+        "n": [
+          3,
+          0
+        ],
+        "wins": [
+          3,
+          0
+        ],
+        "book": "SportsBetting",
+        "quoted": "2027-01-01T19:37:28.691000+01:00",
+        "opening": [
+          1.13,
+          5.5
+        ],
+        "odds": [
+          1.09,
+          7.02
+        ],
+        "od": 1.09,
+        "p": [
+          0.89575,
+          0.10425
+        ],
+        "side": 0,
+        "rawP": [
+          0.89575,
+          0.10425
+        ],
+        "power": 1.0,
+        "edge": -0.02363,
+        "tracking": {
+          "first": 1.05,
+          "low": 1.05,
+          "high": 1.05,
+          "last": 1.05,
+          "changes": 0,
+          "at": "2027-01-01T19:38:13.224000+01:00",
+          "book": "1xBet",
+          "team": "BIG"
+        }
       },
       {
         "id": "193ffcef-8545-403d-bdd9-8a6b5fe24039",
@@ -34930,7 +35101,48 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 5,
+        "n": [
+          4,
+          7
+        ],
+        "wins": [
+          2,
+          3
+        ],
+        "book": "EGB",
+        "quoted": "2027-01-01T19:38:40.738000+01:00",
+        "opening": [
+          1.577,
+          2.2
+        ],
+        "odds": [
+          1.577,
+          2.2
+        ],
+        "od": 1.577,
+        "p": [
+          0.59429,
+          0.40571
+        ],
+        "side": 0,
+        "rawP": [
+          0.59429,
+          0.40571
+        ],
+        "power": 1.0,
+        "edge": -0.0628,
+        "tracking": {
+          "first": 1.577,
+          "low": 1.577,
+          "high": 1.577,
+          "last": 1.577,
+          "changes": 0,
+          "at": "2027-01-01T19:38:40.738000+01:00",
+          "book": "EGB",
+          "team": "NEXVOID"
+        }
       },
       {
         "id": "0f44fe44-a941-4510-889b-55bd0bfe09a4",
@@ -34947,7 +35159,48 @@
         "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 8,
+        "n": [
+          6,
+          3
+        ],
+        "wins": [
+          4,
+          2
+        ],
+        "book": "EGB",
+        "quoted": "2027-01-01T19:38:22.871000+01:00",
+        "opening": [
+          1.86,
+          1.86
+        ],
+        "odds": [
+          1.793,
+          1.922
+        ],
+        "od": 1.793,
+        "p": [
+          0.54377,
+          0.45623
+        ],
+        "side": 0,
+        "rawP": [
+          0.54377,
+          0.45623
+        ],
+        "power": 1.0,
+        "edge": -0.02502,
+        "tracking": {
+          "first": 1.793,
+          "low": 1.793,
+          "high": 1.793,
+          "last": 1.793,
+          "changes": 0,
+          "at": "2027-01-01T19:38:22.871000+01:00",
+          "book": "EGB",
+          "team": "Inner Circle"
+        }
       },
       {
         "id": "04d3d58a-e692-4afb-bdf8-46f0cf78f9b0",
@@ -34964,7 +35217,48 @@
         "event": "BLAST Bounty Season 1 2027 - South American Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 10,
+        "n": [
+          8,
+          0
+        ],
+        "wins": [
+          7,
+          0
+        ],
+        "book": "1xBet",
+        "quoted": "2027-01-01T19:38:13.224000+01:00",
+        "opening": [
+          1.07,
+          6.64
+        ],
+        "odds": [
+          1.1,
+          5.68
+        ],
+        "od": 1.1,
+        "p": [
+          0.83837,
+          0.16163
+        ],
+        "side": 0,
+        "rawP": [
+          0.83837,
+          0.16163
+        ],
+        "power": 1.0,
+        "edge": -0.07779,
+        "tracking": {
+          "first": 1.11,
+          "low": 1.1,
+          "high": 1.11,
+          "last": 1.1,
+          "changes": 1,
+          "at": "2027-01-01T19:38:13.224000+01:00",
+          "book": "22Bet",
+          "team": "DENDELE CS"
+        }
       },
       {
         "id": "1c586e49-6357-46bb-87d6-b051387ee742",
@@ -34981,7 +35275,49 @@
         "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 8,
+        "n": [
+          8,
+          10
+        ],
+        "wins": [
+          6,
+          5
+        ],
+        "form": true,
+        "book": "SportsBetting",
+        "quoted": "2027-01-01T19:37:28.691000+01:00",
+        "opening": [
+          1.14,
+          5.29
+        ],
+        "odds": [
+          1.16,
+          5.05
+        ],
+        "od": 1.16,
+        "p": [
+          0.79842,
+          0.20158
+        ],
+        "side": 0,
+        "rawP": [
+          0.79842,
+          0.20158
+        ],
+        "power": 1.0,
+        "edge": -0.07383,
+        "tracking": {
+          "first": 1.1,
+          "low": 1.1,
+          "high": 1.1,
+          "last": 1.1,
+          "changes": 0,
+          "at": "2027-01-01T19:37:36.741000+01:00",
+          "book": "1xBet",
+          "team": "Fnatic"
+        }
       }
     ],
     "bets": [
@@ -38363,7 +38699,7 @@
         "high": 1.43,
         "last": 1.43,
         "changes": 0,
-        "at": "2027-01-01T17:37:40.591000+01:00"
+        "at": "2027-01-01T19:38:13.224000+01:00"
       },
       "4f9cc9e3-6916-4d51-99a9-31d94294f86d": {
         "first": 1.106,
@@ -38371,7 +38707,7 @@
         "high": 1.106,
         "last": 1.106,
         "changes": 0,
-        "at": "2027-01-01T17:38:14.620000+01:00"
+        "at": "2027-01-01T19:38:29.204000+01:00"
       },
       "afb752cc-177b-4c86-bd26-930c572a6743": {
         "first": 1.05,
@@ -38379,7 +38715,7 @@
         "high": 1.05,
         "last": 1.05,
         "changes": 0,
-        "at": "2027-01-01T17:37:40.591000+01:00"
+        "at": "2027-01-01T19:38:13.224000+01:00"
       },
       "193ffcef-8545-403d-bdd9-8a6b5fe24039": {
         "first": 1.577,
@@ -38387,7 +38723,7 @@
         "high": 1.577,
         "last": 1.577,
         "changes": 0,
-        "at": "2027-01-01T17:38:23.643000+01:00"
+        "at": "2027-01-01T19:38:40.738000+01:00"
       },
       "1c586e49-6357-46bb-87d6-b051387ee742": {
         "first": 1.1,
@@ -38395,7 +38731,7 @@
         "high": 1.1,
         "last": 1.1,
         "changes": 0,
-        "at": "2027-01-01T17:07:52.330000+01:00"
+        "at": "2027-01-01T19:37:36.741000+01:00"
       },
       "0f44fe44-a941-4510-889b-55bd0bfe09a4": {
         "first": 1.793,
@@ -38403,7 +38739,7 @@
         "high": 1.793,
         "last": 1.793,
         "changes": 0,
-        "at": "2027-01-01T17:38:04.171000+01:00"
+        "at": "2027-01-01T19:38:22.871000+01:00"
       },
       "04d3d58a-e692-4afb-bdf8-46f0cf78f9b0": {
         "first": 1.11,
@@ -38411,7 +38747,7 @@
         "high": 1.11,
         "last": 1.1,
         "changes": 1,
-        "at": "2027-01-01T17:37:40.591000+01:00"
+        "at": "2027-01-01T19:38:13.224000+01:00"
       }
     },
     "history": {
@@ -42603,7 +42939,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMi0xNlQxMDoxNTowMC4wMDAwMDBaIiwiaWQiOiI3YWIzZWJiNS0yMjQ0LTQ3ZmEtYjVhNi1jZmUwY2M4MjNiYTIiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMi0xNFQxNDowMDowMC4wMDAwMDBaIiwiaWQiOiIxMWYzMTY3NC05YmQ4LTQ2YTktYWJlNi0zOTczMjczZDY4MzMiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -42628,7 +42964,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T19:36:21+01:00",
+    "updated": "2027-01-01T19:41:26+01:00",
     "errors": [],
     "bets": [
       {
@@ -45337,7 +45673,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.51428,
           0.48572
@@ -45388,7 +45724,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.54334,
           0.45666
@@ -45439,7 +45775,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.51606,
           0.48394
@@ -45490,7 +45826,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.60995,
           0.39005
@@ -45541,7 +45877,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.54144,
           0.45856
@@ -45592,7 +45928,7 @@
           0.38355
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.60631,
           0.39369
@@ -45643,7 +45979,7 @@
           0.60299
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.42629,
           0.57371
@@ -45694,7 +46030,7 @@
           0.61887
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.3928,
           0.6072
@@ -45745,7 +46081,7 @@
           0.38722
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.61893,
           0.38107
@@ -45796,7 +46132,7 @@
           0.36572
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.63634,
           0.36366
@@ -45847,7 +46183,7 @@
           0.39025
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.5905,
           0.4095
@@ -45898,7 +46234,7 @@
           0.49249
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.50934,
           0.49066
@@ -45949,7 +46285,7 @@
           0.41395
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.64217,
           0.35783
@@ -46000,7 +46336,7 @@
           0.29486
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.73325,
           0.26675
@@ -46051,7 +46387,7 @@
           0.43147
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.57864,
           0.42136
@@ -46102,7 +46438,7 @@
           0.4272
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.54545,
           0.45455
@@ -46153,7 +46489,7 @@
           0.31059
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.67232,
           0.32768
@@ -46204,7 +46540,7 @@
           0.53829
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.45899,
           0.54101
@@ -46255,7 +46591,7 @@
           0.54134
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T19:36:21+01:00",
+        "quoted": "2027-01-01T19:41:26+01:00",
         "first": [
           0.44692,
           0.55308
@@ -47873,7 +48209,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T19:36:22+01:00",
+    "updated": "2027-01-01T19:41:27+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -58541,7 +58877,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T19:36:23+01:00",
+    "updated": "2027-01-01T19:41:27+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -59300,7 +59636,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T19:36:23.082498+01:00",
+    "updated": "2027-01-01T19:41:27.705242+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -59445,7 +59781,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T19:36:05+01:00",
+        "updated": "2027-01-01T19:41:04+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -59457,7 +59793,7 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2027-01-01T19:36:06+01:00",
+        "updated": "2027-01-01T19:41:06+01:00",
         "errors": [],
         "total": 7,
         "missing": 0,
@@ -59467,7 +59803,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T19:36:21.563309+01:00",
+        "updated": "2027-01-01T19:41:26.162526+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -59492,13 +59828,13 @@
         ],
         "total": 8,
         "missing": 0,
-        "noOdds": 8,
+        "noOdds": 0,
         "stale": 0,
         "late": 19,
-        "partial": 8
+        "partial": 0
       },
       "nhl": {
-        "updated": "2027-01-01T19:36:21+01:00",
+        "updated": "2027-01-01T19:41:26+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -59508,7 +59844,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T19:36:22+01:00",
+        "updated": "2027-01-01T19:41:27+01:00",
         "errors": [],
         "total": 292,
         "missing": 221,
@@ -59518,7 +59854,7 @@
         "partial": 221
       },
       "dota": {
-        "updated": "2027-01-01T19:36:23+01:00",
+        "updated": "2027-01-01T19:41:27+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -60251,7 +60587,7 @@
         "min": 1.76923,
         "max": 1.76923,
         "changes": 0,
-        "at": "2027-01-01T19:36:21+01:00"
+        "at": "2027-01-01T19:41:26+01:00"
       },
       {
         "s": "nba",
@@ -60262,7 +60598,7 @@
         "min": 1.14286,
         "max": 1.16393,
         "changes": 2,
-        "at": "2027-01-01T19:36:06+01:00"
+        "at": "2027-01-01T19:41:05+01:00"
       },
       {
         "s": "nba",
@@ -60273,7 +60609,84 @@
         "min": 1.271,
         "max": 1.35088,
         "changes": 5,
-        "at": "2027-01-01T19:36:06+01:00"
+        "at": "2027-01-01T19:41:05+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "NEXVOID – Morningstar",
+        "first": 1.577,
+        "book": "EGB",
+        "last": 1.577,
+        "min": 1.577,
+        "max": 1.577,
+        "changes": 0,
+        "at": "2027-01-01T19:38:40.738000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "TYLOO – madlikewizards",
+        "first": 1.106,
+        "book": "EGB",
+        "last": 1.106,
+        "min": 1.106,
+        "max": 1.106,
+        "changes": 0,
+        "at": "2027-01-01T19:38:29.204000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Inner Circle – KOI",
+        "first": 1.793,
+        "book": "EGB",
+        "last": 1.793,
+        "min": 1.793,
+        "max": 1.793,
+        "changes": 0,
+        "at": "2027-01-01T19:38:22.871000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "5star eSports – The Huns Esports",
+        "first": 1.43,
+        "book": "1xBet",
+        "last": 1.43,
+        "min": 1.43,
+        "max": 1.43,
+        "changes": 0,
+        "at": "2027-01-01T19:38:13.224000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "BIG – 1113",
+        "first": 1.05,
+        "book": "1xBet",
+        "last": 1.05,
+        "min": 1.05,
+        "max": 1.05,
+        "changes": 0,
+        "at": "2027-01-01T19:38:13.224000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "DENDELE CS – FAKEDOI",
+        "first": 1.11,
+        "book": "22Bet",
+        "last": 1.1,
+        "min": 1.1,
+        "max": 1.11,
+        "changes": 1,
+        "at": "2027-01-01T19:38:13.224000+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Fnatic – Johnny Speeds",
+        "first": 1.1,
+        "book": "1xBet",
+        "last": 1.1,
+        "min": 1.1,
+        "max": 1.1,
+        "changes": 0,
+        "at": "2027-01-01T19:37:36.741000+01:00"
       },
       {
         "s": "cs2",
@@ -60285,72 +60698,6 @@
         "max": 1.72,
         "changes": 2,
         "at": "2027-01-01T17:41:58.209000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "NEXVOID – Morningstar",
-        "first": 1.577,
-        "book": "EGB",
-        "last": 1.577,
-        "min": 1.577,
-        "max": 1.577,
-        "changes": 0,
-        "at": "2027-01-01T17:38:23.643000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "TYLOO – madlikewizards",
-        "first": 1.106,
-        "book": "EGB",
-        "last": 1.106,
-        "min": 1.106,
-        "max": 1.106,
-        "changes": 0,
-        "at": "2027-01-01T17:38:14.620000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "Inner Circle – KOI",
-        "first": 1.793,
-        "book": "EGB",
-        "last": 1.793,
-        "min": 1.793,
-        "max": 1.793,
-        "changes": 0,
-        "at": "2027-01-01T17:38:04.171000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "5star eSports – The Huns Esports",
-        "first": 1.43,
-        "book": "1xBet",
-        "last": 1.43,
-        "min": 1.43,
-        "max": 1.43,
-        "changes": 0,
-        "at": "2027-01-01T17:37:40.591000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "BIG – 1113",
-        "first": 1.05,
-        "book": "1xBet",
-        "last": 1.05,
-        "min": 1.05,
-        "max": 1.05,
-        "changes": 0,
-        "at": "2027-01-01T17:37:40.591000+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "DENDELE CS – FAKEDOI",
-        "first": 1.11,
-        "book": "22Bet",
-        "last": 1.1,
-        "min": 1.1,
-        "max": 1.11,
-        "changes": 1,
-        "at": "2027-01-01T17:37:40.591000+01:00"
       },
       {
         "s": "nhl",
@@ -60417,17 +60764,6 @@
         "max": 1.30675,
         "changes": 3,
         "at": "2027-01-01T17:16:03+01:00"
-      },
-      {
-        "s": "cs2",
-        "name": "Fnatic – Johnny Speeds",
-        "first": 1.1,
-        "book": "1xBet",
-        "last": 1.1,
-        "min": 1.1,
-        "max": 1.1,
-        "changes": 0,
-        "at": "2027-01-01T17:07:52.330000+01:00"
       },
       {
         "s": "nba",
@@ -63628,8 +63964,8 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T19:36:23.105023+01:00",
-    "scans": 139,
+    "lastScan": "2027-01-01T19:41:27.727562+01:00",
+    "scans": 140,
     "maxGap": 60.27,
     "gaps": 34,
     "rows": [
