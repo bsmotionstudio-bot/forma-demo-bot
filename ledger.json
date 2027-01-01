@@ -10575,16 +10575,16 @@
       }
     },
     "forward": {
-      "n": 120,
+      "n": 123,
       "base": {
-        "brier": 0.628918,
-        "logLoss": 1.045335,
-        "hits": 59
+        "brier": 0.630853,
+        "logLoss": 1.047879,
+        "hits": 60
       },
       "ensemble": {
-        "brier": 0.626971,
-        "logLoss": 1.042633,
-        "hits": 59
+        "brier": 0.628783,
+        "logLoss": 1.045141,
+        "hits": 60
       }
     },
     "active": true,
@@ -20335,7 +20335,9 @@
           1.62,
           1.12
         ]
-      }
+      },
+      "actual": 0,
+      "result": "2:1"
     },
     {
       "league": "en.2",
@@ -21375,7 +21377,9 @@
           1.0,
           0.88
         ]
-      }
+      },
+      "actual": 2,
+      "result": "1:2"
     },
     {
       "league": "en.3",
@@ -21726,11 +21730,10 @@
       "result": "0:2"
     }
   ],
-  "updated": "2027-01-01T18:00:30+01:00",
+  "updated": "2027-01-01T18:25:35+01:00",
   "paused": false,
   "reasons": {
     "Strategia wstrzymana po 20 próbach": 1,
-    "LIVE poza zakresem minut": 3,
     "Prognoza poniżej 40%": 1
   },
   "events": [
@@ -21750,7 +21753,7 @@
             3.5,
             4.6
           ],
-          "at": "2027-01-01T18:00:27.742624+01:00"
+          "at": "2027-01-01T18:25:33.798025+01:00"
         }
       },
       "prices": {},
@@ -21903,9 +21906,9 @@
           0.19960952041911417
         ],
         "ensemble": [
-          0.5621997425332267,
-          0.24057574688590425,
-          0.19722451058086896
+          0.5621973738334258,
+          0.24057863161493132,
+          0.19722399455164277
         ],
         "blendVersion": "1.0",
         "blendActive": true,
@@ -21915,9 +21918,9 @@
         ]
       },
       "p": [
-        0.5642042,
-        0.2395559,
-        0.1962399
+        0.564412,
+        0.2394954,
+        0.1960926
       ],
       "evidence": {
         "support": [
@@ -21934,7 +21937,7 @@
           3.5,
           4.6
         ],
-        "quoted": "2027-01-01T18:00:27.742624+01:00",
+        "quoted": "2027-01-01T18:25:33.798025+01:00",
         "players": [
           {
             "team": "Leeds United",
@@ -21955,13 +21958,13 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.03249,
+        "edge": 0.03287,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.5642042,
-          0.2395559,
-          0.1962399
+          0.564412,
+          0.2394954,
+          0.1960926
         ],
         "models": {
           "Poisson": [
@@ -21985,9 +21988,9 @@
             0.1782671473249866
           ],
           "Ensemble": [
-            0.5621997425332267,
-            0.24057574688590425,
-            0.19722451058086896
+            0.5621973738334258,
+            0.24057863161493132,
+            0.19722399455164277
           ],
           "Rynek": [
             0.5206481,
@@ -21995,9 +21998,9 @@
             0.2071274
           ],
           "Forma": [
-            0.6488736,
-            0.2148448,
-            0.1362816
+            0.6488712,
+            0.2148475,
+            0.1362813
           ]
         }
       },
@@ -22009,9 +22012,9 @@
         "n": 4
       },
       "shadow094": [
-        0.6273071547393653,
-        0.23603186967637096,
-        0.1366609755842638
+        0.6273307795170314,
+        0.23600309816135387,
+        0.13666612232161476
       ],
       "explanation": {
         "support": [
@@ -22027,190 +22030,6 @@
       }
     },
     {
-      "name": "Birmingham City – Portsmouth",
-      "league": "en.2",
-      "ctx": {
-        "home": "Birmingham City",
-        "away": "Portsmouth",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Birmingham City – Portsmouth",
-        "eventId": "401879665",
-        "observed": "2027-01-01T18:00:27+01:00",
-        "stats": {
-          "shots": [
-            30.0,
-            6.0
-          ],
-          "target": [
-            6.0,
-            3.0
-          ],
-          "possession": [
-            49.4,
-            50.6
-          ],
-          "corners": [
-            7.0,
-            2.0
-          ],
-          "fouls": [
-            12.0,
-            14.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          1
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "James Beadle",
-            "Christoph Klarer",
-            "Phil Neumann",
-            "Lee Buchanan",
-            "Taylor Gardner-Hickman",
-            "Jay Stansfield",
-            "Jhon Solís",
-            "Tomoki Iwata",
-            "August Priske",
-            "Liam Millar",
-            "Patrick Roberts"
-          ],
-          "away": [
-            "Ben Killip",
-            "Zak Swanson",
-            "Regan Poole",
-            "Odin Bailey",
-            "Terry Devlin",
-            "Abu Kamara",
-            "Marlon Pack",
-            "Rocco Robert Shein",
-            "Eoin Kenny",
-            "Tyrese Shade",
-            "Ryan Kavuma-Mcqueen"
-          ]
-        },
-        "weather": {
-          "city": "Birmingham",
-          "temp": 2.4,
-          "wind": 16.6,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Birmingham City",
-      "away": "Portsmouth",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 7,
-                "gf": 9,
-                "ga": 9
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 16,
-                "ga": 17
-              },
-              {
-                "n": 20,
-                "points": 33,
-                "gf": 37,
-                "ga": 26
-              },
-              {
-                "n": 24,
-                "points": 39,
-                "gf": 42,
-                "ga": 30
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 15,
-              "gf": 24,
-              "ga": 18
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.32,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 4,
-                "gf": 7,
-                "ga": 10
-              },
-              {
-                "n": 10,
-                "points": 8,
-                "gf": 10,
-                "ga": 16
-              },
-              {
-                "n": 20,
-                "points": 27,
-                "gf": 24,
-                "ga": 24
-              },
-              {
-                "n": 24,
-                "points": 30,
-                "gf": 29,
-                "ga": 32
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 10,
-              "gf": 6,
-              "ga": 9
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.47,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          1,
-          0,
-          0
-        ]
-      },
-      "threshold": 0.55,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "kurs",
-          "presja",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": []
-      }
-    },
-    {
       "name": "Burnley – Sheffield United",
       "league": "en.2",
       "ctx": {
@@ -22222,11 +22041,11 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.0,
-            3.35,
-            2.4
+            3.05,
+            3.4,
+            2.35
           ],
-          "at": "2027-01-01T18:00:28.613817+01:00"
+          "at": "2027-01-01T18:25:33.953819+01:00"
         },
         "shape": {
           "home": "4-3-3",
@@ -22262,8 +22081,8 @@
         },
         "weather": {
           "city": "Burnley",
-          "temp": 1.8,
-          "wind": 6.5,
+          "temp": 1.7,
+          "wind": 7.2,
           "rain": 0.0
         }
       },
@@ -22417,9 +22236,9 @@
           0.3849293478554648
         ],
         "ensemble": [
-          0.34967417504335857,
-          0.25894771007261186,
-          0.3913781148840295
+          0.34967737316513864,
+          0.25895413603417766,
+          0.3913684908006837
         ],
         "blendVersion": "1.0",
         "blendActive": true,
@@ -22429,9 +22248,9 @@
         ]
       },
       "p": [
-        0.3580987,
-        0.2545844,
-        0.387317
+        0.3579889,
+        0.2545904,
+        0.3874207
       ],
       "evidence": {
         "support": [
@@ -22443,11 +22262,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          3.0,
-          3.35,
-          2.4
+          3.05,
+          3.4,
+          2.35
         ],
-        "quoted": "2027-01-01T18:00:28.613817+01:00",
+        "quoted": "2027-01-01T18:25:33.953819+01:00",
         "players": [
           {
             "team": "Burnley",
@@ -22468,13 +22287,13 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.07044,
+        "edge": -0.08956,
         "reason": "Prognoza poniżej 40%",
         "side": 2,
         "p": [
-          0.3580987,
-          0.2545844,
-          0.387317
+          0.3579889,
+          0.2545904,
+          0.3874207
         ],
         "models": {
           "Poisson": [
@@ -22498,29 +22317,29 @@
             0.3849293478554648
           ],
           "Ensemble": [
-            0.34967417504335857,
-            0.25894771007261186,
-            0.3913781148840295
+            0.34967737316513864,
+            0.25895413603417766,
+            0.3913684908006837
           ],
           "Rynek": [
-            0.3179122,
-            0.2846975,
-            0.3973903
+            0.3129958,
+            0.2807756,
+            0.4062286
           ],
           "Forma": [
-            0.3133278,
-            0.2568711,
-            0.429801
+            0.3133311,
+            0.2568778,
+            0.429791
           ],
           "Rotacja": [
-            0.3588173,
-            0.2591579,
-            0.3820248
+            0.3588204,
+            0.2591643,
+            0.3820153
           ],
           "Ustawienie": [
-            0.3643366,
-            0.2592266,
-            0.3764369
+            0.3643397,
+            0.2592329,
+            0.3764274
           ]
         }
       },
@@ -22529,9 +22348,9 @@
         "n": 4
       },
       "shadow094": [
-        0.3277854953710406,
-        0.2581931531934894,
-        0.41402135143547
+        0.3277583935628578,
+        0.25813284171327655,
+        0.4141087647238657
       ],
       "explanation": {
         "support": [
@@ -22542,383 +22361,38 @@
           "Dwa zbliżone typy"
         ]
       }
-    },
-    {
-      "name": "Blackpool – Doncaster Rovers",
-      "league": "en.3",
-      "ctx": {
-        "home": "Blackpool",
-        "away": "Doncaster Rovers",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Blackpool – Doncaster Rovers",
-        "eventId": "401880023",
-        "observed": "2027-01-01T18:00:27+01:00",
-        "stats": {
-          "shots": [
-            15.0,
-            13.0
-          ],
-          "target": [
-            5.0,
-            6.0
-          ],
-          "possession": [
-            47.1,
-            52.9
-          ],
-          "corners": [
-            8.0,
-            6.0
-          ],
-          "fouls": [
-            11.0,
-            12.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          2
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-1-3-2",
-          "away": "3-4-2-1"
-        },
-        "lineups": {
-          "home": [
-            "Bailey Peacock-Farrell",
-            "Oluchukwu Nwankwo",
-            "Andy Lyons",
-            "Jordan Brown",
-            "Zachary Ashworth",
-            "Jordan Williams",
-            "Karoy Anderson",
-            "Ilmari Niskanen",
-            "Josh Bowler",
-            "Jerry Yates",
-            "Tom Bloxham"
-          ],
-          "away": [
-            "Tommy Simkin",
-            "Neill Byrne",
-            "Jay Mcgrath",
-            "Sean Grehan",
-            "Robbie Gotts",
-            "Owen Bailey",
-            "Jack Senior",
-            "Jamie Sterry",
-            "James Collins",
-            "Leon Ayinde",
-            "Tommi O'Reilly"
-          ]
-        },
-        "trend": {
-          "since": 86,
-          "delta": {
-            "shots": [
-              1.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
-        }
-      },
-      "prices": {},
-      "home": "Blackpool",
-      "away": "Doncaster Rovers",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 1,
-                "gf": 2,
-                "ga": 10
-              },
-              {
-                "n": 10,
-                "points": 4,
-                "gf": 5,
-                "ga": 15
-              },
-              {
-                "n": 20,
-                "points": 14,
-                "gf": 20,
-                "ga": 34
-              },
-              {
-                "n": 21,
-                "points": 15,
-                "gf": 21,
-                "ga": 35
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 8,
-              "gf": 13,
-              "ga": 19
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.47,
-            "clean": 1
-          },
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "threshold": 0.55,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "kurs",
-          "pogoda",
-          "presja",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Bromley – Stevenage",
-      "league": "en.3",
-      "ctx": {
-        "home": "Bromley",
-        "away": "Stevenage",
-        "start": "16:00",
-        "state": "in",
-        "teams": "Bromley – Stevenage",
-        "eventId": "401880022",
-        "observed": "2027-01-01T18:00:28+01:00",
-        "stats": {
-          "shots": [
-            15.0,
-            8.0
-          ],
-          "target": [
-            5.0,
-            3.0
-          ],
-          "possession": [
-            57.8,
-            42.2
-          ],
-          "corners": [
-            5.0,
-            4.0
-          ],
-          "fouls": [
-            13.0,
-            19.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          1,
-          2
-        ],
-        "minute": 90,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-1-4-1",
-          "away": "3-4-2-1"
-        },
-        "lineups": {
-          "home": [
-            "Shamal George",
-            "Deon Woodman",
-            "Omar Sowunmi",
-            "George Saville",
-            "Chanse Headman",
-            "Markus Ifill",
-            "Mitchell Pinnock",
-            "Jj Mckiernan",
-            "Ethon Archer",
-            "Mickel Miller",
-            "Michael Cheek"
-          ],
-          "away": [
-            "Tommy Setford",
-            "Carl Piergianni",
-            "Lewis Freestone",
-            "Kaelan Casey",
-            "Daniel Phillips",
-            "Matthew Smith",
-            "Saxon Earley",
-            "Jasper Pattenden",
-            "Josh Magennis",
-            "Michael Mellon",
-            "Ben Broggio"
-          ]
-        },
-        "weather": {
-          "city": "Bromley",
-          "temp": 2.5,
-          "wind": 18.7,
-          "rain": 0.0
-        }
-      },
-      "prices": {},
-      "home": "Bromley",
-      "away": "Stevenage",
-      "action": "skip",
-      "reason": "LIVE poza zakresem minut",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 5,
-                "ga": 10
-              },
-              {
-                "n": 10,
-                "points": 9,
-                "gf": 10,
-                "ga": 21
-              },
-              {
-                "n": 20,
-                "points": 15,
-                "gf": 19,
-                "ga": 47
-              },
-              {
-                "n": 21,
-                "points": 18,
-                "gf": 20,
-                "ga": 47
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 9,
-              "gf": 7,
-              "ga": 20
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.45,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 1,
-                "gf": 1,
-                "ga": 10
-              },
-              {
-                "n": 10,
-                "points": 7,
-                "gf": 4,
-                "ga": 13
-              },
-              {
-                "n": 20,
-                "points": 22,
-                "gf": 19,
-                "ga": 23
-              },
-              {
-                "n": 20,
-                "points": 22,
-                "gf": 19,
-                "ga": 23
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 9,
-              "gf": 9,
-              "ga": 13
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.51,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "threshold": 0.55,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "kurs",
-          "presja",
-          "dynamika"
-        ],
-        "n": 6
-      },
-      "explanation": {
-        "support": [],
-        "risks": []
-      }
     }
   ],
   "leagues": [
     "it.1",
+    "nl.1",
     "es.1",
-    "de.2",
     "fr.1",
     "de.1",
     "pt.1",
-    "es.2",
     "fr.2",
-    "it.2",
-    "be.1",
-    "tr.1",
+    "de.2",
+    "es.2",
     "sc.1",
-    "nl.1",
-    "sc.3",
-    "gr.1",
-    "sc.4",
-    "at.1",
-    "ch.1",
+    "be.1",
+    "it.2",
+    "tr.1",
     "sc.2",
+    "gr.1",
+    "sc.3",
+    "at.1",
+    "sc.4",
+    "ch.1",
     "dk.1",
     "us.1",
     "br.1",
-    "ar.1",
     "mx.1",
+    "ar.1",
     "en.1",
-    "en.4",
     "en.2",
-    "en.5",
-    "en.3"
+    "en.3",
+    "en.4",
+    "en.5"
   ],
   "cap": 10000,
   "minimum": 10000,
@@ -22930,57 +22404,57 @@
       "free": 907180
     },
     "samples": 261,
-    "finished": 254,
+    "finished": 258,
     "trials": 72,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 123,
-          "brier": 0.63085,
+          "n": 125,
+          "brier": 0.62966,
           "gain": 0.0,
           "weight": 1,
           "why": "Model bazowy"
         },
         "elo": {
-          "n": 123,
-          "brier": 0.6343,
-          "gain": -0.00345,
+          "n": 125,
+          "brier": 0.63276,
+          "gain": -0.0031,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "dc": {
-          "n": 123,
-          "brier": 0.62893,
-          "gain": 0.00192,
+          "n": 125,
+          "brier": 0.62803,
+          "gain": 0.00163,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "calibrated": {
-          "n": 123,
-          "brier": 0.63181,
-          "gain": -0.00095,
+          "n": 125,
+          "brier": 0.6306,
+          "gain": -0.00094,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Ensemble": {
-          "n": 123,
-          "brier": 0.62878,
-          "gain": 0.00207,
+          "n": 125,
+          "brier": 0.62744,
+          "gain": 0.00222,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Rynek": {
-          "n": 123,
-          "brier": 0.57985,
-          "gain": 0.05101,
+          "n": 125,
+          "brier": 0.57727,
+          "gain": 0.05239,
           "weight": 0,
           "why": "Punkt odniesienia"
         },
         "Forma": {
-          "n": 123,
-          "brier": 0.61888,
-          "gain": 0.01197,
-          "weight": 0.0562,
+          "n": 125,
+          "brier": 0.61805,
+          "gain": 0.01162,
+          "weight": 0.0588,
           "why": "Poprawa w obu okresach"
         },
         "Ustawienie": {
@@ -22993,37 +22467,37 @@
       },
       "in": {
         "Poisson": {
-          "n": 131,
-          "brier": 0.54084,
+          "n": 133,
+          "brier": 0.54188,
           "gain": 0.0,
           "weight": 1,
           "why": "Model bazowy"
         },
         "Forma": {
-          "n": 131,
-          "brier": 0.53085,
-          "gain": 0.00999,
+          "n": 133,
+          "brier": 0.53187,
+          "gain": 0.01001,
           "weight": 0,
           "why": "Brak poprawy na ostatnich 30 wynikach"
         },
         "Ustawienie": {
-          "n": 131,
-          "brier": 0.54081,
+          "n": 133,
+          "brier": 0.54185,
           "gain": 3e-05,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Presja": {
-          "n": 131,
-          "brier": 0.5359,
-          "gain": 0.00494,
+          "n": 133,
+          "brier": 0.53688,
+          "gain": 0.005,
           "weight": 0,
           "why": "Brak poprawy na ostatnich 30 wynikach"
         },
         "Rotacja": {
-          "n": 53,
-          "brier": 0.46795,
-          "gain": -0.0023,
+          "n": 55,
+          "brier": 0.47488,
+          "gain": -0.00398,
           "weight": 0,
           "why": "Mniej niż 100 wyników"
         }
@@ -23889,15 +23363,15 @@
       },
       "E": {
         "name": "Różnica kursowa",
-        "value": 982000,
-        "held": 20000,
+        "value": 972000,
+        "held": 10000,
         "free": 962000,
-        "n": 20,
-        "open": 2,
+        "n": 21,
+        "open": 1,
         "won": 6,
-        "staked": 200000,
+        "staked": 210000,
         "drawdown": 0.08893093661305584,
-        "brier": 0.6607703841450735,
+        "brier": 0.6629530772479391,
         "errors": [
           {
             "name": "Derby County – Blackburn Rovers",
@@ -23914,6 +23388,25 @@
               "składy"
             ],
             "alternatives": []
+          },
+          {
+            "name": "Bromley – Stevenage",
+            "at": "2027-01-01T00:01:17+01:00",
+            "closed": "2027-01-01",
+            "phase": "pre",
+            "result": "1:2",
+            "side": 0,
+            "book": "ESPN · DraftKings",
+            "cost": 10000,
+            "confidence": 0.4070238,
+            "brier": 0.7066,
+            "missing": [
+              "składy",
+              "pogoda"
+            ],
+            "alternatives": [
+              "Rynek"
+            ]
           },
           {
             "name": "Manchester United – Sunderland",
@@ -23976,33 +23469,9 @@
               "pogoda"
             ],
             "alternatives": []
-          },
-          {
-            "name": "Estoril – Alverca",
-            "at": "2026-12-30T00:09:49+01:00",
-            "closed": "2026-12-30",
-            "phase": "pre",
-            "result": "1:1",
-            "side": 2,
-            "book": "ESPN · DraftKings",
-            "cost": 10000,
-            "confidence": 0.4407018,
-            "brier": 0.8201,
-            "missing": [
-              "składy",
-              "pogoda"
-            ],
-            "alternatives": []
           }
         ],
         "openBets": [
-          {
-            "name": "Bromley – Stevenage",
-            "side": 0,
-            "stake": 10000,
-            "od": 3.05,
-            "book": "ESPN · DraftKings"
-          },
           {
             "name": "Burnley – Sheffield United",
             "side": 0,
@@ -24071,13 +23540,9 @@
       }
     },
     "quality": {
-      "total": 5,
+      "total": 2,
       "składy": 1,
-      "pogoda": 2,
-      "prognoza": 3,
-      "kurs": 3,
-      "presja": 3,
-      "dynamika": 3
+      "pogoda": 1
     },
     "history": [
       {
@@ -24601,63 +24066,63 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 123,
-      "misses": 63,
+      "n": 125,
+      "misses": 64,
       "confidentMisses": 0,
-      "brier": 0.63085
+      "brier": 0.62966
     },
     "live": {
-      "n": 123,
-      "misses": 48,
+      "n": 125,
+      "misses": 49,
       "confidentMisses": 2,
-      "brier": 0.53444
+      "brier": 0.53564
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 123,
-        "base": 0.630853,
-        "candidate": 0.625028
+        "n": 125,
+        "base": 0.629663,
+        "candidate": 0.623473
       },
       "in": {
-        "n": 18,
-        "base": 0.408602,
-        "candidate": 0.417738
+        "n": 20,
+        "base": 0.428659,
+        "candidate": 0.440624
       }
     }
   },
   "memory": {
-    "decisions": 2785,
+    "decisions": 2787,
     "live": 260,
-    "skipped": 2785,
+    "skipped": 2787,
     "day": "2027-01-01"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 123,
-        "miss": 63,
-        "confidence": 0.45525617800841095
+        "n": 125,
+        "miss": 64,
+        "confidence": 0.4550850810893651
       },
       "live": {
-        "n": 123,
-        "miss": 48,
-        "confidence": 0.5202558715447155
+        "n": 125,
+        "miss": 49,
+        "confidence": 0.5213338960000001
       },
       "skipped": {
-        "n": 52,
-        "miss": 28,
-        "confidence": 0.4444184801489138
+        "n": 54,
+        "miss": 29,
+        "confidence": 0.4444238186829556
       },
       "early": {
-        "n": 120,
-        "miss": 48,
-        "confidence": 0.5201452716666667
+        "n": 122,
+        "miss": 49,
+        "confidence": 0.521251618032787
       },
       "leading": {
-        "n": 42,
-        "miss": 9,
-        "confidence": 0.7080418642857143
+        "n": 44,
+        "miss": 10,
+        "confidence": 0.702568706818182
       },
       "ticket": {
         "n": 71,
@@ -24675,9 +24140,9 @@
         "confidence": 0.5246798666666667
       }
     },
-    "pairs": 123,
-    "better": 69,
-    "worse": 54,
+    "pairs": 125,
+    "better": 70,
+    "worse": 55,
     "conflicts": 0,
     "details": [
       {
@@ -24755,6 +24220,26 @@
           "prob": 0.3664849,
           "error": 0.604607,
           "minute": 19
+        },
+        "pick": null,
+        "notes": [],
+        "reason": "LIVE poza zakresem minut"
+      },
+      {
+        "date": "2027-01-01",
+        "home": "Bromley",
+        "away": "Stevenage",
+        "actual": 2,
+        "pre": {
+          "side": 0,
+          "prob": 0.40501008883413486,
+          "error": 0.690255
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.6218655,
+          "error": 0.218356,
+          "minute": 20
         },
         "pick": null,
         "notes": [],
@@ -24983,6 +24468,26 @@
           "prob": 0.778577,
           "error": 0.078164,
           "minute": 20
+        },
+        "pick": null,
+        "notes": [],
+        "reason": "LIVE poza zakresem minut"
+      },
+      {
+        "date": "2027-01-01",
+        "home": "Birmingham City",
+        "away": "Portsmouth",
+        "actual": 0,
+        "pre": {
+          "side": 0,
+          "prob": 0.48411515230195296,
+          "error": 0.399306
+        },
+        "live": {
+          "side": 2,
+          "prob": 0.5533993,
+          "error": 0.999986,
+          "minute": 19
         },
         "pick": null,
         "notes": [],
@@ -25624,48 +25129,6 @@
           "Forma z 5 meczów · różnica pkt/mecz -0.60"
         ],
         "reason": "Kupon demo"
-      },
-      {
-        "date": "2026-12-29",
-        "home": "Norwich City",
-        "away": "Charlton Athletic",
-        "actual": 0,
-        "pre": {
-          "side": 0,
-          "prob": 0.5558831382297494,
-          "error": 0.296023
-        },
-        "live": {
-          "side": 0,
-          "prob": 0.4487809,
-          "error": 0.459578,
-          "minute": 30
-        },
-        "pick": null,
-        "notes": [],
-        "reason": "LIVE poza zakresem minut"
-      },
-      {
-        "date": "2026-12-29",
-        "home": "Millwall",
-        "away": "Portsmouth",
-        "actual": 0,
-        "pre": {
-          "side": 0,
-          "prob": 0.3865027008304287,
-          "error": 0.565215
-        },
-        "live": {
-          "side": 1,
-          "prob": 0.3577135,
-          "error": 0.66538,
-          "minute": 30
-        },
-        "pick": null,
-        "notes": [
-          "Różnica względem progu +27.0 p.p."
-        ],
-        "reason": "Brak kursu i potwierdzenia LIVE"
       }
     ]
   },
@@ -25738,8 +25201,8 @@
         "net": 0,
         "turnover": 0,
         "returned": 0,
-        "forecasts": 15,
-        "hits": 10,
+        "forecasts": 17,
+        "hits": 11,
         "equity": 917180
       },
       "2026-12-30": {
@@ -28020,7 +27483,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T18:00:32+01:00",
+    "updated": "2027-01-01T18:25:36+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -34673,10 +34136,10 @@
         "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          5.98,
-          1.14493
+          5.1,
+          1.18382
         ],
-        "quoted": "2027-01-01T18:00:32+01:00",
+        "quoted": "2027-01-01T18:25:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34792,7 +34255,7 @@
           1.3861,
           3.12
         ],
-        "quoted": "2027-01-01T18:00:32+01:00",
+        "quoted": "2027-01-01T18:25:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34900,7 +34363,7 @@
           1.24691,
           4.19
         ],
-        "quoted": "2027-01-01T18:00:32+01:00",
+        "quoted": "2027-01-01T18:25:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -35004,7 +34467,7 @@
           6.03,
           1.14286
         ],
-        "quoted": "2027-01-01T18:00:32+01:00",
+        "quoted": "2027-01-01T18:25:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -35120,7 +34583,7 @@
           1.13333,
           6.31
         ],
-        "quoted": "2027-01-01T18:00:32+01:00",
+        "quoted": "2027-01-01T18:25:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -35233,10 +34696,10 @@
         "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          3.78,
-          1.28736
+          3.93,
+          1.271
         ],
-        "quoted": "2027-01-01T18:00:32+01:00",
+        "quoted": "2027-01-01T18:25:36+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -35256,10 +34719,10 @@
     "held": 360000,
     "free": 572451,
     "closed": 193,
-    "updated": "2027-01-01T18:00:52+01:00"
+    "updated": "2027-01-01T18:25:56+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T18:00:51.502824+01:00",
+    "updated": "2027-01-01T18:25:55.633354+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -43017,7 +42480,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0wOS0yNVQwODowMDowMC4wMDAwMDBaIiwiaWQiOiJkMzMyOWNkZC0xOWEwLTRiYjMtYjc5Yy0xNmI5OTgxYjk3MzQiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0wOS0yNFQwMTowNTowMC4wMDAwMDBaIiwiaWQiOiI4YTVkMWJmYy1kOTBlLTQyYzUtOTdkOS1mMzRjMzg5YzZkZDMiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -43042,7 +42505,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T18:00:51+01:00",
+    "updated": "2027-01-01T18:25:55+01:00",
     "errors": [],
     "bets": [
       {
@@ -45694,7 +45157,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.51428,
           0.48572
@@ -45745,7 +45208,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.54334,
           0.45666
@@ -45796,7 +45259,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.51606,
           0.48394
@@ -45847,7 +45310,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.60995,
           0.39005
@@ -45898,7 +45361,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.54144,
           0.45856
@@ -45949,7 +45412,7 @@
           0.38355
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.60631,
           0.39369
@@ -46000,7 +45463,7 @@
           0.60299
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.42629,
           0.57371
@@ -46051,7 +45514,7 @@
           0.61887
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.3928,
           0.6072
@@ -46102,7 +45565,7 @@
           0.38722
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.61893,
           0.38107
@@ -46131,8 +45594,8 @@
         ],
         "book": "Draft Kings",
         "odds": [
-          1.30769,
-          3.6
+          1.32787,
+          3.45
         ],
         "n": [
           10,
@@ -46153,7 +45616,7 @@
           0.36572
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.63634,
           0.36366
@@ -46204,7 +45667,7 @@
           0.39025
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.5905,
           0.4095
@@ -46255,7 +45718,7 @@
           0.49249
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.50934,
           0.49066
@@ -46306,7 +45769,7 @@
           0.41395
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.64217,
           0.35783
@@ -46357,7 +45820,7 @@
           0.29486
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.73325,
           0.26675
@@ -46408,7 +45871,7 @@
           0.43147
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.57864,
           0.42136
@@ -46459,7 +45922,7 @@
           0.4272
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.54545,
           0.45455
@@ -46510,7 +45973,7 @@
           0.31059
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.67232,
           0.32768
@@ -46561,7 +46024,7 @@
           0.53829
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.45899,
           0.54101
@@ -46612,7 +46075,7 @@
           0.54134
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:00:51+01:00",
+        "quoted": "2027-01-01T18:25:55+01:00",
         "first": [
           0.44692,
           0.55308
@@ -48230,7 +47693,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T18:00:52+01:00",
+    "updated": "2027-01-01T18:25:56+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -58898,7 +58361,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T18:00:52+01:00",
+    "updated": "2027-01-01T18:25:56+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -59657,16 +59120,16 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T18:00:52.720752+01:00",
+    "updated": "2027-01-01T18:25:56.953717+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
-        "n": 123,
+        "n": 125,
         "current": {
-          "brier": 0.630706,
-          "n": 31,
-          "units": -3.65,
-          "roi": -11.77
+          "brier": 0.629526,
+          "n": 32,
+          "units": -4.65,
+          "roi": -14.53
         },
         "trained": 102,
         "alternatives": {
@@ -59693,9 +59156,9 @@
       },
       "football/in": {
         "power": 1.0,
-        "n": 131,
+        "n": 133,
         "current": {
-          "brier": 0.54085,
+          "brier": 0.541878,
           "n": 0,
           "units": 0,
           "roi": null
@@ -59802,19 +59265,19 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T18:00:30+01:00",
+        "updated": "2027-01-01T18:25:35+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
-        "total": 5,
+        "total": 2,
         "missing": 0,
-        "noOdds": 3,
+        "noOdds": 0,
         "stale": 0,
         "late": 1,
-        "partial": 3
+        "partial": 0
       },
       "nba": {
-        "updated": "2027-01-01T18:00:32+01:00",
+        "updated": "2027-01-01T18:25:36+01:00",
         "errors": [],
         "total": 6,
         "missing": 0,
@@ -59824,7 +59287,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T18:00:51.502824+01:00",
+        "updated": "2027-01-01T18:25:55.633354+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -59855,7 +59318,7 @@
         "partial": 8
       },
       "nhl": {
-        "updated": "2027-01-01T18:00:51+01:00",
+        "updated": "2027-01-01T18:25:55+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -59865,7 +59328,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T18:00:52+01:00",
+        "updated": "2027-01-01T18:25:56+01:00",
         "errors": [],
         "total": 292,
         "missing": 221,
@@ -59875,7 +59338,7 @@
         "partial": 221
       },
       "dota": {
-        "updated": "2027-01-01T18:00:52+01:00",
+        "updated": "2027-01-01T18:25:56+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -60608,18 +60071,18 @@
         "min": 1.14286,
         "max": 1.16393,
         "changes": 2,
-        "at": "2027-01-01T18:00:32+01:00"
+        "at": "2027-01-01T18:25:36+01:00"
       },
       {
         "s": "nba",
         "name": "Utah Jazz – Boston Celtics",
         "first": 1.35088,
         "book": "Draft Kings",
-        "last": 1.28736,
-        "min": 1.28736,
+        "last": 1.271,
+        "min": 1.271,
         "max": 1.35088,
-        "changes": 4,
-        "at": "2027-01-01T18:00:32+01:00"
+        "changes": 5,
+        "at": "2027-01-01T18:25:36+01:00"
       },
       {
         "s": "cs2",
@@ -63277,6 +62740,29 @@
           }
         },
         "reason": "Przeliczenie po rozliczeniach"
+      },
+      {
+        "at": "2027-01-01T18:25:56.970572+01:00",
+        "value": {
+          "pre": {
+            "Poisson": 1,
+            "elo": 0,
+            "dc": 0,
+            "calibrated": 0,
+            "Ensemble": 0,
+            "Rynek": 0,
+            "Forma": 0.0588,
+            "Ustawienie": 0
+          },
+          "in": {
+            "Poisson": 1,
+            "Forma": 0,
+            "Ustawienie": 0,
+            "Presja": 0,
+            "Rotacja": 0
+          }
+        },
+        "reason": "Przeliczenie po rozliczeniach"
       }
     ],
     "reasons": {
@@ -63962,10 +63448,10 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T18:00:52.744236+01:00",
-    "scans": 128,
+    "lastScan": "2027-01-01T18:25:56.973938+01:00",
+    "scans": 129,
     "maxGap": 60.27,
-    "gaps": 31,
+    "gaps": 32,
     "rows": [
       {
         "id": "nba:401910226",
@@ -64520,7 +64006,10 @@
         "group": "football/pre/en.2",
         "sport": "football",
         "learned": 0,
-        "edge": -0.243411
+        "edge": -0.243411,
+        "settled": "2027-01-01T18:25:56.973938+01:00",
+        "outcome": "W",
+        "result": "2:1"
       },
       {
         "id": "football:('2027-01-01', 'en.2', 'Bristol City', 'West Ham United')",
@@ -64836,7 +64325,10 @@
         "group": "football/pre/en.3",
         "sport": "football",
         "learned": 0,
-        "edge": 0.09738
+        "edge": 0.09738,
+        "settled": "2027-01-01T18:25:56.973938+01:00",
+        "outcome": "L",
+        "result": "1:2"
       },
       {
         "id": "football:('2027-01-01', 'en.4', 'Newport County', 'Barnet')",
@@ -65751,7 +65243,10 @@
         ],
         "stake": 10000,
         "at": "2027-01-01T00:01:30.428691+01:00",
-        "rule": "A"
+        "rule": "A",
+        "ret": 15576,
+        "void": false,
+        "settled": "2027-01-01T18:25:56.973938+01:00"
       },
       {
         "k": "A",
@@ -65856,7 +65351,10 @@
         ],
         "stake": 10000,
         "at": "2027-01-01T00:01:30.428691+01:00",
-        "rule": "A"
+        "rule": "A",
+        "ret": 0,
+        "void": false,
+        "settled": "2027-01-01T18:25:56.973938+01:00"
       },
       {
         "k": "E",
@@ -65865,7 +65363,10 @@
         ],
         "stake": 10000,
         "at": "2027-01-01T00:01:30.428691+01:00",
-        "rule": "E"
+        "rule": "E",
+        "ret": 0,
+        "void": false,
+        "settled": "2027-01-01T18:25:56.973938+01:00"
       },
       {
         "k": "J",
@@ -65874,7 +65375,10 @@
         ],
         "stake": 10000,
         "at": "2027-01-01T00:01:30.428691+01:00",
-        "rule": "E"
+        "rule": "E",
+        "ret": 0,
+        "void": false,
+        "settled": "2027-01-01T18:25:56.973938+01:00"
       },
       {
         "k": "H",
@@ -65883,7 +65387,10 @@
         ],
         "stake": 10000,
         "at": "2027-01-01T00:01:30.428691+01:00",
-        "rule": "H"
+        "rule": "H",
+        "ret": 0,
+        "void": false,
+        "settled": "2027-01-01T18:25:56.973938+01:00"
       },
       {
         "k": "A",
@@ -66160,8 +65667,8 @@
     "auto": "E",
     "missed": 0,
     "lossNotes": {
-      "Forma rywali i odpoczynek": 3,
-      "Zmiana względem pierwszego kursu +0.0%": 3,
+      "Forma rywali i odpoczynek": 4,
+      "Zmiana względem pierwszego kursu +0.0%": 4,
       "Czas od ostatniego meczu": 2,
       "Zgłoszone absencje": 2,
       "Bezpośrednie mecze · 1": 2,
@@ -66173,18 +65680,18 @@
     "closed": false,
     "accounts": {
       "A": {
-        "balance": 1029604,
-        "free": 839604,
-        "held": 190000,
-        "net": 29604,
+        "balance": 1025180,
+        "free": 855180,
+        "held": 170000,
+        "net": 25180,
         "count": 43,
-        "turnover": 240000,
-        "wins": 18,
-        "losses": 6,
-        "open": 19,
+        "turnover": 260000,
+        "wins": 19,
+        "losses": 7,
+        "open": 17,
         "void": 0,
-        "roi": 12.34,
-        "drawdown": 2.13,
+        "roi": 9.68,
+        "drawdown": 2.55,
         "curve": [
           1000000,
           990000,
@@ -66210,14 +65717,16 @@
           1042004,
           1032004,
           1039604,
-          1029604
+          1029604,
+          1035180,
+          1025180
         ],
         "days": {
           "2026-12-31": -7285,
-          "2027-01-01": 36889
+          "2027-01-01": 32465
         },
         "weeks": {
-          "2026-W53": 29604
+          "2026-W53": 25180
         }
       },
       "B": {
@@ -66284,30 +65793,31 @@
         "weeks": {}
       },
       "E": {
-        "balance": 1004199,
+        "balance": 994199,
         "free": 974199,
-        "held": 30000,
-        "net": 4199,
+        "held": 20000,
+        "net": -5801,
         "count": 6,
-        "turnover": 30000,
+        "turnover": 40000,
         "wins": 2,
-        "losses": 1,
-        "open": 3,
+        "losses": 2,
+        "open": 2,
         "void": 0,
-        "roi": 14.0,
+        "roi": -14.5,
         "drawdown": 1.0,
         "curve": [
           1000000,
           990000,
           995367,
-          1004199
+          1004199,
+          994199
         ],
         "days": {
           "2026-12-31": -10000,
-          "2027-01-01": 14199
+          "2027-01-01": 4199
         },
         "weeks": {
-          "2026-W53": 4199
+          "2026-W53": -5801
         }
       },
       "F": {
@@ -66356,30 +65866,31 @@
         "weeks": {}
       },
       "H": {
-        "balance": 1004199,
+        "balance": 994199,
         "free": 974199,
-        "held": 30000,
-        "net": 4199,
+        "held": 20000,
+        "net": -5801,
         "count": 6,
-        "turnover": 30000,
+        "turnover": 40000,
         "wins": 2,
-        "losses": 1,
-        "open": 3,
+        "losses": 2,
+        "open": 2,
         "void": 0,
-        "roi": 14.0,
+        "roi": -14.5,
         "drawdown": 1.0,
         "curve": [
           1000000,
           990000,
           995367,
-          1004199
+          1004199,
+          994199
         ],
         "days": {
           "2026-12-31": -10000,
-          "2027-01-01": 14199
+          "2027-01-01": 4199
         },
         "weeks": {
-          "2026-W53": 4199
+          "2026-W53": -5801
         }
       },
       "I": {
@@ -66408,40 +65919,41 @@
         }
       },
       "J": {
-        "balance": 1004199,
+        "balance": 994199,
         "free": 974199,
-        "held": 30000,
-        "net": 4199,
+        "held": 20000,
+        "net": -5801,
         "count": 6,
-        "turnover": 30000,
+        "turnover": 40000,
         "wins": 2,
-        "losses": 1,
-        "open": 3,
+        "losses": 2,
+        "open": 2,
         "void": 0,
-        "roi": 14.0,
+        "roi": -14.5,
         "drawdown": 1.0,
         "curve": [
           1000000,
           990000,
           995367,
-          1004199
+          1004199,
+          994199
         ],
         "days": {
           "2026-12-31": -10000,
-          "2027-01-01": 14199
+          "2027-01-01": 4199
         },
         "weeks": {
-          "2026-W53": 4199
+          "2026-W53": -5801
         }
       }
     },
     "issues": [],
     "audit": {
-      "n": 24,
-      "base": 0.231202,
-      "candidate": 0.236566,
-      "used": 0.23384,
-      "bias": -0.2178
+      "n": 26,
+      "base": 0.230222,
+      "candidate": 0.23477,
+      "used": 0.232454,
+      "bias": -0.2051
     },
     "books": {
       "DraftKings": 19,
@@ -66482,18 +65994,18 @@
         "bias": null
       },
       "football/pre/en.2": {
-        "n": 8,
-        "base": 0.275803,
-        "candidate": 0.288681,
-        "used": 0.282159,
-        "bias": -0.298
+        "n": 9,
+        "base": 0.275297,
+        "candidate": 0.285246,
+        "used": 0.280193,
+        "bias": -0.3221
       },
       "football/pre/en.3": {
-        "n": 0,
-        "base": null,
-        "candidate": null,
-        "used": null,
-        "bias": null
+        "n": 1,
+        "base": 0.165668,
+        "candidate": 0.168671,
+        "used": 0.167166,
+        "bias": 0.4089
       },
       "football/pre/en.4": {
         "n": 3,
