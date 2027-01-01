@@ -21696,306 +21696,14 @@
       }
     }
   ],
-  "updated": "2027-01-01T06:35:30+01:00",
+  "updated": "2027-01-01T07:15:05+01:00",
   "paused": false,
   "reasons": {
-    "Strategia wstrzymana po 20 próbach": 14,
     "Prognoza poniżej 40%": 5,
+    "Strategia wstrzymana po 20 próbach": 14,
     "Mniej niż 8 meczów historii": 13
   },
   "events": [
-    {
-      "name": "Leeds United – Everton",
-      "league": "en.1",
-      "ctx": {
-        "home": "Leeds United",
-        "away": "Everton",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Leeds United – Everton",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.83,
-            3.55,
-            4.6
-          ],
-          "at": "2027-01-01T06:35:27.828290+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Leeds United",
-      "away": "Everton",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 10,
-                "ga": 3
-              },
-              {
-                "n": 10,
-                "points": 19,
-                "gf": 18,
-                "ga": 8
-              },
-              {
-                "n": 18,
-                "points": 30,
-                "gf": 27,
-                "ga": 14
-              },
-              {
-                "n": 18,
-                "points": 30,
-                "gf": 27,
-                "ga": 14
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 18,
-              "gf": 15,
-              "ga": 4
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.34,
-            "clean": 5
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 2,
-                "gf": 4,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 9,
-                "gf": 10,
-                "ga": 16
-              },
-              {
-                "n": 18,
-                "points": 19,
-                "gf": 18,
-                "ga": 25
-              },
-              {
-                "n": 18,
-                "points": 19,
-                "gf": 18,
-                "ga": 25
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 6,
-              "gf": 7,
-              "ga": 15
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.39,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "R",
-              "W"
-            ],
-            "gf": 18,
-            "ga": 8,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "P",
-              "P",
-              "P",
-              "R"
-            ],
-            "gf": 10,
-            "ga": 16,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.6866666666666668,
-          0.9
-        ],
-        "over": 0.4782180360377932,
-        "both": 0.48356524906509385,
-        "score": "1:0",
-        "exact": 0.12695628402768283,
-        "models": {
-          "elo": [
-            0.519740168346961,
-            0.244851250462382,
-            0.23540858119065694
-          ],
-          "dc": [
-            0.5503049641301012,
-            0.25922636790077774,
-            0.19046866796912107
-          ],
-          "calibrated": [
-            0.5992833776449611,
-            0.22244947503005227,
-            0.1782671473249866
-          ],
-          "temperature": 0.85,
-          "samples": 100
-        },
-        "poisson": [
-          0.5594458165800942,
-          0.2409446630007913,
-          0.19960952041911417
-        ],
-        "ensemble": [
-          0.5621606230797696,
-          0.24061702588736986,
-          0.19722235103286045
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          2.25,
-          0.62
-        ]
-      },
-      "p": [
-        0.5651294,
-        0.2392876,
-        0.195583
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +1.58"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          1.83,
-          3.55,
-          4.6
-        ],
-        "quoted": "2027-01-01T06:35:27.828290+01:00",
-        "players": [
-          {
-            "team": "Leeds United",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 2
-          },
-          {
-            "team": "Everton",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 3
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.03419,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
-        "p": [
-          0.5651294,
-          0.2392876,
-          0.195583
-        ],
-        "models": {
-          "Poisson": [
-            0.5594458165800942,
-            0.2409446630007913,
-            0.19960952041911417
-          ],
-          "elo": [
-            0.519740168346961,
-            0.244851250462382,
-            0.23540858119065694
-          ],
-          "dc": [
-            0.5503049641301012,
-            0.25922636790077774,
-            0.19046866796912107
-          ],
-          "calibrated": [
-            0.5992833776449611,
-            0.22244947503005227,
-            0.1782671473249866
-          ],
-          "Ensemble": [
-            0.5621606230797696,
-            0.24061702588736986,
-            0.19722235103286045
-          ],
-          "Rynek": [
-            0.522652,
-            0.2694234,
-            0.2079246
-          ],
-          "Forma": [
-            0.6488348,
-            0.2148837,
-            0.1362815
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.627123400971084,
-        0.23622384103856375,
-        0.13665275799035226
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +16.5 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +1.58"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
     {
       "name": "Millwall – Wolverhampton Wanderers",
       "league": "en.2",
@@ -22012,7 +21720,7 @@
             3.55,
             2.1
           ],
-          "at": "2027-01-01T06:35:28.060111+01:00"
+          "at": "2027-01-01T07:15:03.023868+01:00"
         }
       },
       "prices": {},
@@ -22195,7 +21903,7 @@
           3.55,
           2.1
         ],
-        "quoted": "2027-01-01T06:35:28.060111+01:00",
+        "quoted": "2027-01-01T07:15:03.023868+01:00",
         "players": [
           {
             "team": "Millwall",
@@ -22301,7 +22009,7 @@
             3.75,
             4.7
           ],
-          "at": "2027-01-01T06:35:28.060141+01:00"
+          "at": "2027-01-01T07:15:03.023907+01:00"
         }
       },
       "prices": {},
@@ -22484,7 +22192,7 @@
           3.75,
           4.7
         ],
-        "quoted": "2027-01-01T06:35:28.060141+01:00",
+        "quoted": "2027-01-01T07:15:03.023907+01:00",
         "players": [
           {
             "team": "Birmingham City",
@@ -22591,7 +22299,7 @@
             4.0,
             1.69
           ],
-          "at": "2027-01-01T06:35:28.060161+01:00"
+          "at": "2027-01-01T07:15:03.023939+01:00"
         }
       },
       "prices": {},
@@ -22775,7 +22483,7 @@
           4.0,
           1.69
         ],
-        "quoted": "2027-01-01T06:35:28.060161+01:00",
+        "quoted": "2027-01-01T07:15:03.023939+01:00",
         "players": [
           {
             "team": "Bristol City",
@@ -22883,7 +22591,7 @@
             3.5,
             2.95
           ],
-          "at": "2027-01-01T06:35:28.060177+01:00"
+          "at": "2027-01-01T07:15:03.023967+01:00"
         }
       },
       "prices": {},
@@ -23066,7 +22774,7 @@
           3.5,
           2.95
         ],
-        "quoted": "2027-01-01T06:35:28.060177+01:00",
+        "quoted": "2027-01-01T07:15:03.023967+01:00",
         "players": [
           {
             "team": "Derby County",
@@ -23172,7 +22880,7 @@
             5.75,
             8.5
           ],
-          "at": "2027-01-01T06:35:28.060195+01:00"
+          "at": "2027-01-01T07:15:03.024000+01:00"
         }
       },
       "prices": {},
@@ -23356,7 +23064,7 @@
           5.75,
           8.5
         ],
-        "quoted": "2027-01-01T06:35:28.060195+01:00",
+        "quoted": "2027-01-01T07:15:03.024000+01:00",
         "players": [
           {
             "team": "Middlesbrough",
@@ -23465,7 +23173,7 @@
             4.1,
             4.7
           ],
-          "at": "2027-01-01T06:35:28.060208+01:00"
+          "at": "2027-01-01T07:15:03.024027+01:00"
         }
       },
       "prices": {},
@@ -23649,7 +23357,7 @@
           4.1,
           4.7
         ],
-        "quoted": "2027-01-01T06:35:28.060208+01:00",
+        "quoted": "2027-01-01T07:15:03.024027+01:00",
         "players": [
           {
             "team": "Norwich City",
@@ -23757,7 +23465,7 @@
             4.2,
             3.25
           ],
-          "at": "2027-01-01T06:35:28.060221+01:00"
+          "at": "2027-01-01T07:15:03.024054+01:00"
         }
       },
       "prices": {},
@@ -23942,7 +23650,7 @@
           4.2,
           3.25
         ],
-        "quoted": "2027-01-01T06:35:28.060221+01:00",
+        "quoted": "2027-01-01T07:15:03.024054+01:00",
         "players": [
           {
             "team": "Southampton",
@@ -24051,7 +23759,7 @@
             4.4,
             5.5
           ],
-          "at": "2027-01-01T06:35:28.060235+01:00"
+          "at": "2027-01-01T07:15:03.024079+01:00"
         }
       },
       "prices": {},
@@ -24234,7 +23942,7 @@
           4.4,
           5.5
         ],
-        "quoted": "2027-01-01T06:35:28.060235+01:00",
+        "quoted": "2027-01-01T07:15:03.024079+01:00",
         "players": [
           {
             "team": "Swansea City",
@@ -24341,7 +24049,7 @@
             3.55,
             2.4
           ],
-          "at": "2027-01-01T06:35:28.060249+01:00"
+          "at": "2027-01-01T07:15:03.024105+01:00"
         }
       },
       "prices": {},
@@ -24524,7 +24232,7 @@
           3.55,
           2.4
         ],
-        "quoted": "2027-01-01T06:35:28.060249+01:00",
+        "quoted": "2027-01-01T07:15:03.024105+01:00",
         "players": [
           {
             "team": "Watford",
@@ -24632,7 +24340,7 @@
             3.35,
             3.35
           ],
-          "at": "2027-01-01T06:35:28.060264+01:00"
+          "at": "2027-01-01T07:15:03.024130+01:00"
         }
       },
       "prices": {},
@@ -24813,7 +24521,7 @@
           3.35,
           3.35
         ],
-        "quoted": "2027-01-01T06:35:28.060264+01:00",
+        "quoted": "2027-01-01T07:15:03.024130+01:00",
         "players": [
           {
             "team": "West Bromwich Albion",
@@ -24919,7 +24627,7 @@
             3.55,
             3.9
           ],
-          "at": "2027-01-01T06:35:28.060278+01:00"
+          "at": "2027-01-01T07:15:03.024154+01:00"
         }
       },
       "prices": {},
@@ -25100,7 +24808,7 @@
           3.55,
           3.9
         ],
-        "quoted": "2027-01-01T06:35:28.060278+01:00",
+        "quoted": "2027-01-01T07:15:03.024154+01:00",
         "players": [
           {
             "team": "Wrexham",
@@ -25205,7 +24913,7 @@
             3.45,
             2.25
           ],
-          "at": "2027-01-01T06:35:28.060291+01:00"
+          "at": "2027-01-01T07:15:03.024179+01:00"
         }
       },
       "prices": {},
@@ -25388,7 +25096,7 @@
           3.45,
           2.25
         ],
-        "quoted": "2027-01-01T06:35:28.060291+01:00",
+        "quoted": "2027-01-01T07:15:03.024179+01:00",
         "players": [
           {
             "team": "Burnley",
@@ -25480,6 +25188,298 @@
       }
     },
     {
+      "name": "Leeds United – Everton",
+      "league": "en.1",
+      "ctx": {
+        "home": "Leeds United",
+        "away": "Everton",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "Leeds United – Everton",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.83,
+            3.45,
+            4.7
+          ],
+          "at": "2027-01-01T07:15:03.022243+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Leeds United",
+      "away": "Everton",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 10,
+                "gf": 10,
+                "ga": 3
+              },
+              {
+                "n": 10,
+                "points": 19,
+                "gf": 18,
+                "ga": 8
+              },
+              {
+                "n": 18,
+                "points": 30,
+                "gf": 27,
+                "ga": 14
+              },
+              {
+                "n": 18,
+                "points": 30,
+                "gf": 27,
+                "ga": 14
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 18,
+              "gf": 15,
+              "ga": 4
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.34,
+            "clean": 5
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 2,
+                "gf": 4,
+                "ga": 8
+              },
+              {
+                "n": 10,
+                "points": 9,
+                "gf": 10,
+                "ga": 16
+              },
+              {
+                "n": 18,
+                "points": 19,
+                "gf": 18,
+                "ga": 25
+              },
+              {
+                "n": 18,
+                "points": 19,
+                "gf": 18,
+                "ga": 25
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 6,
+              "gf": 7,
+              "ga": 15
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.39,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "R",
+              "W"
+            ],
+            "gf": 18,
+            "ga": 8,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "P",
+              "P",
+              "P",
+              "R"
+            ],
+            "gf": 10,
+            "ga": 16,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.6866666666666668,
+          0.9
+        ],
+        "over": 0.4782180360377932,
+        "both": 0.48356524906509385,
+        "score": "1:0",
+        "exact": 0.12695628402768283,
+        "models": {
+          "elo": [
+            0.519740168346961,
+            0.244851250462382,
+            0.23540858119065694
+          ],
+          "dc": [
+            0.5503049641301012,
+            0.25922636790077774,
+            0.19046866796912107
+          ],
+          "calibrated": [
+            0.5992833776449611,
+            0.22244947503005227,
+            0.1782671473249866
+          ],
+          "temperature": 0.85,
+          "samples": 100
+        },
+        "poisson": [
+          0.5594458165800942,
+          0.2409446630007913,
+          0.19960952041911417
+        ],
+        "ensemble": [
+          0.5621606230797696,
+          0.24061702588736986,
+          0.19722235103286045
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          2.25,
+          0.62
+        ]
+      },
+      "p": [
+        0.5651294,
+        0.2392876,
+        0.195583
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +1.58"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          1.83,
+          3.45,
+          4.7
+        ],
+        "quoted": "2027-01-01T07:15:03.022243+01:00",
+        "players": [
+          {
+            "team": "Leeds United",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 2
+          },
+          {
+            "team": "Everton",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 3
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.03419,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
+        "p": [
+          0.5651294,
+          0.2392876,
+          0.195583
+        ],
+        "models": {
+          "Poisson": [
+            0.5594458165800942,
+            0.2409446630007913,
+            0.19960952041911417
+          ],
+          "elo": [
+            0.519740168346961,
+            0.244851250462382,
+            0.23540858119065694
+          ],
+          "dc": [
+            0.5503049641301012,
+            0.25922636790077774,
+            0.19046866796912107
+          ],
+          "calibrated": [
+            0.5992833776449611,
+            0.22244947503005227,
+            0.1782671473249866
+          ],
+          "Ensemble": [
+            0.5621606230797696,
+            0.24061702588736986,
+            0.19722235103286045
+          ],
+          "Rynek": [
+            0.5208885,
+            0.2762974,
+            0.2028141
+          ],
+          "Forma": [
+            0.6488348,
+            0.2148837,
+            0.1362815
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.627123400971084,
+        0.23622384103856375,
+        0.13665275799035226
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +16.5 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +1.58"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
       "name": "Accrington Stanley – Shrewsbury Town",
       "league": "en.4",
       "ctx": {
@@ -25495,7 +25495,7 @@
             3.45,
             3.5
           ],
-          "at": "2027-01-01T06:35:28.134260+01:00"
+          "at": "2027-01-01T07:15:02.960055+01:00"
         }
       },
       "prices": {},
@@ -25548,7 +25548,7 @@
             3.2,
             3.0
           ],
-          "at": "2027-01-01T06:35:28.134291+01:00"
+          "at": "2027-01-01T07:15:02.960095+01:00"
         }
       },
       "prices": {},
@@ -25601,7 +25601,7 @@
             3.4,
             2.95
           ],
-          "at": "2027-01-01T06:35:28.134332+01:00"
+          "at": "2027-01-01T07:15:02.960126+01:00"
         }
       },
       "prices": {},
@@ -25654,7 +25654,7 @@
             4.1,
             4.1
           ],
-          "at": "2027-01-01T06:35:28.134349+01:00"
+          "at": "2027-01-01T07:15:02.960155+01:00"
         }
       },
       "prices": {},
@@ -25707,7 +25707,7 @@
             3.45,
             2.5
           ],
-          "at": "2027-01-01T06:35:28.134364+01:00"
+          "at": "2027-01-01T07:15:02.960181+01:00"
         }
       },
       "prices": {},
@@ -25890,7 +25890,7 @@
           3.45,
           2.5
         ],
-        "quoted": "2027-01-01T06:35:28.134364+01:00",
+        "quoted": "2027-01-01T07:15:02.960181+01:00",
         "players": [
           {
             "team": "Newport County",
@@ -25998,7 +25998,7 @@
             3.35,
             3.6
           ],
-          "at": "2027-01-01T06:35:28.134379+01:00"
+          "at": "2027-01-01T07:15:02.960207+01:00"
         }
       },
       "prices": {},
@@ -26181,7 +26181,7 @@
           3.35,
           3.6
         ],
-        "quoted": "2027-01-01T06:35:28.134379+01:00",
+        "quoted": "2027-01-01T07:15:02.960207+01:00",
         "players": [
           {
             "team": "Port Vale",
@@ -26288,7 +26288,7 @@
             4.3,
             1.61
           ],
-          "at": "2027-01-01T06:35:28.134396+01:00"
+          "at": "2027-01-01T07:15:02.960232+01:00"
         }
       },
       "prices": {},
@@ -26471,7 +26471,7 @@
           4.3,
           1.61
         ],
-        "quoted": "2027-01-01T06:35:28.134396+01:00",
+        "quoted": "2027-01-01T07:15:02.960232+01:00",
         "players": [
           {
             "team": "Rochdale",
@@ -26578,7 +26578,7 @@
             3.6,
             3.65
           ],
-          "at": "2027-01-01T06:35:28.134411+01:00"
+          "at": "2027-01-01T07:15:02.960258+01:00"
         }
       },
       "prices": {},
@@ -26668,7 +26668,7 @@
             4.6,
             5.25
           ],
-          "at": "2027-01-01T06:35:28.134425+01:00"
+          "at": "2027-01-01T07:15:02.960286+01:00"
         }
       },
       "prices": {},
@@ -26773,7 +26773,7 @@
             3.85,
             3.0
           ],
-          "at": "2027-01-01T06:35:28.134441+01:00"
+          "at": "2027-01-01T07:15:02.960312+01:00"
         }
       },
       "prices": {},
@@ -26826,7 +26826,7 @@
             3.65,
             2.25
           ],
-          "at": "2027-01-01T06:35:28.259274+01:00"
+          "at": "2027-01-01T07:15:02.644476+01:00"
         }
       },
       "prices": {},
@@ -26931,7 +26931,7 @@
             3.5,
             2.55
           ],
-          "at": "2027-01-01T06:35:28.259326+01:00"
+          "at": "2027-01-01T07:15:02.644524+01:00"
         }
       },
       "prices": {},
@@ -27114,7 +27114,7 @@
           3.5,
           2.55
         ],
-        "quoted": "2027-01-01T06:35:28.259326+01:00",
+        "quoted": "2027-01-01T07:15:02.644524+01:00",
         "players": [
           {
             "team": "Barnsley",
@@ -27222,7 +27222,7 @@
             3.5,
             2.3
           ],
-          "at": "2027-01-01T06:35:28.259344+01:00"
+          "at": "2027-01-01T07:15:02.644562+01:00"
         }
       },
       "prices": {},
@@ -27323,11 +27323,11 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.05,
-            3.4,
+            3.1,
+            3.3,
             2.3
           ],
-          "at": "2027-01-01T06:35:28.259359+01:00"
+          "at": "2027-01-01T07:15:02.644595+01:00"
         }
       },
       "prices": {},
@@ -27506,11 +27506,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          3.05,
-          3.4,
+          3.1,
+          3.3,
           2.3
         ],
-        "quoted": "2027-01-01T06:35:28.259359+01:00",
+        "quoted": "2027-01-01T07:15:02.644595+01:00",
         "players": [
           {
             "team": "Bromley",
@@ -27531,7 +27531,7 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.24142,
+        "edge": 0.26177,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
@@ -27566,9 +27566,9 @@
             0.326217066703587
           ],
           "Rynek": [
-            0.3102559,
-            0.2783178,
-            0.4114263
+            0.3042084,
+            0.2857715,
+            0.41002
           ],
           "Forma": [
             0.4493339,
@@ -27617,7 +27617,7 @@
             3.55,
             2.55
           ],
-          "at": "2027-01-01T06:35:28.259374+01:00"
+          "at": "2027-01-01T07:15:02.644624+01:00"
         }
       },
       "prices": {},
@@ -27722,7 +27722,7 @@
             3.8,
             3.9
           ],
-          "at": "2027-01-01T06:35:28.259390+01:00"
+          "at": "2027-01-01T07:15:02.644652+01:00"
         }
       },
       "prices": {},
@@ -27905,7 +27905,7 @@
           3.8,
           3.9
         ],
-        "quoted": "2027-01-01T06:35:28.259390+01:00",
+        "quoted": "2027-01-01T07:15:02.644652+01:00",
         "players": [
           {
             "team": "Reading",
@@ -28012,7 +28012,7 @@
             3.6,
             2.15
           ],
-          "at": "2027-01-01T06:35:28.259406+01:00"
+          "at": "2027-01-01T07:15:02.644703+01:00"
         }
       },
       "prices": {},
@@ -28065,7 +28065,7 @@
             3.25,
             2.3
           ],
-          "at": "2027-01-01T06:35:28.259419+01:00"
+          "at": "2027-01-01T07:15:02.644731+01:00"
         }
       },
       "prices": {},
@@ -28118,7 +28118,7 @@
             3.75,
             2.25
           ],
-          "at": "2027-01-01T06:35:28.259433+01:00"
+          "at": "2027-01-01T07:15:02.644756+01:00"
         }
       },
       "prices": {},
@@ -28157,32 +28157,32 @@
     }
   ],
   "leagues": [
-    "en.1",
     "de.1",
-    "es.1",
-    "pt.1",
-    "it.1",
     "de.2",
     "es.2",
-    "fr.1",
-    "nl.1",
     "fr.2",
-    "en.2",
-    "tr.1",
-    "be.1",
-    "sc.1",
     "it.2",
+    "nl.1",
+    "es.1",
+    "it.1",
+    "sc.1",
+    "pt.1",
+    "be.1",
+    "tr.1",
+    "en.2",
+    "en.1",
     "gr.1",
-    "sc.4",
     "sc.2",
     "at.1",
-    "ch.1",
     "sc.3",
+    "ch.1",
+    "fr.1",
+    "sc.4",
     "us.1",
-    "ar.1",
     "dk.1",
-    "mx.1",
     "br.1",
+    "mx.1",
+    "ar.1",
     "en.4",
     "en.3",
     "en.5"
@@ -29889,9 +29889,9 @@
     }
   },
   "memory": {
-    "decisions": 1120,
+    "decisions": 1152,
     "live": 0,
-    "skipped": 1120,
+    "skipped": 1152,
     "day": "2027-01-01"
   },
   "review": {
@@ -33374,7 +33374,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T06:35:31+01:00",
+    "updated": "2027-01-01T07:15:07+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -40030,7 +40030,7 @@
           6.22,
           1.13514
         ],
-        "quoted": "2027-01-01T06:35:30+01:00",
+        "quoted": "2027-01-01T07:15:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40146,7 +40146,7 @@
           1.38462,
           3.14
         ],
-        "quoted": "2027-01-01T06:35:30+01:00",
+        "quoted": "2027-01-01T07:15:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40254,7 +40254,7 @@
           1.30675,
           3.62
         ],
-        "quoted": "2027-01-01T06:35:30+01:00",
+        "quoted": "2027-01-01T07:15:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40358,7 +40358,7 @@
           5.46,
           1.16393
         ],
-        "quoted": "2027-01-01T06:35:30+01:00",
+        "quoted": "2027-01-01T07:15:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40474,7 +40474,7 @@
           1.11765,
           6.85
         ],
-        "quoted": "2027-01-01T06:35:30+01:00",
+        "quoted": "2027-01-01T07:15:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40590,7 +40590,7 @@
           3.49,
           1.32468
         ],
-        "quoted": "2027-01-01T06:35:30+01:00",
+        "quoted": "2027-01-01T07:15:06+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -40606,14 +40606,14 @@
     "initial": 1000000,
     "equity": 932451,
     "profit": -67549,
-    "open": 28,
-    "held": 280000,
-    "free": 652451,
+    "open": 29,
+    "held": 290000,
+    "free": 642451,
     "closed": 193,
-    "updated": "2027-01-01T06:35:46+01:00"
+    "updated": "2027-01-01T07:15:21+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T06:35:44.586009+01:00",
+    "updated": "2027-01-01T07:15:20.294061+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -40630,7 +40630,38 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon demo",
+        "books": 4,
+        "n": [
+          3,
+          5
+        ],
+        "wins": [
+          1,
+          3
+        ],
+        "book": "BC.Game",
+        "quoted": "2027-01-01T07:10:04.913000+01:00",
+        "opening": [
+          1.64,
+          2.2
+        ],
+        "odds": [
+          1.64,
+          2.2
+        ],
+        "od": 1.64,
+        "p": [
+          0.56522,
+          0.43478
+        ],
+        "side": 0,
+        "rawP": [
+          0.56522,
+          0.43478
+        ],
+        "power": 1.0,
+        "edge": -0.07304
       }
     ],
     "bets": [
@@ -43233,6 +43264,59 @@
         "phase": "pre",
         "control": true,
         "at": "2026-12-30T17:51:45.772551+01:00",
+        "category": "Kontrolna"
+      },
+      {
+        "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
+        "slug": "cw-vs-avengers-2027-01-02-2027-hero-esports-acl-challenger-season-1-blast-premier-rising-event",
+        "kick": "2027-01-02T06:00:00+01:00",
+        "teams": [
+          "Chinggis Warriors",
+          "Avengers"
+        ],
+        "ids": [
+          "eaa9b9a9-ba0b-4fdb-890e-1419601de1b3",
+          "eb1a500f-c780-4e07-bd0f-2bae2f534555"
+        ],
+        "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
+        "bo": 3,
+        "state": "upcoming",
+        "reason": "Kupon demo",
+        "books": 4,
+        "n": [
+          3,
+          5
+        ],
+        "wins": [
+          1,
+          3
+        ],
+        "book": "BC.Game",
+        "quoted": "2027-01-01T07:10:04.913000+01:00",
+        "opening": [
+          1.64,
+          2.2
+        ],
+        "odds": [
+          1.64,
+          2.2
+        ],
+        "od": 1.64,
+        "p": [
+          0.56522,
+          0.43478
+        ],
+        "side": 0,
+        "rawP": [
+          0.56522,
+          0.43478
+        ],
+        "power": 1.0,
+        "edge": -0.07304,
+        "stake": 10000,
+        "phase": "pre",
+        "control": true,
+        "at": "2027-01-01T07:15:20.292324+01:00",
         "category": "Kontrolna"
       }
     ],
@@ -47763,7 +47847,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMi0xMFQxOTowMDowMC4wMDAwMDBaIiwiaWQiOiJiNTJiODEzZi0yYjFlLTRkMTUtYmEzYi1iMjIxM2VmMDNiODUiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMi0wN1QxODowMDowMC4wMDAwMDBaIiwiaWQiOiIyNDlhNGQ2MC03YmJlLTQyNDktYWE0ZS1jMjQ1MTAzNjBhZWQiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -47788,7 +47872,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T06:35:44+01:00",
+    "updated": "2027-01-01T07:15:20+01:00",
     "errors": [],
     "bets": [
       {
@@ -50440,7 +50524,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T06:35:44+01:00",
+        "quoted": "2027-01-01T07:15:20+01:00",
         "first": [
           0.51428,
           0.48572
@@ -50491,7 +50575,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T06:35:44+01:00",
+        "quoted": "2027-01-01T07:15:20+01:00",
         "first": [
           0.54334,
           0.45666
@@ -50542,7 +50626,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T06:35:44+01:00",
+        "quoted": "2027-01-01T07:15:20+01:00",
         "first": [
           0.51606,
           0.48394
@@ -50593,7 +50677,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T06:35:44+01:00",
+        "quoted": "2027-01-01T07:15:20+01:00",
         "first": [
           0.60995,
           0.39005
@@ -50644,7 +50728,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T06:35:44+01:00",
+        "quoted": "2027-01-01T07:15:20+01:00",
         "first": [
           0.54144,
           0.45856
@@ -52920,7 +53004,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T06:35:46+01:00",
+    "updated": "2027-01-01T07:15:20+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -52945,7 +53029,7 @@
           null
         ],
         "score": [
-          0,
+          1,
           0
         ],
         "n": [
@@ -52994,7 +53078,7 @@
           null
         ],
         "score": [
-          0,
+          1,
           0
         ],
         "n": [
@@ -53021,104 +53105,6 @@
           0.42719
         ],
         "reason": "Prognoza · brak kursu LIVE"
-      },
-      {
-        "id": "atp:188957",
-        "teams": [
-          "Jil Teichmann",
-          "Katarzyna Kawa"
-        ],
-        "ids": [
-          "atp:2617",
-          "atp:3889"
-        ],
-        "kick": "2027-01-01T05:20:00+01:00",
-        "state": "in",
-        "league": "ATP",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_IN_PROGRESS",
-        "timed": true,
-        "rank": [
-          null,
-          null
-        ],
-        "score": [
-          1,
-          0
-        ],
-        "n": [
-          8,
-          10
-        ],
-        "wins": [
-          5,
-          4
-        ],
-        "p": [
-          0.57158,
-          0.42842
-        ],
-        "side": 0,
-        "agreement": true,
-        "rawP": [
-          0.57158,
-          0.42842
-        ],
-        "power": 1.0,
-        "first": [
-          0.57158,
-          0.42842
-        ],
-        "reason": "Prognoza · brak kursu LIVE"
-      },
-      {
-        "id": "wta:188957",
-        "teams": [
-          "Jil Teichmann",
-          "Katarzyna Kawa"
-        ],
-        "ids": [
-          "wta:2617",
-          "wta:3889"
-        ],
-        "kick": "2027-01-01T05:20:00+01:00",
-        "state": "in",
-        "league": "WTA",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_IN_PROGRESS",
-        "timed": true,
-        "rank": [
-          null,
-          null
-        ],
-        "score": [
-          1,
-          0
-        ],
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          5,
-          4
-        ],
-        "p": [
-          0.52552,
-          0.47448
-        ],
-        "side": 0,
-        "agreement": true,
-        "rawP": [
-          0.52552,
-          0.47448
-        ],
-        "power": 1.0,
-        "first": [
-          0.52552,
-          0.47448
-        ],
-        "reason": "Poniżej progu"
       },
       {
         "id": "atp:188989",
@@ -53595,6 +53581,149 @@
         "reason": "Prognoza · brak kursu"
       },
       {
+        "id": "atp:188961",
+        "teams": [
+          "Olivia Gadecki",
+          "Noma Noha Akugue"
+        ],
+        "ids": [
+          "atp:8104",
+          "atp:7849"
+        ],
+        "kick": "2027-01-02T01:00:00+01:00",
+        "state": "pre",
+        "league": "ATP",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          7,
+          7
+        ],
+        "wins": [
+          5,
+          3
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "atp:188964",
+        "teams": [
+          "Aliaksandra Sasnovich",
+          "Lizette Cabrera"
+        ],
+        "ids": [
+          "atp:1809",
+          "atp:440"
+        ],
+        "kick": "2027-01-02T01:00:00+01:00",
+        "state": "pre",
+        "league": "ATP",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          4
+        ],
+        "wins": [
+          6,
+          2
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "wta:188961",
+        "teams": [
+          "Olivia Gadecki",
+          "Noma Noha Akugue"
+        ],
+        "ids": [
+          "wta:8104",
+          "wta:7849"
+        ],
+        "kick": "2027-01-02T01:00:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          7,
+          10
+        ],
+        "wins": [
+          5,
+          8
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "wta:188964",
+        "teams": [
+          "Aliaksandra Sasnovich",
+          "Lizette Cabrera"
+        ],
+        "ids": [
+          "wta:1809",
+          "wta:440"
+        ],
+        "kick": "2027-01-02T01:00:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          8,
+          3
+        ],
+        "p": [
+          0.68678,
+          0.31322
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.68678,
+          0.31322
+        ],
+        "power": 1.0,
+        "first": [
+          0.68678,
+          0.31322
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
         "id": "atp:188988",
         "teams": [
           "Robin Montgomery",
@@ -53813,6 +53942,179 @@
         "first": [
           0.38247,
           0.61753
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "atp:188960",
+        "teams": [
+          "Rebecca Sramkova",
+          "Lucia Bronzetti"
+        ],
+        "ids": [
+          "atp:2738",
+          "atp:4666"
+        ],
+        "kick": "2027-01-02T02:30:00+01:00",
+        "state": "pre",
+        "league": "ATP",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          5
+        ],
+        "p": [
+          0.49543,
+          0.50457
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.49543,
+          0.50457
+        ],
+        "power": 1.0,
+        "first": [
+          0.49543,
+          0.50457
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "atp:188965",
+        "teams": [
+          "Irina-Camelia Begu-Crivoi",
+          "Kayla Day"
+        ],
+        "ids": [
+          "atp:906",
+          "atp:2974"
+        ],
+        "kick": "2027-01-02T02:30:00+01:00",
+        "state": "pre",
+        "league": "ATP",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          6,
+          10
+        ],
+        "wins": [
+          2,
+          6
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "wta:188960",
+        "teams": [
+          "Rebecca Sramkova",
+          "Lucia Bronzetti"
+        ],
+        "ids": [
+          "wta:2738",
+          "wta:4666"
+        ],
+        "kick": "2027-01-02T02:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          6,
+          5
+        ],
+        "p": [
+          0.51389,
+          0.48611
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.51389,
+          0.48611
+        ],
+        "power": 1.0,
+        "first": [
+          0.51389,
+          0.48611
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:188965",
+        "teams": [
+          "Irina-Camelia Begu-Crivoi",
+          "Kayla Day"
+        ],
+        "ids": [
+          "wta:906",
+          "wta:2974"
+        ],
+        "kick": "2027-01-02T02:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          5
+        ],
+        "p": [
+          0.48573,
+          0.51427
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.48573,
+          0.51427
+        ],
+        "power": 1.0,
+        "first": [
+          0.48573,
+          0.51427
         ],
         "reason": "Prognoza · brak kursu"
       },
@@ -54039,91 +54341,21 @@
         "reason": "Prognoza · brak kursu"
       },
       {
-        "id": "atp:188960",
-        "teams": [
-          "Rebecca Sramkova",
-          "Lucia Bronzetti"
-        ],
-        "ids": [
-          "atp:2738",
-          "atp:4666"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "ATP",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          5,
-          5
-        ],
-        "p": [
-          0.49543,
-          0.50457
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "atp:188961",
-        "teams": [
-          "Olivia Gadecki",
-          "Noma Noha Akugue"
-        ],
-        "ids": [
-          "atp:8104",
-          "atp:7849"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "ATP",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          7,
-          7
-        ],
-        "wins": [
-          5,
-          3
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
         "id": "atp:188962",
         "teams": [
           "TBD",
-          "TBD"
+          "Jil Teichmann"
         ],
         "ids": [
           "atp:-3",
-          "atp:-4"
+          "atp:2617"
         ],
-        "kick": "2027-01-02T06:00:00+01:00",
+        "kick": "2027-01-02T04:00:00+01:00",
         "state": "pre",
         "league": "ATP",
         "event": "Brisbane International presented by ANZ",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -54132,11 +54364,11 @@
         "odds": null,
         "n": [
           0,
-          0
+          9
         ],
         "wins": [
           0,
-          0
+          6
         ],
         "reason": "Za mało historii · minimum 8"
       },
@@ -54150,12 +54382,12 @@
           "atp:707",
           "atp:9442"
         ],
-        "kick": "2027-01-02T06:00:00+01:00",
+        "kick": "2027-01-02T04:00:00+01:00",
         "state": "pre",
         "league": "ATP",
         "event": "Brisbane International presented by ANZ",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -54173,155 +54405,21 @@
         "reason": "Za mało historii · minimum 8"
       },
       {
-        "id": "atp:188964",
-        "teams": [
-          "Aliaksandra Sasnovich",
-          "Lizette Cabrera"
-        ],
-        "ids": [
-          "atp:1809",
-          "atp:440"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "ATP",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          4
-        ],
-        "wins": [
-          6,
-          2
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
-        "id": "atp:188965",
-        "teams": [
-          "Irina-Camelia Begu-Crivoi",
-          "Kayla Day"
-        ],
-        "ids": [
-          "atp:906",
-          "atp:2974"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "ATP",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          6,
-          10
-        ],
-        "wins": [
-          2,
-          6
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
-        "id": "wta:188960",
-        "teams": [
-          "Rebecca Sramkova",
-          "Lucia Bronzetti"
-        ],
-        "ids": [
-          "wta:2738",
-          "wta:4666"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          6,
-          5
-        ],
-        "p": [
-          0.51389,
-          0.48611
-        ],
-        "side": 0,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:188961",
-        "teams": [
-          "Olivia Gadecki",
-          "Noma Noha Akugue"
-        ],
-        "ids": [
-          "wta:8104",
-          "wta:7849"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          7,
-          10
-        ],
-        "wins": [
-          5,
-          8
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
         "id": "wta:188962",
         "teams": [
           "TBD",
-          "TBD"
+          "Jil Teichmann"
         ],
         "ids": [
           "wta:-3",
-          "wta:-4"
+          "wta:2617"
         ],
-        "kick": "2027-01-02T06:00:00+01:00",
+        "kick": "2027-01-02T04:00:00+01:00",
         "state": "pre",
         "league": "WTA",
         "event": "Brisbane International presented by ANZ",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -54330,11 +54428,11 @@
         "odds": null,
         "n": [
           0,
-          0
+          10
         ],
         "wins": [
           0,
-          0
+          5
         ],
         "reason": "Za mało historii · minimum 8"
       },
@@ -54348,12 +54446,12 @@
           "wta:707",
           "wta:9442"
         ],
-        "kick": "2027-01-02T06:00:00+01:00",
+        "kick": "2027-01-02T04:00:00+01:00",
         "state": "pre",
         "league": "WTA",
         "event": "Brisbane International presented by ANZ",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -54374,83 +54472,16 @@
         ],
         "side": 1,
         "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:188964",
-        "teams": [
-          "Aliaksandra Sasnovich",
-          "Lizette Cabrera"
+        "rawP": [
+          0.49182,
+          0.50818
         ],
-        "ids": [
-          "wta:1809",
-          "wta:440"
+        "power": 1.0,
+        "first": [
+          0.49182,
+          0.50818
         ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          8,
-          3
-        ],
-        "p": [
-          0.68678,
-          0.31322
-        ],
-        "side": 0,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:188965",
-        "teams": [
-          "Irina-Camelia Begu-Crivoi",
-          "Kayla Day"
-        ],
-        "ids": [
-          "wta:906",
-          "wta:2974"
-        ],
-        "kick": "2027-01-02T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          5,
-          5
-        ],
-        "p": [
-          0.48573,
-          0.51427
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
+        "reason": "Prognoza · brak kursu"
       },
       {
         "id": "atp:187953",
@@ -61739,13 +61770,13 @@
         "reason": "Za mało historii · minimum 8"
       }
     ],
-    "count": 14338,
-    "predicted": 23,
+    "count": 14340,
+    "predicted": 28,
     "stats": {
       "noBet": {
-        "count": 9,
-        "hits": 3,
-        "brier": 0.2845
+        "count": 11,
+        "hits": 5,
+        "brier": 0.26992
       },
       "bet": {
         "count": 0,
@@ -61754,11 +61785,111 @@
       }
     },
     "test": {
-      "count": 7305,
-      "hits": 4389,
-      "brier": 0.23519
+      "count": 7307,
+      "hits": 4391,
+      "brier": 0.23518
     },
     "latest": [
+      {
+        "id": "atp:188957",
+        "teams": [
+          "Jil Teichmann",
+          "Katarzyna Kawa"
+        ],
+        "ids": [
+          "atp:2617",
+          "atp:3889"
+        ],
+        "kick": "2027-01-01T04:00:00+01:00",
+        "state": "pre",
+        "league": "ATP",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          8,
+          10
+        ],
+        "wins": [
+          5,
+          4
+        ],
+        "p": [
+          0.57158,
+          0.42842
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.57158,
+          0.42842
+        ],
+        "power": 1.0,
+        "at": "2026-12-31T08:49:45+01:00",
+        "phase": "pre",
+        "settledAt": "2027-01-01T07:15:20+01:00",
+        "actual": 0,
+        "result": [
+          2,
+          0
+        ]
+      },
+      {
+        "id": "wta:188957",
+        "teams": [
+          "Jil Teichmann",
+          "Katarzyna Kawa"
+        ],
+        "ids": [
+          "wta:2617",
+          "wta:3889"
+        ],
+        "kick": "2027-01-01T04:00:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Brisbane International presented by ANZ",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          4
+        ],
+        "p": [
+          0.52552,
+          0.47448
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.52552,
+          0.47448
+        ],
+        "power": 1.0,
+        "at": "2026-12-31T08:49:45+01:00",
+        "phase": "pre",
+        "settledAt": "2027-01-01T07:15:20+01:00",
+        "actual": 0,
+        "result": [
+          2,
+          0
+        ]
+      },
       {
         "id": "wta:188956",
         "teams": [
@@ -62212,7 +62343,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T06:35:46+01:00",
+    "updated": "2027-01-01T07:15:21+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -62971,7 +63102,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T06:35:46.618965+01:00",
+    "updated": "2027-01-01T07:15:21.501789+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -63087,9 +63218,9 @@
       },
       "tennis/pre": {
         "power": 1.0,
-        "n": 9,
+        "n": 11,
         "current": {
-          "brier": 0.568996,
+          "brier": 0.539847,
           "n": 0,
           "units": 0,
           "roi": null
@@ -63116,7 +63247,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T06:35:30+01:00",
+        "updated": "2027-01-01T07:15:05+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -63128,7 +63259,7 @@
         "partial": 13
       },
       "nba": {
-        "updated": "2027-01-01T06:35:31+01:00",
+        "updated": "2027-01-01T07:15:07+01:00",
         "errors": [],
         "total": 6,
         "missing": 0,
@@ -63138,7 +63269,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T06:35:44.586009+01:00",
+        "updated": "2027-01-01T07:15:20.294061+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -63163,13 +63294,13 @@
         ],
         "total": 1,
         "missing": 0,
-        "noOdds": 1,
+        "noOdds": 0,
         "stale": 0,
         "late": 19,
-        "partial": 1
+        "partial": 0
       },
       "nhl": {
-        "updated": "2027-01-01T06:35:44+01:00",
+        "updated": "2027-01-01T07:15:20+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -63179,17 +63310,17 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T06:35:46+01:00",
+        "updated": "2027-01-01T07:15:20+01:00",
         "errors": [],
-        "total": 260,
+        "total": 258,
         "missing": 200,
-        "noOdds": 260,
+        "noOdds": 258,
         "stale": 0,
         "late": 0,
         "partial": 200
       },
       "dota": {
-        "updated": "2027-01-01T06:35:46+01:00",
+        "updated": "2027-01-01T07:15:21+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -63922,7 +64053,7 @@
         "min": 2.24,
         "max": 2.24,
         "changes": 0,
-        "at": "2027-01-01T06:35:44+01:00"
+        "at": "2027-01-01T07:15:20+01:00"
       },
       {
         "s": "nhl",
@@ -63933,7 +64064,7 @@
         "min": 1.92593,
         "max": 1.92593,
         "changes": 0,
-        "at": "2027-01-01T06:35:44+01:00"
+        "at": "2027-01-01T07:15:20+01:00"
       },
       {
         "s": "nba",
@@ -63944,7 +64075,7 @@
         "min": 6.85,
         "max": 8.4,
         "changes": 3,
-        "at": "2027-01-01T06:35:30+01:00"
+        "at": "2027-01-01T07:15:06+01:00"
       },
       {
         "s": "nba",
@@ -63955,7 +64086,7 @@
         "min": 1.38462,
         "max": 1.38462,
         "changes": 0,
-        "at": "2027-01-01T06:35:30+01:00"
+        "at": "2027-01-01T07:15:06+01:00"
       },
       {
         "s": "nba",
@@ -63966,7 +64097,7 @@
         "min": 1.1087,
         "max": 1.13514,
         "changes": 2,
-        "at": "2027-01-01T06:35:30+01:00"
+        "at": "2027-01-01T07:15:06+01:00"
       },
       {
         "s": "nba",
@@ -63977,7 +64108,18 @@
         "min": 1.28409,
         "max": 1.30675,
         "changes": 1,
-        "at": "2027-01-01T06:35:30+01:00"
+        "at": "2027-01-01T07:15:06+01:00"
+      },
+      {
+        "s": "cs2",
+        "name": "Chinggis Warriors – Avengers",
+        "first": 1.64,
+        "book": "BC.Game",
+        "last": 1.64,
+        "min": 1.64,
+        "max": 1.64,
+        "changes": 0,
+        "at": "2027-01-01T07:10:04.913000+01:00"
       },
       {
         "s": "nba",
@@ -64450,17 +64592,6 @@
         "min": 1.64516,
         "max": 1.70423,
         "changes": 2,
-        "at": "2026-12-30T00:42:02+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Tampa Bay Lightning – Nashville Predators",
-        "first": 2.36,
-        "book": "DraftKings",
-        "last": 2.0,
-        "min": 2.0,
-        "max": 2.36,
-        "changes": 3,
         "at": "2026-12-30T00:42:02+01:00"
       }
     ],
@@ -65635,7 +65766,7 @@
     },
     "total": {
       "n": 193,
-      "open": 28,
+      "open": 29,
       "net": -67549,
       "drawdown": 171963,
       "last20": 54869,
@@ -65663,7 +65794,7 @@
       },
       "Kontrolna": {
         "n": 82,
-        "open": 20,
+        "open": 21,
         "net": -107650,
         "drawdown": 133719,
         "last20": -4003,
@@ -65683,7 +65814,7 @@
     "s": {
       "cs2": {
         "n": 27,
-        "open": 19,
+        "open": 20,
         "net": -38880,
         "drawdown": 65700,
         "last20": -55700,
@@ -65766,7 +65897,7 @@
       },
       "Kontrolna · CS2 · Przed meczem": {
         "n": 26,
-        "open": 19,
+        "open": 20,
         "net": -47700,
         "drawdown": 65700,
         "last20": -55700,
@@ -65927,6 +66058,15 @@
         "last20": null,
         "wins": 4,
         "roi": -38.0
+      },
+      "Kontrolna · BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)": {
+        "n": 0,
+        "open": 1,
+        "net": 0,
+        "drawdown": 0,
+        "last20": null,
+        "wins": 0,
+        "roi": null
       },
       "Kontrolna · BLAST Bounty. North American Open Qualifier": {
         "n": 0,
@@ -66292,7 +66432,7 @@
       },
       "Kontrolna · 1,50–1,99": {
         "n": 40,
-        "open": 6,
+        "open": 7,
         "net": -74847,
         "drawdown": 87457,
         "last20": -49672,
@@ -67152,8 +67292,8 @@
   "trial40": {
     "start": "2026-12-28T11:42:33+01:00",
     "end": "2027-01-11T11:42:33+01:00",
-    "updated": "2027-01-01T06:35:46.633310+01:00",
-    "gap": 5,
+    "updated": "2027-01-01T07:15:21.525123+01:00",
+    "gap": 40,
     "maxGap": 124,
     "late": [
       "Barrow – AFC Fylde",
@@ -67187,8 +67327,8 @@
       "Kontrolna": {
         "initial": 400000,
         "net": -107650,
-        "held": 200000,
-        "free": 92350
+        "held": 210000,
+        "free": 82350
       },
       "Diagnostyczna NBA": {
         "initial": 150000,
@@ -67207,12 +67347,12 @@
       28,
       18,
       28,
-      8
+      9
     ],
     "market": {
-      "count": 65,
+      "count": 66,
       "n": 49,
-      "open": 16,
+      "open": 17,
       "void": 0,
       "stake": 490000,
       "net": 68410,
@@ -67234,9 +67374,9 @@
       "brier": 0.1579
     },
     "low": {
-      "count": 38,
+      "count": 39,
       "n": 31,
-      "open": 7,
+      "open": 8,
       "void": 0,
       "stake": 310000,
       "net": 36785,
@@ -67271,9 +67411,9 @@
         "brier": 0.26173
       },
       "Kontrolna": {
-        "count": 25,
+        "count": 26,
         "n": 17,
-        "open": 8,
+        "open": 9,
         "void": 0,
         "stake": 170000,
         "net": -20961,
@@ -67333,9 +67473,9 @@
         "brier": 0.16615
       },
       "cs2": {
-        "count": 13,
+        "count": 14,
         "n": 5,
-        "open": 8,
+        "open": 9,
         "void": 0,
         "stake": 50000,
         "net": -27500,
@@ -70298,17 +70438,17 @@
   },
   "trial43": {
     "start": "2026-12-31T17:39:02.110291+01:00",
-    "lastScan": "2027-01-01T06:35:46.634000+01:00",
-    "scans": 77,
+    "lastScan": "2027-01-01T07:15:21.526538+01:00",
+    "scans": 78,
     "maxGap": 60.3,
     "accounts": {
       "base": {
         "balance": 1028194,
-        "free": 808194,
-        "held": 220000,
+        "free": 798194,
+        "held": 230000,
         "net": 28194,
-        "count": 35,
-        "open": 22,
+        "count": 36,
+        "open": 23,
         "void": 0,
         "wins": 10,
         "losses": 3,
@@ -70316,7 +70456,8 @@
         "books": {
           "DraftKings": 19,
           "ESPN · DraftKings": 14,
-          "Draft Kings": 2
+          "Draft Kings": 2,
+          "BC.Game": 1
         },
         "brier": 0.18949
       },
@@ -70984,6 +71125,21 @@
         "levels": [
           "base"
         ]
+      },
+      {
+        "id": "cs2:df070ccc-f09f-4ff1-b85e-2ee39038eccb",
+        "at": "2027-01-01T07:15:20.297029+01:00",
+        "sport": "cs2",
+        "name": "Chinggis Warriors – Avengers",
+        "pick": "Chinggis Warriors",
+        "prob": 0.56522,
+        "od": 1.64,
+        "book": "BC.Game",
+        "quoted": "2027-01-01T07:10:04.913000+01:00",
+        "edge": -0.073039,
+        "levels": [
+          "base"
+        ]
       }
     ],
     "issues": [],
@@ -70997,10 +71153,10 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T06:35:46.634976+01:00",
-    "scans": 73,
+    "lastScan": "2027-01-01T07:15:21.528166+01:00",
+    "scans": 74,
     "maxGap": 60.27,
-    "gaps": 17,
+    "gaps": 18,
     "rows": [
       {
         "id": "nba:401910226",
@@ -72117,6 +72273,34 @@
         "sport": "nba",
         "learned": 7,
         "edge": -0.201779
+      },
+      {
+        "id": "cs2:df070ccc-f09f-4ff1-b85e-2ee39038eccb",
+        "at": "2027-01-01T07:15:20.300890+01:00",
+        "accepted": "2027-01-01T07:15:21.528166+01:00",
+        "quoted": "2027-01-01T07:10:04.913000+01:00",
+        "kick": "2027-01-02T06:00:00+01:00",
+        "name": "Chinggis Warriors – Avengers",
+        "pick": "Chinggis Warriors",
+        "teams": [
+          "Chinggis Warriors",
+          "Avengers"
+        ],
+        "book": "BC.Game",
+        "od": 1.64,
+        "base": 0.56522,
+        "candidate": 0.56522,
+        "p": 0.56522,
+        "weight": 0.5,
+        "offset": 0.0,
+        "notes": [
+          "Zmiana względem pierwszego kursu +0.0%"
+        ],
+        "phase": "pre",
+        "group": "cs2/pre/BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
+        "sport": "cs2",
+        "learned": 0,
+        "edge": -0.184274
       }
     ],
     "slips": [
@@ -72764,6 +72948,15 @@
         "stake": 10000,
         "at": "2027-01-01T05:21:53.887506+01:00",
         "rule": "B"
+      },
+      {
+        "k": "A",
+        "legs": [
+          "cs2:df070ccc-f09f-4ff1-b85e-2ee39038eccb"
+        ],
+        "stake": 10000,
+        "at": "2027-01-01T07:15:21.528166+01:00",
+        "rule": "A"
       }
     ],
     "excluded": {},
@@ -72778,14 +72971,14 @@
     "accounts": {
       "A": {
         "balance": 1009100,
-        "free": 789100,
-        "held": 220000,
+        "free": 779100,
+        "held": 230000,
         "net": 9100,
-        "count": 35,
+        "count": 36,
         "turnover": 130000,
         "wins": 10,
         "losses": 3,
-        "open": 22,
+        "open": 23,
         "void": 0,
         "roi": 7.0,
         "drawdown": 1.0,
@@ -73039,9 +73232,17 @@
     "books": {
       "DraftKings": 19,
       "ESPN · DraftKings": 14,
-      "Draft Kings": 2
+      "Draft Kings": 2,
+      "BC.Game": 1
     },
     "groups": {
+      "cs2/pre/BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)": {
+        "n": 0,
+        "base": null,
+        "candidate": null,
+        "used": null,
+        "bias": null
+      },
       "football/pre/en.1": {
         "n": 0,
         "base": null,
