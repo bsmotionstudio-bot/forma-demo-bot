@@ -21732,10 +21732,10 @@
       "result": "0:2"
     }
   ],
-  "updated": "2027-01-01T21:27:31+01:00",
+  "updated": "2027-01-01T21:32:31+01:00",
   "paused": false,
   "reasons": {
-    "Brak kursu i potwierdzenia LIVE": 1
+    "Strategia wstrzymana po 20 próbach": 1
   },
   "events": [
     {
@@ -21748,7 +21748,7 @@
         "state": "in",
         "teams": "Leeds United – Everton",
         "eventId": "401879182",
-        "observed": "2027-01-01T21:27:29+01:00",
+        "observed": "2027-01-01T21:32:29+01:00",
         "stats": {
           "shots": [
             4.0,
@@ -21759,16 +21759,16 @@
             0.0
           ],
           "possession": [
-            46.6,
-            53.4
+            50.2,
+            49.8
           ],
           "corners": [
-            2.0,
+            3.0,
             1.0
           ],
           "fouls": [
             0.0,
-            0.0
+            1.0
           ]
         },
         "phase": "STATUS_FIRST_HALF",
@@ -21776,7 +21776,7 @@
           2,
           0
         ],
-        "minute": 27,
+        "minute": 32,
         "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
@@ -21809,13 +21809,30 @@
             "Charly Alcaraz",
             "Merlin Röhl"
           ]
+        },
+        "trend": {
+          "since": 27,
+          "delta": {
+            "shots": [
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0
+            ],
+            "corners": [
+              1.0,
+              0.0
+            ]
+          }
         }
       },
       "prices": {},
       "home": "Leeds United",
       "away": "Everton",
       "action": "skip",
-      "reason": "Brak kursu i potwierdzenia LIVE",
+      "reason": "Strategia wstrzymana po 20 próbach",
       "profile": {
         "teams": [
           {
@@ -21902,11 +21919,11 @@
         ]
       },
       "pressure": {
-        "index": 0.354,
+        "index": 0.235,
         "against": false,
         "direction": 0,
         "red": null,
-        "recent": false
+        "recent": true
       },
       "metrics": {
         "form": [
@@ -21936,32 +21953,36 @@
           }
         ],
         "rates": [
-          1.1806666666666668,
-          0.63
+          1.086962962962963,
+          0.58
         ],
-        "over": 0.8364549295956583,
-        "both": 0.4674081989931032,
+        "over": 0.8111803520140024,
+        "both": 0.44010163343459785,
         "score": "3:0",
-        "exact": 0.19309221312405883
+        "exact": 0.20523996404048334
       },
       "p": [
-        0.949116,
-        0.041289,
-        0.009595
+        0.9527115,
+        0.0389822,
+        0.0083063
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +1.60",
           "Dom i wyjazd · różnica pkt/mecz +1.58",
-          "Presja w grze +0.35"
+          "Presja w grze +0.23"
         ],
         "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
-        "odds": null,
-        "quoted": "2027-01-01T21:27:31+01:00",
+        "odds": [
+          1.05,
+          25.653,
+          120.391
+        ],
+        "quoted": "2027-01-01T21:32:31+01:00",
         "players": [
           {
             "team": "Leeds United",
@@ -21980,64 +22001,81 @@
             "sample": 3
           }
         ],
-        "windows": {},
-        "book": null,
+        "windows": {
+          "5": {
+            "span": 5,
+            "delta": {
+              "shots": [
+                0.0,
+                0.0
+              ],
+              "target": [
+                0.0,
+                0.0
+              ],
+              "corners": [
+                1.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
-        "reason": "Brak kursu i potwierdzenia LIVE",
+        "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.949116,
-          0.041289,
-          0.009595
+          0.9527115,
+          0.0389822,
+          0.0083063
         ],
         "models": {
           "Poisson": [
-            0.9491159900781501,
-            0.041289008618252125,
-            0.009595001303597396
+            0.95271147248496,
+            0.038982245041184256,
+            0.008306282473855087
           ],
           "Forma": [
-            0.961804,
-            0.0323747,
-            0.0058213
+            0.9644321,
+            0.0305338,
+            0.0050341
           ],
           "Rotacja": [
-            0.949116,
-            0.041289,
-            0.009595
+            0.9527115,
+            0.0389822,
+            0.0083063
           ],
           "Ustawienie": [
-            0.949116,
-            0.041289,
-            0.009595
+            0.9527115,
+            0.0389822,
+            0.0083063
           ],
           "Presja": [
-            0.9551979,
-            0.0371032,
-            0.0076988
+            0.9565221,
+            0.0363029,
+            0.007175
           ]
         }
       },
       "coverage": {
         "missing": [
           "kurs",
-          "pogoda",
-          "dynamika"
+          "pogoda"
         ],
         "n": 6
       },
       "shadow094": [
-        0.9495061488283997,
-        0.04801037172196652,
-        0.002483479449633757
+        0.9531331646946648,
+        0.04568335178028929,
+        0.0011834835250458292
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +39.9 p.p.",
+          "Różnica względem progu +40.3 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +1.60",
           "Dom i wyjazd · różnica pkt/mecz +1.58",
-          "Presja w grze +0.35"
+          "Presja w grze +0.23"
         ],
         "risks": [
           "Brak pogody"
@@ -22051,27 +22089,27 @@
     "pt.1",
     "it.1",
     "es.1",
-    "de.2",
-    "it.2",
+    "en.2",
+    "nl.1",
+    "sc.1",
     "es.2",
     "fr.2",
-    "en.2",
-    "sc.1",
-    "tr.1",
+    "it.2",
+    "de.2",
     "be.1",
-    "sc.2",
+    "tr.1",
     "gr.1",
-    "at.1",
+    "sc.2",
     "sc.4",
+    "at.1",
     "sc.3",
+    "dk.1",
     "ch.1",
     "us.1",
-    "dk.1",
     "br.1",
+    "ar.1",
     "mx.1",
     "en.1",
-    "ar.1",
-    "nl.1",
     "en.3",
     "en.4",
     "en.5"
@@ -23216,8 +23254,7 @@
     "quality": {
       "total": 1,
       "kurs": 1,
-      "pogoda": 1,
-      "dynamika": 1
+      "pogoda": 1
     },
     "history": [
       {
@@ -23767,9 +23804,9 @@
     }
   },
   "memory": {
-    "decisions": 2820,
-    "live": 275,
-    "skipped": 2820,
+    "decisions": 2821,
+    "live": 276,
+    "skipped": 2821,
     "day": "2027-01-01"
   },
   "review": {
@@ -27147,7 +27184,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T21:27:32+01:00",
+    "updated": "2027-01-01T21:32:31+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -33811,7 +33848,7 @@
           5.04,
           1.18727
         ],
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -33927,7 +33964,7 @@
           1.3861,
           3.12
         ],
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34039,7 +34076,7 @@
           1.26178,
           4.02
         ],
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34143,7 +34180,7 @@
           5.11,
           1.18349
         ],
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34263,7 +34300,7 @@
           1.14085,
           6.1
         ],
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34379,7 +34416,7 @@
           3.42,
           1.33557
         ],
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34476,7 +34513,7 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2027-01-01T21:27:32+01:00",
+        "quoted": "2027-01-01T21:32:31+01:00",
         "reason": "Brak kursu na zwycięstwo"
       }
     ],
@@ -34492,14 +34529,14 @@
     "initial": 1000000,
     "equity": 932451,
     "profit": -67549,
-    "open": 38,
-    "held": 380000,
-    "free": 552451,
+    "open": 39,
+    "held": 390000,
+    "free": 542451,
     "closed": 193,
-    "updated": "2027-01-01T21:27:52+01:00"
+    "updated": "2027-01-01T21:32:47+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T21:27:50.930767+01:00",
+    "updated": "2027-01-01T21:32:46.366579+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -42335,7 +42372,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMS0yNlQxNTowMDowMC4wMDAwMDBaIiwiaWQiOiIzZTJkNmU1NC1iYWZiLTQwZDEtYmE1YS1lYzkzM2IwMjM3NWYiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMS0yNFQxOTowMDowMC4wMDAwMDBaIiwiaWQiOiI3OWYxNGFkZC0zMjM2LTRiNTQtYTk2My00ZTA5MzlkNWRlMjQiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -42360,7 +42397,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T21:27:51+01:00",
+    "updated": "2027-01-01T21:32:46+01:00",
     "errors": [],
     "bets": [
       {
@@ -45022,6 +45059,63 @@
         "edge": 0.09064,
         "control": false,
         "category": "Główna"
+      },
+      {
+        "id": "nhl:401893047",
+        "teams": [
+          "Detroit Red Wings",
+          "Edmonton Oilers"
+        ],
+        "ids": [
+          "nhl:5",
+          "nhl:6"
+        ],
+        "kick": "2027-01-02T21:30:00+01:00",
+        "state": "pre",
+        "league": "NHL",
+        "event": "Edmonton Oilers at Detroit Red Wings",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "goalies": [
+          "Michal Postava",
+          "Devon Levi"
+        ],
+        "book": "DraftKings",
+        "odds": [
+          2.2,
+          1.70423
+        ],
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          8
+        ],
+        "p": [
+          0.39701,
+          0.60299
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.39701,
+          0.60299
+        ],
+        "power": 1.0,
+        "quoted": "2027-01-01T21:32:46+01:00",
+        "first": [
+          0.42629,
+          0.57371
+        ],
+        "phase": "pre",
+        "od": 1.70423,
+        "at": "2027-01-01T21:32:46+01:00",
+        "stake": 10000,
+        "edge": 0.02763,
+        "control": false,
+        "category": "Główna"
       }
     ],
     "events": [
@@ -45167,7 +45261,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.51606,
           0.48394
@@ -45218,7 +45312,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.60995,
           0.39005
@@ -45269,7 +45363,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.54144,
           0.45856
@@ -45320,7 +45414,7 @@
           0.38355
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.60631,
           0.39369
@@ -45371,12 +45465,12 @@
           0.60299
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.42629,
           0.57371
         ],
-        "reason": "Prognoza · ponad 24 h do startu"
+        "reason": "Kupon demo"
       },
       {
         "id": "nhl:401893049",
@@ -45422,7 +45516,7 @@
           0.61887
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.3928,
           0.6072
@@ -45473,7 +45567,7 @@
           0.38722
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.61893,
           0.38107
@@ -45524,7 +45618,7 @@
           0.36572
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.63634,
           0.36366
@@ -45575,7 +45669,7 @@
           0.39025
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.5905,
           0.4095
@@ -45626,7 +45720,7 @@
           0.49249
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.50934,
           0.49066
@@ -45677,7 +45771,7 @@
           0.41395
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.64217,
           0.35783
@@ -45728,7 +45822,7 @@
           0.29486
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.73325,
           0.26675
@@ -45779,7 +45873,7 @@
           0.43147
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.57864,
           0.42136
@@ -45830,7 +45924,7 @@
           0.4272
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.54545,
           0.45455
@@ -45881,7 +45975,7 @@
           0.31059
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.67232,
           0.32768
@@ -45932,7 +46026,7 @@
           0.53829
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.45899,
           0.54101
@@ -45983,7 +46077,7 @@
           0.54134
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T21:27:50+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
         "first": [
           0.44692,
           0.55308
@@ -47601,7 +47695,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T21:27:52+01:00",
+    "updated": "2027-01-01T21:32:47+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -58269,7 +58363,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T21:27:52+01:00",
+    "updated": "2027-01-01T21:32:47+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -59028,7 +59122,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T21:27:52.683565+01:00",
+    "updated": "2027-01-01T21:32:47.720150+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -59173,7 +59267,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T21:27:31+01:00",
+        "updated": "2027-01-01T21:32:31+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -59185,7 +59279,7 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2027-01-01T21:27:32+01:00",
+        "updated": "2027-01-01T21:32:31+01:00",
         "errors": [],
         "total": 7,
         "missing": 0,
@@ -59195,7 +59289,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T21:27:50.930767+01:00",
+        "updated": "2027-01-01T21:32:46.366579+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -59226,7 +59320,7 @@
         "partial": 9
       },
       "nhl": {
-        "updated": "2027-01-01T21:27:51+01:00",
+        "updated": "2027-01-01T21:32:46+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -59236,7 +59330,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T21:27:52+01:00",
+        "updated": "2027-01-01T21:32:47+01:00",
         "errors": [],
         "total": 292,
         "missing": 221,
@@ -59246,7 +59340,7 @@
         "partial": 221
       },
       "dota": {
-        "updated": "2027-01-01T21:27:52+01:00",
+        "updated": "2027-01-01T21:32:47+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -59979,7 +60073,7 @@
         "min": 2.24,
         "max": 2.24,
         "changes": 0,
-        "at": "2027-01-01T21:27:50+01:00"
+        "at": "2027-01-01T21:32:46+01:00"
       },
       {
         "s": "nhl",
@@ -59990,7 +60084,18 @@
         "min": 1.84746,
         "max": 1.92593,
         "changes": 2,
-        "at": "2027-01-01T21:27:50+01:00"
+        "at": "2027-01-01T21:32:46+01:00"
+      },
+      {
+        "s": "nhl",
+        "name": "Detroit Red Wings – Edmonton Oilers",
+        "first": 1.70423,
+        "book": "DraftKings",
+        "last": 1.70423,
+        "min": 1.70423,
+        "max": 1.70423,
+        "changes": 0,
+        "at": "2027-01-01T21:32:46+01:00"
       },
       {
         "s": "nba",
@@ -60001,7 +60106,7 @@
         "min": 6.1,
         "max": 8.4,
         "changes": 8,
-        "at": "2027-01-01T21:27:32+01:00"
+        "at": "2027-01-01T21:32:31+01:00"
       },
       {
         "s": "nba",
@@ -60012,7 +60117,7 @@
         "min": 1.37313,
         "max": 1.41841,
         "changes": 5,
-        "at": "2027-01-01T21:27:32+01:00"
+        "at": "2027-01-01T21:32:31+01:00"
       },
       {
         "s": "nba",
@@ -60023,7 +60128,7 @@
         "min": 1.1087,
         "max": 1.18727,
         "changes": 4,
-        "at": "2027-01-01T21:27:32+01:00"
+        "at": "2027-01-01T21:32:31+01:00"
       },
       {
         "s": "nba",
@@ -60034,7 +60139,7 @@
         "min": 1.24691,
         "max": 1.30675,
         "changes": 4,
-        "at": "2027-01-01T21:27:32+01:00"
+        "at": "2027-01-01T21:32:31+01:00"
       },
       {
         "s": "cs2",
@@ -60508,17 +60613,6 @@
         "max": 1.68,
         "changes": 0,
         "at": "2026-12-30T07:08:37.822000+01:00"
-      },
-      {
-        "s": "nhl",
-        "name": "Anaheim Ducks – Toronto Maple Leafs",
-        "first": 1.81967,
-        "book": "Draft Kings",
-        "last": 1.92593,
-        "min": 1.81967,
-        "max": 1.92593,
-        "changes": 3,
-        "at": "2026-12-30T03:55:56+01:00"
       }
     ],
     "undated": 0,
@@ -61692,7 +61786,7 @@
     },
     "total": {
       "n": 193,
-      "open": 38,
+      "open": 39,
       "net": -67549,
       "drawdown": 171963,
       "last20": 54869,
@@ -61711,7 +61805,7 @@
       },
       "Główna": {
         "n": 46,
-        "open": 3,
+        "open": 4,
         "net": -39402,
         "drawdown": 132792,
         "last20": -3736,
@@ -61767,7 +61861,7 @@
       },
       "nhl": {
         "n": 38,
-        "open": 3,
+        "open": 4,
         "net": 30067,
         "drawdown": 42958,
         "last20": 22297,
@@ -61814,7 +61908,7 @@
       },
       "Główna · NHL · Przed meczem": {
         "n": 15,
-        "open": 3,
+        "open": 4,
         "net": 10764,
         "drawdown": 41192,
         "last20": null,
@@ -61897,7 +61991,7 @@
       },
       "Główna · NHL": {
         "n": 15,
-        "open": 3,
+        "open": 4,
         "net": 10764,
         "drawdown": 41192,
         "last20": null,
@@ -62349,7 +62443,7 @@
       },
       "Główna · 1,50–1,99": {
         "n": 12,
-        "open": 2,
+        "open": 3,
         "net": -34152,
         "drawdown": 56792,
         "last20": null,
@@ -63379,8 +63473,8 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T21:27:52.702392+01:00",
-    "scans": 149,
+    "lastScan": "2027-01-01T21:32:47.734991+01:00",
+    "scans": 150,
     "maxGap": 60.27,
     "gaps": 37,
     "rows": [
@@ -64816,6 +64910,32 @@
         "sport": "cs2",
         "learned": 0,
         "edge": -0.164185
+      },
+      {
+        "id": "nhl:nhl:401893047",
+        "at": "2027-01-01T21:32:46+01:00",
+        "accepted": "2027-01-01T21:32:47.734991+01:00",
+        "quoted": "2027-01-01T21:32:46+01:00",
+        "kick": "2027-01-02T21:30:00+01:00",
+        "name": "Detroit Red Wings – Edmonton Oilers",
+        "pick": "Edmonton Oilers",
+        "teams": [
+          "Detroit Red Wings",
+          "Edmonton Oilers"
+        ],
+        "book": "DraftKings",
+        "od": 1.70423,
+        "base": 0.60299,
+        "candidate": 0.6157732235506419,
+        "p": 0.609381611775321,
+        "weight": 0.5,
+        "offset": 0.05370666666666667,
+        "notes": [],
+        "phase": "pre",
+        "group": "nhl/pre/NHL",
+        "sport": "nhl",
+        "learned": 5,
+        "edge": -0.08611
       }
     ],
     "slips": [
@@ -65664,6 +65784,15 @@
         "stake": 10000,
         "at": "2027-01-01T20:17:28.367396+01:00",
         "rule": "A"
+      },
+      {
+        "k": "A",
+        "legs": [
+          "nhl:nhl:401893047"
+        ],
+        "stake": 10000,
+        "at": "2027-01-01T21:32:47.734991+01:00",
+        "rule": "A"
       }
     ],
     "excluded": {},
@@ -65684,14 +65813,14 @@
     "accounts": {
       "A": {
         "balance": 1025180,
-        "free": 835180,
-        "held": 190000,
+        "free": 825180,
+        "held": 200000,
         "net": 25180,
-        "count": 45,
+        "count": 46,
         "turnover": 260000,
         "wins": 19,
         "losses": 7,
-        "open": 19,
+        "open": 20,
         "void": 0,
         "roi": 9.68,
         "drawdown": 2.55,
@@ -65959,7 +66088,7 @@
       "bias": -0.2051
     },
     "books": {
-      "DraftKings": 19,
+      "DraftKings": 20,
       "ESPN · DraftKings": 14,
       "Draft Kings": 3,
       "BC.Game": 1,
