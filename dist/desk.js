@@ -14,7 +14,7 @@ const pct=v=>v==null?'—':v.toLocaleString('pl-PL',{maximumFractionDigits:2})+'
 const date=s=>s?new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'—'
 const gain=v=>`<b class="${v>0?'plus':v<0?'minus':''}">${v>0?'+':''}${money(v)}</b>`
 const stat=(label,value)=>`<div><small>${label}</small><strong>${value}</strong></div>`
-let trial,key='A',page=0,closed=false,sport='',busy=false,offline=false
+let trial,key='A',closed=false,sport='',busy=false,offline=false
 function curve(values,net){
  if(values.length<2)return ''
  const low=Math.min(...values),range=Math.max(...values)-low||1
@@ -34,26 +34,24 @@ function ticket(x,idx){
 function view(t){
  const a=t.accounts[key],idx=new Map(t.rows.map(r=>[r.id,r]))
  const bets=t.slips.filter(x=>x.k===key)
- const list=done=>bets.filter(x=>(x.ret!=null)===done&&(!page||!sport||x.legs.some(id=>idx.get(id).sport===sport))).sort((x,y)=>Date.parse(y.settled||y.at)-Date.parse(x.settled||x.at))
+ const list=done=>bets.filter(x=>(x.ret!=null)===done&&(!sport||x.legs.some(id=>idx.get(id).sport===sport))).sort((x,y)=>Date.parse(y.settled||y.at)-Date.parse(x.settled||x.at))
  const cards=rows=>rows.map(x=>ticket(x,idx)).join('')||'<p class="empty">Brak kuponów w tym widoku.</p>'
- if(page===1){
+
   const options=[...new Set(bets.flatMap(x=>x.legs.map(id=>idx.get(id).sport)))]
-  return `<div class="filters"><button data-filter="open" aria-pressed="${!closed}">Otwarte (${a.open})</button><button data-filter="closed" aria-pressed="${closed}">Rozliczone (${a.count-a.open})</button></div>
-  <select id="sport" aria-label="Dyscyplina"><option value="">Wszystkie dyscypliny</option>${options.map(s=>`<option value="${esc(s)}" ${sport===s?'selected':''}>${esc(sports[s]||s)}</option>`).join('')}</select>${cards(list(closed))}`
- }
+ if(!options.includes(sport))sport=''
+ const filters=`<div class="filters"><button data-filter="open" aria-pressed="${!closed}">Otwarte (${a.open})</button><button data-filter="closed" aria-pressed="${closed}">Rozliczone (${a.count-a.open})</button></div>
+  ${options.length>1?`<select id="sport" aria-label="Dyscyplina"><option value="">Wszystkie dyscypliny</option>${options.map(s=>`<option value="${esc(s)}" ${sport===s?'selected':''}>${esc(sports[s]||s)}</option>`).join('')}</select>`:''}`
  const n=a.wins+a.losses
- if(page===2){
+
   const ranking=Object.entries(t.accounts).sort(([,x],[,y])=>(y.roi??-Infinity)-(x.roi??-Infinity))
-  return `<section class="stats">${stat('Trafione',a.wins)}${stat('Przegrane',a.losses)}${stat('Zwroty',a.void)}</section>
+ const report=`<details data-id="report" class="report"><summary>Statystyki i strategie <span>${labels[key]} <i></i></span></summary><div class="inside"><section class="stats">${stat('Trafione',a.wins)}${stat('Przegrane',a.losses)}${stat('Zwroty',a.void)}</section>
   <h2>Wynik dzienny</h2>${Object.entries(a.days).reverse().map(([d,v])=>`<div class="line">${esc(d.split('-').reverse().join('.'))}${gain(v)}</div>`).join('')||'<p>Brak rozliczeń</p>'}
-  <h2>Strategie</h2><div class="rank"><small>Wariant</small><small>Wynik</small><small>ROI</small></div>
-  ${ranking.map(([k,b])=>`<button class="rank" data-key="${k}"><span>${labels[k]}</span>${gain(b.net)}<span>${pct(b.roi)}</span></button>`).join('')}
-  <small>Każdy wariant ma osobny portfel demo. ROI liczymy od rozliczonych stawek bez zwrotów.</small>`
- }
- const open=list(false),rows=open.length?open:list(true)
+  <h2>Strategie</h2><p>Wybierz wariant, żeby zobaczyć jego saldo i kupony. Każdy ma osobny portfel demo.</p><div class="rank"><small>Wariant</small><small>Wynik</small><small>ROI</small></div>
+  ${ranking.map(([k,b])=>`<button class="rank" data-key="${k}" aria-pressed="${key===k}"><span>${labels[k]}</span>${gain(b.net)}<span>${pct(b.roi)}</span></button>`).join('')}
+  <small>ROI to wynik jako procent rozliczonych stawek bez zwrotów.</small></div></details>`
  return `<section class="wallet"><div class="balance"><small>Saldo</small><strong>${money(a.balance)}</strong>${gain(a.net)}</div>${curve(a.curve,a.net)}
  <div class="stats">${stat('Dostępne',money(a.free))}${stat('W grze',money(a.held))}${stat('Trafność',pct(n?100*a.wins/n:null))}</div></section>
- <div class="row"><h2>${open.length?'Otwarte kupony':'Rozliczone'} · ${rows.length}</h2><button id="all">Wszystkie →</button></div>${cards(rows.slice(0,3))}`
+ ${report}${filters}${cards(list(closed))}`
 }
 function tick(){
  if(!trial)return
@@ -68,8 +66,6 @@ function render(){
  if(!trial)return
  const open=new Set([...document.querySelectorAll('details[open]')].map(d=>d.dataset.id))
  $('board').hidden=false
- $('strategy').value=key
- document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===page))
  $('content').innerHTML=view(trial)
  document.querySelectorAll('details').forEach(d=>d.open=open.has(d.dataset.id))
  tick()
@@ -112,8 +108,6 @@ async function refresh(){
 function start(){
  if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{})
  if(Object.hasOwn(labels,localStorage.strategy50))key=localStorage.strategy50
- $('strategy').innerHTML=Object.entries(labels).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')
- $('strategy').onchange=e=>choose(e.target.value)
  $('refresh').onclick=refresh
  const bell=$('alerts')
  if(window.Notification&&navigator.serviceWorker){
@@ -126,14 +120,12 @@ function start(){
    bell.setAttribute('aria-pressed',!!localStorage.alerts2)
   }
  }
- document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>{page=i;render()})
  $('content').onchange=e=>{if(e.target.id==='sport'){sport=e.target.value;render()}}
  $('content').onclick=e=>{
   const b=e.target.closest('button')
   if(!b)return
-  if(b.id==='all'){page=1;closed=!trial.accounts[key].open;sport=''}
   if(b.dataset.filter)closed=b.dataset.filter==='closed'
-  if(b.dataset.key){page=0;choose(b.dataset.key);window.scrollTo(0,0);return}
+  if(b.dataset.key){b.closest('details').open=false;closed=false;choose(b.dataset.key);window.scrollTo(0,0);return}
   render()
  }
  try{localStorage.removeItem('forma-last-35');trial=JSON.parse(localStorage.cache50);render()}catch{trial=null}
