@@ -21696,306 +21696,14 @@
       }
     }
   ],
-  "updated": "2027-01-01T02:43:59+01:00",
+  "updated": "2027-01-01T02:48:43+01:00",
   "paused": false,
   "reasons": {
-    "Strategia wstrzymana po 20 próbach": 14,
     "Prognoza poniżej 40%": 5,
+    "Strategia wstrzymana po 20 próbach": 14,
     "Mniej niż 8 meczów historii": 13
   },
   "events": [
-    {
-      "name": "Leeds United – Everton",
-      "league": "en.1",
-      "ctx": {
-        "home": "Leeds United",
-        "away": "Everton",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Leeds United – Everton",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.83,
-            3.55,
-            4.6
-          ],
-          "at": "2027-01-01T02:43:57.858262+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Leeds United",
-      "away": "Everton",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 10,
-                "ga": 3
-              },
-              {
-                "n": 10,
-                "points": 19,
-                "gf": 18,
-                "ga": 8
-              },
-              {
-                "n": 18,
-                "points": 30,
-                "gf": 27,
-                "ga": 14
-              },
-              {
-                "n": 18,
-                "points": 30,
-                "gf": 27,
-                "ga": 14
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 18,
-              "gf": 15,
-              "ga": 4
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.34,
-            "clean": 5
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 2,
-                "gf": 4,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 9,
-                "gf": 10,
-                "ga": 16
-              },
-              {
-                "n": 18,
-                "points": 19,
-                "gf": 18,
-                "ga": 25
-              },
-              {
-                "n": 18,
-                "points": 19,
-                "gf": 18,
-                "ga": 25
-              }
-            ],
-            "venue": {
-              "n": 9,
-              "points": 6,
-              "gf": 7,
-              "ga": 15
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.39,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "W",
-              "R",
-              "W"
-            ],
-            "gf": 18,
-            "ga": 8,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "P",
-              "P",
-              "P",
-              "R"
-            ],
-            "gf": 10,
-            "ga": 16,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.6866666666666668,
-          0.9
-        ],
-        "over": 0.4782180360377932,
-        "both": 0.48356524906509385,
-        "score": "1:0",
-        "exact": 0.12695628402768283,
-        "models": {
-          "elo": [
-            0.519740168346961,
-            0.244851250462382,
-            0.23540858119065694
-          ],
-          "dc": [
-            0.5503049641301012,
-            0.25922636790077774,
-            0.19046866796912107
-          ],
-          "calibrated": [
-            0.5992833776449611,
-            0.22244947503005227,
-            0.1782671473249866
-          ],
-          "temperature": 0.85,
-          "samples": 100
-        },
-        "poisson": [
-          0.5594458165800942,
-          0.2409446630007913,
-          0.19960952041911417
-        ],
-        "ensemble": [
-          0.5621606230797696,
-          0.24061702588736986,
-          0.19722235103286045
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          2.25,
-          0.62
-        ]
-      },
-      "p": [
-        0.5651294,
-        0.2392876,
-        0.195583
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +1.58"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          1.83,
-          3.55,
-          4.6
-        ],
-        "quoted": "2027-01-01T02:43:57.858262+01:00",
-        "players": [
-          {
-            "team": "Leeds United",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 2
-          },
-          {
-            "team": "Everton",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 3
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.03419,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
-        "p": [
-          0.5651294,
-          0.2392876,
-          0.195583
-        ],
-        "models": {
-          "Poisson": [
-            0.5594458165800942,
-            0.2409446630007913,
-            0.19960952041911417
-          ],
-          "elo": [
-            0.519740168346961,
-            0.244851250462382,
-            0.23540858119065694
-          ],
-          "dc": [
-            0.5503049641301012,
-            0.25922636790077774,
-            0.19046866796912107
-          ],
-          "calibrated": [
-            0.5992833776449611,
-            0.22244947503005227,
-            0.1782671473249866
-          ],
-          "Ensemble": [
-            0.5621606230797696,
-            0.24061702588736986,
-            0.19722235103286045
-          ],
-          "Rynek": [
-            0.522652,
-            0.2694234,
-            0.2079246
-          ],
-          "Forma": [
-            0.6488348,
-            0.2148837,
-            0.1362815
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.627123400971084,
-        0.23622384103856375,
-        0.13665275799035226
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +16.5 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Forma z 5 meczów · różnica pkt/mecz +1.60",
-          "Dom i wyjazd · różnica pkt/mecz +1.58"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
     {
       "name": "Millwall – Wolverhampton Wanderers",
       "league": "en.2",
@@ -22012,7 +21720,7 @@
             3.65,
             2.1
           ],
-          "at": "2027-01-01T02:43:57.901449+01:00"
+          "at": "2027-01-01T02:48:42.248321+01:00"
         }
       },
       "prices": {},
@@ -22195,7 +21903,7 @@
           3.65,
           2.1
         ],
-        "quoted": "2027-01-01T02:43:57.901449+01:00",
+        "quoted": "2027-01-01T02:48:42.248321+01:00",
         "players": [
           {
             "team": "Millwall",
@@ -22301,7 +22009,7 @@
             3.75,
             4.7
           ],
-          "at": "2027-01-01T02:43:57.901486+01:00"
+          "at": "2027-01-01T02:48:42.248355+01:00"
         }
       },
       "prices": {},
@@ -22484,7 +22192,7 @@
           3.75,
           4.7
         ],
-        "quoted": "2027-01-01T02:43:57.901486+01:00",
+        "quoted": "2027-01-01T02:48:42.248355+01:00",
         "players": [
           {
             "team": "Birmingham City",
@@ -22591,7 +22299,7 @@
             4.1,
             1.67
           ],
-          "at": "2027-01-01T02:43:57.901510+01:00"
+          "at": "2027-01-01T02:48:42.248378+01:00"
         }
       },
       "prices": {},
@@ -22775,7 +22483,7 @@
           4.1,
           1.67
         ],
-        "quoted": "2027-01-01T02:43:57.901510+01:00",
+        "quoted": "2027-01-01T02:48:42.248378+01:00",
         "players": [
           {
             "team": "Bristol City",
@@ -22883,7 +22591,7 @@
             3.5,
             2.95
           ],
-          "at": "2027-01-01T02:43:57.901528+01:00"
+          "at": "2027-01-01T02:48:42.248400+01:00"
         }
       },
       "prices": {},
@@ -23066,7 +22774,7 @@
           3.5,
           2.95
         ],
-        "quoted": "2027-01-01T02:43:57.901528+01:00",
+        "quoted": "2027-01-01T02:48:42.248400+01:00",
         "players": [
           {
             "team": "Derby County",
@@ -23172,7 +22880,7 @@
             6.0,
             8.5
           ],
-          "at": "2027-01-01T02:43:57.901546+01:00"
+          "at": "2027-01-01T02:48:42.248419+01:00"
         }
       },
       "prices": {},
@@ -23356,7 +23064,7 @@
           6.0,
           8.5
         ],
-        "quoted": "2027-01-01T02:43:57.901546+01:00",
+        "quoted": "2027-01-01T02:48:42.248419+01:00",
         "players": [
           {
             "team": "Middlesbrough",
@@ -23465,7 +23173,7 @@
             4.3,
             4.9
           ],
-          "at": "2027-01-01T02:43:57.901565+01:00"
+          "at": "2027-01-01T02:48:42.248437+01:00"
         }
       },
       "prices": {},
@@ -23649,7 +23357,7 @@
           4.3,
           4.9
         ],
-        "quoted": "2027-01-01T02:43:57.901565+01:00",
+        "quoted": "2027-01-01T02:48:42.248437+01:00",
         "players": [
           {
             "team": "Norwich City",
@@ -23757,7 +23465,7 @@
             4.2,
             3.25
           ],
-          "at": "2027-01-01T02:43:57.901583+01:00"
+          "at": "2027-01-01T02:48:42.248452+01:00"
         }
       },
       "prices": {},
@@ -23942,7 +23650,7 @@
           4.2,
           3.25
         ],
-        "quoted": "2027-01-01T02:43:57.901583+01:00",
+        "quoted": "2027-01-01T02:48:42.248452+01:00",
         "players": [
           {
             "team": "Southampton",
@@ -24051,7 +23759,7 @@
             4.4,
             5.5
           ],
-          "at": "2027-01-01T02:43:57.901599+01:00"
+          "at": "2027-01-01T02:48:42.248473+01:00"
         }
       },
       "prices": {},
@@ -24234,7 +23942,7 @@
           4.4,
           5.5
         ],
-        "quoted": "2027-01-01T02:43:57.901599+01:00",
+        "quoted": "2027-01-01T02:48:42.248473+01:00",
         "players": [
           {
             "team": "Swansea City",
@@ -24341,7 +24049,7 @@
             3.55,
             2.4
           ],
-          "at": "2027-01-01T02:43:57.901617+01:00"
+          "at": "2027-01-01T02:48:42.248490+01:00"
         }
       },
       "prices": {},
@@ -24524,7 +24232,7 @@
           3.55,
           2.4
         ],
-        "quoted": "2027-01-01T02:43:57.901617+01:00",
+        "quoted": "2027-01-01T02:48:42.248490+01:00",
         "players": [
           {
             "team": "Watford",
@@ -24632,7 +24340,7 @@
             3.4,
             3.2
           ],
-          "at": "2027-01-01T02:43:57.901637+01:00"
+          "at": "2027-01-01T02:48:42.248508+01:00"
         }
       },
       "prices": {},
@@ -24813,7 +24521,7 @@
           3.4,
           3.2
         ],
-        "quoted": "2027-01-01T02:43:57.901637+01:00",
+        "quoted": "2027-01-01T02:48:42.248508+01:00",
         "players": [
           {
             "team": "West Bromwich Albion",
@@ -24919,7 +24627,7 @@
             3.55,
             3.9
           ],
-          "at": "2027-01-01T02:43:57.901654+01:00"
+          "at": "2027-01-01T02:48:42.248524+01:00"
         }
       },
       "prices": {},
@@ -25100,7 +24808,7 @@
           3.55,
           3.9
         ],
-        "quoted": "2027-01-01T02:43:57.901654+01:00",
+        "quoted": "2027-01-01T02:48:42.248524+01:00",
         "players": [
           {
             "team": "Wrexham",
@@ -25205,7 +24913,7 @@
             3.45,
             2.25
           ],
-          "at": "2027-01-01T02:43:57.901671+01:00"
+          "at": "2027-01-01T02:48:42.248552+01:00"
         }
       },
       "prices": {},
@@ -25388,7 +25096,7 @@
           3.45,
           2.25
         ],
-        "quoted": "2027-01-01T02:43:57.901671+01:00",
+        "quoted": "2027-01-01T02:48:42.248552+01:00",
         "players": [
           {
             "team": "Burnley",
@@ -25480,6 +25188,298 @@
       }
     },
     {
+      "name": "Leeds United – Everton",
+      "league": "en.1",
+      "ctx": {
+        "home": "Leeds United",
+        "away": "Everton",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "Leeds United – Everton",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.83,
+            3.55,
+            4.6
+          ],
+          "at": "2027-01-01T02:48:42.249248+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Leeds United",
+      "away": "Everton",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 10,
+                "gf": 10,
+                "ga": 3
+              },
+              {
+                "n": 10,
+                "points": 19,
+                "gf": 18,
+                "ga": 8
+              },
+              {
+                "n": 18,
+                "points": 30,
+                "gf": 27,
+                "ga": 14
+              },
+              {
+                "n": 18,
+                "points": 30,
+                "gf": 27,
+                "ga": 14
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 18,
+              "gf": 15,
+              "ga": 4
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.34,
+            "clean": 5
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 2,
+                "gf": 4,
+                "ga": 8
+              },
+              {
+                "n": 10,
+                "points": 9,
+                "gf": 10,
+                "ga": 16
+              },
+              {
+                "n": 18,
+                "points": 19,
+                "gf": 18,
+                "ga": 25
+              },
+              {
+                "n": 18,
+                "points": 19,
+                "gf": 18,
+                "ga": 25
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 6,
+              "gf": 7,
+              "ga": 15
+            },
+            "gap": 3,
+            "load": 3,
+            "opposition": 1.39,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "P",
+              "W",
+              "R",
+              "W"
+            ],
+            "gf": 18,
+            "ga": 8,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "P",
+              "P",
+              "P",
+              "R"
+            ],
+            "gf": 10,
+            "ga": 16,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.6866666666666668,
+          0.9
+        ],
+        "over": 0.4782180360377932,
+        "both": 0.48356524906509385,
+        "score": "1:0",
+        "exact": 0.12695628402768283,
+        "models": {
+          "elo": [
+            0.519740168346961,
+            0.244851250462382,
+            0.23540858119065694
+          ],
+          "dc": [
+            0.5503049641301012,
+            0.25922636790077774,
+            0.19046866796912107
+          ],
+          "calibrated": [
+            0.5992833776449611,
+            0.22244947503005227,
+            0.1782671473249866
+          ],
+          "temperature": 0.85,
+          "samples": 100
+        },
+        "poisson": [
+          0.5594458165800942,
+          0.2409446630007913,
+          0.19960952041911417
+        ],
+        "ensemble": [
+          0.5621606230797696,
+          0.24061702588736986,
+          0.19722235103286045
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          2.25,
+          0.62
+        ]
+      },
+      "p": [
+        0.5651294,
+        0.2392876,
+        0.195583
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +1.58"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          1.83,
+          3.55,
+          4.6
+        ],
+        "quoted": "2027-01-01T02:48:42.249248+01:00",
+        "players": [
+          {
+            "team": "Leeds United",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 2
+          },
+          {
+            "team": "Everton",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 3
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.03419,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
+        "p": [
+          0.5651294,
+          0.2392876,
+          0.195583
+        ],
+        "models": {
+          "Poisson": [
+            0.5594458165800942,
+            0.2409446630007913,
+            0.19960952041911417
+          ],
+          "elo": [
+            0.519740168346961,
+            0.244851250462382,
+            0.23540858119065694
+          ],
+          "dc": [
+            0.5503049641301012,
+            0.25922636790077774,
+            0.19046866796912107
+          ],
+          "calibrated": [
+            0.5992833776449611,
+            0.22244947503005227,
+            0.1782671473249866
+          ],
+          "Ensemble": [
+            0.5621606230797696,
+            0.24061702588736986,
+            0.19722235103286045
+          ],
+          "Rynek": [
+            0.522652,
+            0.2694234,
+            0.2079246
+          ],
+          "Forma": [
+            0.6488348,
+            0.2148837,
+            0.1362815
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.627123400971084,
+        0.23622384103856375,
+        0.13665275799035226
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +16.5 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +1.60",
+          "Dom i wyjazd · różnica pkt/mecz +1.58"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
       "name": "AFC Wimbledon – Peterborough United",
       "league": "en.3",
       "ctx": {
@@ -25495,7 +25495,7 @@
             3.65,
             2.25
           ],
-          "at": "2027-01-01T02:43:57.908507+01:00"
+          "at": "2027-01-01T02:48:42.211201+01:00"
         }
       },
       "prices": {},
@@ -25600,7 +25600,7 @@
             3.5,
             2.55
           ],
-          "at": "2027-01-01T02:43:57.908546+01:00"
+          "at": "2027-01-01T02:48:42.211240+01:00"
         }
       },
       "prices": {},
@@ -25783,7 +25783,7 @@
           3.5,
           2.55
         ],
-        "quoted": "2027-01-01T02:43:57.908546+01:00",
+        "quoted": "2027-01-01T02:48:42.211240+01:00",
         "players": [
           {
             "team": "Barnsley",
@@ -25891,7 +25891,7 @@
             3.5,
             2.3
           ],
-          "at": "2027-01-01T02:43:57.908571+01:00"
+          "at": "2027-01-01T02:48:42.211262+01:00"
         }
       },
       "prices": {},
@@ -25996,7 +25996,7 @@
             3.4,
             2.3
           ],
-          "at": "2027-01-01T02:43:57.908592+01:00"
+          "at": "2027-01-01T02:48:42.211281+01:00"
         }
       },
       "prices": {},
@@ -26179,7 +26179,7 @@
           3.4,
           2.3
         ],
-        "quoted": "2027-01-01T02:43:57.908592+01:00",
+        "quoted": "2027-01-01T02:48:42.211281+01:00",
         "players": [
           {
             "team": "Bromley",
@@ -26286,7 +26286,7 @@
             3.55,
             2.55
           ],
-          "at": "2027-01-01T02:43:57.908611+01:00"
+          "at": "2027-01-01T02:48:42.211298+01:00"
         }
       },
       "prices": {},
@@ -26391,7 +26391,7 @@
             3.8,
             3.9
           ],
-          "at": "2027-01-01T02:43:57.908629+01:00"
+          "at": "2027-01-01T02:48:42.211318+01:00"
         }
       },
       "prices": {},
@@ -26574,7 +26574,7 @@
           3.8,
           3.9
         ],
-        "quoted": "2027-01-01T02:43:57.908629+01:00",
+        "quoted": "2027-01-01T02:48:42.211318+01:00",
         "players": [
           {
             "team": "Reading",
@@ -26681,7 +26681,7 @@
             3.6,
             2.15
           ],
-          "at": "2027-01-01T02:43:57.908648+01:00"
+          "at": "2027-01-01T02:48:42.211335+01:00"
         }
       },
       "prices": {},
@@ -26734,7 +26734,7 @@
             3.25,
             2.3
           ],
-          "at": "2027-01-01T02:43:57.908667+01:00"
+          "at": "2027-01-01T02:48:42.211350+01:00"
         }
       },
       "prices": {},
@@ -26787,7 +26787,7 @@
             3.65,
             2.25
           ],
-          "at": "2027-01-01T02:43:57.908683+01:00"
+          "at": "2027-01-01T02:48:42.211365+01:00"
         }
       },
       "prices": {},
@@ -26840,7 +26840,7 @@
             3.45,
             3.6
           ],
-          "at": "2027-01-01T02:43:57.934314+01:00"
+          "at": "2027-01-01T02:48:42.240253+01:00"
         }
       },
       "prices": {},
@@ -26893,7 +26893,7 @@
             3.2,
             3.0
           ],
-          "at": "2027-01-01T02:43:57.934346+01:00"
+          "at": "2027-01-01T02:48:42.240302+01:00"
         }
       },
       "prices": {},
@@ -26946,7 +26946,7 @@
             3.45,
             2.85
           ],
-          "at": "2027-01-01T02:43:57.934367+01:00"
+          "at": "2027-01-01T02:48:42.240324+01:00"
         }
       },
       "prices": {},
@@ -26999,7 +26999,7 @@
             4.1,
             4.1
           ],
-          "at": "2027-01-01T02:43:57.934385+01:00"
+          "at": "2027-01-01T02:48:42.240362+01:00"
         }
       },
       "prices": {},
@@ -27052,7 +27052,7 @@
             3.5,
             2.4
           ],
-          "at": "2027-01-01T02:43:57.934403+01:00"
+          "at": "2027-01-01T02:48:42.240386+01:00"
         }
       },
       "prices": {},
@@ -27235,7 +27235,7 @@
           3.5,
           2.4
         ],
-        "quoted": "2027-01-01T02:43:57.934403+01:00",
+        "quoted": "2027-01-01T02:48:42.240386+01:00",
         "players": [
           {
             "team": "Newport County",
@@ -27343,7 +27343,7 @@
             3.35,
             3.6
           ],
-          "at": "2027-01-01T02:43:57.934421+01:00"
+          "at": "2027-01-01T02:48:42.240405+01:00"
         }
       },
       "prices": {},
@@ -27526,7 +27526,7 @@
           3.35,
           3.6
         ],
-        "quoted": "2027-01-01T02:43:57.934421+01:00",
+        "quoted": "2027-01-01T02:48:42.240405+01:00",
         "players": [
           {
             "team": "Port Vale",
@@ -27633,7 +27633,7 @@
             4.4,
             1.59
           ],
-          "at": "2027-01-01T02:43:57.934438+01:00"
+          "at": "2027-01-01T02:48:42.240422+01:00"
         }
       },
       "prices": {},
@@ -27816,7 +27816,7 @@
           4.4,
           1.59
         ],
-        "quoted": "2027-01-01T02:43:57.934438+01:00",
+        "quoted": "2027-01-01T02:48:42.240422+01:00",
         "players": [
           {
             "team": "Rochdale",
@@ -27923,7 +27923,7 @@
             3.6,
             3.65
           ],
-          "at": "2027-01-01T02:43:57.934454+01:00"
+          "at": "2027-01-01T02:48:42.240440+01:00"
         }
       },
       "prices": {},
@@ -28013,7 +28013,7 @@
             4.6,
             5.25
           ],
-          "at": "2027-01-01T02:43:57.934470+01:00"
+          "at": "2027-01-01T02:48:42.240462+01:00"
         }
       },
       "prices": {},
@@ -28118,7 +28118,7 @@
             3.85,
             3.0
           ],
-          "at": "2027-01-01T02:43:57.934487+01:00"
+          "at": "2027-01-01T02:48:42.240479+01:00"
         }
       },
       "prices": {},
@@ -28158,29 +28158,29 @@
   ],
   "leagues": [
     "fr.1",
+    "es.1",
+    "pt.1",
+    "nl.1",
+    "it.1",
+    "es.2",
+    "fr.2",
     "de.2",
     "de.1",
-    "es.2",
-    "it.1",
-    "en.1",
-    "pt.1",
-    "es.1",
     "it.2",
-    "fr.2",
-    "en.2",
-    "tr.1",
     "sc.1",
-    "be.1",
+    "tr.1",
     "gr.1",
-    "sc.3",
-    "nl.1",
-    "sc.4",
-    "at.1",
+    "en.2",
+    "en.1",
     "sc.2",
-    "us.1",
-    "dk.1",
+    "be.1",
+    "at.1",
+    "sc.3",
     "ch.1",
+    "us.1",
     "br.1",
+    "sc.4",
+    "dk.1",
     "mx.1",
     "ar.1",
     "en.3",
@@ -29889,9 +29889,9 @@
     }
   },
   "memory": {
-    "decisions": 512,
+    "decisions": 544,
     "live": 0,
-    "skipped": 512,
+    "skipped": 544,
     "day": "2027-01-01"
   },
   "review": {
@@ -33434,7 +33434,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T02:44:00+01:00",
+    "updated": "2027-01-01T02:48:44+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -39410,12 +39410,12 @@
         "status": "STATUS_IN_PROGRESS",
         "complete": false,
         "score": [
-          35,
-          43
+          40,
+          47
         ],
         "period": 2,
-        "clock": "9:08",
-        "seconds": 548.0,
+        "clock": "7:57",
+        "seconds": 477.0,
         "starters": [
           [
             "Trendon Watford",
@@ -39476,8 +39476,8 @@
           46
         ],
         "p": [
-          0.15644,
-          0.84356
+          0.17578,
+          0.82422
         ],
         "side": 1,
         "models": {
@@ -39491,8 +39491,8 @@
           ]
         },
         "rawP": [
-          0.15644,
-          0.84356
+          0.17578,
+          0.82422
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -39513,11 +39513,11 @@
         "complete": false,
         "score": [
           30,
-          32
+          36
         ],
         "period": 2,
-        "clock": "9:21",
-        "seconds": 561.0,
+        "clock": "8:06",
+        "seconds": 486.0,
         "starters": [
           [
             "Isaiah Hartenstein",
@@ -39582,10 +39582,10 @@
           48
         ],
         "p": [
-          0.63505,
-          0.36495
+          0.48015,
+          0.51985
         ],
-        "side": 0,
+        "side": 1,
         "models": {
           "elo": [
             0.6307610367343867,
@@ -39597,8 +39597,8 @@
           ]
         },
         "rawP": [
-          0.63505,
-          0.36495
+          0.48015,
+          0.51985
         ],
         "power": 1.0,
         "reason": "Kupon zapisany"
@@ -39712,7 +39712,7 @@
           2.01,
           1.84034
         ],
-        "quoted": "2027-01-01T02:44:00+01:00",
+        "quoted": "2027-01-01T02:48:44+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -39821,7 +39821,7 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2027-01-01T02:44:00+01:00",
+        "quoted": "2027-01-01T02:48:44+01:00",
         "reason": "Brak kursu na zwycięstwo"
       },
       {
@@ -39930,7 +39930,7 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2027-01-01T02:44:00+01:00",
+        "quoted": "2027-01-01T02:48:44+01:00",
         "reason": "Brak kursu na zwycięstwo"
       },
       {
@@ -40035,7 +40035,7 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2027-01-01T02:44:00+01:00",
+        "quoted": "2027-01-01T02:48:44+01:00",
         "reason": "Brak kursu na zwycięstwo"
       },
       {
@@ -40097,6 +40097,7 @@
             ]
           ]
         ],
+        "changed": null,
         "n": [
           10,
           10
@@ -40135,7 +40136,7 @@
         "power": 1.0,
         "book": null,
         "odds": null,
-        "quoted": "2027-01-01T02:44:00+01:00",
+        "quoted": "2027-01-01T02:48:44+01:00",
         "reason": "Brak kursu na zwycięstwo"
       },
       {
@@ -40209,6 +40210,7 @@
             ]
           ]
         ],
+        "changed": null,
         "n": [
           10,
           10
@@ -40250,8 +40252,8 @@
           1.08475,
           8.4
         ],
-        "quoted": "2027-01-01T02:44:00+01:00",
-        "reason": "Kupon demo"
+        "quoted": "2027-01-01T02:48:44+01:00",
+        "reason": "Kupon zapisany"
       }
     ],
     "errors": [],
@@ -40270,10 +40272,10 @@
     "held": 280000,
     "free": 631413,
     "closed": 188,
-    "updated": "2027-01-01T02:44:12+01:00"
+    "updated": "2027-01-01T02:48:56+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T02:44:11.618875+01:00",
+    "updated": "2027-01-01T02:48:55.392056+01:00",
     "events": [],
     "bets": [
       {
@@ -47405,7 +47407,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMC0wM1QxNTowMDowMC4wMDAwMDBaIiwiaWQiOiJhNmVjOTJkMC04MDIzLTRjMzQtODRjMi00ZjUyNGU2OGY0ZDAiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMC0wMlQxNDozNTowMC4wMDAwMDBaIiwiaWQiOiI1OGM4YTNhYy0xMmZiLTRhOTUtYTFlMC01NGIwN2Y1N2IxZTEiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -47430,7 +47432,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T02:44:11+01:00",
+    "updated": "2027-01-01T02:48:55+01:00",
     "errors": [],
     "bets": [
       {
@@ -50164,7 +50166,7 @@
           0.46327
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T02:44:11+01:00",
+        "quoted": "2027-01-01T02:48:55+01:00",
         "first": [
           0.6124,
           0.3876
@@ -50215,7 +50217,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T02:44:11+01:00",
+        "quoted": "2027-01-01T02:48:55+01:00",
         "first": [
           0.51428,
           0.48572
@@ -50266,7 +50268,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T02:44:11+01:00",
+        "quoted": "2027-01-01T02:48:55+01:00",
         "first": [
           0.54334,
           0.45666
@@ -50317,7 +50319,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T02:44:11+01:00",
+        "quoted": "2027-01-01T02:48:55+01:00",
         "first": [
           0.51606,
           0.48394
@@ -50368,7 +50370,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T02:44:11+01:00",
+        "quoted": "2027-01-01T02:48:55+01:00",
         "first": [
           0.60995,
           0.39005
@@ -50419,7 +50421,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T02:44:11+01:00",
+        "quoted": "2027-01-01T02:48:55+01:00",
         "first": [
           0.54144,
           0.45856
@@ -52272,7 +52274,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T02:44:11+01:00",
+    "updated": "2027-01-01T02:48:55+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -52472,17 +52474,19 @@
           "wta:8104"
         ],
         "kick": "2027-01-01T02:40:00+01:00",
-        "state": "pre",
+        "state": "in",
         "league": "WTA",
         "event": "Brisbane International presented by ANZ",
-        "status": "STATUS_SCHEDULED",
+        "status": "STATUS_IN_PROGRESS",
         "timed": true,
         "rank": [
           null,
           null
         ],
-        "book": null,
-        "odds": null,
+        "score": [
+          0,
+          0
+        ],
         "n": [
           10,
           6
@@ -52538,7 +52542,7 @@
           0.56801,
           0.43199
         ],
-        "reason": "Prognoza · brak kursu"
+        "reason": "Za blisko startu"
       },
       {
         "id": "atp:188951",
@@ -52649,7 +52653,7 @@
           0.57025,
           0.42975
         ],
-        "reason": "Prognoza · brak kursu"
+        "reason": "Za blisko startu"
       },
       {
         "id": "wta:188951",
@@ -52728,7 +52732,7 @@
           0.4176,
           0.5824
         ],
-        "reason": "Prognoza · brak kursu"
+        "reason": "Za blisko startu"
       },
       {
         "id": "atp:188954",
@@ -57694,7 +57698,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          15
         ],
         "book": null,
         "odds": null,
@@ -57725,7 +57729,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          1,
           null
         ],
         "book": null,
@@ -57758,7 +57762,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          7
         ],
         "book": null,
         "odds": null,
@@ -57789,7 +57793,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          9,
           null
         ],
         "book": null,
@@ -57822,7 +57826,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          13
         ],
         "book": null,
         "odds": null,
@@ -57853,7 +57857,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          3,
           null
         ],
         "book": null,
@@ -57885,7 +57889,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          11,
           null
         ],
         "book": null,
@@ -57917,7 +57921,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          6,
           null
         ],
         "book": null,
@@ -57950,7 +57954,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          8
         ],
         "book": null,
         "odds": null,
@@ -57981,7 +57985,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          14,
           null
         ],
         "book": null,
@@ -58014,7 +58018,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          10
         ],
         "book": null,
         "odds": null,
@@ -58045,7 +58049,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          5,
           null
         ],
         "book": null,
@@ -58078,7 +58082,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          4
         ],
         "book": null,
         "odds": null,
@@ -58109,7 +58113,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          16,
           null
         ],
         "book": null,
@@ -58142,7 +58146,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          12
         ],
         "book": null,
         "odds": null,
@@ -58174,7 +58178,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          2
         ],
         "book": null,
         "odds": null,
@@ -58206,7 +58210,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          15
         ],
         "book": null,
         "odds": null,
@@ -58237,7 +58241,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          1,
           null
         ],
         "book": null,
@@ -58270,7 +58274,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          7
         ],
         "book": null,
         "odds": null,
@@ -58301,7 +58305,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          9,
           null
         ],
         "book": null,
@@ -58334,7 +58338,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          13
         ],
         "book": null,
         "odds": null,
@@ -58365,7 +58369,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          3,
           null
         ],
         "book": null,
@@ -58397,7 +58401,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          11,
           null
         ],
         "book": null,
@@ -58429,7 +58433,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          6,
           null
         ],
         "book": null,
@@ -58462,7 +58466,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          8
         ],
         "book": null,
         "odds": null,
@@ -58493,7 +58497,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          14,
           null
         ],
         "book": null,
@@ -58526,7 +58530,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          10
         ],
         "book": null,
         "odds": null,
@@ -58557,7 +58561,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          5,
           null
         ],
         "book": null,
@@ -58590,7 +58594,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          4
         ],
         "book": null,
         "odds": null,
@@ -58621,7 +58625,7 @@
         "status": "STATUS_SCHEDULED",
         "timed": false,
         "rank": [
-          null,
+          16,
           null
         ],
         "book": null,
@@ -58654,7 +58658,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          12
         ],
         "book": null,
         "odds": null,
@@ -58686,7 +58690,7 @@
         "timed": false,
         "rank": [
           null,
-          null
+          2
         ],
         "book": null,
         "odds": null,
@@ -58874,7 +58878,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T02:44:12+01:00",
+    "updated": "2027-01-01T02:48:56+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -59633,7 +59637,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T02:44:12.375799+01:00",
+    "updated": "2027-01-01T02:48:56.163122+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -59778,7 +59782,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T02:43:59+01:00",
+        "updated": "2027-01-01T02:48:43+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -59790,7 +59794,7 @@
         "partial": 13
       },
       "nba": {
-        "updated": "2027-01-01T02:44:00+01:00",
+        "updated": "2027-01-01T02:48:44+01:00",
         "errors": [],
         "total": 8,
         "missing": 0,
@@ -59800,7 +59804,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T02:44:11.618875+01:00",
+        "updated": "2027-01-01T02:48:55.392056+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -59831,7 +59835,7 @@
         "partial": 0
       },
       "nhl": {
-        "updated": "2027-01-01T02:44:11+01:00",
+        "updated": "2027-01-01T02:48:55+01:00",
         "errors": [],
         "total": 34,
         "missing": 0,
@@ -59841,7 +59845,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T02:44:11+01:00",
+        "updated": "2027-01-01T02:48:55+01:00",
         "errors": [],
         "total": 192,
         "missing": 162,
@@ -59851,7 +59855,7 @@
         "partial": 162
       },
       "dota": {
-        "updated": "2027-01-01T02:44:12+01:00",
+        "updated": "2027-01-01T02:48:56+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -60584,7 +60588,7 @@
         "min": 2.24,
         "max": 2.24,
         "changes": 0,
-        "at": "2027-01-01T02:44:11+01:00"
+        "at": "2027-01-01T02:48:55+01:00"
       },
       {
         "s": "nhl",
@@ -60595,7 +60599,7 @@
         "min": 1.92593,
         "max": 1.92593,
         "changes": 0,
-        "at": "2027-01-01T02:44:11+01:00"
+        "at": "2027-01-01T02:48:55+01:00"
       },
       {
         "s": "nba",
@@ -60606,7 +60610,7 @@
         "min": 1.76923,
         "max": 2.14,
         "changes": 7,
-        "at": "2027-01-01T02:44:00+01:00"
+        "at": "2027-01-01T02:48:44+01:00"
       },
       {
         "s": "nba",
@@ -60617,7 +60621,7 @@
         "min": 8.4,
         "max": 8.4,
         "changes": 0,
-        "at": "2027-01-01T02:44:00+01:00"
+        "at": "2027-01-01T02:48:44+01:00"
       },
       {
         "s": "nhl",
@@ -63787,8 +63791,8 @@
   "trial40": {
     "start": "2026-12-28T11:42:33+01:00",
     "end": "2027-01-11T11:42:33+01:00",
-    "updated": "2027-01-01T02:44:12.390904+01:00",
-    "gap": 60,
+    "updated": "2027-01-01T02:48:56.178205+01:00",
+    "gap": 5,
     "maxGap": 124,
     "late": [
       "Barrow – AFC Fylde",
@@ -66933,8 +66937,8 @@
   },
   "trial43": {
     "start": "2026-12-31T17:39:02.110291+01:00",
-    "lastScan": "2027-01-01T02:44:12.391762+01:00",
-    "scans": 58,
+    "lastScan": "2027-01-01T02:48:56.179071+01:00",
+    "scans": 59,
     "maxGap": 60.3,
     "accounts": {
       "base": {
@@ -67541,8 +67545,8 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T02:44:12.392776+01:00",
-    "scans": 54,
+    "lastScan": "2027-01-01T02:48:56.180082+01:00",
+    "scans": 55,
     "maxGap": 60.27,
     "gaps": 13,
     "rows": [
