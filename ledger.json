@@ -21730,7 +21730,7 @@
       "result": "0:2"
     }
   ],
-  "updated": "2027-01-01T18:40:15+01:00",
+  "updated": "2027-01-01T18:55:49+01:00",
   "paused": false,
   "reasons": {
     "Strategia wstrzymana po 20 próbach": 2
@@ -21752,7 +21752,7 @@
             3.5,
             4.6
           ],
-          "at": "2027-01-01T18:40:13.652831+01:00"
+          "at": "2027-01-01T18:55:47.461904+01:00"
         }
       },
       "prices": {},
@@ -21936,7 +21936,7 @@
           3.5,
           4.6
         ],
-        "quoted": "2027-01-01T18:40:13.652831+01:00",
+        "quoted": "2027-01-01T18:55:47.461904+01:00",
         "players": [
           {
             "team": "Leeds United",
@@ -22038,22 +22038,22 @@
         "state": "in",
         "teams": "Burnley – Sheffield United",
         "eventId": "401879663",
-        "observed": "2027-01-01T18:40:13+01:00",
+        "observed": "2027-01-01T18:55:47+01:00",
         "stats": {
           "shots": [
-            1.0,
-            2.0
+            3.0,
+            3.0
           ],
           "target": [
             0.0,
-            1.0
+            2.0
           ],
           "possession": [
-            82.1,
-            17.9
+            81.9,
+            18.1
           ],
           "corners": [
-            1.0,
+            2.0,
             0.0
           ],
           "fouls": [
@@ -22064,13 +22064,13 @@
         "phase": "STATUS_FIRST_HALF",
         "score": [
           0,
-          1
+          2
         ],
-        "minute": 10,
+        "minute": 25,
         "summaryState": "missing",
         "shape": {
-          "home": "3-4-3",
-          "away": "4-4-2"
+          "home": "3-4-1-2",
+          "away": "3-4-2-1"
         },
         "lineups": {
           "home": [
@@ -22080,42 +22080,42 @@
             "Max Alleyne",
             "Ugo Raghouber",
             "Josh Laurent",
+            "Aaron Ramsey",
             "Oliver Sonne",
             "Connor Roberts",
             "Jaydon Banel",
-            "Aaron Ramsey",
             "Largie Ramazani"
           ],
           "away": [
             "Michael Cooper",
             "Liam Kitching",
-            "Japhet Tanganga",
             "Rhys Norrington-Davies",
-            "Hamza Choudhury",
+            "Japhet Tanganga",
             "Oliver Arblaster",
             "Sydie Peck",
             "Harrison Burrows",
-            "Romelle Donovan",
+            "Hamza Choudhury",
             "Jordan Ayew",
-            "Ben Brereton Díaz"
+            "Ben Brereton Díaz",
+            "Romelle Donovan"
           ]
         },
         "weather": {
           "city": "Burnley",
-          "temp": 1.4,
-          "wind": 6.8,
+          "temp": 1.1,
+          "wind": 6.5,
           "rain": 0.0
         },
         "trend": {
-          "since": 5,
+          "since": 10,
           "delta": {
             "shots": [
-              1.0,
-              0.0
+              2.0,
+              1.0
             ],
             "target": [
               0.0,
-              0.0
+              1.0
             ],
             "corners": [
               1.0,
@@ -22215,7 +22215,7 @@
         ]
       },
       "pressure": {
-        "index": -0.044,
+        "index": -0.101,
         "against": false,
         "direction": 1,
         "red": null,
@@ -22249,18 +22249,18 @@
           }
         ],
         "rates": [
-          1.205925925925926,
-          1.2533333333333332
+          0.979814814814815,
+          1.0183333333333333
         ],
-        "over": 0.7042393539633407,
-        "both": 0.7005853646497439,
-        "score": "1:2",
-        "exact": 0.1292243916753231
+        "over": 0.8644138636688092,
+        "both": 0.6246193926574846,
+        "score": "0:3",
+        "exact": 0.13807188216392893
       },
       "p": [
-        0.1490167,
-        0.2033186,
-        0.6476646
+        0.0348797,
+        0.0896173,
+        0.875503
       ],
       "evidence": {
         "support": [
@@ -22272,15 +22272,15 @@
       "threshold": 0.55,
       "lab": {
         "odds": [
-          6.711,
-          4.918,
-          1.544
+          28.67,
+          11.159,
+          1.142
         ],
-        "quoted": "2027-01-01T18:40:15+01:00",
+        "quoted": "2027-01-01T18:55:49+01:00",
         "players": [
           {
             "team": "Burnley",
-            "shape": "3-4-3",
+            "shape": "3-4-1-2",
             "reports": [],
             "changed": 1,
             "missing": [],
@@ -22288,7 +22288,7 @@
           },
           {
             "team": "Sheffield United",
-            "shape": "4-4-2",
+            "shape": "3-4-2-1",
             "reports": [],
             "changed": 2,
             "missing": [],
@@ -22296,16 +22296,16 @@
           }
         ],
         "windows": {
-          "5": {
-            "span": 5,
+          "15": {
+            "span": 15,
             "delta": {
               "shots": [
-                1.0,
-                0.0
+                2.0,
+                1.0
               ],
               "target": [
                 0.0,
-                0.0
+                1.0
               ],
               "corners": [
                 1.0,
@@ -22319,35 +22319,35 @@
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 2,
         "p": [
-          0.1490167,
-          0.2033186,
-          0.6476646
+          0.0348797,
+          0.0896173,
+          0.875503
         ],
         "models": {
           "Poisson": [
-            0.14901673601882706,
-            0.20331861448321803,
-            0.6476646494979545
+            0.03487968567239349,
+            0.08961733407509742,
+            0.8755029802525088
           ],
           "Forma": [
-            0.1275987,
-            0.192733,
-            0.6796682
+            0.0288961,
+            0.0821913,
+            0.8889127
           ],
           "Rotacja": [
-            0.1546791,
-            0.2058336,
-            0.6394873
+            0.0365198,
+            0.0915147,
+            0.8719654
           ],
           "Ustawienie": [
-            0.1581528,
-            0.2073228,
-            0.6345244
+            0.0375384,
+            0.0926666,
+            0.8697951
           ],
           "Presja": [
-            0.1458974,
-            0.2018852,
-            0.6522174
+            0.0294044,
+            0.0828563,
+            0.8877393
           ]
         }
       },
@@ -22358,13 +22358,13 @@
         "n": 6
       },
       "shadow094": [
-        0.13011054451178006,
-        0.22293141547826487,
-        0.6469580400099549
+        0.030841184816745578,
+        0.09557437387408929,
+        0.8735844413091651
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +9.8 p.p.",
+          "Różnica względem progu +32.6 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +0.60"
         ],
@@ -22374,33 +22374,33 @@
   ],
   "leagues": [
     "de.1",
-    "fr.1",
-    "pt.1",
     "es.1",
-    "nl.1",
+    "fr.1",
     "it.1",
-    "es.2",
     "de.2",
-    "it.2",
+    "es.2",
     "fr.2",
     "sc.1",
-    "be.1",
-    "gr.1",
-    "sc.2",
+    "it.2",
     "tr.1",
+    "nl.1",
+    "be.1",
+    "pt.1",
+    "gr.1",
     "sc.3",
+    "sc.2",
+    "at.1",
     "sc.4",
     "ch.1",
-    "us.1",
     "dk.1",
-    "at.1",
+    "us.1",
     "mx.1",
     "br.1",
     "ar.1",
     "en.1",
     "en.2",
-    "en.3",
     "en.4",
+    "en.3",
     "en.5"
   ],
   "cap": 10000,
@@ -24102,9 +24102,9 @@
     }
   },
   "memory": {
-    "decisions": 2793,
-    "live": 262,
-    "skipped": 2793,
+    "decisions": 2795,
+    "live": 263,
+    "skipped": 2795,
     "day": "2027-01-01"
   },
   "review": {
@@ -27493,7 +27493,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T18:40:16+01:00",
+    "updated": "2027-01-01T18:55:50+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -34157,7 +34157,7 @@
           5.04,
           1.18727
         ],
-        "quoted": "2027-01-01T18:40:16+01:00",
+        "quoted": "2027-01-01T18:55:50+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34273,7 +34273,7 @@
           1.3861,
           3.12
         ],
-        "quoted": "2027-01-01T18:40:16+01:00",
+        "quoted": "2027-01-01T18:55:50+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34381,7 +34381,7 @@
           1.24691,
           4.19
         ],
-        "quoted": "2027-01-01T18:40:16+01:00",
+        "quoted": "2027-01-01T18:55:50+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34485,7 +34485,7 @@
           6.03,
           1.14286
         ],
-        "quoted": "2027-01-01T18:40:16+01:00",
+        "quoted": "2027-01-01T18:55:50+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34515,6 +34515,10 @@
         ],
         "absent": [
           [
+            [
+              "Marcus Smart",
+              "Day-To-Day"
+            ],
             [
               "Tari Eason",
               "Day-To-Day"
@@ -34559,7 +34563,7 @@
             ]
           ]
         ],
-        "changed": null,
+        "changed": "2027-01-01T18:55:50+01:00",
         "n": [
           10,
           10
@@ -34601,7 +34605,7 @@
           1.13333,
           6.31
         ],
-        "quoted": "2027-01-01T18:40:16+01:00",
+        "quoted": "2027-01-01T18:55:50+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -34717,7 +34721,7 @@
           3.93,
           1.271
         ],
-        "quoted": "2027-01-01T18:40:16+01:00",
+        "quoted": "2027-01-01T18:55:50+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -34737,10 +34741,10 @@
     "held": 360000,
     "free": 572451,
     "closed": 193,
-    "updated": "2027-01-01T18:40:34+01:00"
+    "updated": "2027-01-01T18:56:13+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T18:40:32.791740+01:00",
+    "updated": "2027-01-01T18:56:12.025491+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -34757,7 +34761,26 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 2,
+        "n": [
+          3,
+          5
+        ],
+        "wins": [
+          1,
+          3
+        ],
+        "tracking": {
+          "first": 1.64,
+          "low": 1.64,
+          "high": 1.72,
+          "last": 1.72,
+          "changes": 2,
+          "at": "2027-01-01T18:42:10.660000+01:00",
+          "book": "BC.Game",
+          "team": "Chinggis Warriors"
+        }
       },
       {
         "id": "d6525c50-b855-4e5f-8617-120b7ab3cec2",
@@ -34774,7 +34797,16 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 1,
+        "n": [
+          5,
+          1
+        ],
+        "wins": [
+          4,
+          0
+        ]
       },
       {
         "id": "4f9cc9e3-6916-4d51-99a9-31d94294f86d",
@@ -34791,7 +34823,16 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 0,
+        "n": [
+          10,
+          1
+        ],
+        "wins": [
+          7,
+          0
+        ]
       },
       {
         "id": "afb752cc-177b-4c86-bd26-930c572a6743",
@@ -34808,7 +34849,16 @@
         "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 0,
+        "n": [
+          3,
+          0
+        ],
+        "wins": [
+          3,
+          0
+        ]
       },
       {
         "id": "193ffcef-8545-403d-bdd9-8a6b5fe24039",
@@ -34825,7 +34875,16 @@
         "event": "BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 2,
+        "n": [
+          4,
+          7
+        ],
+        "wins": [
+          2,
+          3
+        ]
       },
       {
         "id": "0f44fe44-a941-4510-889b-55bd0bfe09a4",
@@ -34842,7 +34901,16 @@
         "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 0,
+        "n": [
+          6,
+          3
+        ],
+        "wins": [
+          4,
+          2
+        ]
       },
       {
         "id": "04d3d58a-e692-4afb-bdf8-46f0cf78f9b0",
@@ -34859,7 +34927,16 @@
         "event": "BLAST Bounty Season 1 2027 - South American Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 0,
+        "n": [
+          8,
+          0
+        ],
+        "wins": [
+          7,
+          0
+        ]
       },
       {
         "id": "1c586e49-6357-46bb-87d6-b051387ee742",
@@ -34876,7 +34953,16 @@
         "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
-        "reason": "Zmiana statusu lub terminu"
+        "reason": "Kupon zapisany",
+        "books": 0,
+        "n": [
+          8,
+          10
+        ],
+        "wins": [
+          6,
+          5
+        ]
       }
     ],
     "bets": [
@@ -38250,7 +38336,7 @@
         "high": 1.72,
         "last": 1.72,
         "changes": 2,
-        "at": "2027-01-01T17:41:58.209000+01:00"
+        "at": "2027-01-01T18:42:10.660000+01:00"
       },
       "d6525c50-b855-4e5f-8617-120b7ab3cec2": {
         "first": 1.43,
@@ -42498,7 +42584,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": null,
+    "recovery": "eyJ0IjoiMjAyNi0xMi0yNlQxODo0NTowMC4wMDAwMDBaIiwiaWQiOiIzZDQzYmVmOS1lNjdkLTQ3ZmQtOTQyNS1lYjY3YTBiYmE4MGMiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -42523,7 +42609,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T18:40:32+01:00",
+    "updated": "2027-01-01T18:56:12+01:00",
     "errors": [],
     "bets": [
       {
@@ -45175,7 +45261,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.51428,
           0.48572
@@ -45204,8 +45290,8 @@
         ],
         "book": "Draft Kings",
         "odds": [
-          2.2,
-          1.70423
+          2.14,
+          1.74074
         ],
         "n": [
           10,
@@ -45226,7 +45312,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.54334,
           0.45666
@@ -45277,7 +45363,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.51606,
           0.48394
@@ -45328,7 +45414,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.60995,
           0.39005
@@ -45379,7 +45465,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.54144,
           0.45856
@@ -45430,7 +45516,7 @@
           0.38355
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.60631,
           0.39369
@@ -45481,7 +45567,7 @@
           0.60299
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.42629,
           0.57371
@@ -45532,7 +45618,7 @@
           0.61887
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.3928,
           0.6072
@@ -45583,7 +45669,7 @@
           0.38722
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.61893,
           0.38107
@@ -45634,7 +45720,7 @@
           0.36572
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.63634,
           0.36366
@@ -45685,7 +45771,7 @@
           0.39025
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.5905,
           0.4095
@@ -45736,7 +45822,7 @@
           0.49249
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.50934,
           0.49066
@@ -45787,7 +45873,7 @@
           0.41395
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.64217,
           0.35783
@@ -45838,7 +45924,7 @@
           0.29486
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.73325,
           0.26675
@@ -45889,7 +45975,7 @@
           0.43147
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.57864,
           0.42136
@@ -45940,7 +46026,7 @@
           0.4272
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.54545,
           0.45455
@@ -45991,7 +46077,7 @@
           0.31059
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.67232,
           0.32768
@@ -46042,7 +46128,7 @@
           0.53829
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.45899,
           0.54101
@@ -46093,7 +46179,7 @@
           0.54134
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T18:40:32+01:00",
+        "quoted": "2027-01-01T18:56:12+01:00",
         "first": [
           0.44692,
           0.55308
@@ -47711,7 +47797,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T18:40:34+01:00",
+    "updated": "2027-01-01T18:56:12+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -58379,7 +58465,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T18:40:34+01:00",
+    "updated": "2027-01-01T18:56:13+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -59138,7 +59224,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T18:40:34.614176+01:00",
+    "updated": "2027-01-01T18:56:13.420285+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -59283,7 +59369,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T18:40:15+01:00",
+        "updated": "2027-01-01T18:55:49+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -59295,7 +59381,7 @@
         "partial": 0
       },
       "nba": {
-        "updated": "2027-01-01T18:40:16+01:00",
+        "updated": "2027-01-01T18:55:50+01:00",
         "errors": [],
         "total": 6,
         "missing": 0,
@@ -59305,7 +59391,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T18:40:32.791740+01:00",
+        "updated": "2027-01-01T18:56:12.025491+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -59336,7 +59422,7 @@
         "partial": 8
       },
       "nhl": {
-        "updated": "2027-01-01T18:40:32+01:00",
+        "updated": "2027-01-01T18:56:12+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -59346,7 +59432,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T18:40:34+01:00",
+        "updated": "2027-01-01T18:56:12+01:00",
         "errors": [],
         "total": 292,
         "missing": 221,
@@ -59356,7 +59442,7 @@
         "partial": 221
       },
       "dota": {
-        "updated": "2027-01-01T18:40:34+01:00",
+        "updated": "2027-01-01T18:56:13+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -60089,7 +60175,7 @@
         "min": 1.14286,
         "max": 1.16393,
         "changes": 2,
-        "at": "2027-01-01T18:40:16+01:00"
+        "at": "2027-01-01T18:55:50+01:00"
       },
       {
         "s": "nba",
@@ -60100,7 +60186,7 @@
         "min": 1.271,
         "max": 1.35088,
         "changes": 5,
-        "at": "2027-01-01T18:40:16+01:00"
+        "at": "2027-01-01T18:55:50+01:00"
       },
       {
         "s": "cs2",
@@ -63466,10 +63552,10 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T18:40:34.634020+01:00",
-    "scans": 132,
+    "lastScan": "2027-01-01T18:56:13.440445+01:00",
+    "scans": 133,
     "maxGap": 60.27,
-    "gaps": 32,
+    "gaps": 33,
     "rows": [
       {
         "id": "nba:401910226",
