@@ -706,3 +706,5 @@ if __name__=='__main__':
   errors.append('Test 5.0 · '+', '.join(issues50))
   if d.get('trial50'):d['trial50']['issues']=issues50
  file.write_text(json.dumps(d,ensure_ascii=False,indent=2))
+ # Ostatnia seria 4.3 może być aktualizowana aż do wdrożenia.
+ Path("memory/trial43.json").unlink(missing_ok=True)
