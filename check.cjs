@@ -21,17 +21,14 @@ ctx.t=t
 for(const key of Object.keys(t.accounts)){
  ctx.k=key
  const a=t.accounts[key]
- for(const page of [0,1,2]){
-  ctx.p=page
-  for(const closed of [true,false]){
-   ctx.done=closed
-   const html=vm.runInContext('key=k;page=p;closed=done;view(t)',ctx)
-   assert(!/NaN|undefined|Invalid Date/.test(html))
-   const count=(html.match(/<details/g)||[]).length
-   if(page===1)assert.equal(count,closed?a.count-a.open:a.open)
-   if(page===0)assert(count<=3)
-  }
+ for(const closed of [true,false]){
+  ctx.done=closed
+  const html=vm.runInContext('key=k;closed=done;view(t)',ctx)
+  assert(!/NaN|undefined|Invalid Date/.test(html))
+  assert(html.includes('class="wallet"')&&html.includes('data-id="report"'))
+  assert.equal((html.match(/<details/g)||[]).length-1,closed?a.count-a.open:a.open)
  }
 }
+assert(!read('dist/index.html').includes('<nav'))
 assert.equal(vm.runInContext("esc('<b>')",ctx),'&#60;b&#62;')
 console.log('OK · widoki 5.0, kupony i timer')

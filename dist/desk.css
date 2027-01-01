@@ -7,7 +7,7 @@ header i{background:var(--mint);width:9px;height:20px;transform:skewX(-19deg);ma
 em{font:600 14px system-ui;color:var(--mint);letter-spacing:0;margin-left:6px}
 header span{font-size:10px;font-weight:800;letter-spacing:1px;color:var(--sub);padding:3px 7px;border:1px solid var(--line);border-radius:6px;margin-right:5px}
 button,select{font:inherit;font-weight:600;cursor:pointer;color:inherit;background:transparent;border:none;min-height:44px;padding:0}
-button:hover,button[aria-pressed=true],#all,.plus,.time b:last-child{color:var(--mint)}
+button:hover,button[aria-pressed=true],.plus,.time b:last-child{color:var(--mint)}
 button:disabled{opacity:.4}
 header button{width:42px;display:grid;place-items:center}
 button svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -16,9 +16,9 @@ button svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-line
 small,label,#status,footer,.info,.empty{color:var(--sub);font-size:13px}
 #status{margin:8px 0 18px;font-size:12px}
 .warning{color:#ffcb78!important}
-nav,.filters{display:flex;padding:4px;border-radius:14px;background:var(--card)}
-nav button,.filters button{flex:1;color:var(--sub);border-radius:10px}
-nav button[aria-pressed=true],.filters button[aria-pressed=true]{color:#09221c;background:var(--mint)}
+.filters{display:flex;padding:4px;border-radius:14px;background:var(--card)}
+.filters button{flex:1;color:var(--sub);border-radius:10px}
+.filters button[aria-pressed=true]{color:#09221c;background:var(--mint)}
 .row{margin:10px 0}
 select{background:#101a20;padding:0 10px;border:1px solid var(--line);border-radius:10px;max-width:75%}
 #sport{margin:12px 0;max-width:100%;width:100%}
@@ -42,7 +42,7 @@ summary>div{min-width:0;overflow-wrap:anywhere}
 .pick b{color:var(--mint);margin-left:4px}
 aside{white-space:nowrap;text-align:right;font-size:14px;font-weight:600}
 aside small{font-weight:400}
-aside i{display:inline-block;width:7px;height:7px;border:solid var(--sub);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:0 2px 3px 6px}
+aside i,.report summary i{display:inline-block;width:7px;height:7px;border:solid var(--sub);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:0 2px 3px 6px}
 [open] i{transform:rotate(225deg);margin-bottom:0}
 .info{padding:14px 20px 0;border-top:1px solid var(--line)}
 .line,.rank{width:100%;padding:12px 0;border-bottom:1px solid var(--line)}
@@ -60,3 +60,11 @@ footer,.empty{text-align:center;margin:26px 0}
  h2{font-size:16px}
 }
 @media(max-width:360px){body{padding:0 8px}section,summary{padding:11px}.stats strong,.rank{font-size:12px}header span{display:none}}
+
+.report{margin:8px 0 16px;background:transparent;border:0}
+.report summary{padding:10px 2px;font-weight:600;min-height:44px}
+.report summary span{text-align:right;color:var(--mint);font-size:13px}
+.report .inside{padding:4px 2px 14px}
+.report p{color:var(--sub);font-size:13px}
+.filters{margin-bottom:10px}
+#sport{margin-top:0}
