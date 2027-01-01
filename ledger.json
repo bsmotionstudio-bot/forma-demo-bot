@@ -20248,7 +20248,9 @@
           1.12,
           1.5
         ]
-      }
+      },
+      "actual": 0,
+      "result": "2:0"
     },
     {
       "league": "en.2",
@@ -21696,11 +21698,11 @@
       }
     }
   ],
-  "updated": "2027-01-01T14:58:19+01:00",
+  "updated": "2027-01-01T15:31:04+01:00",
   "paused": false,
   "reasons": {
-    "Strategia wstrzymana po 20 próbach": 15,
-    "Mniej niż 8 meczów historii": 13,
+    "Strategia wstrzymana po 20 próbach": 14,
+    "Mniej niż 8 meczów historii": 11,
     "Prognoza poniżej 40%": 4
   },
   "events": [
@@ -21720,7 +21722,7 @@
             3.5,
             4.6
           ],
-          "at": "2027-01-01T14:57:48.567391+01:00"
+          "at": "2027-01-01T15:30:35.592468+01:00"
         }
       },
       "prices": {},
@@ -21885,9 +21887,9 @@
         ]
       },
       "p": [
-        0.5651294,
-        0.2392876,
-        0.195583
+        0.5594458,
+        0.2409447,
+        0.1996095
       ],
       "evidence": {
         "support": [
@@ -21904,7 +21906,7 @@
           3.5,
           4.6
         ],
-        "quoted": "2027-01-01T14:57:48.567391+01:00",
+        "quoted": "2027-01-01T15:30:35.592468+01:00",
         "players": [
           {
             "team": "Leeds United",
@@ -21925,13 +21927,13 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.03419,
+        "edge": 0.02379,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.5651294,
-          0.2392876,
-          0.195583
+          0.5594458,
+          0.2409447,
+          0.1996095
         ],
         "models": {
           "Poisson": [
@@ -21979,13 +21981,13 @@
         "n": 4
       },
       "shadow094": [
-        0.627123400971084,
-        0.23622384103856375,
-        0.13665275799035226
+        0.627135804077053,
+        0.23620873524499655,
+        0.13665546067795042
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +16.5 p.p.",
+          "Różnica względem progu +15.9 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +1.60",
           "Dom i wyjazd · różnica pkt/mecz +1.58"
@@ -22012,12 +22014,44 @@
             3.45,
             3.5
           ],
-          "at": "2027-01-01T14:57:48.846265+01:00"
+          "at": "2027-01-01T15:30:35.741904+01:00"
+        },
+        "shape": {
+          "home": "3-1-4-2",
+          "away": "3-4-1-2"
+        },
+        "lineups": {
+          "home": [
+            "Louie Moulden",
+            "Devon Matthews",
+            "Joseph Anderson",
+            "Farrend Rawson",
+            "Connor O'Brien",
+            "Josh Woods",
+            "Ronan Darcy",
+            "David Tutonda",
+            "Stefan Mols",
+            "Tyler Walton",
+            "Charlie Caton"
+          ],
+          "away": [
+            "Will Brook",
+            "William Boyle",
+            "Sam Stubbs",
+            "Luca Hoole",
+            "Thomas Sang",
+            "Jay Turner-Cook",
+            "Isaac Fletcher",
+            "Kevin Berkoe",
+            "Will Gray",
+            "George Lloyd",
+            "Joseph Gbode"
+          ]
         },
         "weather": {
           "city": "Accrington",
-          "temp": 2.8,
-          "wind": 10.1,
+          "temp": 2.4,
+          "wind": 9.0,
           "rain": 0.0
         }
       },
@@ -22041,73 +22075,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
-      }
-    },
-    {
-      "name": "Colchester United – Rotherham United",
-      "league": "en.4",
-      "ctx": {
-        "home": "Colchester United",
-        "away": "Rotherham United",
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Colchester United – Rotherham United",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.6,
-            3.2,
-            2.8
-          ],
-          "at": "2027-01-01T14:57:49.644757+01:00"
-        },
-        "weather": {
-          "city": "Colchester",
-          "temp": 4.2,
-          "wind": 19.1,
-          "rain": 0.13
-        }
-      },
-      "prices": {},
-      "home": "Colchester United",
-      "away": "Rotherham United",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -22122,16 +22096,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.4,
-            3.4,
-            2.9
+            2.5,
+            3.35,
+            2.8
           ],
-          "at": "2027-01-01T14:57:50.477202+01:00"
+          "at": "2027-01-01T15:30:36.342460+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Ian Lawlor",
+            "Joshua Stephenson",
+            "Luke Offord",
+            "Reece Hutchinson",
+            "Lewis Billington",
+            "Calum Agius",
+            "James Jones",
+            "Matús Holícek",
+            "Josh March",
+            "Jordan Gibson",
+            "Joel Tabiner"
+          ],
+          "away": [
+            "Matthew Hudson",
+            "Emmanuel Monthe",
+            "Donervon Daniels",
+            "Jamie Robson",
+            "Gus Scott-Morriss",
+            "Calum Kavanagh",
+            "Ryan Woods",
+            "Thomas Pett",
+            "Mike Fondop-Talom",
+            "Thomas Hill",
+            "Keenan Appiah-Forson"
+          ]
         },
         "weather": {
           "city": "Crewe",
           "temp": 3.4,
-          "wind": 11.5,
+          "wind": 10.1,
           "rain": 0.0
         }
       },
@@ -22155,16 +22161,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -22183,12 +22186,44 @@
             4.1,
             4.1
           ],
-          "at": "2027-01-01T14:57:51.279333+01:00"
+          "at": "2027-01-01T15:30:36.940923+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Harvey Cartwright",
+            "Harvey Rodgers",
+            "Jayden Sweeney",
+            "Reece Staunton",
+            "Cameron McJannett",
+            "Géza Dávid Turi",
+            "Kieran Green",
+            "Iwan Morgan",
+            "Sonny Finch",
+            "Mark Shelton",
+            "Josh Andrews"
+          ],
+          "away": [
+            "Luke McGee",
+            "Jacob Slater",
+            "George Nevett",
+            "Joel Senior",
+            "Bobby Faulkner",
+            "Jordan Davies",
+            "Tom Conlon",
+            "David Kamara",
+            "Charlie Whitaker",
+            "Will Vaulks",
+            "Joe Ironside"
+          ]
         },
         "weather": {
           "city": "Grimsby",
-          "temp": 3.7,
-          "wind": 15.1,
+          "temp": 3.4,
+          "wind": 15.8,
           "rain": 0.0
         }
       },
@@ -22212,16 +22247,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -22240,12 +22272,44 @@
             3.45,
             2.45
           ],
-          "at": "2027-01-01T14:57:52.029036+01:00"
+          "at": "2027-01-01T15:30:37.560596+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-3-3"
+        },
+        "lineups": {
+          "home": [
+            "Jake Turner",
+            "Kyle Cameron",
+            "Lee Jenkins",
+            "Matty Jacob",
+            "Cameron Norman",
+            "James Crole",
+            "Ciaran Brennan",
+            "Matthew Dibley-Dias",
+            "Kion Etete",
+            "Yahya Bamba",
+            "Michael Adu-Poku"
+          ],
+          "away": [
+            "Matthew Cox",
+            "Michael Williams",
+            "Danny Collinge",
+            "Idris Kanu",
+            "Adam Senior",
+            "Jake Reeves",
+            "Evan Khouri",
+            "Oisin Gallagher",
+            "Tom Knowles",
+            "Damola Ajayi",
+            "Charlie Lakin"
+          ]
         },
         "weather": {
           "city": "Newport",
-          "temp": 4.3,
-          "wind": 14.0,
+          "temp": 4.5,
+          "wind": 10.4,
           "rain": 0.0
         }
       },
@@ -22411,9 +22475,9 @@
         ]
       },
       "p": [
-        0.4145821,
-        0.2681427,
-        0.3172752
+        0.4173993,
+        0.2683201,
+        0.3142806
       ],
       "evidence": {
         "support": [],
@@ -22429,34 +22493,34 @@
           3.45,
           2.45
         ],
-        "quoted": "2027-01-01T14:57:52.029036+01:00",
+        "quoted": "2027-01-01T15:30:37.560596+01:00",
         "players": [
           {
             "team": "Newport County",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Barnet",
-            "shape": null,
+            "shape": "4-3-3",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.16083,
+        "edge": 0.16872,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4145821,
-          0.2681427,
-          0.3172752
+          0.4173993,
+          0.2683201,
+          0.3142806
         ],
         "models": {
           "Poisson": [
@@ -22493,28 +22557,34 @@
             0.3730919,
             0.2655303,
             0.3613778
+          ],
+          "Rotacja": [
+            0.4036644,
+            0.2646183,
+            0.3317173
+          ],
+          "Ustawienie": [
+            0.3739033,
+            0.265523,
+            0.3605737
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.41932538890231924,
-        0.258025217072102,
-        0.32264939402557863
+        0.419361434360788,
+        0.2580280339357322,
+        0.3226105317034798
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +1.5 p.p.",
+          "Różnica względem progu +1.7 p.p.",
           "Forma domowa / wyjazdowa: przewaga"
         ],
         "risks": [
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
           "Forma z 5 meczów · różnica pkt/mecz -0.60"
         ]
       }
@@ -22535,11 +22605,43 @@
             3.35,
             3.6
           ],
-          "at": "2027-01-01T14:57:52.880024+01:00"
+          "at": "2027-01-01T15:30:38.155031+01:00"
+        },
+        "shape": {
+          "home": "3-5-2",
+          "away": "3-1-4-2"
+        },
+        "lineups": {
+          "home": [
+            "Marko Marosi",
+            "Jasper Moon",
+            "Connor Hall",
+            "Cameron Humphreys",
+            "Kyle Dempsey",
+            "George Hall",
+            "George Byers",
+            "Jaheim Headley",
+            "Aaron McGowan",
+            "Onel Hernández",
+            "Keyrol Figueroa"
+          ],
+          "away": [
+            "James Pradic",
+            "Rhys Bennett",
+            "Conor Haughey",
+            "Shaun Rooney",
+            "Andrew Cannon",
+            "Mark Helm",
+            "Adam Murphy",
+            "Jake Batty",
+            "Lewis McCann",
+            "Aaron Loupalo-Bi",
+            "Ronan Coughlan"
+          ]
         },
         "weather": {
           "city": "Stoke-on-Trent",
-          "temp": 3.0,
+          "temp": 2.9,
           "wind": 14.8,
           "rain": 0.0
         }
@@ -22706,9 +22808,9 @@
         ]
       },
       "p": [
-        0.4577308,
-        0.2528573,
-        0.289412
+        0.4583686,
+        0.2525466,
+        0.2890847
       ],
       "evidence": {
         "support": [
@@ -22724,34 +22826,34 @@
           3.35,
           3.6
         ],
-        "quoted": "2027-01-01T14:57:52.880024+01:00",
+        "quoted": "2027-01-01T15:30:38.155031+01:00",
         "players": [
           {
             "team": "Port Vale",
-            "shape": null,
+            "shape": "3-5-2",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Fleetwood Town",
-            "shape": null,
+            "shape": "3-1-4-2",
             "reports": [],
-            "changed": null,
+            "changed": 3,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.06165,
+        "edge": -0.06034,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4577308,
-          0.2528573,
-          0.289412
+          0.4583686,
+          0.2525466,
+          0.2890847
         ],
         "models": {
           "Poisson": [
@@ -22788,19 +22890,27 @@
             0.4483367,
             0.2574324,
             0.2942309
+          ],
+          "Rotacja": [
+            0.4696343,
+            0.2549244,
+            0.2754413
+          ],
+          "Ustawienie": [
+            0.4601661,
+            0.2561082,
+            0.2837256
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4851218522397381,
-        0.256191431079187,
-        0.2586867166810749
+        0.4851317712857025,
+        0.25617622279419683,
+        0.2586920059201007
       ],
       "explanation": {
         "support": [
@@ -22808,9 +22918,7 @@
           "Forma domowa / wyjazdowa: przewaga",
           "Dom i wyjazd · różnica pkt/mecz +1.70"
         ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -22825,16 +22933,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            4.5,
+            4.7,
             4.2,
-            1.67
+            1.65
           ],
-          "at": "2027-01-01T14:57:53.612671+01:00"
+          "at": "2027-01-01T15:30:38.770167+01:00"
+        },
+        "shape": {
+          "home": "3-4-2-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Bryant Bilongo",
+            "Zain Silcott-Duberry",
+            "Sam Waller",
+            "Babajide Adeeko",
+            "Kane Taylor",
+            "Luke Hannant",
+            "Edward Francis",
+            "Dajaune Brown",
+            "Glenn Middleton",
+            "Aden Flint",
+            "Kaiden Wilson"
+          ],
+          "away": [
+            "Zachary Hemming",
+            "Remeao Hutton",
+            "Liam Mandeville",
+            "Alfie Pond",
+            "Jack Simpson",
+            "Joel Randall",
+            "Ryan Stirk",
+            "Dilan Kumar Markanday",
+            "Josh Koroma",
+            "George McEachran",
+            "Lee Bonis"
+          ]
         },
         "weather": {
           "city": "Rochdale",
-          "temp": 2.9,
-          "wind": 9.7,
+          "temp": 2.6,
+          "wind": 7.9,
           "rain": 0.0
         }
       },
@@ -23000,9 +23140,9 @@
         ]
       },
       "p": [
-        0.3277473,
-        0.2439876,
-        0.4282651
+        0.3265455,
+        0.2436784,
+        0.4297761
       ],
       "evidence": {
         "support": [],
@@ -23014,38 +23154,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          4.5,
+          4.7,
           4.2,
-          1.67
+          1.65
         ],
-        "quoted": "2027-01-01T14:57:53.612671+01:00",
+        "quoted": "2027-01-01T15:30:38.770167+01:00",
         "players": [
           {
             "team": "Rochdale",
-            "shape": null,
+            "shape": "3-4-2-1",
             "reports": [],
-            "changed": null,
+            "changed": 4,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Chesterfield",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.2848,
+        "edge": -0.29087,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 2,
         "p": [
-          0.3277473,
-          0.2439876,
-          0.4282651
+          0.3265455,
+          0.2436784,
+          0.4297761
         ],
         "models": {
           "Poisson": [
@@ -23074,119 +23214,43 @@
             0.41575573083683626
           ],
           "Rynek": [
-            0.2098178,
-            0.2248048,
-            0.5653774
+            0.2013072,
+            0.2252723,
+            0.5734205
           ],
           "Forma": [
             0.3454466,
             0.2485404,
             0.406013
+          ],
+          "Rotacja": [
+            0.3181875,
+            0.2468813,
+            0.4349312
+          ],
+          "Ustawienie": [
+            0.3361477,
+            0.2480965,
+            0.4157557
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.26722884484782133,
-        0.2257484168449149,
-        0.5070227383072639
+        0.26734031213320325,
+        0.22570115002409283,
+        0.5069585378427038
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +2.8 p.p."
+          "Różnica względem progu +3.0 p.p."
         ],
         "risks": [
           "Forma domowa / wyjazdowa: przewaga rywala",
-          "Brak potwierdzonych składów",
           "Dom i wyjazd · różnica pkt/mecz -0.70"
-        ]
-      }
-    },
-    {
-      "name": "Swindon Town – Crawley Town",
-      "league": "en.4",
-      "ctx": {
-        "home": "Swindon Town",
-        "away": "Crawley Town",
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Swindon Town – Crawley Town",
-        "reference": null
-      },
-      "prices": {},
-      "home": "Swindon Town",
-      "away": "Crawley Town",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 7,
-                "ga": 11
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 10,
-                "ga": 15
-              },
-              {
-                "n": 20,
-                "points": 19,
-                "gf": 22,
-                "ga": 35
-              },
-              {
-                "n": 21,
-                "points": 19,
-                "gf": 22,
-                "ga": 36
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 11,
-              "gf": 10,
-              "ga": 16
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.45,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "kurs",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
         ]
       }
     },
@@ -23202,16 +23266,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.65,
-            4.3,
-            4.5
+            1.69,
+            4.4,
+            4.2
           ],
-          "at": "2027-01-01T14:57:55.016598+01:00"
+          "at": "2027-01-01T15:30:39.371988+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Tom Wooster",
+            "Declan Skura",
+            "James Furlong",
+            "Harrison Burke",
+            "Roman Quintyne",
+            "Lewis Simper",
+            "Antony Evans",
+            "Andrew Dallas",
+            "Tai Sodje",
+            "Sven Sprangler",
+            "Aaron Pressley"
+          ],
+          "away": [
+            "Wyll Stanway",
+            "Ryan Broom",
+            "Pierce Sweeney",
+            "Robbie Cundy",
+            "Jordan Shipley",
+            "Andreas Weimann",
+            "Jake Bickerstaff",
+            "Jake Evans",
+            "Freddie Willcox",
+            "Charlie Mccann",
+            "George Miller"
+          ]
         },
         "weather": {
           "city": "Walsall",
-          "temp": 2.9,
-          "wind": 17.6,
+          "temp": 2.6,
+          "wind": 15.5,
           "rain": 0.0
         }
       },
@@ -23287,16 +23383,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -23311,15 +23404,47 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.2,
+            2.45,
             3.8,
-            2.9
+            2.6
           ],
-          "at": "2027-01-01T14:57:55.975093+01:00"
+          "at": "2027-01-01T15:30:39.951106+01:00"
+        },
+        "shape": {
+          "home": "3-4-2-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Jamal Blackman",
+            "Zech Medley",
+            "Mark Kitching",
+            "Zak Johnson",
+            "Frankie Maguire",
+            "Arthur Read",
+            "Joe Felix",
+            "Harry Boyes",
+            "Hiram Boateng",
+            "Ollie Pearce",
+            "Josh Stones"
+          ],
+          "away": [
+            "Will Norris",
+            "Will Aimson",
+            "Taylor Allen",
+            "Adebola Oluwo",
+            "Brendan Sarpong-Wiredu",
+            "Kallum Cesay",
+            "Luke Molyneux",
+            "Matt Butcher",
+            "Jorge Grant",
+            "Abraham Odoh",
+            "Macaulay Langstaff"
+          ]
         },
         "weather": {
           "city": "York",
-          "temp": 2.9,
+          "temp": 2.7,
           "wind": 11.2,
           "rain": 0.0
         }
@@ -23344,16 +23469,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -23369,16 +23491,48 @@
           "book": "DraftKings",
           "odds": [
             2.95,
-            3.65,
-            2.25
+            3.6,
+            2.3
           ],
-          "at": "2027-01-01T14:57:48.830993+01:00"
+          "at": "2027-01-01T15:30:35.695378+01:00"
+        },
+        "shape": {
+          "home": "5-3-2",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Nathan Bishop",
+            "Dan Sweeney",
+            "Steve Seddon",
+            "Isaac Ogundere",
+            "Aron Sasu",
+            "Ryan Johnson",
+            "Ollie Harrison",
+            "Myles Hippolyte",
+            "Callum Maycock",
+            "Jayden Stockley",
+            "Harry Cornick"
+          ],
+          "away": [
+            "Alex Bass",
+            "Lucca Mendonça",
+            "Josh Feeney",
+            "Harley Mills",
+            "James Dornelly",
+            "Harry Ashfield",
+            "Ben Woods",
+            "Harrison Jones",
+            "Harry Leonard",
+            "Owura Edwards",
+            "Ethan Williams"
+          ]
         },
         "weather": {
           "city": "London",
-          "temp": 3.3,
-          "wind": 24.1,
-          "rain": 0.13
+          "temp": 3.4,
+          "wind": 23.4,
+          "rain": 0.08
         }
       },
       "prices": {},
@@ -23453,16 +23607,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -23477,11 +23628,43 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.75,
-            3.55,
-            2.45
+            3.2,
+            3.5,
+            2.15
           ],
-          "at": "2027-01-01T14:57:49.660303+01:00"
+          "at": "2027-01-01T15:30:36.294566+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Cieran Slicker",
+            "Jubril Adesope Okedina",
+            "Isaac Smith",
+            "Connor O'Riordan",
+            "Sam Gale",
+            "Patrick Kelly",
+            "Luke Alker",
+            "Jonathan Bland",
+            "Vimal Yoganathan",
+            "Cameron McGeehan",
+            "Mackenzie Kirk"
+          ],
+          "away": [
+            "James Belshaw",
+            "Lucas Ness",
+            "Jacob Bedeau",
+            "James Gibbons",
+            "Oliver Cooper",
+            "Ishé Samuels-Smith",
+            "Nicholas Tsaroulla",
+            "Scott Robertson",
+            "Rory Finneran",
+            "Conor Grant",
+            "Luka Smyth"
+          ]
         }
       },
       "prices": {},
@@ -23646,9 +23829,9 @@
         ]
       },
       "p": [
-        0.3326667,
-        0.2713933,
-        0.39594
+        0.3361193,
+        0.2718313,
+        0.3920495
       ],
       "evidence": {
         "support": [
@@ -23660,38 +23843,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.75,
-          3.55,
-          2.45
+          3.2,
+          3.5,
+          2.15
         ],
-        "quoted": "2027-01-01T14:57:49.660303+01:00",
+        "quoted": "2027-01-01T15:30:36.294566+01:00",
         "players": [
           {
             "team": "Barnsley",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Notts County",
-            "shape": null,
+            "shape": "3-4-2-1",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.02995,
+        "edge": -0.15709,
         "reason": "Prognoza poniżej 40%",
         "side": 2,
         "p": [
-          0.3326667,
-          0.2713933,
-          0.39594
+          0.3361193,
+          0.2718313,
+          0.3920495
         ],
         "models": {
           "Poisson": [
@@ -23720,28 +23903,37 @@
             0.401974925260954
           ],
           "Rynek": [
-            0.3451731,
-            0.2673876,
-            0.3874392
+            0.2938879,
+            0.2686975,
+            0.4374146
           ],
           "Forma": [
             0.2818197,
             0.2649432,
             0.4532371
+          ],
+          "Rotacja": [
+            0.3286002,
+            0.2694249,
+            0.4019749
+          ],
+          "Ustawienie": [
+            0.3286002,
+            0.2694249,
+            0.4019749
           ]
         }
       },
       "coverage": {
         "missing": [
-          "składy",
           "pogoda"
         ],
         "n": 4
       },
       "shadow094": [
-        0.30247871426501366,
-        0.27625803560367396,
-        0.42126325013131233
+        0.30261716018895735,
+        0.276218713957374,
+        0.42116412585366864
       ],
       "explanation": {
         "support": [
@@ -23749,9 +23941,8 @@
           "Forma z 5 meczów · różnica pkt/mecz +1.00"
         ],
         "risks": [
-          "Różnica względem progu -0.4 p.p.",
+          "Różnica względem progu -0.8 p.p.",
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
           "Brak pogody"
         ]
       }
@@ -23768,11 +23959,43 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.2,
-            3.6,
-            2.15
+            2.9,
+            3.45,
+            2.35
           ],
-          "at": "2027-01-01T14:57:50.305120+01:00"
+          "at": "2027-01-01T15:30:36.784994+01:00"
+        },
+        "shape": {
+          "home": "4-1-3-2",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Bailey Peacock-Farrell",
+            "Zachary Ashworth",
+            "Andy Lyons",
+            "Jordan Brown",
+            "Oluchukwu Nwankwo",
+            "Jordan Williams",
+            "Karoy Anderson",
+            "Ilmari Niskanen",
+            "Josh Bowler",
+            "Jerry Yates",
+            "Tom Bloxham"
+          ],
+          "away": [
+            "Tommy Simkin",
+            "Neill Byrne",
+            "Jay Mcgrath",
+            "Sean Grehan",
+            "Robbie Gotts",
+            "Owen Bailey",
+            "Jack Senior",
+            "Jamie Sterry",
+            "James Collins",
+            "Leon Ayinde",
+            "Tommi O'Reilly"
+          ]
         }
       },
       "prices": {},
@@ -23848,7 +24071,6 @@
       "coverage": {
         "missing": [
           "prognoza",
-          "składy",
           "pogoda"
         ],
         "n": 4
@@ -23856,7 +24078,6 @@
       "explanation": {
         "support": [],
         "risks": [
-          "Brak potwierdzonych składów",
           "Brak pogody"
         ]
       }
@@ -23873,17 +24094,49 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
+            2.95,
             3.15,
-            3.2,
-            2.35
+            2.45
           ],
-          "at": "2027-01-01T14:57:51.004957+01:00"
+          "at": "2027-01-01T15:30:37.272881+01:00"
+        },
+        "shape": {
+          "home": "4-1-4-1",
+          "away": "4-4-1-1"
+        },
+        "lineups": {
+          "home": [
+            "Shamal George",
+            "Deon Woodman",
+            "Omar Sowunmi",
+            "George Saville",
+            "Chanse Headman",
+            "Markus Ifill",
+            "Mitchell Pinnock",
+            "Jj Mckiernan",
+            "Mickel Miller",
+            "Ethon Archer",
+            "Michael Cheek"
+          ],
+          "away": [
+            "Tommy Setford",
+            "Carl Piergianni",
+            "Kaelan Casey",
+            "Saxon Earley",
+            "Lewis Freestone",
+            "Matthew Smith",
+            "Daniel Phillips",
+            "Michael Mellon",
+            "Jasper Pattenden",
+            "Josh Magennis",
+            "Ben Broggio"
+          ]
         },
         "weather": {
           "city": "Bromley",
-          "temp": 3.0,
-          "wind": 24.1,
-          "rain": 0.15
+          "temp": 3.1,
+          "wind": 26.6,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -24048,9 +24301,9 @@
         ]
       },
       "p": [
-        0.4070238,
-        0.275082,
-        0.3178941
+        0.404151,
+        0.2757704,
+        0.3200787
       ],
       "evidence": {
         "support": [
@@ -24062,38 +24315,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
+          2.95,
           3.15,
-          3.2,
-          2.35
+          2.45
         ],
-        "quoted": "2027-01-01T14:57:51.004957+01:00",
+        "quoted": "2027-01-01T15:30:37.272881+01:00",
         "players": [
           {
             "team": "Bromley",
-            "shape": null,
+            "shape": "4-1-4-1",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Stevenage",
-            "shape": null,
+            "shape": "4-4-1-1",
             "reports": [],
-            "changed": null,
+            "changed": 5,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.28212,
+        "edge": 0.19225,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4070238,
-          0.275082,
-          0.3178941
+          0.404151,
+          0.2757704,
+          0.3200787
         ],
         "models": {
           "Poisson": [
@@ -24122,36 +24375,43 @@
             0.326217066703587
           ],
           "Rynek": [
-            0.3007699,
-            0.2960704,
-            0.4031597
+            0.3184116,
+            0.2981949,
+            0.3833935
           ],
           "Forma": [
             0.4493339,
             0.2649446,
             0.2857214
+          ],
+          "Rotacja": [
+            0.4424938,
+            0.2657035,
+            0.2918026
+          ],
+          "Ustawienie": [
+            0.4050101,
+            0.2687728,
+            0.3262171
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4063704884035102,
-        0.26531051594290633,
-        0.3283189956535835
+        0.4064054202510689,
+        0.2653139590551367,
+        0.32828062069379427
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +0.7 p.p.",
+          "Różnica względem progu +0.4 p.p.",
           "Forma z 5 meczów · różnica pkt/mecz +0.80"
         ],
         "risks": [
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów"
+          "Dwa zbliżone typy"
         ]
       }
     },
@@ -24167,17 +24427,49 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.5,
-            3.55,
-            2.65
+            2.8,
+            3.5,
+            2.4
           ],
-          "at": "2027-01-01T14:57:51.888036+01:00"
+          "at": "2027-01-01T15:30:37.906150+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Nathan Baxter",
+            "Rarmani Edmonds-Green",
+            "William Forrester",
+            "Somtochukwu Boniface",
+            "Fin Stevens",
+            "Charlie Wellens",
+            "Alex Gilbert",
+            "Idris El Mizouni",
+            "Dane Scarlett",
+            "Demetri Mitchell",
+            "Yusuf Akhamrich"
+          ],
+          "away": [
+            "Jamie Cumming",
+            "Ciaron Brown",
+            "Sam Long",
+            "Jack Currie",
+            "Brodie Spencer",
+            "Tyler Goodrham",
+            "Cameron Brannagan",
+            "Louie Sibley",
+            "Gatlin O'Donkor",
+            "Se-Jin Jeon",
+            "Mo Missanga"
+          ]
         },
         "weather": {
           "city": "London",
-          "temp": 3.3,
-          "wind": 24.1,
-          "rain": 0.13
+          "temp": 3.4,
+          "wind": 23.4,
+          "rain": 0.08
         }
       },
       "prices": {},
@@ -24252,16 +24544,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -24280,13 +24569,45 @@
             3.5,
             3.4
           ],
-          "at": "2027-01-01T14:57:52.730975+01:00"
+          "at": "2027-01-01T15:30:38.532601+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-1-4-2"
+        },
+        "lineups": {
+          "home": [
+            "Joel Pereira",
+            "Jeriel Dorsett",
+            "Paudie O'Conner",
+            "Paddy Lane",
+            "Udoka Godwin-Malife",
+            "George Earthy",
+            "Andy Rinomhota",
+            "Lewis Wing",
+            "Jacob Brown",
+            "Charlie Savage",
+            "Kyreece Lisbie"
+          ],
+          "away": [
+            "William Dennis",
+            "Curtis Nelson",
+            "Jack Sanders",
+            "Charlie Goode",
+            "Ryan Wintle",
+            "Daniel Barlaser",
+            "Daniel Crowley",
+            "Elijah Campbell",
+            "Samuel Silvera",
+            "Aaron Collins",
+            "Callum Paterson"
+          ]
         },
         "weather": {
           "city": "Reading",
-          "temp": 2.5,
+          "temp": 2.9,
           "wind": 24.8,
-          "rain": 0.15
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -24451,9 +24772,9 @@
         ]
       },
       "p": [
-        0.3703956,
-        0.2450292,
-        0.3845752
+        0.3703744,
+        0.2445175,
+        0.3851081
       ],
       "evidence": {
         "support": [
@@ -24469,34 +24790,34 @@
           3.5,
           3.4
         ],
-        "quoted": "2027-01-01T14:57:52.730975+01:00",
+        "quoted": "2027-01-01T15:30:38.532601+01:00",
         "players": [
           {
             "team": "Reading",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Milton Keynes Dons",
-            "shape": null,
+            "shape": "3-1-4-2",
             "reports": [],
-            "changed": null,
+            "changed": 3,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.30756,
+        "edge": 0.30937,
         "reason": "Prognoza poniżej 40%",
         "side": 2,
         "p": [
-          0.3703956,
-          0.2450292,
-          0.3845752
+          0.3703744,
+          0.2445175,
+          0.3851081
         ],
         "models": {
           "Poisson": [
@@ -24533,19 +24854,27 @@
             0.3707073,
             0.2525656,
             0.3767271
+          ],
+          "Rotacja": [
+            0.3964967,
+            0.2522261,
+            0.3512773
+          ],
+          "Ustawienie": [
+            0.3627496,
+            0.2524899,
+            0.3847605
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.33787119150906314,
-        0.24803741639806537,
-        0.4140913920928715
+        0.3380072204820267,
+        0.2480000219368216,
+        0.4139927575811516
       ],
       "explanation": {
         "support": [
@@ -24553,8 +24882,7 @@
         ],
         "risks": [
           "Różnica względem progu -1.5 p.p.",
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów"
+          "Dwa zbliżone typy"
         ]
       }
     },
@@ -24570,16 +24898,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.95,
+            2.8,
             3.6,
-            2.25
+            2.35
           ],
-          "at": "2027-01-01T14:57:53.518114+01:00"
+          "at": "2027-01-01T15:30:39.115931+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Jordi Liongola",
+            "Joe Lumley",
+            "Ricardo Santos",
+            "Callum Slattery",
+            "Reece James",
+            "Jaden Heskey",
+            "Billy Mitchell",
+            "Barry Bannan",
+            "Sil Swinkels",
+            "Kieran Morrison",
+            "Mason Burstow"
+          ],
+          "away": [
+            "Jak Alnwick",
+            "Murray Wallace",
+            "Sean Roughan",
+            "Jack Whatmough",
+            "Cameron Humphreys",
+            "Sanches Fernandes",
+            "Bali Mumba",
+            "Joseph Taylor",
+            "Ethan Brierley",
+            "Max Murray",
+            "Marcus Myers-Harness"
+          ]
         },
         "weather": {
           "city": "Sheffield",
-          "temp": 3.5,
-          "wind": 11.9,
+          "temp": 3.4,
+          "wind": 10.8,
           "rain": 0.0
         }
       },
@@ -24603,16 +24963,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -24627,16 +24984,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.1,
             3.15,
-            2.4
+            3.3,
+            2.3
           ],
-          "at": "2027-01-01T14:57:54.262018+01:00"
+          "at": "2027-01-01T15:30:39.663179+01:00"
+        },
+        "shape": {
+          "home": "3-4-2-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Joseph Whitworth",
+            "James Carragher",
+            "Finley Burns",
+            "Jeremiah Mullen",
+            "Charlie Gray",
+            "Jensen Weir",
+            "Jon Mellish",
+            "Fraser Murray",
+            "Christian Saydee",
+            "Reece Greenhalgh",
+            "Bradley Burrowes"
+          ],
+          "away": [
+            "Jon McCracken",
+            "Macaulay Gillesphey",
+            "George Pratt",
+            "Matthew Pennington",
+            "George Lapslie",
+            "Adam Phillips",
+            "Ibou Touray",
+            "Josh Neufville",
+            "Nick Powell",
+            "Stephen Humphrys",
+            "Will Swan"
+          ]
         },
         "weather": {
           "city": "Wigan",
-          "temp": 3.7,
-          "wind": 10.4,
+          "temp": 3.9,
+          "wind": 11.9,
           "rain": 0.0
         }
       },
@@ -24660,16 +25049,13 @@
       "threshold": 0.4,
       "coverage": {
         "missing": [
-          "prognoza",
-          "składy"
+          "prognoza"
         ],
         "n": 4
       },
       "explanation": {
         "support": [],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -24684,11 +25070,43 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.4,
-            3.7,
-            2.65
+            2.6,
+            3.6,
+            2.5
           ],
-          "at": "2027-01-01T14:57:55.070803+01:00"
+          "at": "2027-01-01T15:30:40.264588+01:00"
+        },
+        "shape": {
+          "home": "4-3-1-2",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Joe Wildsmith",
+            "Steve Cook",
+            "Connor Taylor",
+            "Anders Hagelskjaer",
+            "Dan Casey",
+            "Jayden Wareham",
+            "Josh Scowen",
+            "Ewan Henderson",
+            "Caolan Boyd-Munce",
+            "Aaron Morley",
+            "Fred Onyedinma"
+          ],
+          "away": [
+            "David Cornell",
+            "Harry Souttar",
+            "Ilari Akseli Kangasniemi",
+            "Olabade Aluko",
+            "Sammy Braybrooke",
+            "John Lundstram",
+            "Harry Howell",
+            "Jayden Joseph",
+            "Emil Riis Jakobsen",
+            "Liam Cullen",
+            "Conor Chaplin"
+          ]
         }
       },
       "prices": {},
@@ -24712,7 +25130,6 @@
       "coverage": {
         "missing": [
           "prognoza",
-          "składy",
           "pogoda"
         ],
         "n": 4
@@ -24720,386 +25137,8 @@
       "explanation": {
         "support": [],
         "risks": [
-          "Brak potwierdzonych składów",
           "Brak pogody"
         ]
-      }
-    },
-    {
-      "name": "Millwall – Wolverhampton Wanderers",
-      "league": "en.2",
-      "ctx": {
-        "home": "Millwall",
-        "away": "Wolverhampton Wanderers",
-        "start": "13:30",
-        "state": "in",
-        "teams": "Millwall – Wolverhampton Wanderers",
-        "eventId": "401879660",
-        "observed": "2027-01-01T14:57:48+01:00",
-        "stats": {
-          "shots": [
-            7.0,
-            8.0
-          ],
-          "target": [
-            2.0,
-            1.0
-          ],
-          "possession": [
-            36.3,
-            63.7
-          ],
-          "corners": [
-            2.0,
-            6.0
-          ],
-          "fouls": [
-            11.0,
-            6.0
-          ]
-        },
-        "phase": "STATUS_SECOND_HALF",
-        "score": [
-          2,
-          0
-        ],
-        "minute": 69,
-        "summaryState": "missing",
-        "shape": {
-          "home": "4-2-3-1",
-          "away": "4-2-3-1"
-        },
-        "lineups": {
-          "home": [
-            "Lukas Jensen",
-            "Jake Cooper",
-            "Tristan Crama",
-            "Elkan Baggott",
-            "Ryan Leonard",
-            "Mathis Servais",
-            "Derek Mazou-Sacko",
-            "Jenson Metcalfe",
-            "Lyndon Dykes",
-            "Camiel Neghli",
-            "Kyrell Lisbie"
-          ],
-          "away": [
-            "José Sá",
-            "Ladislav Krejcí",
-            "Yerson Mosquera",
-            "Ghislain Konan",
-            "Kieran Trippier",
-            "Jordan James",
-            "Marshall Munetsi",
-            "Boubacar Traoré",
-            "Sean Neave",
-            "Rodrigo Gomes",
-            "Mateus Mané"
-          ]
-        },
-        "weather": {
-          "city": "London",
-          "temp": 3.3,
-          "wind": 24.1,
-          "rain": 0.13
-        },
-        "trend": {
-          "since": 64,
-          "delta": {
-            "shots": [
-              1.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
-        }
-      },
-      "prices": {},
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 9,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 12,
-                "gf": 12,
-                "ga": 14
-              },
-              {
-                "n": 20,
-                "points": 24,
-                "gf": 29,
-                "ga": 30
-              },
-              {
-                "n": 24,
-                "points": 30,
-                "gf": 35,
-                "ga": 38
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 13,
-              "gf": 19,
-              "ga": 13
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.39,
-            "clean": 1
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 5,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 15,
-                "ga": 9
-              },
-              {
-                "n": 20,
-                "points": 37,
-                "gf": 29,
-                "ga": 18
-              },
-              {
-                "n": 24,
-                "points": 44,
-                "gf": 40,
-                "ga": 26
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 16,
-              "gf": 10,
-              "ga": 9
-            },
-            "gap": 3,
-            "load": 3,
-            "opposition": 1.27,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          1,
-          0
-        ]
-      },
-      "pressure": {
-        "index": 0.048,
-        "against": false,
-        "direction": 1,
-        "red": null,
-        "recent": true
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "R",
-              "R",
-              "R"
-            ],
-            "gf": 12,
-            "ga": 14,
-            "n": 10
-          },
-          {
-            "last": [
-              "R",
-              "R",
-              "P",
-              "R",
-              "W"
-            ],
-            "gf": 15,
-            "ga": 9,
-            "n": 10
-          }
-        ],
-        "rates": [
-          0.2823333333333333,
-          0.2869999999999999
-        ],
-        "over": 0.4340974186410782,
-        "both": 0.2494882711629319,
-        "score": "2:0",
-        "exact": 0.5659025813589217
-      },
-      "p": [
-        0.9737733,
-        0.023806,
-        0.0024206
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +0.60"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.55,
-      "lab": {
-        "odds": [
-          1.027,
-          42.006,
-          413.121
-        ],
-        "quoted": "2027-01-01T14:58:19+01:00",
-        "players": [
-          {
-            "team": "Millwall",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": 6,
-            "missing": [],
-            "sample": 2
-          },
-          {
-            "team": "Wolverhampton Wanderers",
-            "shape": "4-2-3-1",
-            "reports": [],
-            "changed": 8,
-            "missing": [],
-            "sample": 2
-          }
-        ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                1.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          },
-          "15": {
-            "span": 14,
-            "delta": {
-              "shots": [
-                2.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                1.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
-        "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
-        "p": [
-          0.9737733,
-          0.023806,
-          0.0024206
-        ],
-        "models": {
-          "Poisson": [
-            0.9736101313313228,
-            0.023942329156812187,
-            0.002447539511864616
-          ],
-          "Forma": [
-            0.9762576,
-            0.0217315,
-            0.0020109
-          ],
-          "Rotacja": [
-            0.9749757,
-            0.0228066,
-            0.0022177
-          ],
-          "Ustawienie": [
-            0.9736101,
-            0.0239423,
-            0.0024475
-          ],
-          "Presja": [
-            0.9740377,
-            0.0235877,
-            0.0023745
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "kurs"
-        ],
-        "n": 6
-      },
-      "shadow094": [
-        0.9689048813832233,
-        0.030994808870310635,
-        0.00010030974646611272
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +42.4 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +0.60"
-        ],
-        "risks": []
       }
     },
     {
@@ -25114,16 +25153,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.69,
-            3.85,
-            5.0
+            1.62,
+            4.1,
+            5.25
           ],
-          "at": "2027-01-01T14:57:49.576621+01:00"
+          "at": "2027-01-01T15:30:35.686361+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "James Beadle",
+            "Christoph Klarer",
+            "Phil Neumann",
+            "Lee Buchanan",
+            "Taylor Gardner-Hickman",
+            "Jay Stansfield",
+            "Jhon Solís",
+            "Tomoki Iwata",
+            "August Priske",
+            "Liam Millar",
+            "Patrick Roberts"
+          ],
+          "away": [
+            "Ben Killip",
+            "Zak Swanson",
+            "Regan Poole",
+            "Terry Devlin",
+            "Odin Bailey",
+            "Rocco Robert Shein",
+            "Ryan Kavuma-Mcqueen",
+            "Marlon Pack",
+            "Eoin Kenny",
+            "Abu Kamara",
+            "Tyrese Shade"
+          ]
         },
         "weather": {
           "city": "Birmingham",
-          "temp": 2.8,
-          "wind": 16.2,
+          "temp": 2.5,
+          "wind": 16.6,
           "rain": 0.0
         }
       },
@@ -25289,9 +25360,9 @@
         ]
       },
       "p": [
-        0.479188,
-        0.2465792,
-        0.2742328
+        0.4766727,
+        0.2466465,
+        0.2766807
       ],
       "evidence": {
         "support": [
@@ -25303,38 +25374,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.69,
-          3.85,
-          5.0
+          1.62,
+          4.1,
+          5.25
         ],
-        "quoted": "2027-01-01T14:57:49.576621+01:00",
+        "quoted": "2027-01-01T15:30:35.686361+01:00",
         "players": [
           {
             "team": "Birmingham City",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 5,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Portsmouth",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.19017,
+        "edge": -0.22779,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.479188,
-          0.2465792,
-          0.2742328
+          0.4766727,
+          0.2466465,
+          0.2766807
         ],
         "models": {
           "Poisson": [
@@ -25363,37 +25434,43 @@
             0.26501856752982905
           ],
           "Rynek": [
-            0.5627585,
-            0.2470291,
-            0.1902124
+            0.5869601,
+            0.2319208,
+            0.1811191
           ],
           "Forma": [
             0.5162314,
             0.2455873,
             0.2381813
+          ],
+          "Rotacja": [
+            0.4556688,
+            0.254516,
+            0.2898152
+          ],
+          "Ustawienie": [
+            0.4841152,
+            0.2508663,
+            0.2650186
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.5040232279955164,
-        0.250098846391805,
-        0.24587792561267868
+        0.5040335335085385,
+        0.2500835135347568,
+        0.2458829529567048
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +7.9 p.p.",
+          "Różnica względem progu +7.7 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
           "Dom i wyjazd · różnica pkt/mecz +0.50"
         ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -25412,12 +25489,44 @@
             4.1,
             1.61
           ],
-          "at": "2027-01-01T14:57:50.446574+01:00"
+          "at": "2027-01-01T15:30:36.292144+01:00"
+        },
+        "shape": {
+          "home": "4-4-2",
+          "away": "4-1-4-1"
+        },
+        "lineups": {
+          "home": [
+            "Bradley Collins",
+            "Luke McNally",
+            "Noah Eile",
+            "Lisav Eissat",
+            "Rio Cardines",
+            "Adam Randell",
+            "Jason Knight",
+            "Elijah Morrison",
+            "Tomi Horvat",
+            "Sam Greenwood",
+            "Dominic Ballard"
+          ],
+          "away": [
+            "Mads Hermansen",
+            "Morato",
+            "Konstantinos Mavropanos",
+            "Soungoutou Magassa",
+            "Oliver Scarles",
+            "Airidas Golambeckis",
+            "Arne Engels",
+            "Tomás Soucek",
+            "Pablo",
+            "Divine Mukasa",
+            "Valentín Castellanos"
+          ]
         },
         "weather": {
           "city": "Bristol",
-          "temp": 3.5,
-          "wind": 18.7,
+          "temp": 3.9,
+          "wind": 15.8,
           "rain": 0.0
         }
       },
@@ -25583,9 +25692,9 @@
         ]
       },
       "p": [
-        0.2259321,
-        0.2592767,
-        0.5147912
+        0.2304973,
+        0.2610916,
+        0.5084111
       ],
       "evidence": {
         "support": [
@@ -25602,34 +25711,34 @@
           4.1,
           1.61
         ],
-        "quoted": "2027-01-01T14:57:50.446574+01:00",
+        "quoted": "2027-01-01T15:30:36.292144+01:00",
         "players": [
           {
             "team": "Bristol City",
-            "shape": null,
+            "shape": "4-4-2",
             "reports": [],
-            "changed": null,
+            "changed": 5,
             "missing": [],
             "sample": 2
           },
           {
             "team": "West Ham United",
-            "shape": null,
+            "shape": "4-1-4-1",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.17119,
+        "edge": -0.18146,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 2,
         "p": [
-          0.2259321,
-          0.2592767,
-          0.5147912
+          0.2304973,
+          0.2610916,
+          0.5084111
         ],
         "models": {
           "Poisson": [
@@ -25666,30 +25775,36 @@
             0.158698,
             0.2325479,
             0.6087541
+          ],
+          "Rotacja": [
+            0.2121157,
+            0.2522008,
+            0.5356835
+          ],
+          "Ustawienie": [
+            0.2536573,
+            0.2621922,
+            0.4841505
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.15196729904227585,
-        0.2551835912300735,
-        0.5928491097276508
+        0.1519702909680465,
+        0.2551689273160482,
+        0.5928607817159054
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +11.5 p.p.",
+          "Różnica względem progu +10.8 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +1.80",
           "Dom i wyjazd · różnica pkt/mecz +1.40"
         ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -25704,16 +25819,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.45,
-            3.3,
-            3.0
+            2.35,
+            3.35,
+            3.1
           ],
-          "at": "2027-01-01T14:57:51.229304+01:00"
+          "at": "2027-01-01T15:30:36.890073+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-5-1-1"
+        },
+        "lineups": {
+          "home": [
+            "Jacob Widell Zetterström",
+            "Eiran Cashin",
+            "Dion Sanderson",
+            "Shane Duffy",
+            "Joe Ward",
+            "Sammie Szmodics",
+            "Oscar Fraulo",
+            "Bobby Clark",
+            "Lars Jorgen Salvesen",
+            "Carlton Morris",
+            "Ryan Hedges"
+          ],
+          "away": [
+            "Aynsley Pears",
+            "Matty Litherland",
+            "Sean McLoughlin",
+            "Harry Pickering",
+            "Sam Morsy",
+            "Moussa Baradji",
+            "Yuri Ribeiro",
+            "Todd Cantwell",
+            "Gady Beyuku",
+            "Kristi Montgomery",
+            "Andri Gudjohnsen"
+          ]
         },
         "weather": {
           "city": "Derby",
-          "temp": 3.9,
-          "wind": 11.9,
+          "temp": 3.3,
+          "wind": 11.5,
           "rain": 0.0
         }
       },
@@ -25879,9 +26026,9 @@
         ]
       },
       "p": [
-        0.4506534,
-        0.268156,
-        0.2811906
+        0.4478405,
+        0.2687359,
+        0.2834235
       ],
       "evidence": {
         "support": [
@@ -25893,38 +26040,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.45,
-          3.3,
-          3.0
+          2.35,
+          3.35,
+          3.1
         ],
-        "quoted": "2027-01-01T14:57:51.229304+01:00",
+        "quoted": "2027-01-01T15:30:36.890073+01:00",
         "players": [
           {
             "team": "Derby County",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Blackburn Rovers",
-            "shape": null,
+            "shape": "3-5-1-1",
             "reports": [],
-            "changed": null,
+            "changed": 3,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.1041,
+        "edge": 0.05243,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4506534,
-          0.268156,
-          0.2811906
+          0.4478405,
+          0.2687359,
+          0.2834235
         ],
         "models": {
           "Poisson": [
@@ -25953,36 +26100,42 @@
             0.3010807406555282
           ],
           "Rynek": [
-            0.3907638,
-            0.2901125,
-            0.3191237
+            0.4065773,
+            0.2852109,
+            0.3082118
           ],
           "Forma": [
             0.4920803,
             0.2596156,
             0.2483041
+          ],
+          "Rotacja": [
+            0.4500529,
+            0.2656621,
+            0.284285
+          ],
+          "Ustawienie": [
+            0.4312837,
+            0.2676355,
+            0.3010807
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4742501883181604,
-        0.27290901997175915,
-        0.25284079171008045
+        0.4742598850766033,
+        0.27289415350301954,
+        0.25284596142037713
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +5.1 p.p.",
+          "Różnica względem progu +4.8 p.p.",
           "Forma z 5 meczów · różnica pkt/mecz +1.00"
         ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -25997,16 +26150,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.36,
+            1.35,
             5.5,
             8.0
           ],
-          "at": "2027-01-01T14:57:52.004077+01:00"
+          "at": "2027-01-01T15:30:37.478935+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Radek Vítek",
+            "Amario Cozier-Duberry",
+            "Neto Borges",
+            "Riley McGree",
+            "Sam Byram",
+            "Aidan Morris",
+            "Max Arfsten",
+            "Tommy Conway",
+            "Adilson Malanda",
+            "Sebastian Berhalter",
+            "Ashley Phillips"
+          ],
+          "away": [
+            "Lee Nicholls",
+            "Odeluga Offiah",
+            "Lewis Gibson",
+            "Ed Nolan",
+            "Alfie Devine",
+            "Andy Moran",
+            "Greg Docherty",
+            "Thierry Small",
+            "Stanley Mills",
+            "Jordan Thompson",
+            "Jusef Erabi"
+          ]
         },
         "weather": {
           "city": "Middlesbrough",
-          "temp": 3.7,
-          "wind": 10.8,
+          "temp": 3.5,
+          "wind": 11.5,
           "rain": 0.0
         }
       },
@@ -26172,9 +26357,9 @@
         ]
       },
       "p": [
-        0.4127283,
-        0.2738916,
-        0.3133801
+        0.404151,
+        0.2757704,
+        0.3200787
       ],
       "evidence": {
         "support": [
@@ -26187,38 +26372,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.36,
+          1.35,
           5.5,
           8.0
         ],
-        "quoted": "2027-01-01T14:57:52.004077+01:00",
+        "quoted": "2027-01-01T15:30:37.478935+01:00",
         "players": [
           {
             "team": "Middlesbrough",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Preston North End",
-            "shape": null,
+            "shape": "3-4-2-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.43869,
+        "edge": -0.4544,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4127283,
-          0.2738916,
-          0.3133801
+          0.404151,
+          0.2757704,
+          0.3200787
         ],
         "models": {
           "Poisson": [
@@ -26247,38 +26432,45 @@
             0.26765655562201957
           ],
           "Rynek": [
-            0.7055805,
-            0.1744708,
-            0.1199487
+            0.7071113,
+            0.1735637,
+            0.119325
           ],
           "Forma": [
             0.5390508,
             0.2462217,
             0.2147275
+          ],
+          "Rotacja": [
+            0.4744446,
+            0.2578989,
+            0.2676566
+          ],
+          "Ustawienie": [
+            0.4744446,
+            0.2578989,
+            0.2676566
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4063704884035102,
-        0.26531051594290633,
-        0.3283189956535835
+        0.4064054202510689,
+        0.2653139590551367,
+        0.32828062069379427
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +1.3 p.p.",
+          "Różnica względem progu +0.4 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +1.40",
           "Dom i wyjazd · różnica pkt/mecz +1.40"
         ],
         "risks": [
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów"
+          "Dwa zbliżone typy"
         ]
       }
     },
@@ -26294,17 +26486,49 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.67,
+            1.62,
             4.1,
-            5.0
+            5.25
           ],
-          "at": "2027-01-01T14:57:52.837801+01:00"
+          "at": "2027-01-01T15:30:38.155318+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "3-4-2-1"
+        },
+        "lineups": {
+          "home": [
+            "Daniel Grimshaw",
+            "Harry Darling",
+            "Ruairi McConville",
+            "Benjamin Chrisene",
+            "Jack Stacey",
+            "Jacob Wright",
+            "Pelle Mattsson",
+            "Sam Field",
+            "Mathias Kvistgaarden",
+            "Anthony Musaba",
+            "Andre Brooks"
+          ],
+          "away": [
+            "George Wickens",
+            "Sonny Bradley",
+            "Ryley Towler",
+            "Thomas Hamer",
+            "Andrei Coubis",
+            "Ivan Varfolomeev",
+            "Adam Reach",
+            "Daniel Oyegoke",
+            "Robert Street",
+            "Ben House",
+            "Chiedozie Ogbene"
+          ]
         },
         "weather": {
           "city": "Norwich",
-          "temp": 4.6,
-          "wind": 18.4,
-          "rain": 0.1
+          "temp": 4.9,
+          "wind": 18.0,
+          "rain": 0.05
         }
       },
       "prices": {},
@@ -26469,9 +26693,9 @@
         ]
       },
       "p": [
-        0.5525554,
-        0.244334,
-        0.2031106
+        0.5505391,
+        0.2448826,
+        0.2045783
       ],
       "evidence": {
         "support": [
@@ -26484,38 +26708,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.67,
+          1.62,
           4.1,
-          5.0
+          5.25
         ],
-        "quoted": "2027-01-01T14:57:52.837801+01:00",
+        "quoted": "2027-01-01T15:30:38.155318+01:00",
         "players": [
           {
             "team": "Norwich City",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Lincoln City",
-            "shape": null,
+            "shape": "3-4-2-1",
             "reports": [],
-            "changed": null,
+            "changed": 4,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.07723,
+        "edge": -0.10813,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.5525554,
-          0.244334,
-          0.2031106
+          0.5505391,
+          0.2448826,
+          0.2045783
         ],
         "models": {
           "Poisson": [
@@ -26544,38 +26768,44 @@
             0.2025639181895323
           ],
           "Rynek": [
-            0.574278,
-            0.2339132,
-            0.1918088
+            0.5869601,
+            0.2319208,
+            0.1811191
           ],
           "Forma": [
             0.5822517,
             0.2362534,
             0.181495
+          ],
+          "Rotacja": [
+            0.5717923,
+            0.2390273,
+            0.1891804
+          ],
+          "Ustawienie": [
+            0.553981,
+            0.2434551,
+            0.2025639
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.6036189922905767,
-        0.2344827348614955,
-        0.16189827284792782
+        0.6036306484421994,
+        0.23446795238210674,
+        0.16190139917569396
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +15.3 p.p.",
+          "Różnica względem progu +15.1 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
           "Forma z 5 meczów · różnica pkt/mecz +0.60",
           "Dom i wyjazd · różnica pkt/mecz +0.90"
         ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -26594,13 +26824,45 @@
             4.3,
             3.5
           ],
-          "at": "2027-01-01T14:57:53.566750+01:00"
+          "at": "2027-01-01T15:30:38.731011+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-1-4-1"
+        },
+        "lineups": {
+          "home": [
+            "Daniel Peretz",
+            "Cameron Bragg",
+            "Léo Scienza",
+            "Keven Schlotterbeck",
+            "Finn Azaz",
+            "Lewis Dobbin",
+            "Ryan Manning",
+            "Kuryu Matsuki",
+            "Caspar Jander",
+            "Tom Fellows",
+            "Nathan Wood"
+          ],
+          "away": [
+            "Nathan Trott",
+            "Joel Bagan",
+            "Krystian Bielik",
+            "Calum Scanlon",
+            "David Turnbull",
+            "Chris Willock",
+            "Jack Moylan",
+            "Rubin Colwill",
+            "Alex Robertson",
+            "Ollie Tanner",
+            "Isaak Davies"
+          ]
         },
         "weather": {
           "city": "Southampton",
-          "temp": 3.2,
-          "wind": 25.9,
-          "rain": 0.1
+          "temp": 3.7,
+          "wind": 25.2,
+          "rain": 0.0
         }
       },
       "prices": {},
@@ -26765,9 +27027,9 @@
         ]
       },
       "p": [
-        0.4069105,
-        0.2325014,
-        0.3605881
+        0.4109207,
+        0.2318916,
+        0.3571877
       ],
       "evidence": {
         "support": [
@@ -26785,34 +27047,34 @@
           4.3,
           3.5
         ],
-        "quoted": "2027-01-01T14:57:53.566750+01:00",
+        "quoted": "2027-01-01T15:30:38.731011+01:00",
         "players": [
           {
             "team": "Southampton",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 4,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Cardiff City",
-            "shape": null,
+            "shape": "4-1-4-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.23908,
+        "edge": -0.23158,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4069105,
-          0.2325014,
-          0.3605881
+          0.4109207,
+          0.2318916,
+          0.3571877
         ],
         "models": {
           "Poisson": [
@@ -26849,29 +27111,36 @@
             0.3478493,
             0.2414829,
             0.4106678
+          ],
+          "Rotacja": [
+            0.4100846,
+            0.2415057,
+            0.3484097
+          ],
+          "Ustawienie": [
+            0.4293783,
+            0.2405355,
+            0.3300862
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4129902844254368,
-        0.2224035512773653,
-        0.3646061642971979
+        0.41302578531457734,
+        0.22240330608153291,
+        0.3645709086038898
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +0.7 p.p.",
+          "Różnica względem progu +1.1 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
           "Dom i wyjazd · różnica pkt/mecz +1.50"
         ],
         "risks": [
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
           "Forma z 5 meczów · różnica pkt/mecz -1.20"
         ]
       }
@@ -26888,16 +27157,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.71,
-            3.95,
-            4.8
+            1.67,
+            4.0,
+            5.0
           ],
-          "at": "2027-01-01T14:57:54.360153+01:00"
+          "at": "2027-01-01T15:30:39.394203+01:00"
+        },
+        "shape": {
+          "home": "4-3-3",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Lawrence Vigouroux",
+            "Jenson Seelt",
+            "Ben Cabango",
+            "Josh Tymon",
+            "Filip Lissah",
+            "Joshua Key",
+            "Melker Widell",
+            "Tom Iorpenda",
+            "Zan Vipotnik",
+            "Eom Ji-Sung",
+            "Joseph Opoku"
+          ],
+          "away": [
+            "Arthur Okonkwo",
+            "Billy Koumetio",
+            "Tyler Bindon",
+            "Kayne Ramsay",
+            "Joshua Edwards",
+            "Conor Coventry",
+            "Tyreece Campbell",
+            "Karlan Grant",
+            "Sonny Carey",
+            "Joe Rankin-Costello",
+            "Matthew Godden"
+          ]
         },
         "weather": {
           "city": "Swansea",
-          "temp": 5.5,
-          "wind": 18.4,
+          "temp": 5.7,
+          "wind": 15.1,
           "rain": 0.0
         }
       },
@@ -27063,9 +27364,9 @@
         ]
       },
       "p": [
-        0.4364025,
-        0.2535672,
-        0.3100303
+        0.4356548,
+        0.2535993,
+        0.3107459
       ],
       "evidence": {
         "support": [
@@ -27077,38 +27378,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.71,
-          3.95,
-          4.8
+          1.67,
+          4.0,
+          5.0
         ],
-        "quoted": "2027-01-01T14:57:54.360153+01:00",
+        "quoted": "2027-01-01T15:30:39.394203+01:00",
         "players": [
           {
             "team": "Swansea City",
-            "shape": null,
+            "shape": "4-3-3",
             "reports": [],
-            "changed": null,
+            "changed": 1,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Charlton Athletic",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 3,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.25375,
+        "edge": -0.27246,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4364025,
-          0.2535672,
-          0.3100303
+          0.4356548,
+          0.2535993,
+          0.3107459
         ],
         "models": {
           "Poisson": [
@@ -27137,27 +27438,35 @@
             0.2928221354860216
           ],
           "Rynek": [
-            0.5589211,
-            0.2419633,
-            0.1991156
+            0.5709392,
+            0.2383671,
+            0.1906937
           ],
           "Forma": [
             0.4474131,
             0.253095,
             0.2994919
+          ],
+          "Rotacja": [
+            0.4738835,
+            0.2500708,
+            0.2760457
+          ],
+          "Ustawienie": [
+            0.485271,
+            0.2485117,
+            0.2662172
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4371766171988673,
-        0.24363048592160938,
-        0.3191928968795234
+        0.4372141971594796,
+        0.24363206540563506,
+        0.31915373743488523
       ],
       "explanation": {
         "support": [
@@ -27165,9 +27474,7 @@
           "Forma domowa / wyjazdowa: przewaga",
           "Dom i wyjazd · różnica pkt/mecz +1.40"
         ],
-        "risks": [
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -27182,11 +27489,43 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.2,
-            3.5,
-            2.2
+            3.35,
+            3.55,
+            2.15
           ],
-          "at": "2027-01-01T14:57:55.221346+01:00"
+          "at": "2027-01-01T15:30:40.187747+01:00"
+        },
+        "shape": {
+          "home": "4-2-3-1",
+          "away": "4-4-2"
+        },
+        "lineups": {
+          "home": [
+            "Federico Ravaglia",
+            "Mamadou Doumbia",
+            "Iker Bravo",
+            "Krépin Diatta",
+            "Branimir Mlacic",
+            "Omar-Haktab Traoré",
+            "Rocco Vata",
+            "Edoardo Bove",
+            "Matthew Pollock",
+            "Hector Kyprianou",
+            "Martín Payero"
+          ],
+          "away": [
+            "Pierce Charles",
+            "Ronnie Edwards",
+            "Kealey Adamson",
+            "Liam Morrison",
+            "Boy Kemper",
+            "Nicolas Madsen",
+            "Koki Saito",
+            "Harvey Vale",
+            "Glen Kamara",
+            "Rumarn Burrell",
+            "Ilias Chair"
+          ]
         }
       },
       "prices": {},
@@ -27351,9 +27690,9 @@
         ]
       },
       "p": [
-        0.3847004,
-        0.2611454,
-        0.3541541
+        0.3849849,
+        0.2610201,
+        0.3539951
       ],
       "evidence": {
         "support": [],
@@ -27365,38 +27704,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          3.2,
-          3.5,
-          2.2
+          3.35,
+          3.55,
+          2.15
         ],
-        "quoted": "2027-01-01T14:57:55.221346+01:00",
+        "quoted": "2027-01-01T15:30:40.187747+01:00",
         "players": [
           {
             "team": "Watford",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 3,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Queens Park Rangers",
-            "shape": null,
+            "shape": "4-4-2",
             "reports": [],
-            "changed": null,
+            "changed": 4,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.23104,
+        "edge": 0.2897,
         "reason": "Prognoza poniżej 40%",
         "side": 0,
         "p": [
-          0.3847004,
-          0.2611454,
-          0.3541541
+          0.3849849,
+          0.2610201,
+          0.3539951
         ],
         "models": {
           "Poisson": [
@@ -27425,28 +27764,37 @@
             0.3684909555107863
           ],
           "Rynek": [
-            0.2968389,
-            0.2713955,
-            0.4317656
+            0.2855673,
+            0.269479,
+            0.4449537
           ],
           "Forma": [
             0.3805116,
             0.2629918,
             0.3564966
+          ],
+          "Rotacja": [
+            0.3776545,
+            0.2630347,
+            0.3593108
+          ],
+          "Ustawienie": [
+            0.3537589,
+            0.2629389,
+            0.3833022
           ]
         }
       },
       "coverage": {
         "missing": [
-          "składy",
           "pogoda"
         ],
         "n": 4
       },
       "shadow094": [
-        0.352966732998073,
-        0.2650878885306891,
-        0.3819453784712379
+        0.353101731097059,
+        0.26504932969332534,
+        0.3818489392096157
       ],
       "explanation": {
         "support": [
@@ -27455,7 +27803,6 @@
         "risks": [
           "Różnica względem progu -1.5 p.p.",
           "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
           "Brak pogody",
           "Dom i wyjazd · różnica pkt/mecz -0.60"
         ]
@@ -27473,16 +27820,48 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.15,
-            3.35,
-            3.55
+            2.2,
+            3.3,
+            3.4
           ],
-          "at": "2027-01-01T14:57:55.810306+01:00"
+          "at": "2027-01-01T15:30:40.677909+01:00"
+        },
+        "shape": {
+          "home": "4-4-2",
+          "away": "3-4-3"
+        },
+        "lineups": {
+          "home": [
+            "Max O'Leary",
+            "George Campbell",
+            "Felix Horn Myhre",
+            "Jimmy Morgan",
+            "Chris Mepham",
+            "Rabby Nzingoula",
+            "Isaac Price",
+            "Callum Styles",
+            "Nathaniel Phillips",
+            "Kareem Tunde",
+            "Barney Stewart"
+          ],
+          "away": [
+            "Viktor Johansson",
+            "Ben Wilmot",
+            "Luke Graham",
+            "Ben Johnson",
+            "Ethan Galbraith",
+            "Justin Devenny",
+            "Bosun Lawal",
+            "Junior Tchamadeu",
+            "George Hirst",
+            "Million Manhoef",
+            "Bae Jun-Ho"
+          ]
         },
         "weather": {
           "city": "West Bromwich",
-          "temp": 2.6,
-          "wind": 17.3,
+          "temp": 2.4,
+          "wind": 15.1,
           "rain": 0.0
         }
       },
@@ -27648,9 +28027,9 @@
         ]
       },
       "p": [
-        0.4125331,
-        0.2724228,
-        0.3150441
+        0.4142067,
+        0.2727177,
+        0.3130756
       ],
       "evidence": {
         "support": [],
@@ -27660,38 +28039,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.15,
-          3.35,
-          3.55
+          2.2,
+          3.3,
+          3.4
         ],
-        "quoted": "2027-01-01T14:57:55.810306+01:00",
+        "quoted": "2027-01-01T15:30:40.677909+01:00",
         "players": [
           {
             "team": "West Bromwich Albion",
-            "shape": null,
+            "shape": "4-4-2",
             "reports": [],
-            "changed": null,
+            "changed": 5,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Stoke City",
-            "shape": null,
+            "shape": "3-4-3",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.11305,
+        "edge": -0.08875,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4125331,
-          0.2724228,
-          0.3150441
+          0.4142067,
+          0.2727177,
+          0.3130756
         ],
         "models": {
           "Poisson": [
@@ -27720,36 +28099,41 @@
             0.313927710011594
           ],
           "Rynek": [
-            0.4449537,
-            0.2855673,
-            0.269479
+            0.4322034,
+            0.2881356,
+            0.279661
           ],
           "Forma": [
             0.3878851,
             0.2680807,
             0.3440342
+          ],
+          "Rotacja": [
+            0.3916716,
+            0.2679507,
+            0.3403777
+          ],
+          "Ustawienie": [
+            0.4047147,
+            0.2673507,
+            0.3279346
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.41620347495967086,
-        0.2623254400440295,
-        0.3214710849962997
+        0.4162392520565703,
+        0.26232862655736994,
+        0.32143212138605964
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +1.3 p.p."
+          "Różnica względem progu +1.4 p.p."
         ],
-        "risks": [
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów"
-        ]
+        "risks": []
       }
     },
     {
@@ -27764,11 +28148,49 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.1,
-            3.4,
-            3.65
+            2.25,
+            3.3,
+            3.35
           ],
-          "at": "2027-01-01T14:57:56.636486+01:00"
+          "at": "2027-01-01T15:30:41.262975+01:00"
+        },
+        "shape": {
+          "home": "3-5-1-1",
+          "away": "4-2-3-1"
+        },
+        "lineups": {
+          "home": [
+            "Anthony Patterson",
+            "Bailey Cadamarteri",
+            "Danny Imray",
+            "Joe Worrall",
+            "Benjamin Whiteman",
+            "Dominic Hyam",
+            "George Dobson",
+            "George Thomason",
+            "Jacques Ekomie",
+            "Lewis O'Brien",
+            "Callum Doyle"
+          ],
+          "away": [
+            "Gavin Bazunu",
+            "Lewis Brunt",
+            "Gaizka Larrazabal",
+            "Max Conway",
+            "Christian Forino Joseph",
+            "Samuel Iling-Junior",
+            "Ruben Rodrigues",
+            "Xavier Simons",
+            "Josh Sheehan",
+            "Atsuki Ito",
+            "Sam Dalby"
+          ]
+        },
+        "weather": {
+          "city": "Wrexham",
+          "temp": 4.7,
+          "wind": 11.2,
+          "rain": 0.03
         }
       },
       "prices": {},
@@ -27933,9 +28355,9 @@
         ]
       },
       "p": [
-        0.4563975,
-        0.2564206,
-        0.2871819
+        0.4558776,
+        0.2563269,
+        0.2877955
       ],
       "evidence": {
         "support": [],
@@ -27945,38 +28367,38 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.1,
-          3.4,
-          3.65
+          2.25,
+          3.3,
+          3.35
         ],
-        "quoted": "2027-01-01T14:57:56.636486+01:00",
+        "quoted": "2027-01-01T15:30:41.262975+01:00",
         "players": [
           {
             "team": "Wrexham",
-            "shape": null,
+            "shape": "3-5-1-1",
             "reports": [],
-            "changed": null,
+            "changed": 2,
             "missing": [],
             "sample": 2
           },
           {
             "team": "Bolton Wanderers",
-            "shape": null,
+            "shape": "4-2-3-1",
             "reports": [],
-            "changed": null,
+            "changed": 5,
             "missing": [],
             "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.04157,
+        "edge": 0.02572,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.4563975,
-          0.2564206,
-          0.2871819
+          0.4558776,
+          0.2563269,
+          0.2877955
         ],
         "models": {
           "Poisson": [
@@ -28005,37 +28427,41 @@
             0.28002841482485663
           ],
           "Rynek": [
-            0.4559985,
-            0.2816462,
-            0.2623553
+            0.4249063,
+            0.2897088,
+            0.2853848
           ],
           "Forma": [
             0.4640552,
             0.2577997,
             0.2781451
+          ],
+          "Rotacja": [
+            0.4901607,
+            0.2540708,
+            0.2557685
+          ],
+          "Ustawienie": [
+            0.4619015,
+            0.2580701,
+            0.2800284
           ]
         }
       },
       "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
+        "missing": [],
         "n": 4
       },
       "shadow094": [
-        0.4825495007038481,
-        0.2600950926514778,
-        0.25735540664467416
+        0.4825593671542162,
+        0.2600799641827201,
+        0.2573606686630638
       ],
       "explanation": {
         "support": [
           "Różnica względem progu +5.6 p.p."
         ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
+        "risks": []
       }
     },
     {
@@ -28050,11 +28476,11 @@
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.1,
-            3.4,
-            2.35
+            3.0,
+            3.35,
+            2.4
           ],
-          "at": "2027-01-01T14:58:19.426540+01:00"
+          "at": "2027-01-01T15:30:41.834990+01:00"
         }
       },
       "prices": {},
@@ -28219,9 +28645,9 @@
         ]
       },
       "p": [
-        0.3576084,
-        0.2546113,
-        0.3877802
+        0.3606148,
+        0.2544559,
+        0.3849293
       ],
       "evidence": {
         "support": [
@@ -28233,11 +28659,11 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          3.1,
-          3.4,
-          2.35
+          3.0,
+          3.35,
+          2.4
         ],
-        "quoted": "2027-01-01T14:58:19.426540+01:00",
+        "quoted": "2027-01-01T15:30:41.834990+01:00",
         "players": [
           {
             "team": "Burnley",
@@ -28258,13 +28684,13 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.08872,
+        "edge": -0.07617,
         "reason": "Prognoza poniżej 40%",
         "side": 2,
         "p": [
-          0.3576084,
-          0.2546113,
-          0.3877802
+          0.3606148,
+          0.2544559,
+          0.3849293
         ],
         "models": {
           "Poisson": [
@@ -28293,9 +28719,9 @@
             0.3913455637140257
           ],
           "Rynek": [
-            0.30951,
-            0.2822003,
-            0.4082898
+            0.3179122,
+            0.2846975,
+            0.3973903
           ],
           "Forma": [
             0.3133323,
@@ -28312,16 +28738,16 @@
         "n": 4
       },
       "shadow094": [
-        0.3277875553209603,
-        0.2583057286768597,
-        0.41390671600218004
+        0.32792427290507137,
+        0.2582676329929449,
+        0.4138080941019837
       ],
       "explanation": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +0.60"
         ],
         "risks": [
-          "Różnica względem progu -1.2 p.p.",
+          "Różnica względem progu -1.5 p.p.",
           "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
@@ -28330,30 +28756,30 @@
     }
   ],
   "leagues": [
-    "de.1",
-    "es.1",
     "en.1",
+    "de.1",
     "fr.1",
-    "pt.1",
     "it.1",
+    "nl.1",
+    "es.1",
     "de.2",
+    "pt.1",
+    "it.2",
     "es.2",
     "fr.2",
-    "it.2",
-    "nl.1",
     "sc.1",
     "tr.1",
-    "gr.1",
     "be.1",
+    "gr.1",
     "sc.2",
-    "at.1",
     "sc.3",
-    "dk.1",
-    "ch.1",
-    "br.1",
-    "us.1",
     "sc.4",
+    "at.1",
+    "ch.1",
+    "dk.1",
     "mx.1",
+    "us.1",
+    "br.1",
     "ar.1",
     "en.5",
     "en.4",
@@ -28370,58 +28796,58 @@
       "free": 907180
     },
     "samples": 245,
-    "finished": 224,
+    "finished": 226,
     "trials": 72,
     "stats": {
       "pre": {
         "Poisson": {
-          "n": 108,
-          "brier": 0.63988,
+          "n": 109,
+          "brier": 0.63972,
           "gain": 0.0,
           "weight": 1,
           "why": "Model bazowy"
         },
         "elo": {
-          "n": 108,
-          "brier": 0.64482,
-          "gain": -0.00494,
+          "n": 109,
+          "brier": 0.64466,
+          "gain": -0.00495,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "dc": {
-          "n": 108,
-          "brier": 0.63607,
-          "gain": 0.00381,
+          "n": 109,
+          "brier": 0.63611,
+          "gain": 0.00361,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "calibrated": {
-          "n": 108,
-          "brier": 0.64097,
-          "gain": -0.00109,
+          "n": 109,
+          "brier": 0.64079,
+          "gain": -0.00108,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Ensemble": {
-          "n": 108,
-          "brier": 0.63858,
-          "gain": 0.0013,
+          "n": 109,
+          "brier": 0.63859,
+          "gain": 0.00113,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Rynek": {
-          "n": 108,
-          "brier": 0.58585,
-          "gain": 0.05402,
+          "n": 109,
+          "brier": 0.58769,
+          "gain": 0.05202,
           "weight": 0,
           "why": "Punkt odniesienia"
         },
         "Forma": {
-          "n": 108,
-          "brier": 0.62824,
-          "gain": 0.01164,
-          "weight": 0.0679,
-          "why": "Poprawa w obu okresach"
+          "n": 109,
+          "brier": 0.62768,
+          "gain": 0.01204,
+          "weight": 0,
+          "why": "Brak poprawy na ostatnich 30 wynikach"
         },
         "Ustawienie": {
           "n": 1,
@@ -28433,37 +28859,37 @@
       },
       "in": {
         "Poisson": {
-          "n": 116,
-          "brier": 0.56374,
+          "n": 117,
+          "brier": 0.56053,
           "gain": 0.0,
           "weight": 1,
           "why": "Model bazowy"
         },
         "Forma": {
-          "n": 116,
-          "brier": 0.55189,
-          "gain": 0.01185,
-          "weight": 0.0657,
+          "n": 117,
+          "brier": 0.54853,
+          "gain": 0.012,
+          "weight": 0.0648,
           "why": "Poprawa w obu okresach"
         },
         "Ustawienie": {
-          "n": 116,
-          "brier": 0.5631,
+          "n": 117,
+          "brier": 0.55989,
           "gain": 0.00064,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Presja": {
-          "n": 116,
-          "brier": 0.55883,
-          "gain": 0.00491,
+          "n": 117,
+          "brier": 0.55554,
+          "gain": 0.00499,
           "weight": 0,
           "why": "Brak poprawy na starszych wynikach"
         },
         "Rotacja": {
-          "n": 38,
-          "brier": 0.50788,
-          "gain": -0.002,
+          "n": 39,
+          "brier": 0.49927,
+          "gain": -0.00155,
           "weight": 0,
           "why": "Mniej niż 100 wyników"
         }
@@ -29525,11 +29951,10 @@
       }
     },
     "quality": {
-      "total": 32,
-      "składy": 31,
-      "pogoda": 8,
-      "prognoza": 13,
-      "kurs": 2
+      "total": 29,
+      "składy": 2,
+      "pogoda": 6,
+      "prognoza": 11
     },
     "history": [
       {
@@ -30053,48 +30478,63 @@
       "candidate": 0.613165
     },
     "pre": {
-      "n": 108,
-      "misses": 58,
+      "n": 109,
+      "misses": 59,
       "confidentMisses": 0,
-      "brier": 0.63988
+      "brier": 0.63972
     },
     "live": {
-      "n": 108,
+      "n": 109,
       "misses": 47,
       "confidentMisses": 2,
-      "brier": 0.55813
+      "brier": 0.55471
     },
     "minLive": 100,
     "forward": {
       "pre": {
-        "n": 108,
-        "base": 0.639878,
-        "candidate": 0.635703
+        "n": 109,
+        "base": 0.639716,
+        "candidate": 0.636199
       },
       "in": {
-        "n": 3,
-        "base": 0.632237,
-        "candidate": 0.643979
+        "n": 4,
+        "base": 0.520597,
+        "candidate": 0.53354
       }
     }
   },
   "memory": {
-    "decisions": 2395,
+    "decisions": 2424,
     "live": 8,
-    "skipped": 2395,
+    "skipped": 2424,
     "day": "2027-01-01"
   },
   "review": {
     "groups": {
       "pre": {
-        "n": 108,
-        "miss": 58,
-        "confidence": 0.45801211453564533
+        "n": 109,
+        "miss": 59,
+        "confidence": 0.45728672539156995
       },
       "live": {
-        "n": 108,
+        "n": 109,
         "miss": 47,
-        "confidence": 0.5136444712962961
+        "confidence": 0.5149094660550458
+      },
+      "skipped": {
+        "n": 38,
+        "miss": 24,
+        "confidence": 0.44625010895763423
+      },
+      "leading": {
+        "n": 34,
+        "miss": 8,
+        "confidence": 0.7149558235294117
+      },
+      "early": {
+        "n": 106,
+        "miss": 47,
+        "confidence": 0.5146329452830187
       },
       "ticket": {
         "n": 71,
@@ -30106,32 +30546,41 @@
         "miss": 5,
         "confidence": 0.8494600523809522
       },
-      "leading": {
-        "n": 33,
-        "miss": 8,
-        "confidence": 0.7168778515151515
-      },
-      "early": {
-        "n": 105,
-        "miss": 47,
-        "confidence": 0.5133291742857141
-      },
-      "skipped": {
-        "n": 37,
-        "miss": 23,
-        "confidence": 0.44806917412320724
-      },
       "late": {
         "n": 3,
         "miss": 0,
         "confidence": 0.5246798666666667
       }
     },
-    "pairs": 108,
-    "better": 61,
+    "pairs": 109,
+    "better": 62,
     "worse": 47,
     "conflicts": 0,
     "details": [
+      {
+        "date": "2027-01-01",
+        "home": "Millwall",
+        "away": "Wolverhampton Wanderers",
+        "actual": 0,
+        "pre": {
+          "side": 2,
+          "prob": 0.3789446978314271,
+          "error": 0.639428
+        },
+        "live": {
+          "side": 0,
+          "prob": 0.6515289,
+          "error": 0.185676,
+          "minute": 16
+        },
+        "pick": null,
+        "notes": [
+          "Różnica względem progu +42.4 p.p.",
+          "Typowana drużyna prowadzi",
+          "Forma z 5 meczów · różnica pkt/mecz +0.60"
+        ],
+        "reason": "Strategia wstrzymana po 20 próbach"
+      },
       {
         "date": "2026-12-30",
         "home": "Rangers",
@@ -31180,36 +31629,6 @@
           "Brak pogody"
         ],
         "reason": "Kupon demo"
-      },
-      {
-        "date": "2026-12-27",
-        "home": "Santa Clara",
-        "away": "Estrela",
-        "actual": 0,
-        "pre": {
-          "side": 0,
-          "prob": 0.48894629883541246,
-          "error": 0.391906
-        },
-        "live": {
-          "side": 0,
-          "prob": 0.4819944,
-          "error": 0.402824,
-          "minute": 4
-        },
-        "pick": {
-          "side": 0,
-          "prob": 0.8009512,
-          "error": 0.067629
-        },
-        "notes": [
-          "Różnica względem progu +25.1 p.p.",
-          "Typowana drużyna prowadzi",
-          "Presja w grze +0.39",
-          "Różnica celnych strzałów +3.00",
-          "Brak pogody"
-        ],
-        "reason": "Kupon demo"
       }
     ]
   },
@@ -31282,7 +31701,7 @@
         "net": 0,
         "turnover": 0,
         "returned": 0,
-        "forecasts": 0,
+        "forecasts": 1,
         "hits": 0,
         "equity": 917180
       },
@@ -33564,7 +33983,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T14:58:20+01:00",
+    "updated": "2027-01-01T15:31:06+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -40220,7 +40639,7 @@
           5.98,
           1.14493
         ],
-        "quoted": "2027-01-01T14:58:20+01:00",
+        "quoted": "2027-01-01T15:31:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40336,7 +40755,7 @@
           1.37313,
           3.2
         ],
-        "quoted": "2027-01-01T14:58:20+01:00",
+        "quoted": "2027-01-01T15:31:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40444,7 +40863,7 @@
           1.28986,
           3.77
         ],
-        "quoted": "2027-01-01T14:58:20+01:00",
+        "quoted": "2027-01-01T15:31:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40548,7 +40967,7 @@
           5.46,
           1.16393
         ],
-        "quoted": "2027-01-01T14:58:20+01:00",
+        "quoted": "2027-01-01T15:31:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40661,10 +41080,10 @@
         "power": 1.0,
         "book": "DraftKings",
         "odds": [
-          1.11364,
-          7.0
+          1.11765,
+          6.84
         ],
-        "quoted": "2027-01-01T14:58:20+01:00",
+        "quoted": "2027-01-01T15:31:06+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -40780,7 +41199,7 @@
           3.78,
           1.28736
         ],
-        "quoted": "2027-01-01T14:58:20+01:00",
+        "quoted": "2027-01-01T15:31:06+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -40800,10 +41219,10 @@
     "held": 330000,
     "free": 602451,
     "closed": 193,
-    "updated": "2027-01-01T14:58:33+01:00"
+    "updated": "2027-01-01T15:31:22+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T14:58:31.946352+01:00",
+    "updated": "2027-01-01T15:31:20.998742+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -48335,7 +48754,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMC0xNlQxODowMDowMC4wMDAwMDBaIiwiaWQiOiJmMTY2MTQ5Yy1lMWViLTRiZTctYTU1Yy1hNTM1Zjg0YmMwNzYiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMC0xNVQxODozMDowMC4wMDAwMDBaIiwiaWQiOiI4ZjkzOTZjNS05NTUwLTQwMmYtOTMwNy1mMDMzNjczMTUzZjMiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -48360,7 +48779,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T14:58:32+01:00",
+    "updated": "2027-01-01T15:31:21+01:00",
     "errors": [],
     "bets": [
       {
@@ -51012,7 +51431,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T14:58:31+01:00",
+        "quoted": "2027-01-01T15:31:21+01:00",
         "first": [
           0.51428,
           0.48572
@@ -51063,7 +51482,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T14:58:31+01:00",
+        "quoted": "2027-01-01T15:31:21+01:00",
         "first": [
           0.54334,
           0.45666
@@ -51114,7 +51533,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T14:58:31+01:00",
+        "quoted": "2027-01-01T15:31:21+01:00",
         "first": [
           0.51606,
           0.48394
@@ -51165,7 +51584,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T14:58:31+01:00",
+        "quoted": "2027-01-01T15:31:21+01:00",
         "first": [
           0.60995,
           0.39005
@@ -51216,7 +51635,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T14:58:31+01:00",
+        "quoted": "2027-01-01T15:31:21+01:00",
         "first": [
           0.54144,
           0.45856
@@ -53492,7 +53911,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T14:58:33+01:00",
+    "updated": "2027-01-01T15:31:21+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -64160,7 +64579,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T14:58:33+01:00",
+    "updated": "2027-01-01T15:31:22+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -64919,13 +65338,13 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T14:58:33.543324+01:00",
+    "updated": "2027-01-01T15:31:22.724065+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
-        "n": 108,
+        "n": 109,
         "current": {
-          "brier": 0.639878,
+          "brier": 0.639684,
           "n": 29,
           "units": -4.45,
           "roi": -15.34
@@ -64955,9 +65374,9 @@
       },
       "football/in": {
         "power": 1.0,
-        "n": 116,
+        "n": 117,
         "current": {
-          "brier": 0.563735,
+          "brier": 0.560504,
           "n": 0,
           "units": 0,
           "roi": null
@@ -65064,19 +65483,19 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T14:58:19+01:00",
+        "updated": "2027-01-01T15:31:04+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
-        "total": 32,
-        "missing": 13,
-        "noOdds": 14,
+        "total": 29,
+        "missing": 11,
+        "noOdds": 11,
         "stale": 0,
         "late": 1,
-        "partial": 13
+        "partial": 11
       },
       "nba": {
-        "updated": "2027-01-01T14:58:20+01:00",
+        "updated": "2027-01-01T15:31:06+01:00",
         "errors": [],
         "total": 6,
         "missing": 0,
@@ -65086,7 +65505,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T14:58:31.946352+01:00",
+        "updated": "2027-01-01T15:31:20.998742+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -65117,7 +65536,7 @@
         "partial": 6
       },
       "nhl": {
-        "updated": "2027-01-01T14:58:32+01:00",
+        "updated": "2027-01-01T15:31:21+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -65127,7 +65546,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T14:58:33+01:00",
+        "updated": "2027-01-01T15:31:21+01:00",
         "errors": [],
         "total": 292,
         "missing": 221,
@@ -65137,7 +65556,7 @@
         "partial": 221
       },
       "dota": {
-        "updated": "2027-01-01T14:58:33+01:00",
+        "updated": "2027-01-01T15:31:22+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -65870,7 +66289,7 @@
         "min": 2.24,
         "max": 2.24,
         "changes": 0,
-        "at": "2027-01-01T14:58:31+01:00"
+        "at": "2027-01-01T15:31:21+01:00"
       },
       {
         "s": "nhl",
@@ -65881,18 +66300,18 @@
         "min": 1.89286,
         "max": 1.92593,
         "changes": 1,
-        "at": "2027-01-01T14:58:31+01:00"
+        "at": "2027-01-01T15:31:21+01:00"
       },
       {
         "s": "nba",
         "name": "Houston Rockets – Dallas Mavericks",
         "first": 8.4,
         "book": "DraftKings",
-        "last": 7.0,
-        "min": 6.85,
+        "last": 6.84,
+        "min": 6.84,
         "max": 8.4,
-        "changes": 4,
-        "at": "2027-01-01T14:58:20+01:00"
+        "changes": 5,
+        "at": "2027-01-01T15:31:06+01:00"
       },
       {
         "s": "nba",
@@ -65903,7 +66322,7 @@
         "min": 1.37313,
         "max": 1.41841,
         "changes": 4,
-        "at": "2027-01-01T14:58:20+01:00"
+        "at": "2027-01-01T15:31:06+01:00"
       },
       {
         "s": "nba",
@@ -65914,7 +66333,7 @@
         "min": 1.1087,
         "max": 1.14493,
         "changes": 3,
-        "at": "2027-01-01T14:58:20+01:00"
+        "at": "2027-01-01T15:31:06+01:00"
       },
       {
         "s": "nba",
@@ -65925,7 +66344,7 @@
         "min": 1.28409,
         "max": 1.30675,
         "changes": 2,
-        "at": "2027-01-01T14:58:20+01:00"
+        "at": "2027-01-01T15:31:06+01:00"
       },
       {
         "s": "nba",
@@ -68438,6 +68857,29 @@
           }
         },
         "reason": "Przeliczenie po rozliczeniach"
+      },
+      {
+        "at": "2027-01-01T15:31:22.749640+01:00",
+        "value": {
+          "pre": {
+            "Poisson": 1,
+            "elo": 0,
+            "dc": 0,
+            "calibrated": 0,
+            "Ensemble": 0,
+            "Rynek": 0,
+            "Forma": 0,
+            "Ustawienie": 0
+          },
+          "in": {
+            "Poisson": 1,
+            "Forma": 0.0648,
+            "Ustawienie": 0,
+            "Presja": 0,
+            "Rotacja": 0
+          }
+        },
+        "reason": "Przeliczenie po rozliczeniach"
       }
     ],
     "reasons": {
@@ -69118,8 +69560,8 @@
   "trial40": {
     "start": "2026-12-28T11:42:33+01:00",
     "end": "2027-01-11T11:42:33+01:00",
-    "updated": "2027-01-01T14:58:33.563320+01:00",
-    "gap": 5,
+    "updated": "2027-01-01T15:31:22.754030+01:00",
+    "gap": 33,
     "maxGap": 124,
     "late": [
       "Barrow – AFC Fylde",
@@ -69637,6 +70079,67 @@
             ],
             "Forma": [
               0.0657,
+              "Poprawa w obu okresach"
+            ],
+            "Ustawienie": [
+              0,
+              "Brak poprawy na starszych wynikach"
+            ],
+            "Presja": [
+              0,
+              "Brak poprawy na starszych wynikach"
+            ],
+            "Rotacja": [
+              0,
+              "Mniej niż 100 wyników"
+            ]
+          }
+        }
+      },
+      {
+        "at": "2027-01-01T15:31:22.754030+01:00",
+        "models": {
+          "pre": {
+            "Poisson": [
+              1,
+              "Model bazowy"
+            ],
+            "elo": [
+              0,
+              "Brak poprawy na starszych wynikach"
+            ],
+            "dc": [
+              0,
+              "Brak poprawy na starszych wynikach"
+            ],
+            "calibrated": [
+              0,
+              "Brak poprawy na starszych wynikach"
+            ],
+            "Ensemble": [
+              0,
+              "Brak poprawy na starszych wynikach"
+            ],
+            "Rynek": [
+              0,
+              "Punkt odniesienia"
+            ],
+            "Forma": [
+              0,
+              "Brak poprawy na ostatnich 30 wynikach"
+            ],
+            "Ustawienie": [
+              0,
+              "Mniej niż 100 wyników"
+            ]
+          },
+          "in": {
+            "Poisson": [
+              1,
+              "Model bazowy"
+            ],
+            "Forma": [
+              0.0648,
               "Poprawa w obu okresach"
             ],
             "Ustawienie": [
@@ -72265,8 +72768,8 @@
   },
   "trial43": {
     "start": "2026-12-31T17:39:02.110291+01:00",
-    "lastScan": "2027-01-01T14:58:33.564225+01:00",
-    "scans": 117,
+    "lastScan": "2027-01-01T15:31:22.755326+01:00",
+    "scans": 118,
     "maxGap": 60.3,
     "accounts": {
       "base": {
@@ -72364,20 +72867,20 @@
         "brier": null
       },
       "model": {
-        "balance": 1000000,
-        "free": 990000,
-        "held": 10000,
-        "net": 0,
+        "balance": 1005190,
+        "free": 1005190,
+        "held": 0,
+        "net": 5190,
         "count": 1,
-        "open": 1,
+        "open": 0,
         "void": 0,
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
-        "roi": null,
+        "roi": 51.9,
         "books": {
           "FORMA LIVE · kurs modelowy": 1
         },
-        "brier": null
+        "brier": 0.11674
       }
     },
     "rows": [
@@ -73045,7 +73548,10 @@
         "edge": 2e-06,
         "levels": [
           "model"
-        ]
+        ],
+        "settled": "2027-01-01T15:31:04.704959+01:00",
+        "void": false,
+        "ret": 15190
       }
     ],
     "issues": [],
@@ -73059,10 +73565,10 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T14:58:33.565607+01:00",
-    "scans": 113,
+    "lastScan": "2027-01-01T15:31:22.757391+01:00",
+    "scans": 114,
     "maxGap": 60.27,
-    "gaps": 27,
+    "gaps": 28,
     "rows": [
       {
         "id": "nba:401910226",
