@@ -21698,13 +21698,13 @@
       }
     }
   ],
-  "updated": "2027-01-01T16:35:28+01:00",
+  "updated": "2027-01-01T17:04:35+01:00",
   "paused": false,
   "reasons": {
-    "Strategia wstrzymana po 20 próbach": 10,
+    "Strategia wstrzymana po 20 próbach": 6,
     "Mniej niż 8 meczów historii": 11,
-    "Prognoza poniżej 55%": 5,
-    "Ostrzeżenie modelu": 2,
+    "Brak kursu i potwierdzenia LIVE": 8,
+    "Prognoza poniżej 55%": 3,
     "Prognoza poniżej 40%": 1
   },
   "events": [
@@ -21724,7 +21724,7 @@
             3.5,
             4.6
           ],
-          "at": "2027-01-01T16:34:58.054062+01:00"
+          "at": "2027-01-01T17:04:03.363864+01:00"
         }
       },
       "prices": {},
@@ -21908,7 +21908,7 @@
           3.5,
           4.6
         ],
-        "quoted": "2027-01-01T16:34:58.054062+01:00",
+        "quoted": "2027-01-01T17:04:03.363864+01:00",
         "players": [
           {
             "team": "Leeds United",
@@ -22010,35 +22010,35 @@
         "state": "in",
         "teams": "Accrington Stanley – Shrewsbury Town",
         "eventId": "401880676",
-        "observed": "2027-01-01T16:34:58+01:00",
+        "observed": "2027-01-01T17:04:03+01:00",
         "stats": {
           "shots": [
-            2.0,
-            2.0
+            4.0,
+            3.0
           ],
           "target": [
             0.0,
-            0.0
+            1.0
           ],
           "possession": [
-            42.8,
-            57.2
+            46.5,
+            53.5
           ],
           "corners": [
             0.0,
-            2.0
+            3.0
           ],
           "fouls": [
-            3.0,
-            1.0
+            4.0,
+            2.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           0
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "3-1-4-2",
@@ -22074,26 +22074,9 @@
         },
         "weather": {
           "city": "Accrington",
-          "temp": 2.3,
+          "temp": 2.2,
           "wind": 9.0,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -22113,11 +22096,11 @@
         ]
       },
       "pressure": {
-        "index": -0.067,
+        "index": -0.15,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -22144,35 +22127,35 @@
         "state": "in",
         "teams": "Crewe Alexandra – Oldham Athletic",
         "eventId": "401880674",
-        "observed": "2027-01-01T16:34:58+01:00",
+        "observed": "2027-01-01T17:04:04+01:00",
         "stats": {
           "shots": [
-            1.0,
-            4.0
+            2.0,
+            6.0
           ],
           "target": [
             0.0,
-            1.0
+            2.0
           ],
           "possession": [
-            49.8,
-            50.2
+            54.2,
+            45.8
           ],
           "corners": [
-            0.0,
+            2.0,
             0.0
           ],
           "fouls": [
-            8.0,
+            9.0,
             4.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
-          1
+          2
         ],
-        "minute": 35,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -22209,25 +22192,8 @@
         "weather": {
           "city": "Crewe",
           "temp": 3.0,
-          "wind": 7.2,
+          "wind": 8.3,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              1.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -22247,11 +22213,11 @@
         ]
       },
       "pressure": {
-        "index": -0.206,
+        "index": -0.238,
         "against": false,
         "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -22278,35 +22244,35 @@
         "state": "in",
         "teams": "Grimsby Town – Tranmere Rovers",
         "eventId": "401880672",
-        "observed": "2027-01-01T16:34:59+01:00",
+        "observed": "2027-01-01T17:04:05+01:00",
         "stats": {
           "shots": [
-            5.0,
-            7.0
+            11.0,
+            11.0
           ],
           "target": [
-            1.0,
-            3.0
+            4.0,
+            4.0
           ],
           "possession": [
-            54.1,
-            45.9
+            57.9,
+            42.1
           ],
           "corners": [
-            4.0,
-            1.0
+            6.0,
+            2.0
           ],
           "fouls": [
             1.0,
-            4.0
+            6.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          0,
+          1,
           2
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -22342,26 +22308,9 @@
         },
         "weather": {
           "city": "Grimsby",
-          "temp": 1.9,
-          "wind": 14.0,
+          "temp": 1.5,
+          "wind": 14.4,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              1.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              1.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -22381,11 +22330,11 @@
         ]
       },
       "pressure": {
-        "index": -0.12,
+        "index": 0.048,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -22412,35 +22361,35 @@
         "state": "in",
         "teams": "Newport County – Barnet",
         "eventId": "401880671",
-        "observed": "2027-01-01T16:35:00+01:00",
+        "observed": "2027-01-01T17:04:06+01:00",
         "stats": {
           "shots": [
-            3.0,
-            7.0
+            6.0,
+            8.0
           ],
           "target": [
-            1.0,
-            1.0
+            3.0,
+            3.0
           ],
           "possession": [
-            34.6,
-            65.4
+            31.5,
+            68.5
           ],
           "corners": [
             2.0,
-            1.0
+            2.0
           ],
           "fouls": [
             8.0,
             3.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 34,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -22466,43 +22415,26 @@
             "Danny Collinge",
             "Idris Kanu",
             "Adam Senior",
-            "Jake Reeves",
             "Evan Khouri",
             "Oisin Gallagher",
+            "Jake Reeves",
+            "Charlie Lakin",
             "Tom Knowles",
-            "Damola Ajayi",
-            "Charlie Lakin"
+            "Damola Ajayi"
           ]
         },
         "weather": {
           "city": "Newport",
-          "temp": 3.9,
-          "wind": 6.5,
+          "temp": 3.6,
+          "wind": 7.6,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 28,
-          "delta": {
-            "shots": [
-              1.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Newport County",
       "away": "Barnet",
       "action": "skip",
-      "reason": "Prognoza poniżej 55%",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -22589,11 +22521,11 @@
         ]
       },
       "pressure": {
-        "index": -0.039,
+        "index": -0.032,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -22623,18 +22555,18 @@
           }
         ],
         "rates": [
-          0.8441481481481483,
-          0.7093333333333333
+          0.6783333333333335,
+          0.57
         ],
-        "over": 0.2046928839781563,
-        "both": 0.28961481836498004,
-        "score": "0:0",
-        "exact": 0.21151032124336047
+        "over": 0.3547672227562441,
+        "both": 0.4344745613004632,
+        "score": "1:0",
+        "exact": 0.2869827029994467
       },
       "p": [
-        0.3581209,
-        0.3585205,
-        0.2833587
+        0.7372437,
+        0.1979781,
+        0.0647781
       ],
       "evidence": {
         "support": [],
@@ -22646,7 +22578,7 @@
       "threshold": 0.55,
       "lab": {
         "odds": null,
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Newport County",
@@ -22665,112 +22597,62 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 6,
-            "delta": {
-              "shots": [
-                1.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                3.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                1.0,
-                5.0
-              ],
-              "target": [
-                0.0,
-                1.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": null,
         "edge": null,
-        "reason": "Prognoza poniżej 55%",
-        "side": 1,
+        "reason": "Brak kursu i potwierdzenia LIVE",
+        "side": 0,
         "p": [
-          0.3581209,
-          0.3585205,
-          0.2833587
+          0.7372437,
+          0.1979781,
+          0.0647781
         ],
         "models": {
           "Poisson": [
-            0.3597625721592861,
-            0.3584274372893192,
-            0.281809990551395
+            0.7384838298054659,
+            0.19730913226125774,
+            0.06420703793327659
           ],
           "Forma": [
-            0.332786,
-            0.3599559,
-            0.3072582
+            0.7181062,
+            0.2083022,
+            0.0735916
           ],
           "Rotacja": [
-            0.3597626,
-            0.3584274,
-            0.28181
+            0.7384838,
+            0.1973091,
+            0.064207
           ],
           "Ustawienie": [
-            0.3334997,
-            0.3599351,
-            0.3065652
+            0.7186674,
+            0.2080069,
+            0.0733258
           ],
           "Presja": [
-            0.349031,
-            0.3592155,
-            0.2917535
+            0.7360113,
+            0.1986725,
+            0.0653161
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.3551159843463669,
-        0.3649610125968329,
-        0.2799230030568001
+        0.7578821869897882,
+        0.1836776284511941,
+        0.05844018455901776
       ],
       "explanation": {
-        "support": [],
+        "support": [
+          "Różnica względem progu +18.7 p.p.",
+          "Typowana drużyna prowadzi"
+        ],
         "risks": [
-          "Różnica względem progu -19.1 p.p.",
-          "Dwa zbliżone typy",
           "Forma z 5 meczów · różnica pkt/mecz -0.60"
         ]
       }
@@ -22785,35 +22667,35 @@
         "state": "in",
         "teams": "Port Vale – Fleetwood Town",
         "eventId": "401880669",
-        "observed": "2027-01-01T16:35:01+01:00",
+        "observed": "2027-01-01T17:04:07+01:00",
         "stats": {
           "shots": [
-            5.0,
-            4.0
+            6.0,
+            8.0
           ],
           "target": [
             3.0,
-            1.0
+            2.0
           ],
           "possession": [
-            65.0,
-            35.0
+            60.6,
+            39.4
           ],
           "corners": [
             1.0,
-            0.0
+            1.0
           ],
           "fouls": [
-            2.0,
-            5.0
+            4.0,
+            6.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           1
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "3-5-2",
@@ -22849,33 +22731,16 @@
         },
         "weather": {
           "city": "Stoke-on-Trent",
-          "temp": 2.6,
-          "wind": 10.8,
+          "temp": 2.5,
+          "wind": 9.7,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              1.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Port Vale",
       "away": "Fleetwood Town",
       "action": "skip",
-      "reason": "Ostrzeżenie modelu",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -22962,11 +22827,11 @@
         ]
       },
       "pressure": {
-        "index": 0.159,
-        "against": true,
-        "direction": 0,
+        "index": 0.032,
+        "against": false,
+        "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -22996,35 +22861,30 @@
           }
         ],
         "rates": [
-          0.9411111111111112,
-          0.715
+          0.77,
+          0.585
         ],
-        "over": 0.493001911882398,
-        "both": 0.6098059545306433,
+        "over": 0.39253412156595013,
+        "both": 0.5369869316887715,
         "score": "0:1",
-        "exact": 0.19087984911350825
+        "exact": 0.2579472944518257
       },
       "p": [
-        0.1447252,
-        0.2470302,
-        0.6082447
+        0.1150762,
+        0.2465946,
+        0.6383293
       ],
       "evidence": {
         "support": [],
         "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -1.70",
-          "Presja w grze -0.16"
+          "Dom i wyjazd · różnica pkt/mecz -1.70"
         ],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          6.91,
-          4.048,
-          1.644
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Port Vale",
@@ -23043,115 +22903,63 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                1.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                1.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Ostrzeżenie modelu",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.1447252,
-          0.2470302,
-          0.6082447
+          0.1150762,
+          0.2465946,
+          0.6383293
         ],
         "models": {
           "Poisson": [
-            0.1451212929122076,
-            0.2472495901208697,
-            0.6076291169669221
+            0.1154035021086783,
+            0.24684083298967716,
+            0.6377556649016441
           ],
           "Forma": [
-            0.1386121,
-            0.2436439,
-            0.617744
+            0.1100248,
+            0.2427943,
+            0.647181
           ],
           "Rotacja": [
-            0.1505,
-            0.2500827,
-            0.5994173
+            0.1198622,
+            0.2500476,
+            0.6300902
           ],
           "Ustawienie": [
-            0.1451213,
-            0.2472496,
-            0.6076291
+            0.1154035,
+            0.2468408,
+            0.6377557
           ],
           "Presja": [
-            0.1562217,
-            0.2529584,
-            0.5908199
+            0.1172137,
+            0.2481584,
+            0.6346279
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.13216730899552848,
-        0.2762508192147795,
-        0.5915818717896921
+        0.10290798178932792,
+        0.27582094424661796,
+        0.6212710739640541
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +5.8 p.p.",
+          "Różnica względem progu +8.8 p.p.",
           "Typowana drużyna prowadzi"
         ],
         "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -1.70",
-          "Presja w grze -0.16"
+          "Dom i wyjazd · różnica pkt/mecz -1.70"
         ]
       }
     },
@@ -23165,19 +22973,19 @@
         "state": "in",
         "teams": "Rochdale – Chesterfield",
         "eventId": "401880668",
-        "observed": "2027-01-01T16:35:02+01:00",
+        "observed": "2027-01-01T17:04:08+01:00",
         "stats": {
           "shots": [
             0.0,
-            2.0
+            10.0
           ],
           "target": [
             0.0,
-            0.0
+            2.0
           ],
           "possession": [
-            25.0,
-            75.0
+            26.9,
+            73.1
           ],
           "corners": [
             1.0,
@@ -23188,12 +22996,12 @@
             4.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
-          0
+          2
         ],
-        "minute": 35,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
@@ -23230,32 +23038,15 @@
         "weather": {
           "city": "Rochdale",
           "temp": 2.4,
-          "wind": 12.6,
+          "wind": 14.0,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Rochdale",
       "away": "Chesterfield",
       "action": "skip",
-      "reason": "Prognoza poniżej 55%",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -23342,11 +23133,11 @@
         ]
       },
       "pressure": {
-        "index": -0.083,
+        "index": -0.43,
         "against": false,
-        "direction": 1,
+        "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -23376,21 +23167,23 @@
           }
         ],
         "rates": [
-          0.8290740740740743,
-          0.9716666666666668
+          0.6632592592592594,
+          0.7773333333333334
         ],
-        "over": 0.2695772808783899,
-        "both": 0.35027150804782603,
-        "score": "0:0",
-        "exact": 0.1651764899389755
+        "over": 0.7632126013603844,
+        "both": 0.48483047578924776,
+        "score": "0:2",
+        "exact": 0.23678739863961532
       },
       "p": [
-        0.297796,
-        0.3275972,
-        0.3746068
+        0.0155487,
+        0.0617185,
+        0.9227328
       ],
       "evidence": {
-        "support": [],
+        "support": [
+          "Presja w grze +0.43"
+        ],
         "risks": [
           "Dom i wyjazd · różnica pkt/mecz -0.70"
         ],
@@ -23399,7 +23192,7 @@
       "threshold": 0.55,
       "lab": {
         "odds": null,
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Rochdale",
@@ -23418,112 +23211,63 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                2.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                2.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": null,
         "edge": null,
-        "reason": "Prognoza poniżej 55%",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.297796,
-          0.3275972,
-          0.3746068
+          0.0155487,
+          0.0617185,
+          0.9227328
         ],
         "models": {
           "Poisson": [
-            0.2972958782790391,
-            0.3275618709124298,
-            0.37514225080853136
+            0.015501706285960466,
+            0.06163087825006095,
+            0.9228674154639785
           ],
           "Forma": [
-            0.3055141,
-            0.3281416,
-            0.3663443
+            0.0162737,
+            0.0630711,
+            0.9206552
           ],
           "Rotacja": [
-            0.281464,
-            0.3260183,
-            0.3925178
+            0.0140897,
+            0.058889,
+            0.9270214
           ],
           "Ustawienie": [
-            0.2972959,
-            0.3275619,
-            0.3751423
+            0.0155017,
+            0.0616309,
+            0.9228674
           ],
           "Presja": [
-            0.2888379,
-            0.3268086,
-            0.3843536
+            0.0119111,
+            0.0543413,
+            0.9337476
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.2724997837881355,
-        0.34105648091576585,
-        0.3864437352960987
+        0.012128760235923169,
+        0.06854406565733286,
+        0.919327174106744
       ],
       "explanation": {
-        "support": [],
+        "support": [
+          "Różnica względem progu +37.3 p.p.",
+          "Typowana drużyna prowadzi",
+          "Presja w grze +0.43"
+        ],
         "risks": [
-          "Różnica względem progu -17.5 p.p.",
-          "Dwa zbliżone typy",
           "Dom i wyjazd · różnica pkt/mecz -0.70"
         ]
       }
@@ -23538,35 +23282,35 @@
         "state": "in",
         "teams": "Walsall – Cheltenham Town",
         "eventId": "401880666",
-        "observed": "2027-01-01T16:35:02+01:00",
+        "observed": "2027-01-01T17:04:08+01:00",
         "stats": {
           "shots": [
-            5.0,
-            3.0
+            7.0,
+            6.0
           ],
           "target": [
             2.0,
-            2.0
+            4.0
           ],
           "possession": [
-            67.4,
-            32.6
+            65.1,
+            34.9
           ],
           "corners": [
-            1.0,
-            1.0
+            2.0,
+            3.0
           ],
           "fouls": [
-            3.0,
-            5.0
+            5.0,
+            6.0
           ]
         },
-        "phase": "STATUS_IN_PROGRESS",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
-          1
+          2
         ],
-        "minute": 35,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -23603,25 +23347,8 @@
         "weather": {
           "city": "Walsall",
           "temp": 2.4,
-          "wind": 12.6,
+          "wind": 13.0,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              1.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -23678,11 +23405,11 @@
         ]
       },
       "pressure": {
-        "index": 0.03,
+        "index": -0.113,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -23724,35 +23451,35 @@
         "state": "in",
         "teams": "York City – Salford City",
         "eventId": "401880665",
-        "observed": "2027-01-01T16:35:03+01:00",
+        "observed": "2027-01-01T17:04:09+01:00",
         "stats": {
           "shots": [
-            8.0,
-            2.0
+            15.0,
+            3.0
           ],
           "target": [
-            2.0,
-            2.0
+            3.0,
+            3.0
           ],
           "possession": [
-            43.5,
-            56.5
+            47.6,
+            52.4
           ],
           "corners": [
-            3.0,
+            5.0,
             2.0
           ],
           "fouls": [
             5.0,
-            2.0
+            4.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
           0
         ],
-        "minute": 34,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
@@ -23789,25 +23516,8 @@
         "weather": {
           "city": "York",
           "temp": 1.8,
-          "wind": 6.5,
+          "wind": 6.1,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              1.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -23827,11 +23537,11 @@
         ]
       },
       "pressure": {
-        "index": 0.124,
+        "index": 0.195,
         "against": false,
-        "direction": 1,
+        "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -23858,35 +23568,35 @@
         "state": "in",
         "teams": "AFC Wimbledon – Peterborough United",
         "eventId": "401880025",
-        "observed": "2027-01-01T16:34:58+01:00",
+        "observed": "2027-01-01T17:04:03+01:00",
         "stats": {
           "shots": [
-            6.0,
-            3.0
+            10.0,
+            4.0
           ],
           "target": [
-            1.0,
+            2.0,
             2.0
           ],
           "possession": [
-            43.2,
-            56.8
+            44.8,
+            55.2
           ],
           "corners": [
-            5.0,
+            6.0,
             1.0
           ],
           "fouls": [
-            2.0,
-            1.0
+            4.0,
+            4.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
           1
         ],
-        "minute": 35,
+        "minute": 47,
         "summaryState": "missing",
         "shape": {
           "home": "4-4-2",
@@ -23922,26 +23632,9 @@
         },
         "weather": {
           "city": "London",
-          "temp": 3.4,
+          "temp": 3.3,
           "wind": 20.2,
           "rain": 0.03
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -23998,11 +23691,11 @@
         ]
       },
       "pressure": {
-        "index": -0.01,
-        "against": false,
-        "direction": 1,
+        "index": 0.16,
+        "against": true,
+        "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -24044,35 +23737,35 @@
         "state": "in",
         "teams": "Barnsley – Notts County",
         "eventId": "401880024",
-        "observed": "2027-01-01T16:34:58+01:00",
+        "observed": "2027-01-01T17:04:04+01:00",
         "stats": {
           "shots": [
-            2.0,
-            5.0
+            4.0,
+            6.0
           ],
           "target": [
-            0.0,
+            1.0,
             1.0
           ],
           "possession": [
-            44.8,
-            55.2
+            48.8,
+            51.2
           ],
           "corners": [
-            1.0,
+            2.0,
             3.0
           ],
           "fouls": [
-            5.0,
-            2.0
+            8.0,
+            4.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          0,
+          1,
           1
         ],
-        "minute": 34,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -24105,30 +23798,13 @@
             "Oliver Cooper",
             "Conor Grant"
           ]
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              0.0,
-              2.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Barnsley",
       "away": "Notts County",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Prognoza poniżej 55%",
       "profile": {
         "teams": [
           {
@@ -24215,11 +23891,11 @@
         ]
       },
       "pressure": {
-        "index": -0.206,
+        "index": -0.057,
         "against": false,
-        "direction": 2,
+        "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -24249,35 +23925,28 @@
           }
         ],
         "rates": [
-          0.7300740740740741,
-          0.8026666666666668
+          0.5866666666666667,
+          0.645
         ],
-        "over": 0.4530723365399553,
-        "both": 0.5181267055499494,
-        "score": "0:1",
-        "exact": 0.2159430117194255
+        "over": 0.7081941708788025,
+        "both": 0.9999999999999999,
+        "score": "1:1",
+        "exact": 0.2918058291211977
       },
       "p": [
-        0.0880751,
-        0.2075215,
-        0.7044034
+        0.2727927,
+        0.4128584,
+        0.3143489
       ],
       "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.00",
-          "Presja w grze +0.21"
-        ],
+        "support": [],
         "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          11.354,
-          4.819,
-          1.42
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Barnsley",
@@ -24296,116 +23965,62 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                2.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                2.0,
-                3.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                1.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                2.0,
-                3.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                1.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 2,
+        "reason": "Prognoza poniżej 55%",
+        "side": 1,
         "p": [
-          0.0880751,
-          0.2075215,
-          0.7044034
+          0.2727927,
+          0.4128584,
+          0.3143489
         ],
         "models": {
           "Poisson": [
-            0.08916585210146058,
-            0.2085861008512708,
-            0.7022480470472686
+            0.2750853159361004,
+            0.41312055093218447,
+            0.31179413313171517
           ],
           "Forma": [
-            0.0712433,
-            0.1910919,
-            0.7376647
+            0.2374124,
+            0.4088127,
+            0.3537749
           ],
           "Rotacja": [
-            0.0856306,
-            0.205387,
-            0.7089824
+            0.2679983,
+            0.4126661,
+            0.3193356
           ],
           "Ustawienie": [
-            0.0891659,
-            0.2085861,
-            0.702248
+            0.2750853,
+            0.4131206,
+            0.3117941
           ],
           "Presja": [
-            0.0801003,
-            0.2001471,
-            0.7197526
+            0.2699062,
+            0.4128038,
+            0.31729
           ]
         }
       },
       "coverage": {
         "missing": [
           "kurs",
-          "pogoda"
+          "pogoda",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.0810551480270209,
-        0.23006848622926124,
-        0.6888763657437179
+        0.24991119491218255,
+        0.4206204207048006,
+        0.32946838438301684
       ],
       "explanation": {
-        "support": [
-          "Różnica względem progu +15.4 p.p.",
-          "Typowana drużyna prowadzi",
-          "Forma z 5 meczów · różnica pkt/mecz +1.00",
-          "Presja w grze +0.21"
-        ],
+        "support": [],
         "risks": [
+          "Różnica względem progu -13.7 p.p.",
+          "Dwa zbliżone typy",
           "Brak pogody"
         ]
       }
@@ -24420,35 +24035,35 @@
         "state": "in",
         "teams": "Blackpool – Doncaster Rovers",
         "eventId": "401880023",
-        "observed": "2027-01-01T16:34:59+01:00",
+        "observed": "2027-01-01T17:04:05+01:00",
         "stats": {
           "shots": [
+            9.0,
+            4.0
+          ],
+          "target": [
+            3.0,
+            2.0
+          ],
+          "possession": [
+            55.2,
+            44.8
+          ],
+          "corners": [
             5.0,
             1.0
           ],
-          "target": [
-            0.0,
-            0.0
-          ],
-          "possession": [
-            58.8,
-            41.2
-          ],
-          "corners": [
-            3.0,
-            0.0
-          ],
           "fouls": [
-            3.0,
-            3.0
+            4.0,
+            5.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          0,
-          0
+          2,
+          1
         ],
-        "minute": 25,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-1-3-2",
@@ -24481,23 +24096,6 @@
             "Leon Ayinde",
             "Tommi O'Reilly"
           ]
-        },
-        "trend": {
-          "since": 20,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              2.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -24554,11 +24152,11 @@
         ]
       },
       "pressure": {
-        "index": 0.112,
+        "index": 0.205,
         "against": false,
-        "direction": 1,
+        "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -24603,35 +24201,35 @@
         "state": "in",
         "teams": "Bromley – Stevenage",
         "eventId": "401880022",
-        "observed": "2027-01-01T16:35:00+01:00",
+        "observed": "2027-01-01T17:04:06+01:00",
         "stats": {
           "shots": [
-            4.0,
-            5.0
+            6.0,
+            7.0
           ],
           "target": [
             3.0,
-            2.0
+            3.0
           ],
           "possession": [
-            56.6,
-            43.4
+            57.9,
+            42.1
           ],
           "corners": [
             3.0,
-            2.0
+            3.0
           ],
           "fouls": [
             3.0,
-            5.0
+            10.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
-          1
+          2
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-1-4-1",
@@ -24668,32 +24266,15 @@
         "weather": {
           "city": "Bromley",
           "temp": 3.1,
-          "wind": 23.4,
+          "wind": 22.7,
           "rain": 0.05
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              2.0,
-              0.0
-            ],
-            "target": [
-              2.0,
-              0.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Bromley",
       "away": "Stevenage",
       "action": "skip",
-      "reason": "Ostrzeżenie modelu",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -24780,11 +24361,11 @@
         ]
       },
       "pressure": {
-        "index": 0.158,
-        "against": true,
-        "direction": 0,
+        "index": -0.017,
+        "against": false,
+        "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -24814,35 +24395,30 @@
           }
         ],
         "rates": [
-          0.7842592592592592,
-          0.6783333333333335
+          0.6416666666666666,
+          0.555
         ],
-        "over": 0.4295774620813562,
-        "both": 0.5435423066019692,
-        "score": "0:1",
-        "exact": 0.23163496050238194
+        "over": 0.6978001322194729,
+        "both": 0.47358566471979285,
+        "score": "0:2",
+        "exact": 0.3021998677805273
       },
       "p": [
-        0.1120677,
-        0.2353587,
-        0.6525736
+        0.0174111,
+        0.0704061,
+        0.9121827
       ],
       "evidence": {
         "support": [],
         "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -0.80",
-          "Presja w grze -0.16"
+          "Forma z 5 meczów · różnica pkt/mecz -0.80"
         ],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          8.923,
-          4.249,
-          1.532
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Bromley",
@@ -24861,115 +24437,63 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                2.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                2.0,
-                0.0
-              ],
-              "corners": [
-                3.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                2.0,
-                0.0
-              ],
-              "corners": [
-                3.0,
-                1.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Ostrzeżenie modelu",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.1120677,
-          0.2353587,
-          0.6525736
+          0.0174111,
+          0.0704061,
+          0.9121827
         ],
         "models": {
           "Poisson": [
-            0.11074563447797733,
-            0.23446239838452804,
-            0.6547919671374944
+            0.017150226277347642,
+            0.06993521694745693,
+            0.9129145567751953
           ],
           "Forma": [
-            0.1324701,
-            0.2491901,
-            0.6183399
+            0.0214377,
+            0.0776731,
+            0.9008892
           ],
           "Rotacja": [
-            0.1289248,
-            0.2469753,
-            0.6241
+            0.0207163,
+            0.0764379,
+            0.9028458
           ],
           "Ustawienie": [
-            0.1107456,
-            0.2344624,
-            0.654792
+            0.0171502,
+            0.0699352,
+            0.9129146
           ],
           "Presja": [
-            0.1369275,
-            0.2518794,
-            0.6111931
+            0.0169742,
+            0.0695951,
+            0.9134306
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.09993903196016096,
-        0.2647327422847995,
-        0.6353282257550394
+        0.013983920757284319,
+        0.077197896609533,
+        0.9088181826331827
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +10.3 p.p.",
+          "Różnica względem progu +36.2 p.p.",
           "Typowana drużyna prowadzi"
         ],
         "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -0.80",
-          "Presja w grze -0.16"
+          "Forma z 5 meczów · różnica pkt/mecz -0.80"
         ]
       }
     },
@@ -24983,35 +24507,35 @@
         "state": "in",
         "teams": "Leyton Orient – Oxford United",
         "eventId": "401880020",
-        "observed": "2027-01-01T16:35:01+01:00",
+        "observed": "2027-01-01T17:04:06+01:00",
         "stats": {
           "shots": [
-            3.0,
-            5.0
+            4.0,
+            9.0
           ],
           "target": [
             1.0,
-            1.0
+            2.0
           ],
           "possession": [
-            43.1,
-            56.9
+            38.3,
+            61.7
           ],
           "corners": [
             1.0,
             3.0
           ],
           "fouls": [
-            3.0,
-            4.0
+            7.0,
+            5.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
           0
         ],
-        "minute": 34,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -25047,26 +24571,9 @@
         },
         "weather": {
           "city": "London",
-          "temp": 3.4,
+          "temp": 3.3,
           "wind": 20.2,
           "rain": 0.03
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              1.0,
-              2.0
-            ],
-            "target": [
-              0.0,
-              1.0
-            ],
-            "corners": [
-              1.0,
-              1.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -25123,11 +24630,11 @@
         ]
       },
       "pressure": {
-        "index": -0.115,
+        "index": -0.201,
         "against": false,
-        "direction": 1,
+        "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -25169,26 +24676,26 @@
         "state": "in",
         "teams": "Reading – Milton Keynes Dons",
         "eventId": "401880018",
-        "observed": "2027-01-01T16:35:01+01:00",
+        "observed": "2027-01-01T17:04:07+01:00",
         "stats": {
           "shots": [
-            4.0,
-            1.0
+            6.0,
+            6.0
           ],
           "target": [
             0.0,
-            0.0
+            1.0
           ],
           "possession": [
-            52.6,
-            47.4
+            50.5,
+            49.5
           ],
           "corners": [
-            1.0,
+            3.0,
             1.0
           ],
           "fouls": [
-            2.0,
+            4.0,
             3.0
           ]
         },
@@ -25197,7 +24704,7 @@
           0,
           0
         ],
-        "minute": 34,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -25233,26 +24740,9 @@
         },
         "weather": {
           "city": "Reading",
-          "temp": 2.7,
-          "wind": 22.3,
+          "temp": 2.6,
+          "wind": 19.1,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              1.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -25346,11 +24836,11 @@
         ]
       },
       "pressure": {
-        "index": 0.061,
+        "index": -0.079,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -25380,30 +24870,28 @@
           }
         ],
         "rates": [
-          0.9125925925925928,
-          0.9333333333333333
+          0.7170370370370373,
+          0.7333333333333334
         ],
-        "over": 0.2817059382928093,
-        "both": 0.3631563536648546,
+        "over": 0.17880211560125228,
+        "both": 0.265981501592272,
         "score": "0:0",
-        "exact": 0.1578790688678016
+        "exact": 0.23448342629582947
       },
       "p": [
-        0.3320857,
-        0.3238406,
-        0.3440737
+        0.3073269,
+        0.3749617,
+        0.3177114
       ],
       "evidence": {
         "support": [],
-        "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -0.80"
-        ],
+        "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
         "odds": null,
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Reading",
@@ -25422,113 +24910,61 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                1.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": null,
         "edge": null,
         "reason": "Prognoza poniżej 55%",
-        "side": 2,
+        "side": 1,
         "p": [
-          0.3320857,
-          0.3238406,
-          0.3440737
+          0.3073269,
+          0.3749617,
+          0.3177114
         ],
         "models": {
           "Poisson": [
-            0.332465037297575,
-            0.32384696991690615,
-            0.3436879927855184
+            0.30767724149237746,
+            0.3749682687584844,
+            0.31735448974913794
           ],
           "Forma": [
-            0.3262321,
-            0.3237415,
-            0.3500264
+            0.3019203,
+            0.3748603,
+            0.3232194
           ],
           "Rotacja": [
-            0.3494117,
-            0.323755,
-            0.3268333
+            0.323356,
+            0.3748568,
+            0.3017872
           ],
           "Ustawienie": [
-            0.319113,
-            0.3235267,
-            0.3573604
+            0.295351,
+            0.3746359,
+            0.3300132
           ],
           "Presja": [
-            0.3390491,
-            0.3238762,
-            0.3370747
+            0.2998634,
+            0.3748017,
+            0.3253349
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.3263559307840996,
-        0.3277336891445284,
-        0.345910380071372
+        0.3023876594981347,
+        0.3772225332418571,
+        0.3203898072600082
       ],
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -20.6 p.p.",
-          "Dwa zbliżone typy",
-          "Dom i wyjazd · różnica pkt/mecz -0.80"
+          "Różnica względem progu -17.5 p.p.",
+          "Dwa zbliżone typy"
         ]
       }
     },
@@ -25542,35 +24978,35 @@
         "state": "in",
         "teams": "Sheffield Wednesday – Huddersfield Town",
         "eventId": "401880017",
-        "observed": "2027-01-01T16:35:02+01:00",
+        "observed": "2027-01-01T17:04:08+01:00",
         "stats": {
           "shots": [
-            4.0,
-            8.0
+            6.0,
+            9.0
           ],
           "target": [
             0.0,
             1.0
           ],
           "possession": [
-            56.6,
-            43.4
+            66.7,
+            33.3
           ],
           "corners": [
-            1.0,
+            2.0,
             5.0
           ],
           "fouls": [
-            2.0,
-            1.0
+            3.0,
+            2.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
           0
         ],
-        "minute": 35,
+        "minute": 49,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -25584,8 +25020,8 @@
             "Reece James",
             "Jaden Heskey",
             "Callum Slattery",
-            "Billy Mitchell",
             "Barry Bannan",
+            "Billy Mitchell",
             "Mason Burstow",
             "Jordi Liongola",
             "Kieran Morrison"
@@ -25606,26 +25042,9 @@
         },
         "weather": {
           "city": "Sheffield",
-          "temp": 2.7,
-          "wind": 11.5,
+          "temp": 2.5,
+          "wind": 12.6,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              2.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              2.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -25645,11 +25064,11 @@
         ]
       },
       "pressure": {
-        "index": -0.215,
+        "index": -0.198,
         "against": false,
         "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -25676,35 +25095,35 @@
         "state": "in",
         "teams": "Wigan Athletic – Bradford City",
         "eventId": "401880015",
-        "observed": "2027-01-01T16:35:03+01:00",
+        "observed": "2027-01-01T17:04:09+01:00",
         "stats": {
           "shots": [
-            3.0,
-            4.0
+            7.0,
+            6.0
           ],
           "target": [
-            1.0,
-            0.0
+            3.0,
+            1.0
           ],
           "possession": [
-            41.0,
-            59.0
+            47.6,
+            52.4
           ],
           "corners": [
-            0.0,
-            2.0
+            1.0,
+            3.0
           ],
           "fouls": [
-            4.0,
-            5.0
+            7.0,
+            10.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 31,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "3-4-2-1",
@@ -25737,29 +25156,6 @@
             "Stephen Humphrys",
             "Will Swan"
           ]
-        },
-        "weather": {
-          "city": "Wigan",
-          "temp": 3.5,
-          "wind": 5.4,
-          "rain": 0.0
-        },
-        "trend": {
-          "since": 26,
-          "delta": {
-            "shots": [
-              2.0,
-              0.0
-            ],
-            "target": [
-              1.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -25779,11 +25175,11 @@
         ]
       },
       "pressure": {
-        "index": 0.123,
+        "index": 0.124,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -25791,13 +25187,16 @@
         "missing": [
           "prognoza",
           "kurs",
+          "pogoda",
           "dynamika"
         ],
         "n": 6
       },
       "explanation": {
         "support": [],
-        "risks": []
+        "risks": [
+          "Brak pogody"
+        ]
       }
     },
     {
@@ -25810,35 +25209,35 @@
         "state": "in",
         "teams": "Wycombe Wanderers – Leicester City",
         "eventId": "401880014",
-        "observed": "2027-01-01T16:35:04+01:00",
+        "observed": "2027-01-01T17:04:31+01:00",
         "stats": {
           "shots": [
-            1.0,
-            10.0
+            4.0,
+            16.0
           ],
           "target": [
-            0.0,
-            4.0
+            1.0,
+            6.0
           ],
           "possession": [
-            26.2,
-            73.8
+            22.7,
+            77.3
           ],
           "corners": [
-            0.0,
-            3.0
+            1.0,
+            4.0
           ],
           "fouls": [
-            2.0,
-            5.0
+            3.0,
+            7.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           1
         ],
-        "minute": 34,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-3-1-2",
@@ -25871,23 +25270,6 @@
             "Liam Cullen",
             "Conor Chaplin"
           ]
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              1.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -25907,11 +25289,11 @@
         ]
       },
       "pressure": {
-        "index": -0.403,
+        "index": -0.45,
         "against": false,
         "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {},
       "threshold": 0.55,
@@ -25941,35 +25323,35 @@
         "state": "in",
         "teams": "Birmingham City – Portsmouth",
         "eventId": "401879665",
-        "observed": "2027-01-01T16:34:58+01:00",
+        "observed": "2027-01-01T17:04:03+01:00",
         "stats": {
           "shots": [
-            7.0,
-            3.0
+            17.0,
+            4.0
           ],
           "target": [
-            0.0,
-            1.0
+            2.0,
+            2.0
           ],
           "possession": [
-            53.4,
-            46.6
+            56.8,
+            43.2
           ],
           "corners": [
-            3.0,
+            4.0,
             1.0
           ],
           "fouls": [
-            4.0,
-            4.0
+            7.0,
+            7.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           1
         ],
-        "minute": 34,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -26005,33 +25387,16 @@
         },
         "weather": {
           "city": "Birmingham",
-          "temp": 2.1,
-          "wind": 13.3,
+          "temp": 2.2,
+          "wind": 13.0,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              1.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Birmingham City",
       "away": "Portsmouth",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -26118,11 +25483,11 @@
         ]
       },
       "pressure": {
-        "index": 0.002,
-        "against": false,
-        "direction": 1,
+        "index": 0.196,
+        "against": true,
+        "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -26152,34 +25517,31 @@
           }
         ],
         "rates": [
-          1.0038518518518518,
-          0.7280000000000001
+          0.8066666666666666,
+          0.5850000000000001
         ],
-        "over": 0.5165813055430105,
-        "both": 0.6335348503659276,
-        "score": "1:1",
-        "exact": 0.17763801917790442
+        "over": 0.40528691135314715,
+        "both": 0.5536565993742867,
+        "score": "0:1",
+        "exact": 0.24866052486976412
       },
       "p": [
-        0.1605749,
-        0.251492,
-        0.5879331
+        0.1255668,
+        0.252425,
+        0.6220081
       ],
       "evidence": {
         "support": [],
         "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -0.50"
+          "Dom i wyjazd · różnica pkt/mecz -0.50",
+          "Presja w grze -0.20"
         ],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          6.228,
-          3.976,
-          1.701
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Birmingham City",
@@ -26198,114 +25560,64 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                1.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                1.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                3.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                1.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.1605749,
-          0.251492,
-          0.5879331
+          0.1255668,
+          0.252425,
+          0.6220081
         ],
         "models": {
           "Poisson": [
-            0.1593364051250668,
-            0.2509528249428064,
-            0.5897107699321261
+            0.12454637963327057,
+            0.25178672256994955,
+            0.6236668977967799
           ],
           "Forma": [
-            0.1796868,
-            0.2598131,
-            0.5605002
+            0.1413148,
+            0.2622752,
+            0.59641
           ],
           "Rotacja": [
-            0.1429051,
-            0.2426034,
-            0.6144915
+            0.1111485,
+            0.2422017,
+            0.6466498
           ],
           "Ustawienie": [
-            0.1593364,
-            0.2509528,
-            0.5897108
+            0.1245464,
+            0.2517867,
+            0.6236669
           ],
           "Presja": [
-            0.1594823,
-            0.2510219,
-            0.5894958
+            0.1366887,
+            0.2595347,
+            0.6037766
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.146919815280535,
-        0.2789661980015471,
-        0.5741139867179178
+        0.1132607276079358,
+        0.2815747716634181,
+        0.605164500728646
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +3.8 p.p.",
+          "Różnica względem progu +7.2 p.p.",
           "Typowana drużyna prowadzi"
         ],
         "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -0.50"
+          "Dom i wyjazd · różnica pkt/mecz -0.50",
+          "Presja w grze -0.20"
         ]
       }
     },
@@ -26319,7 +25631,7 @@
         "state": "in",
         "teams": "Bristol City – West Ham United",
         "eventId": "401879664",
-        "observed": "2027-01-01T16:34:58+01:00",
+        "observed": "2027-01-01T17:04:04+01:00",
         "stats": {
           "shots": [
             2.0,
@@ -26330,24 +25642,24 @@
             1.0
           ],
           "possession": [
-            43.1,
-            56.9
+            48.3,
+            51.7
           ],
           "corners": [
             0.0,
             0.0
           ],
           "fouls": [
-            5.0,
-            4.0
+            7.0,
+            5.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
           1
         ],
-        "minute": 35,
+        "minute": 47,
         "summaryState": "missing",
         "shape": {
           "home": "4-4-2",
@@ -26383,33 +25695,16 @@
         },
         "weather": {
           "city": "Bristol",
-          "temp": 3.6,
-          "wind": 13.0,
+          "temp": 3.5,
+          "wind": 11.9,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Bristol City",
       "away": "West Ham United",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -26496,11 +25791,11 @@
         ]
       },
       "pressure": {
-        "index": -0.045,
+        "index": -0.014,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -26530,18 +25825,18 @@
           }
         ],
         "rates": [
-          0.5601851851851852,
-          0.9166666666666667
+          0.43796296296296294,
+          0.7166666666666666
         ],
-        "over": 0.4343973689585579,
-        "both": 0.4288967058136636,
+        "over": 0.32091623001301267,
+        "both": 0.3546503157451688,
         "score": "0:1",
-        "exact": 0.22835545477561014
+        "exact": 0.31517424649159687
       },
       "p": [
-        0.0498143,
-        0.1615775,
-        0.7886082
+        0.0378411,
+        0.1587227,
+        0.8034362
       ],
       "evidence": {
         "support": [
@@ -26553,12 +25848,8 @@
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          20.075,
-          6.189,
-          1.268
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Bristol City",
@@ -26577,110 +25868,59 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                3.0
-              ],
-              "target": [
-                1.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                1.0,
-                4.0
-              ],
-              "target": [
-                1.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.0498143,
-          0.1615775,
-          0.7886082
+          0.0378411,
+          0.1587227,
+          0.8034362
         ],
         "models": {
           "Poisson": [
-            0.0511280351949123,
-            0.1636996872986329,
-            0.7851722775064544
+            0.03884864513199366,
+            0.1608606882929688,
+            0.8002906665750381
           ],
           "Forma": [
-            0.0295408,
-            0.1288273,
-            0.8416318
+            0.0222927,
+            0.1257286,
+            0.8519787
           ],
           "Rotacja": [
-            0.0429267,
-            0.1518956,
-            0.8051777
+            0.0325337,
+            0.1488802,
+            0.8185861
           ],
           "Ustawienie": [
-            0.054787,
-            0.1685368,
-            0.7766762
+            0.0416758,
+            0.1658006,
+            0.7925236
           ],
           "Presja": [
-            0.0534436,
-            0.1667885,
-            0.7797679
+            0.0385432,
+            0.1603125,
+            0.8011443
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.046636608377391635,
-        0.14590929873219147,
-        0.8074540928904169
+        0.03511447644298814,
+        0.1451142655635874,
+        0.8197712579934244
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +23.9 p.p.",
+          "Różnica względem progu +25.3 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +1.80",
           "Dom i wyjazd · różnica pkt/mecz +1.40"
@@ -26698,35 +25938,35 @@
         "state": "in",
         "teams": "Derby County – Blackburn Rovers",
         "eventId": "401879662",
-        "observed": "2027-01-01T16:34:59+01:00",
+        "observed": "2027-01-01T17:04:05+01:00",
         "stats": {
           "shots": [
-            3.0,
-            3.0
+            5.0,
+            6.0
           ],
           "target": [
-            0.0,
-            1.0
-          ],
-          "possession": [
-            53.8,
-            46.2
-          ],
-          "corners": [
-            3.0,
+            1.0,
             2.0
           ],
+          "possession": [
+            49.9,
+            50.1
+          ],
+          "corners": [
+            5.0,
+            3.0
+          ],
           "fouls": [
-            3.0,
-            0.0
+            5.0,
+            1.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           1
         ],
-        "minute": 34,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "5-4-1",
@@ -26736,14 +25976,14 @@
           "home": [
             "Jacob Widell Zetterström",
             "Dion Sanderson",
-            "Oscar Fraulo",
-            "Shane Duffy",
             "Eiran Cashin",
+            "Shane Duffy",
+            "Ryan Hedges",
             "Joe Ward",
             "Sammie Szmodics",
             "Bobby Clark",
             "Carlton Morris",
-            "Ryan Hedges",
+            "Oscar Fraulo",
             "Lars Jorgen Salvesen"
           ],
           "away": [
@@ -26762,33 +26002,16 @@
         },
         "weather": {
           "city": "Derby",
-          "temp": 2.3,
-          "wind": 13.0,
+          "temp": 2.0,
+          "wind": 12.2,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Derby County",
       "away": "Blackburn Rovers",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -26875,11 +26098,11 @@
         ]
       },
       "pressure": {
-        "index": -0.063,
+        "index": -0.077,
         "against": false,
         "direction": 1,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -26909,18 +26132,18 @@
           }
         ],
         "rates": [
-          0.8669629629629629,
-          0.6533333333333332
+          0.6966666666666667,
+          0.5249999999999999
         ],
-        "over": 0.44894454124122324,
-        "both": 0.5797741453036219,
+        "over": 0.34518924038136717,
+        "both": 0.5017566499874776,
         "score": "0:1",
-        "exact": 0.2186470930297285
+        "exact": 0.29473852645999987
       },
       "p": [
-        0.1351624,
-        0.2496823,
-        0.6151553
+        0.1041658,
+        0.2465372,
+        0.649297
       ],
       "evidence": {
         "support": [],
@@ -26931,12 +26154,8 @@
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          7.399,
-          4.005,
-          1.626
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Derby County",
@@ -26955,110 +26174,59 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                0.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 2,
         "p": [
-          0.1351624,
-          0.2496823,
-          0.6151553
+          0.1041658,
+          0.2465372,
+          0.649297
         ],
         "models": {
           "Poisson": [
-            0.13302787469645536,
-            0.24855760431261809,
-            0.6184145209909265
+            0.1024325167184681,
+            0.24524513245788535,
+            0.6523223508236464
           ],
           "Forma": [
-            0.1681028,
-            0.2670382,
-            0.564859
+            0.1309132,
+            0.2664772,
+            0.6026095
           ],
           "Rotacja": [
-            0.1431904,
-            0.2544976,
-            0.602312
+            0.1106227,
+            0.2519372,
+            0.6374401
           ],
           "Ustawienie": [
-            0.1330279,
-            0.2485576,
-            0.6184145
+            0.1024325,
+            0.2452451,
+            0.6523224
           ],
           "Presja": [
-            0.1290899,
-            0.2461116,
-            0.6247985
+            0.098581,
+            0.2419116,
+            0.6595074
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.12273020369325399,
-        0.2788680905437564,
-        0.5984017057629897
+        0.09214098479272742,
+        0.2757643258610477,
+        0.6320946893462248
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +6.5 p.p.",
+          "Różnica względem progu +9.9 p.p.",
           "Typowana drużyna prowadzi"
         ],
         "risks": [
@@ -27076,35 +26244,35 @@
         "state": "in",
         "teams": "Middlesbrough – Preston North End",
         "eventId": "401879661",
-        "observed": "2027-01-01T16:35:00+01:00",
+        "observed": "2027-01-01T17:04:06+01:00",
         "stats": {
           "shots": [
-            11.0,
-            1.0
+            15.0,
+            2.0
           ],
           "target": [
-            5.0,
+            8.0,
             1.0
           ],
           "possession": [
-            68.6,
-            31.4
+            68.2,
+            31.8
           ],
           "corners": [
-            4.0,
+            5.0,
             0.0
           ],
           "fouls": [
-            3.0,
-            1.0
+            4.0,
+            2.0
           ]
         },
-        "phase": "STATUS_IN_PROGRESS",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          2,
+          4,
           0
         ],
-        "minute": 34,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -27129,8 +26297,8 @@
             "Lewis Gibson",
             "Odeluga Offiah",
             "Ed Nolan",
-            "Greg Docherty",
             "Jordan Thompson",
+            "Greg Docherty",
             "Thierry Small",
             "Stanley Mills",
             "Jusef Erabi",
@@ -27140,33 +26308,16 @@
         },
         "weather": {
           "city": "Middlesbrough",
-          "temp": 3.2,
-          "wind": 9.7,
+          "temp": 3.0,
+          "wind": 9.4,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 29,
-          "delta": {
-            "shots": [
-              2.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Middlesbrough",
       "away": "Preston North End",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Brak kursu i potwierdzenia LIVE",
       "profile": {
         "teams": [
           {
@@ -27253,11 +26404,11 @@
         ]
       },
       "pressure": {
-        "index": 0.365,
+        "index": 0.564,
         "against": false,
         "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -27287,37 +26438,33 @@
           }
         ],
         "rates": [
-          0.7985185185185184,
-          0.6906666666666668
+          0.6416666666666666,
+          0.555
         ],
-        "over": 0.7744436326465833,
-        "both": 0.4987582035434048,
-        "score": "2:0",
-        "exact": 0.22555636735341603
+        "over": 1.0,
+        "both": 0.425927738803564,
+        "score": "4:0",
+        "exact": 0.3021998677805273
       },
       "p": [
-        0.9195315,
-        0.0638201,
-        0.0166484
+        0.9985782,
+        0.0012699,
+        0.0001519
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +1.40",
           "Dom i wyjazd · różnica pkt/mecz +1.40",
-          "Presja w grze +0.36",
-          "Różnica celnych strzałów +4.00"
+          "Presja w grze +0.56",
+          "Różnica celnych strzałów +7.00"
         ],
         "risks": [],
         "blocked": false
       },
       "threshold": 0.55,
       "lab": {
-        "odds": [
-          1.088,
-          15.669,
-          60.066
-        ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": null,
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Middlesbrough",
@@ -27336,115 +26483,64 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 11,
-            "delta": {
-              "shots": [
-                4.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                3.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                0.0
-              ]
-            }
-          }
-        },
-        "book": "FORMA LIVE · kurs modelowy",
+        "windows": {},
+        "book": null,
         "edge": null,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "reason": "Brak kursu i potwierdzenia LIVE",
         "side": 0,
         "p": [
-          0.9195315,
-          0.0638201,
-          0.0166484
+          0.9985782,
+          0.0012699,
+          0.0001519
         ],
         "models": {
           "Poisson": [
-            0.9186650082656528,
-            0.06439490901681832,
-            0.01694008271752826
+            0.9985629696290896,
+            0.0012823495858676104,
+            0.00015468078504315
           ],
           "Forma": [
-            0.9329037,
-            0.0549495,
-            0.0121468
+            0.9988129,
+            0.0010778,
+            0.0001092
           ],
           "Rotacja": [
-            0.918665,
-            0.0643949,
-            0.0169401
+            0.998563,
+            0.0012823,
+            0.0001547
           ],
           "Ustawienie": [
-            0.918665,
-            0.0643949,
-            0.0169401
+            0.998563,
+            0.0012823,
+            0.0001547
           ],
           "Presja": [
-            0.9285332,
-            0.0579117,
-            0.0135552
+            0.9988213,
+            0.0010709,
+            0.0001078
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.9187772992657107,
-        0.07146593901210131,
-        0.00975676172218792
+        0.9915300622740086,
+        0.008369855748843878,
+        0.00010008197714748152
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +37.0 p.p.",
+          "Różnica względem progu +44.9 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +1.40",
           "Dom i wyjazd · różnica pkt/mecz +1.40",
-          "Presja w grze +0.36",
-          "Różnica celnych strzałów +4.00"
+          "Presja w grze +0.56",
+          "Różnica celnych strzałów +7.00"
         ],
         "risks": []
       }
@@ -27459,19 +26555,19 @@
         "state": "in",
         "teams": "Norwich City – Lincoln City",
         "eventId": "401879659",
-        "observed": "2027-01-01T16:35:01+01:00",
+        "observed": "2027-01-01T17:04:06+01:00",
         "stats": {
           "shots": [
-            6.0,
-            4.0
+            8.0,
+            7.0
           ],
           "target": [
             3.0,
             1.0
           ],
           "possession": [
-            75.5,
-            24.5
+            70.3,
+            29.7
           ],
           "corners": [
             4.0,
@@ -27479,15 +26575,15 @@
           ],
           "fouls": [
             4.0,
-            6.0
+            10.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           1,
           0
         ],
-        "minute": 33,
+        "minute": 47,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -27523,26 +26619,9 @@
         },
         "weather": {
           "city": "Norwich",
-          "temp": 4.3,
+          "temp": 4.2,
           "wind": 15.8,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 28,
-          "delta": {
-            "shots": [
-              2.0,
-              0.0
-            ],
-            "target": [
-              2.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -27636,11 +26715,11 @@
         ]
       },
       "pressure": {
-        "index": 0.268,
+        "index": 0.206,
         "against": false,
         "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -27670,24 +26749,24 @@
           }
         ],
         "rates": [
-          1.045,
-          0.57
+          0.7883333333333333,
+          0.43
         ],
-        "over": 0.47990089679725656,
-        "both": 0.4344745613004629,
-        "score": "2:0",
-        "exact": 0.20784075061065652
+        "over": 0.3439886380579125,
+        "both": 0.3494909052766835,
+        "score": "1:0",
+        "exact": 0.29572262747201544
       },
       "p": [
-        0.8028309,
-        0.1501116,
-        0.0470576
+        0.8155598,
+        0.1494093,
+        0.0350309
       ],
       "evidence": {
         "support": [
           "Forma z 5 meczów · różnica pkt/mecz +0.60",
           "Dom i wyjazd · różnica pkt/mecz +0.90",
-          "Presja w grze +0.27"
+          "Presja w grze +0.21"
         ],
         "risks": [],
         "blocked": false
@@ -27695,11 +26774,11 @@
       "threshold": 0.55,
       "lab": {
         "odds": [
-          1.246,
-          6.662,
-          21.251
+          1.226,
+          6.693,
+          28.546
         ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Norwich City",
@@ -27718,114 +26797,63 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                2.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                5.0,
-                0.0
-              ],
-              "target": [
-                2.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                5.0,
-                1.0
-              ],
-              "target": [
-                2.0,
-                0.0
-              ],
-              "corners": [
-                3.0,
-                0.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.8028309,
-          0.1501116,
-          0.0470576
+          0.8155598,
+          0.1494093,
+          0.0350309
         ],
         "models": {
           "Poisson": [
-            0.80190837895726,
-            0.1506547410280557,
-            0.047436880014684484
+            0.8147171627351747,
+            0.1499660676663186,
+            0.03531676959850605
           ],
           "Forma": [
-            0.8170672,
-            0.1417291,
-            0.0412037
+            0.8285641,
+            0.1408172,
+            0.0306187
           ],
           "Rotacja": [
-            0.8115346,
-            0.1450275,
-            0.0434379
+            0.8235079,
+            0.1441913,
+            0.0323007
           ],
           "Ustawienie": [
-            0.8019084,
-            0.1506547,
-            0.0474369
+            0.8147172,
+            0.1499661,
+            0.0353168
           ],
           "Presja": [
-            0.8338811,
-            0.1314107,
-            0.0347082
+            0.8262259,
+            0.1423824,
+            0.0313917
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.8222581471952359,
-        0.1367713389434338,
-        0.040970513861330285
+        0.8352665406056304,
+        0.13605363688269445,
+        0.028679822511675016
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +25.3 p.p.",
+          "Różnica względem progu +26.6 p.p.",
           "Typowana drużyna prowadzi",
           "Forma z 5 meczów · różnica pkt/mecz +0.60",
           "Dom i wyjazd · różnica pkt/mecz +0.90",
-          "Presja w grze +0.27"
+          "Presja w grze +0.21"
         ],
         "risks": []
       }
@@ -27840,35 +26868,35 @@
         "state": "in",
         "teams": "Southampton – Cardiff City",
         "eventId": "401879658",
-        "observed": "2027-01-01T16:35:02+01:00",
+        "observed": "2027-01-01T17:04:07+01:00",
         "stats": {
           "shots": [
-            9.0,
-            0.0
+            10.0,
+            1.0
           ],
           "target": [
-            2.0,
+            3.0,
             0.0
           ],
           "possession": [
-            56.2,
-            43.8
+            58.2,
+            41.8
           ],
           "corners": [
-            3.0,
+            4.0,
             1.0
           ],
           "fouls": [
-            2.0,
-            4.0
+            4.0,
+            7.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
-          0,
+          1,
           0
         ],
-        "minute": 35,
+        "minute": 47,
         "summaryState": "missing",
         "shape": {
           "home": "4-2-3-1",
@@ -27904,33 +26932,16 @@
         },
         "weather": {
           "city": "Southampton",
-          "temp": 3.6,
-          "wind": 22.0,
+          "temp": 3.4,
+          "wind": 19.1,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              2.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
       "home": "Southampton",
       "away": "Cardiff City",
       "action": "skip",
-      "reason": "Prognoza poniżej 55%",
+      "reason": "Strategia wstrzymana po 20 próbach",
       "profile": {
         "teams": [
           {
@@ -28017,11 +27028,11 @@
         ]
       },
       "pressure": {
-        "index": 0.33,
+        "index": 0.464,
         "against": false,
         "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -28051,23 +27062,24 @@
           }
         ],
         "rates": [
-          1.030740740740741,
-          0.9533333333333335
+          0.8058518518518518,
+          0.7453333333333333
         ],
-        "over": 0.31901299589934773,
-        "both": 0.39531123552389685,
+        "over": 0.45915749211659057,
+        "both": 0.5254239184555366,
         "score": "1:0",
-        "exact": 0.1417349713041696
+        "exact": 0.21199656968224
       },
       "p": [
-        0.3610722,
-        0.3095442,
-        0.3293836
+        0.6935583,
+        0.2120804,
+        0.0943613
       ],
       "evidence": {
         "support": [
           "Dom i wyjazd · różnica pkt/mecz +1.50",
-          "Presja w grze +0.33"
+          "Presja w grze +0.46",
+          "Różnica celnych strzałów +3.00"
         ],
         "risks": [
           "Forma z 5 meczów · różnica pkt/mecz -1.20"
@@ -28076,8 +27088,12 @@
       },
       "threshold": 0.55,
       "lab": {
-        "odds": null,
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "odds": [
+          1.442,
+          4.715,
+          10.598
+        ],
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Southampton",
@@ -28096,115 +27112,65 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                2.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                3.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                5.0,
-                0.0
-              ],
-              "target": [
-                1.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          }
-        },
-        "book": null,
+        "windows": {},
+        "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
-        "reason": "Prognoza poniżej 55%",
+        "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.3610722,
-          0.3095442,
-          0.3293836
+          0.6935583,
+          0.2120804,
+          0.0943613
         ],
         "models": {
           "Poisson": [
-            0.36549376967803365,
-            0.30967801092024183,
-            0.3248282194017244
+            0.697406480216225,
+            0.21045539494458582,
+            0.09213812483918894
           ],
           "Forma": [
-            0.2928389,
-            0.3074789,
-            0.3996822
+            0.634173,
+            0.2371581,
+            0.1286689
           ],
           "Rotacja": [
-            0.348076,
-            0.3100411,
-            0.3418829
+            0.6834099,
+            0.2168054,
+            0.0997847
           ],
           "Ustawienie": [
-            0.3654938,
-            0.309678,
-            0.3248282
+            0.6974065,
+            0.2104554,
+            0.0921381
           ],
           "Presja": [
-            0.4100715,
-            0.306438,
-            0.2834905
+            0.7362137,
+            0.1915111,
+            0.0722752
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.35441691498489375,
-        0.31389376178081657,
-        0.3316893232342897
+        0.6802405923433442,
+        0.23568215612238458,
+        0.08407725153427115
       ],
       "explanation": {
         "support": [
+          "Różnica względem progu +14.4 p.p.",
+          "Typowana drużyna prowadzi",
           "Dom i wyjazd · różnica pkt/mecz +1.50",
-          "Presja w grze +0.33"
+          "Presja w grze +0.46",
+          "Różnica celnych strzałów +3.00"
         ],
         "risks": [
-          "Różnica względem progu -18.9 p.p.",
-          "Dwa zbliżone typy",
           "Forma z 5 meczów · różnica pkt/mecz -1.20"
         ]
       }
@@ -28219,35 +27185,35 @@
         "state": "in",
         "teams": "Swansea City – Charlton Athletic",
         "eventId": "401879657",
-        "observed": "2027-01-01T16:35:02+01:00",
+        "observed": "2027-01-01T17:04:08+01:00",
         "stats": {
           "shots": [
-            10.0,
-            3.0
+            11.0,
+            6.0
           ],
           "target": [
-            5.0,
-            1.0
+            6.0,
+            3.0
           ],
           "possession": [
-            56.3,
-            43.7
+            58.3,
+            41.7
           ],
           "corners": [
-            6.0,
-            2.0
+            7.0,
+            1.0
           ],
           "fouls": [
             2.0,
-            1.0
+            2.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
-          2,
-          0
+          3,
+          1
         ],
-        "minute": 33,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "4-3-3",
@@ -28283,26 +27249,9 @@
         },
         "weather": {
           "city": "Swansea",
-          "temp": 5.1,
-          "wind": 17.6,
+          "temp": 4.8,
+          "wind": 21.2,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 28,
-          "delta": {
-            "shots": [
-              1.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              2.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -28396,11 +27345,11 @@
         ]
       },
       "pressure": {
-        "index": 0.287,
+        "index": 0.271,
         "against": false,
         "direction": 0,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -28430,24 +27379,24 @@
           }
         ],
         "rates": [
-          0.9521111111111111,
-          0.7789999999999999
+          0.7516666666666667,
+          0.615
         ],
-        "over": 0.8229124633135648,
-        "both": 0.5411353534040452,
-        "score": "2:0",
-        "exact": 0.17708753668643432
+        "over": 0.9999999999999996,
+        "both": 0.9999999999999996,
+        "score": "3:1",
+        "exact": 0.25495539602650996
       },
       "p": [
-        0.9111373,
-        0.0683834,
-        0.0204793
+        0.9308502,
+        0.0561492,
+        0.0130006
       ],
       "evidence": {
         "support": [
           "Dom i wyjazd · różnica pkt/mecz +1.40",
-          "Presja w grze +0.29",
-          "Różnica celnych strzałów +4.00"
+          "Presja w grze +0.27",
+          "Różnica celnych strzałów +3.00"
         ],
         "risks": [],
         "blocked": false
@@ -28455,11 +27404,11 @@
       "threshold": 0.55,
       "lab": {
         "odds": [
-          1.098,
-          14.623,
-          48.83
+          1.074,
+          17.81,
+          76.92
         ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Swansea City",
@@ -28478,114 +27427,63 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                1.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                5.0,
-                1.0
-              ],
-              "target": [
-                2.0,
-                1.0
-              ],
-              "corners": [
-                4.0,
-                1.0
-              ]
-            }
-          },
-          "15": {
-            "span": 14,
-            "delta": {
-              "shots": [
-                5.0,
-                2.0
-              ],
-              "target": [
-                2.0,
-                1.0
-              ],
-              "corners": [
-                4.0,
-                2.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.9111373,
-          0.0683834,
-          0.0204793
+          0.9308502,
+          0.0561492,
+          0.0130006
         ],
         "models": {
           "Poisson": [
-            0.9112566935847638,
-            0.06831065719120472,
-            0.020432649224030944
+            0.9309418510421897,
+            0.05608762285083547,
+            0.012970526106974318
           ],
           "Forma": [
-            0.9092947,
-            0.0695058,
-            0.0211995
+            0.9294359,
+            0.0570995,
+            0.0134646
           ],
           "Rotacja": [
-            0.91609,
-            0.0653238,
-            0.0185863
+            0.9346522,
+            0.0535648,
+            0.011783
           ],
           "Ustawienie": [
-            0.9112567,
-            0.0683107,
-            0.0204326
+            0.9309419,
+            0.0560876,
+            0.0129705
           ],
           "Presja": [
-            0.9220422,
-            0.0615588,
-            0.016399
+            0.9372442,
+            0.0517768,
+            0.010979
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.9103176699547308,
-        0.07606480804486138,
-        0.013617522000407752
+        0.9301842238424648,
+        0.06373524752493209,
+        0.006080528632603142
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +36.1 p.p.",
+          "Różnica względem progu +38.1 p.p.",
           "Typowana drużyna prowadzi",
           "Dom i wyjazd · różnica pkt/mecz +1.40",
-          "Presja w grze +0.29",
-          "Różnica celnych strzałów +4.00"
+          "Presja w grze +0.27",
+          "Różnica celnych strzałów +3.00"
         ],
         "risks": []
       }
@@ -28600,19 +27498,19 @@
         "state": "in",
         "teams": "Watford – Queens Park Rangers",
         "eventId": "401880562",
-        "observed": "2027-01-01T16:35:03+01:00",
+        "observed": "2027-01-01T17:04:09+01:00",
         "stats": {
           "shots": [
             6.0,
-            4.0
+            5.0
           ],
           "target": [
             0.0,
             4.0
           ],
           "possession": [
-            65.5,
-            34.5
+            61.8,
+            38.2
           ],
           "corners": [
             2.0,
@@ -28620,15 +27518,15 @@
           ],
           "fouls": [
             1.0,
-            5.0
+            7.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           1
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
           "home": "3-4-3",
@@ -28654,30 +27552,13 @@
             "Liam Morrison",
             "Boy Kemper",
             "Kealey Adamson",
-            "Glen Kamara",
             "Nicolas Madsen",
+            "Glen Kamara",
             "Koki Saito",
             "Harvey Vale",
             "Ilias Chair",
             "Rumarn Burrell"
           ]
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              1.0
-            ],
-            "corners": [
-              0.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -28771,11 +27652,11 @@
         ]
       },
       "pressure": {
-        "index": -0.198,
+        "index": -0.219,
         "against": false,
         "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -28805,22 +27686,22 @@
           }
         ],
         "rates": [
-          0.8290740740740743,
-          0.7883333333333334
+          0.6783333333333335,
+          0.645
         ],
-        "over": 0.4806738217268832,
-        "both": 0.5635467773605821,
+        "over": 0.3814210187416709,
+        "both": 0.49253794195468503,
         "score": "0:1",
-        "exact": 0.19841243545173567
+        "exact": 0.26624633339669834
       },
       "p": [
-        0.1120781,
-        0.2246864,
-        0.6632355
+        0.0893612,
+        0.2233668,
+        0.6872719
       ],
       "evidence": {
         "support": [
-          "Presja w grze +0.20",
+          "Presja w grze +0.22",
           "Różnica celnych strzałów +4.00"
         ],
         "risks": [
@@ -28831,11 +27712,11 @@
       "threshold": 0.55,
       "lab": {
         "odds": [
-          8.922,
-          4.451,
-          1.508
+          11.191,
+          4.477,
+          1.455
         ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Watford",
@@ -28854,113 +27735,62 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                1.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                1.0
-              ],
-              "corners": [
-                0.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                3.0,
-                2.0
-              ],
-              "target": [
-                0.0,
-                2.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 2,
         "p": [
-          0.1120781,
-          0.2246864,
-          0.6632355
+          0.0893612,
+          0.2233668,
+          0.6872719
         ],
         "models": {
           "Poisson": [
-            0.11172592320651539,
-            0.22444106890394702,
-            0.6638330078895383
+            0.0890716152468757,
+            0.22310152304927028,
+            0.6878268617038543
           ],
           "Forma": [
-            0.117513,
-            0.2284719,
-            0.6540152
+            0.0938309,
+            0.2274614,
+            0.6787077
           ],
           "Rotacja": [
-            0.1161292,
-            0.2275267,
-            0.6563441
+            0.0926916,
+            0.2264364,
+            0.680872
           ],
           "Ustawienie": [
-            0.1188369,
-            0.2293655,
-            0.6517976
+            0.0949217,
+            0.228432,
+            0.6766463
           ],
           "Presja": [
-            0.090471,
-            0.2076708,
-            0.7018582
+            0.0795506,
+            0.2137185,
+            0.7067309
           ]
         }
       },
       "coverage": {
         "missing": [
           "kurs",
-          "pogoda"
+          "pogoda",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.09994929527538153,
-        0.25420070583976717,
-        0.6458499988848514
+        0.08424120160338137,
+        0.2510588367608373,
+        0.6646999616357813
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +11.3 p.p.",
+          "Różnica względem progu +13.7 p.p.",
           "Typowana drużyna prowadzi",
-          "Presja w grze +0.20",
+          "Presja w grze +0.22",
           "Różnica celnych strzałów +4.00"
         ],
         "risks": [
@@ -28979,35 +27809,35 @@
         "state": "in",
         "teams": "West Bromwich Albion – Stoke City",
         "eventId": "401880563",
-        "observed": "2027-01-01T16:35:04+01:00",
+        "observed": "2027-01-01T17:04:10+01:00",
         "stats": {
           "shots": [
             3.0,
-            4.0
+            5.0
           ],
           "target": [
             1.0,
             3.0
           ],
           "possession": [
-            52.6,
-            47.4
+            54.2,
+            45.8
           ],
           "corners": [
             0.0,
-            3.0
+            4.0
           ],
           "fouls": [
-            5.0,
-            8.0
+            8.0,
+            9.0
           ]
         },
-        "phase": "STATUS_IN_PROGRESS",
+        "phase": "STATUS_SECOND_HALF",
         "score": [
           0,
           0
         ],
-        "minute": 35,
+        "minute": 46,
         "summaryState": "missing",
         "shape": {
           "home": "4-4-2",
@@ -29040,23 +27870,6 @@
             "Bae Jun-Ho",
             "Million Manhoef"
           ]
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              1.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              0.0,
-              2.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -29150,11 +27963,11 @@
         ]
       },
       "pressure": {
-        "index": -0.183,
+        "index": -0.262,
         "against": false,
         "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -29184,18 +27997,18 @@
           }
         ],
         "rates": [
-          0.8066666666666668,
-          0.6783333333333335
+          0.6453333333333334,
+          0.5426666666666667
         ],
-        "over": 0.18739737130984221,
-        "both": 0.2726968820054409,
+        "over": 0.1179210514508537,
+        "both": 0.199146304518392,
         "score": "0:0",
-        "exact": 0.22650234067646874
+        "exact": 0.3048303154431967
       },
       "p": [
-        0.351832,
-        0.3685567,
-        0.2796113
+        0.3205009,
+        0.4213895,
+        0.2581097
       ],
       "evidence": {
         "support": [],
@@ -29205,7 +28018,7 @@
       "threshold": 0.55,
       "lab": {
         "odds": null,
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "West Bromwich Albion",
@@ -29224,113 +28037,61 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                2.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                1.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                2.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                2.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                0.0,
-                2.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": null,
         "edge": null,
         "reason": "Prognoza poniżej 55%",
         "side": 1,
         "p": [
-          0.351832,
-          0.3685567,
-          0.2796113
+          0.3205009,
+          0.4213895,
+          0.2581097
         ],
         "models": {
           "Poisson": [
-            0.3535067683895203,
-            0.36846334765098565,
-            0.27802988395949413
+            0.32203872132449274,
+            0.4213000532016357,
+            0.2566612254738711
           ],
           "Forma": [
-            0.3259865,
-            0.3699969,
-            0.3040165
+            0.2967687,
+            0.4227693,
+            0.280462
           ],
           "Rotacja": [
-            0.329244,
-            0.3699019,
-            0.300854
+            0.2997524,
+            0.4226863,
+            0.2775613
           ],
           "Ustawienie": [
-            0.3405018,
-            0.3693922,
-            0.290106
+            0.3100789,
+            0.422209,
+            0.2677121
           ],
           "Presja": [
-            0.3345169,
-            0.3696979,
-            0.2957852
+            0.2971658,
+            0.4227597,
+            0.2800745
           ]
         }
       },
       "coverage": {
         "missing": [
           "kurs",
-          "pogoda"
+          "pogoda",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.34896633500479496,
-        0.3747750792338129,
-        0.27625858576139223
+        0.3212606626315546,
+        0.421155639978952,
+        0.2575836973894933
       ],
       "explanation": {
         "support": [],
         "risks": [
-          "Różnica względem progu -18.1 p.p.",
-          "Dwa zbliżone typy",
+          "Różnica względem progu -12.9 p.p.",
           "Brak pogody"
         ]
       }
@@ -29345,38 +28106,38 @@
         "state": "in",
         "teams": "Wrexham – Bolton Wanderers",
         "eventId": "401880564",
-        "observed": "2027-01-01T16:35:26+01:00",
+        "observed": "2027-01-01T17:04:33+01:00",
         "stats": {
           "shots": [
-            0.0,
-            4.0
+            1.0,
+            7.0
           ],
           "target": [
-            0.0,
-            2.0
+            1.0,
+            3.0
           ],
           "possession": [
-            36.2,
-            63.8
+            41.9,
+            58.1
           ],
           "corners": [
-            3.0,
+            4.0,
             2.0
           ],
           "fouls": [
-            5.0,
-            4.0
+            7.0,
+            6.0
           ]
         },
-        "phase": "STATUS_FIRST_HALF",
+        "phase": "STATUS_HALFTIME",
         "score": [
           0,
           1
         ],
-        "minute": 35,
+        "minute": 45,
         "summaryState": "missing",
         "shape": {
-          "home": "3-5-1-1",
+          "home": "5-3-2",
           "away": "4-2-3-1"
         },
         "lineups": {
@@ -29409,26 +28170,9 @@
         },
         "weather": {
           "city": "Wrexham",
-          "temp": 4.0,
-          "wind": 13.3,
+          "temp": 3.9,
+          "wind": 14.0,
           "rain": 0.0
-        },
-        "trend": {
-          "since": 30,
-          "delta": {
-            "shots": [
-              0.0,
-              0.0
-            ],
-            "target": [
-              0.0,
-              0.0
-            ],
-            "corners": [
-              1.0,
-              0.0
-            ]
-          }
         }
       },
       "prices": {},
@@ -29522,11 +28266,11 @@
         ]
       },
       "pressure": {
-        "index": -0.202,
+        "index": -0.257,
         "against": false,
         "direction": 2,
         "red": null,
-        "recent": true
+        "recent": false
       },
       "metrics": {
         "form": [
@@ -29556,22 +28300,22 @@
           }
         ],
         "rates": [
-          0.9187037037037038,
-          0.6966666666666667
+          0.7516666666666667,
+          0.57
         ],
-        "over": 0.4800198544933955,
-        "both": 0.6009640251812685,
+        "over": 0.38083367823673187,
+        "both": 0.5284200691465587,
         "score": "0:1",
-        "exact": 0.1988170208691967
+        "exact": 0.2666904472777896
       },
       "p": [
-        0.1415594,
-        0.2477248,
-        0.6107158
+        0.1122549,
+        0.24663,
+        0.6411151
       ],
       "evidence": {
         "support": [
-          "Presja w grze +0.20"
+          "Presja w grze +0.26"
         ],
         "risks": [],
         "blocked": false
@@ -29579,15 +28323,15 @@
       "threshold": 0.55,
       "lab": {
         "odds": [
-          7.064,
-          4.037,
-          1.637
+          8.908,
+          4.055,
+          1.56
         ],
-        "quoted": "2027-01-01T16:35:28+01:00",
+        "quoted": "2027-01-01T17:04:35+01:00",
         "players": [
           {
             "team": "Wrexham",
-            "shape": "3-5-1-1",
+            "shape": "5-3-2",
             "reports": [],
             "changed": 2,
             "missing": [],
@@ -29602,112 +28346,61 @@
             "sample": 2
           }
         ],
-        "windows": {
-          "5": {
-            "span": 5,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                1.0,
-                0.0
-              ]
-            }
-          },
-          "10": {
-            "span": 10,
-            "delta": {
-              "shots": [
-                0.0,
-                0.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                2.0,
-                0.0
-              ]
-            }
-          },
-          "15": {
-            "span": 15,
-            "delta": {
-              "shots": [
-                0.0,
-                1.0
-              ],
-              "target": [
-                0.0,
-                0.0
-              ],
-              "corners": [
-                3.0,
-                1.0
-              ]
-            }
-          }
-        },
+        "windows": {},
         "book": "FORMA LIVE · kurs modelowy",
         "edge": null,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 2,
         "p": [
-          0.1415594,
-          0.2477248,
-          0.6107158
+          0.1122549,
+          0.24663,
+          0.6411151
         ],
         "models": {
           "Poisson": [
-            0.1414870131024615,
-            0.24768456280777068,
-            0.610828424089768
+            0.11219517978199788,
+            0.24658479071671102,
+            0.6412200295012905
           ],
           "Forma": [
-            0.1426757,
-            0.2483459,
-            0.6089783
+            0.1131764,
+            0.2473276,
+            0.639496
           ],
           "Rotacja": [
-            0.1577301,
-            0.256168,
-            0.5861019
+            0.1256574,
+            0.256217,
+            0.6181256
           ],
           "Ustawienie": [
-            0.141487,
-            0.2476846,
-            0.6108284
+            0.1192257,
+            0.251762,
+            0.6290123
           ],
           "Presja": [
-            0.1285266,
-            0.2400203,
-            0.6314531
+            0.098783,
+            0.235717,
+            0.6655
           ]
         }
       },
       "coverage": {
         "missing": [
-          "kurs"
+          "kurs",
+          "dynamika"
         ],
         "n": 6
       },
       "shadow094": [
-        0.12904312941112847,
-        0.27693631751065656,
-        0.5940205530782149
+        0.10012377163413097,
+        0.27585590621224654,
+        0.6240203221536225
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +6.1 p.p.",
+          "Różnica względem progu +9.1 p.p.",
           "Typowana drużyna prowadzi",
-          "Presja w grze +0.20"
+          "Presja w grze +0.26"
         ],
         "risks": []
       }
@@ -29728,12 +28421,12 @@
             3.35,
             2.4
           ],
-          "at": "2027-01-01T16:35:27.498963+01:00"
+          "at": "2027-01-01T17:04:34.107193+01:00"
         },
         "weather": {
           "city": "Burnley",
-          "temp": 2.3,
-          "wind": 6.1,
+          "temp": 2.1,
+          "wind": 6.8,
           "rain": 0.0
         }
       },
@@ -29917,7 +28610,7 @@
           3.35,
           2.4
         ],
-        "quoted": "2027-01-01T16:35:27.498963+01:00",
+        "quoted": "2027-01-01T17:04:34.107193+01:00",
         "players": [
           {
             "team": "Burnley",
@@ -30008,30 +28701,30 @@
     }
   ],
   "leagues": [
-    "fr.1",
-    "it.1",
-    "de.2",
     "en.1",
     "de.1",
-    "fr.2",
+    "it.1",
+    "es.1",
+    "de.2",
+    "pt.1",
     "es.2",
-    "nl.1",
     "it.2",
+    "nl.1",
+    "fr.2",
+    "fr.1",
     "sc.1",
     "be.1",
     "tr.1",
     "gr.1",
-    "pt.1",
-    "sc.2",
-    "sc.3",
-    "sc.4",
     "at.1",
-    "ch.1",
+    "sc.2",
+    "sc.4",
+    "sc.3",
     "dk.1",
-    "es.1",
+    "ch.1",
+    "br.1",
     "us.1",
     "mx.1",
-    "br.1",
     "ar.1",
     "en.5",
     "en.4",
@@ -31206,10 +29899,10 @@
     "quality": {
       "total": 29,
       "składy": 2,
-      "pogoda": 6,
+      "pogoda": 7,
       "prognoza": 11,
       "kurs": 27,
-      "dynamika": 11
+      "dynamika": 27
     },
     "history": [
       {
@@ -31759,9 +30452,9 @@
     }
   },
   "memory": {
-    "decisions": 2627,
-    "live": 116,
-    "skipped": 2627,
+    "decisions": 2656,
+    "live": 143,
+    "skipped": 2656,
     "day": "2027-01-01"
   },
   "review": {
@@ -35238,7 +33931,7 @@
         ]
       ]
     },
-    "updated": "2027-01-01T16:35:29+01:00",
+    "updated": "2027-01-01T17:04:36+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -41894,7 +40587,7 @@
           5.98,
           1.14493
         ],
-        "quoted": "2027-01-01T16:35:29+01:00",
+        "quoted": "2027-01-01T17:04:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -42010,7 +40703,7 @@
           1.37313,
           3.2
         ],
-        "quoted": "2027-01-01T16:35:29+01:00",
+        "quoted": "2027-01-01T17:04:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -42115,10 +40808,10 @@
         "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          1.26385,
-          4.0
+          1.24691,
+          4.19
         ],
-        "quoted": "2027-01-01T16:35:29+01:00",
+        "quoted": "2027-01-01T17:04:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -42219,10 +40912,10 @@
         "power": 1.0,
         "book": "Draft Kings",
         "odds": [
-          5.81,
-          1.15152
+          6.03,
+          1.14286
         ],
-        "quoted": "2027-01-01T16:35:29+01:00",
+        "quoted": "2027-01-01T17:04:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -42338,7 +41031,7 @@
           1.13333,
           6.31
         ],
-        "quoted": "2027-01-01T16:35:29+01:00",
+        "quoted": "2027-01-01T17:04:36+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -42454,7 +41147,7 @@
           3.78,
           1.28736
         ],
-        "quoted": "2027-01-01T16:35:29+01:00",
+        "quoted": "2027-01-01T17:04:36+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -42474,10 +41167,10 @@
     "held": 350000,
     "free": 582451,
     "closed": 193,
-    "updated": "2027-01-01T16:35:45+01:00"
+    "updated": "2027-01-01T17:05:00+01:00"
   },
   "cs2": {
-    "updated": "2027-01-01T16:35:44.437349+01:00",
+    "updated": "2027-01-01T17:04:58.381728+01:00",
     "events": [
       {
         "id": "df070ccc-f09f-4ff1-b85e-2ee39038eccb",
@@ -42594,6 +41287,23 @@
           "43b8f8df-5761-48f9-abad-f8f51feb9807"
         ],
         "event": "BLAST Bounty Season 1 2027 - South American Qualifier (Qualifiers)",
+        "bo": 3,
+        "state": "upcoming",
+        "reason": "Zmiana statusu lub terminu"
+      },
+      {
+        "id": "1c586e49-6357-46bb-87d6-b051387ee742",
+        "slug": "fnatic-vs-johnny-speeds-2027-01-02-blast-bounty-season-1-2027-european-qualifier",
+        "kick": "2027-01-02T17:00:00+01:00",
+        "teams": [
+          "Fnatic",
+          "Johnny Speeds"
+        ],
+        "ids": [
+          "d3534f48-8757-4cf8-b873-402659994175",
+          "f028737f-213c-4921-a019-4debc9b1a736"
+        ],
+        "event": "BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)",
         "bo": 3,
         "state": "upcoming",
         "reason": "Zmiana statusu lub terminu"
@@ -50140,7 +48850,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMC0wNlQxMTowMDowMC4wMDAwMDBaIiwiaWQiOiIxZjA3YjU2Yi01YzM2LTRlY2QtYmFjZS03ZDExYjBmNmNiMWQiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMC0wM1QxNzoyNTowMC4wMDAwMDBaIiwiaWQiOiI2Yjg1MjM1Ny00ZDgyLTRjN2ItOGY2NS00MjBiNDFmOGU0ODkiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -50165,7 +48875,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-01T16:35:44+01:00",
+    "updated": "2027-01-01T17:04:58+01:00",
     "errors": [],
     "bets": [
       {
@@ -52795,8 +51505,8 @@
         ],
         "book": "Draft Kings",
         "odds": [
-          2.05,
-          1.8
+          2.2,
+          1.70423
         ],
         "n": [
           10,
@@ -52817,7 +51527,7 @@
           0.50575
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T16:35:44+01:00",
+        "quoted": "2027-01-01T17:04:58+01:00",
         "first": [
           0.51428,
           0.48572
@@ -52846,8 +51556,8 @@
         ],
         "book": "Draft Kings",
         "odds": [
-          2.3,
-          1.64516
+          2.2,
+          1.70423
         ],
         "n": [
           10,
@@ -52868,7 +51578,7 @@
           0.46019
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T16:35:44+01:00",
+        "quoted": "2027-01-01T17:04:58+01:00",
         "first": [
           0.54334,
           0.45666
@@ -52919,7 +51629,7 @@
           0.48901
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T16:35:44+01:00",
+        "quoted": "2027-01-01T17:04:58+01:00",
         "first": [
           0.51606,
           0.48394
@@ -52970,7 +51680,7 @@
           0.37944
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T16:35:44+01:00",
+        "quoted": "2027-01-01T17:04:58+01:00",
         "first": [
           0.60995,
           0.39005
@@ -53021,7 +51731,7 @@
           0.4978
         ],
         "power": 1.0,
-        "quoted": "2027-01-01T16:35:44+01:00",
+        "quoted": "2027-01-01T17:04:58+01:00",
         "first": [
           0.54144,
           0.45856
@@ -55297,7 +54007,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-01T16:35:45+01:00",
+    "updated": "2027-01-01T17:04:59+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -65965,7 +64675,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-01T16:35:45+01:00",
+    "updated": "2027-01-01T17:05:00+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -66724,7 +65434,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-01T16:35:45.653256+01:00",
+    "updated": "2027-01-01T17:05:00.136382+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -66869,7 +65579,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-01T16:35:28+01:00",
+        "updated": "2027-01-01T17:04:35+01:00",
         "errors": [
           "OpenFootball en.5"
         ],
@@ -66881,7 +65591,7 @@
         "partial": 11
       },
       "nba": {
-        "updated": "2027-01-01T16:35:29+01:00",
+        "updated": "2027-01-01T17:04:36+01:00",
         "errors": [],
         "total": 6,
         "missing": 0,
@@ -66891,7 +65601,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-01T16:35:44.437349+01:00",
+        "updated": "2027-01-01T17:04:58.381728+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -66914,15 +65624,15 @@
           "Brak potwierdzenia po 6 h · word.exe – WinX",
           "Zmieniono uczestników · weryfikacja serii"
         ],
-        "total": 7,
+        "total": 8,
         "missing": 0,
-        "noOdds": 7,
+        "noOdds": 8,
         "stale": 0,
         "late": 19,
-        "partial": 7
+        "partial": 8
       },
       "nhl": {
-        "updated": "2027-01-01T16:35:44+01:00",
+        "updated": "2027-01-01T17:04:58+01:00",
         "errors": [],
         "total": 40,
         "missing": 0,
@@ -66932,7 +65642,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-01T16:35:45+01:00",
+        "updated": "2027-01-01T17:04:59+01:00",
         "errors": [],
         "total": 292,
         "missing": 221,
@@ -66942,7 +65652,7 @@
         "partial": 221
       },
       "dota": {
-        "updated": "2027-01-01T16:35:45+01:00",
+        "updated": "2027-01-01T17:05:00+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -67671,11 +66381,11 @@
         "name": "Milwaukee Bucks – Philadelphia 76ers",
         "first": 1.16393,
         "book": "Draft Kings",
-        "last": 1.15152,
-        "min": 1.15152,
+        "last": 1.14286,
+        "min": 1.14286,
         "max": 1.16393,
-        "changes": 1,
-        "at": "2027-01-01T16:35:29+01:00"
+        "changes": 2,
+        "at": "2027-01-01T17:04:36+01:00"
       },
       {
         "s": "nba",
@@ -67686,7 +66396,7 @@
         "min": 1.28736,
         "max": 1.35088,
         "changes": 4,
-        "at": "2027-01-01T16:35:29+01:00"
+        "at": "2027-01-01T17:04:36+01:00"
       },
       {
         "s": "cs2",
@@ -70955,8 +69665,8 @@
   "trial40": {
     "start": "2026-12-28T11:42:33+01:00",
     "end": "2027-01-11T11:42:33+01:00",
-    "updated": "2027-01-01T16:35:45.672628+01:00",
-    "gap": 5,
+    "updated": "2027-01-01T17:05:00.155640+01:00",
+    "gap": 29,
     "maxGap": 124,
     "late": [
       "Barrow – AFC Fylde",
@@ -74163,8 +72873,8 @@
   },
   "trial43": {
     "start": "2026-12-31T17:39:02.110291+01:00",
-    "lastScan": "2027-01-01T16:35:45.673676+01:00",
-    "scans": 125,
+    "lastScan": "2027-01-01T17:05:00.156630+01:00",
+    "scans": 126,
     "maxGap": 60.3,
     "accounts": {
       "base": {
@@ -75021,10 +73731,10 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-01T16:35:45.675180+01:00",
-    "scans": 121,
+    "lastScan": "2027-01-01T17:05:00.158154+01:00",
+    "scans": 122,
     "maxGap": 60.27,
-    "gaps": 29,
+    "gaps": 30,
     "rows": [
       {
         "id": "nba:401910226",
