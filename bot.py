@@ -502,7 +502,7 @@ if __name__=='__main__':
  pending=[r for r in lab.get('rows',[]) if 'actual' not in r]
  import trial_source as ts
  from copy import deepcopy
- for key in ("trial40","trial41","trial42","trial43"):d.pop(key,None)
+ for legacy_trial in ("trial40","trial41","trial42","trial43"):d.pop(legacy_trial,None)
  issues50=[]
  def attempt50(label,fn,*args):
   try:return fn(*args)
