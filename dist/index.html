@@ -1,30 +1,29 @@
-<!doctype html><html lang="pl"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon180.png"><meta name="theme-color" content="#101719"><meta name="apple-mobile-web-app-capable" content="yes"><title>FORMA · Kupony demo 4.2</title><link rel="stylesheet" href="/desk.css"><body><header><div class="top"><button class="logo" onclick="go(1)" aria-label="FORMA, start"><i></i>FORMA</button><nav id="nav" aria-label="Nawigacja"></nav><button id="install" onclick="installApp()">Zainstaluj</button><button id="settings" aria-label="Ustawienia" onclick="go(5)">⚙</button></div></header><main id="app"></main><footer>FORMA · Symulacja na wirtualnych środkach</footer>
-<script>
-const $=s=>document.getElementById(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fmt=n=>(n/100).toLocaleString('pl',{style:'currency',currency:'PLN'}),pc=x=>(100*x).toFixed(1).replace('.',',')+'%',names=['Mecze','Zakłady','Ręczne','Raporty','Ogłoszenia','Ustawienia','Sygnały','LIVE','AKO','Model'],sub=['Prognozy','Wyniki','Forma','Kadra','Symulacja','H2H'];
-let page=1,tab=0,sel=0,league='',q='',source='',matches=[],db=JSON.parse(localStorage.forma||'{"bets":[],"paused":false}'),day=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'});
-function model(x,y){let p=[0,0,0],scores=[];for(let i=0,u=Math.exp(-x);i<32;i++,u*=x/i)for(let j=0,v=Math.exp(-y);j<32;j++,v*=y/j){let w=u*v;p[i>j?0:i==j?1:2]+=w;scores.push([i,j,w])}scores.sort((a,b)=>b[2]-a[2]);return {p,scores,sum:fn=>scores.reduce((z,[i,j,w])=>z+(fn(i,j)?w:0),0)}}
-function rounded(p){let a=p.map(x=>Math.floor(100*x));let left=100-a.reduce((x,y)=>x+y,0);let order=[0,1,2].sort((i,j)=>(100*p[j]-a[j])-(100*p[i]-a[i]));for(let k=0;k<left;k++)a[order[k]]++;return a}
-function shield(s){return '<span class="crest" style="--c:'+(['#be2940','#138365','#b47a16','#344da4','#2b6079','#84213c'][Math.max(0,['Bayern','Werder','Lecce','Inter','West Brom','Sheffield Utd'].indexOf(s))]||'#367')+'">'+esc(s.slice(0,3).toUpperCase())+'</span>'}
-const line=(a,b)=>'<div class="line stat"><span>'+a+'</span><b>'+b+'</b></div>',tile=(a,b)=>'<div class="tile"><small>'+a+'</small><b>'+b+'</b></div>',buttons=(arr,v,fn)=>arr.map((n,i)=>'<button class="'+(i==v?'on':'')+'" onclick="'+fn+'('+i+')">'+n+'</button>').join(''),bar=p=>'<div class="bar">'+p.map((x,i)=>'<div style="width:'+100*x+'%;background:'+['#7cd99b','#c4cecf','#77a6fb'][i]+'"></div>').join('')+'</div><div class="line">'+rounded(p).map(x=>'<b>'+x+'%</b>').join('')+'</div>'
-function go(i){restoreOpen=[];restoringMatch=null;page=i;tab=0;render();window.scrollTo?.(0,0)}function switchTab(i){tab=i;rememberScreen();detail()}
-function detail(){let m=matches[sel];if(!m){$('detail').innerHTML='Wybierz inne filtry.';return}let {p,scores,sum}=model(m.x,m.y),[i,j]=scores[0],h=esc(m.h),a=esc(m.a),r='';
-if(tab===0){r='<div class="grid">'+['1 · Gospodarze','X · Remis','2 · Goście'].map((n,k)=>tile(n,pc(p[k]))).join('')+'</div>'+line('Obie strzelą · tak / nie',pc(sum((i,j)=>i*j>0))+' / '+pc(sum((i,j)=>!i||!j)))+line('Podwójna szansa · 1X / X2 / 12',[1-p[2],1-p[0],1-p[1]].map(pc).join(' · '))+[0,1,2,3,4,5].map(k=>line('Gole powyżej / poniżej '+k+',5',pc(sum((i,j)=>i+j>k))+' / '+pc(sum((i,j)=>i+j<=k)))).join('')+line('Czyste konto · 1 / 2',pc(Math.exp(-m.y))+' / '+pc(Math.exp(-m.x)))+line('Wygrana min. 2 golami · 1 / 2',pc(sum((i,j)=>i-j>=2))+' / '+pc(sum((i,j)=>j-i>=2)))}
-if(tab===1)r='<div class="grid">'+scores.slice(0,12).map(([i,j,w])=>tile(i+' : '+j,pc(w))).join('')+'</div>'+line('Pozostałe wyniki',pc(1-scores.slice(0,12).reduce((a,s)=>a+s[2],0)))
-if(tab===2)r=line(h,esc(m.f))+line(a,esc(m.g))+'<p>Od najnowszego meczu. W – wygrana, R – remis, P – porażka.</p>'+line('Średnie gole w modelu',m.x.toFixed(2)+' / '+m.y.toFixed(2))+'<p>Model Poissona zakłada niezależne liczby bramek. '+(source?'Parametry z wyników ligowych.':'Parametry i forma w przykładach są ilustracyjne.')+'</p>'
-if(tab===2&&m.A)r+=summary(m)
-if(tab===5)r='<h3>Bezpośrednie spotkania · bieżący sezon</h3>'+historyView(historyRows.filter(z=>[m.a,m.h].includes(z.team1)&&[m.a,m.h].includes(z.team2)))
-if(tab===3)r='<p>'+esc(m.note||'Brak danych o nieobecnościach.')+'</p><p class="warn">Brak potwierdzonych jedenastek i statystyk graczy. Prognozy strzelców, kartek i rożnych niedostępne.</p>'
-if(tab===4)r=panel(m)+betForm(m,p);if(tab===0&&m.time)r=panel(m)+r
-if(tab===4)r=statusOf(m)+r
-$('detail').innerHTML='<div class="hero"><div class="field"></div><div class="line"><small>'+esc(divisions[m.code]||m.l)+'</small><small>'+esc(m.date.split('-').reverse().join('.'))+' · '+esc(m.time|| (source?'godzina niepotwierdzona':m.t))+'</small></div><div class="teams"><div>'+shield(m.h)+'<br>'+h+'</div><div><small>Prognoza</small><br><span class="score">'+i+' : '+j+'</span><br><small>'+pc(scores[0][2])+'</small></div><div>'+shield(m.a)+'<br>'+a+'</div></div><div class="line"><small>1</small><small>X</small><small>2</small></div>'+bar(p)+'</div><div class="tabs">'+buttons(sub,tab,'switchTab')+'</div>'+r}
-</script>
-<script>
-function balance(){return 100000+db.bets.reduce((s,b)=>s+(b.ret||0)-b.stake,0)}
-function betForm(m,p){if(expired(m)||offline||Date.now()-stamp>3600000||m.n<5||db.paused)return '<p>Symulacja niedostępna dla odrzuconego meczu.</p>'
-return m.date===day()?entry():'<p>Symulacja jest dostępna w dniu meczu.</p>'}
-function save(){localStorage.forma=JSON.stringify(db);render()}
-function settle(k,voided){let b=db.bets[k];if(b.ret!=null)return;let s=voided?'zwrot':prompt('Podaj wynik po 90 minutach, np. 2:1');if(!s)return;if(!voided&&!/^\d{1,2}:\d{1,2}$/.test(s))return alert('Podaj wynik w formacie 2:1');let [x,y]=s.split(':').map(Number);b.actual=voided?null:x>y?0:x==y?1:2;b.result=s;b.ret=voided?b.stake:b.side===b.actual?Math.round(b.stake*b.od*b.share/100):0;b.closed=day();b.settledAt=new Date().toISOString();save()}
-function rows(){return db.bets.map((b,k)=>'<div class="stat"><strong>'+esc(b.name)+(b.auto?' · auto':'')+'</strong> · '+(b.book?esc(b.book):b.sts?'STS · '+esc(b.sts)+' · brutto':b.demo?'Demo':'Import')+'<p>'+esc(b.date)+' · Typ '+(b.book?pickLabel(b):['1','X','2'][Number(b.side)])+' · '+pc(b.p[b.side])+' · kurs '+esc(b.od)+' · stawka '+fmt(b.stake)+'</p>'+(b.ret==null?'<button onclick="settle('+k+',false)">Wpisz wynik</button> <button onclick="settle('+k+',true)">Zwrot</button>':esc(b.result)+' · '+fmt(b.ret-b.stake))+'</div>').reverse().join('')||'<p>Na ekranie Mecze rozwiń mecz i wybierz „Moja symulacja”.</p>'}
-function report(){let done=db.bets.filter(b=>b.actual!=null),dates=[...new Set([day(),...db.bets.map(b=>b.closed||b.date)])].sort().reverse(),total=0;let daily=dates.map(d=>{let bs=db.bets.filter(b=>b.closed===d),net=bs.reduce((s,b)=>s+b.ret-b.stake,0);if(d>=new Date(Date.parse(day())-6*86400000).toISOString().slice(0,10))total+=net;return line(esc(d)+' · rozliczono '+bs.length,fmt(net))}).join('');return '<h2>Ostatnie 7 dni · wynik rozliczony</h2><div class="grid">'+tile('Zysk / strata',fmt(total))+tile('Trafność ogółem',done.length?pc(done.filter(b=>b.actual==b.side).length/done.length):'—')+tile('Brier 1X2 ogółem',done.length?(done.reduce((s,b)=>s+b.p.reduce((v,p,i)=>v+(p-Number(i==b.actual))**2,0),0)/done.length).toFixed(3):'—')+'</div><p>Im niższy Brier, tym lepsze prognozy. Dane testowe i importy w tym portfelu są liczone razem.</p>'+daily}
-function download(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.download='forma.json';a.click()}
-</script><script src="market.js"></script><script src="season.js"></script><script src="feed.js"></script><script src="desk.js"></script><script>render();pull();fetchLeague(false)</script></html>
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1216">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon180.png">
+<title>FORMA 5.0 · Kupony demo</title>
+<link rel="stylesheet" href="/desk.css?v=501">
+<script defer src="/feed.js"></script>
+<script defer src="/desk.js?v=501"></script>
+</head>
+<body>
+<header><strong><i></i>FORMA <em>5.0</em></strong><div><span>DEMO</span>
+<button id="alerts" hidden aria-label="Powiadomienia" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0v4l2 3H3l2-3zM10 20q2 3 4 0"/></svg></button>
+<button id="refresh" aria-label="Odśwież"><svg viewBox="0 0 24 24"><path d="M20 5v6h-6M20 11a8 8 0 1 0-1 5"/></svg></button></div></header>
+<main>
+<div class="time"><b>Test 72 h</b><b id="clock50" role="timer">Oczekiwanie na dane</b></div>
+<div class="track"><div id="progress"></div></div>
+<p role="status" id="status">Pobieram kupony…</p>
+<div id="board" hidden>
+<nav aria-label="Widok"><button>Przegląd</button><button>Kupony</button><button>Wyniki</button></nav>
+<div class="row"><label for="strategy">Strategia</label><select id="strategy"></select></div>
+<div id="content"></div>
+</div>
+</main>
+<footer>Wirtualne środki · Czas polski</footer>
+</body></html>
