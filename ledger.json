@@ -24369,36 +24369,327 @@
       }
     }
   ],
-  "updated": "2027-01-02T09:29:11+01:00",
+  "updated": "2027-01-02T09:34:11+01:00",
   "paused": false,
   "reasons": {
-    "Prognoza poniżej 40%": 7,
     "Strategia wstrzymana po 20 próbach": 24,
+    "Prognoza poniżej 40%": 7,
     "Mniej niż 8 meczów historii": 25
   },
   "events": [
     {
-      "name": "Cagliari – Genoa",
-      "league": "it.1",
+      "name": "Brest – Marseille",
+      "league": "fr.1",
       "ctx": {
-        "home": "Cagliari",
-        "away": "Genoa",
-        "start": "12:30",
+        "home": "Brest",
+        "away": "Marseille",
+        "start": "17:00",
         "state": "pre",
-        "teams": "Cagliari – Genoa",
+        "teams": "Brest – Marseille",
         "reference": {
           "book": "DraftKings",
           "odds": [
-            2.65,
-            2.85,
-            2.85
+            2.75,
+            3.6,
+            2.45
           ],
-          "at": "2027-01-02T09:29:09.641646+01:00"
+          "at": "2027-01-02T09:34:09.533478+01:00"
         }
       },
       "prices": {},
-      "home": "Cagliari",
-      "away": "Genoa",
+      "home": "Brest",
+      "away": "Marseille",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 7,
+                "ga": 5
+              },
+              {
+                "n": 10,
+                "points": 16,
+                "gf": 17,
+                "ga": 11
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 23,
+                "ga": 17
+              },
+              {
+                "n": 14,
+                "points": 21,
+                "gf": 23,
+                "ga": 17
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 10,
+              "gf": 11,
+              "ga": 7
+            },
+            "gap": 21,
+            "load": 0,
+            "opposition": 1.35,
+            "clean": 4
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 12,
+                "gf": 9,
+                "ga": 5
+              },
+              {
+                "n": 10,
+                "points": 24,
+                "gf": 23,
+                "ga": 12
+              },
+              {
+                "n": 14,
+                "points": 27,
+                "gf": 29,
+                "ga": 18
+              },
+              {
+                "n": 14,
+                "points": 27,
+                "gf": 29,
+                "ga": 18
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 15,
+              "gf": 13,
+              "ga": 7
+            },
+            "gap": 20,
+            "load": 0,
+            "opposition": 1.25,
+            "clean": 4
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 17,
+            "ga": 11,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "P",
+              "W"
+            ],
+            "gf": 23,
+            "ga": 12,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.5033333333333334,
+          1.38
+        ],
+        "over": 0.5501706433386182,
+        "both": 0.581981774228097,
+        "score": "1:1",
+        "exact": 0.116069634645163,
+        "models": {
+          "elo": [
+            0.3941168233348839,
+            0.2588707754190859,
+            0.3470124012460302
+          ],
+          "dc": [
+            0.39427889165257424,
+            0.266622482615517,
+            0.3390986257319087
+          ],
+          "calibrated": [
+            0.4157623220507858,
+            0.23451626514136034,
+            0.34972141280785396
+          ],
+          "temperature": 0.85,
+          "samples": 59
+        },
+        "poisson": [
+          0.40356446242418714,
+          0.24805134107229088,
+          0.34838419650352165
+        ],
+        "ensemble": [
+          0.40118644567780054,
+          0.2501824846864997,
+          0.3486310696356998
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          1.43,
+          2.14
+        ]
+      },
+      "p": [
+        0.4019102,
+        0.2481811,
+        0.3499087
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [
+          "Dom i wyjazd · różnica pkt/mecz -0.71"
+        ],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          2.75,
+          3.6,
+          2.45
+        ],
+        "quoted": "2027-01-02T09:34:09.533478+01:00",
+        "players": [
+          {
+            "team": "Brest",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Marseille",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.10525,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
+        "p": [
+          0.4019102,
+          0.2481811,
+          0.3499087
+        ],
+        "models": {
+          "Poisson": [
+            0.40356446242418714,
+            0.24805134107229088,
+            0.34838419650352165
+          ],
+          "elo": [
+            0.3941168233348839,
+            0.2588707754190859,
+            0.3470124012460302
+          ],
+          "dc": [
+            0.39427889165257424,
+            0.266622482615517,
+            0.3390986257319087
+          ],
+          "calibrated": [
+            0.4157623220507858,
+            0.23451626514136034,
+            0.34972141280785396
+          ],
+          "Ensemble": [
+            0.40118644567780054,
+            0.2501824846864997,
+            0.3486310696356998
+          ],
+          "Rynek": [
+            0.3464598,
+            0.2646568,
+            0.3888834
+          ],
+          "Forma": [
+            0.370639,
+            0.2506338,
+            0.3787273
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.40606404753671793,
+        0.23793392662632953,
+        0.35600202583695245
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +0.2 p.p."
+        ],
+        "risks": [
+          "Dwa zbliżone typy",
+          "Forma domowa / wyjazdowa: przewaga rywala",
+          "Brak potwierdzonych składów",
+          "Brak pogody",
+          "Dom i wyjazd · różnica pkt/mecz -0.71"
+        ]
+      }
+    },
+    {
+      "name": "AS Monaco – Nice",
+      "league": "fr.1",
+      "ctx": {
+        "home": "AS Monaco",
+        "away": "Nice",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "AS Monaco – Nice",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.95,
+            3.65,
+            3.75
+          ],
+          "at": "2027-01-02T09:34:09.533514+01:00"
+        }
+      },
+      "prices": {},
+      "home": "AS Monaco",
+      "away": "Nice",
       "action": "skip",
       "reason": "Prognoza poniżej 40%",
       "profile": {
@@ -24407,658 +24698,77 @@
             "form": [
               {
                 "n": 5,
-                "points": 1,
-                "gf": 1,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 4,
-                "gf": 5,
-                "ga": 19
-              },
-              {
-                "n": 16,
-                "points": 17,
-                "gf": 11,
-                "ga": 22
-              },
-              {
-                "n": 16,
-                "points": 17,
-                "gf": 11,
-                "ga": 22
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 8,
-              "gf": 3,
-              "ga": 5
-            },
-            "gap": 13,
-            "load": 1,
-            "opposition": 1.57,
-            "clean": 2
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 4,
-                "gf": 4,
-                "ga": 11
+                "points": 8,
+                "gf": 9,
+                "ga": 8
               },
               {
                 "n": 10,
                 "points": 13,
-                "gf": 10,
+                "gf": 15,
                 "ga": 16
               },
               {
-                "n": 16,
-                "points": 17,
-                "gf": 15,
-                "ga": 27
-              },
-              {
-                "n": 16,
-                "points": 17,
-                "gf": 15,
-                "ga": 27
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 6,
-              "gf": 5,
-              "ga": 13
-            },
-            "gap": 13,
-            "load": 1,
-            "opposition": 1.42,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "R",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 5,
-            "ga": 19,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "R",
-              "P",
-              "W"
-            ],
-            "gf": 10,
-            "ga": 16,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.21,
-          1.23
-        ],
-        "over": 0.4407062483387582,
-        "both": 0.4966709943512342,
-        "score": "1:1",
-        "exact": 0.12972149523086676,
-        "models": {
-          "elo": [
-            0.4344883274147472,
-            0.2564946448633932,
-            0.30901702772185957
-          ],
-          "dc": [
-            0.3478464286102719,
-            0.2946740417137235,
-            0.35747952967600455
-          ],
-          "calibrated": [
-            0.36218706676918244,
-            0.2641404425616961,
-            0.37367249066912145
-          ],
-          "temperature": 0.85,
-          "samples": 85
-        },
-        "poisson": [
-          0.35822414822874116,
-          0.2739186024767848,
-          0.36785724929447383
-        ],
-        "ensemble": [
-          0.38172773801165366,
-          0.2684136626861261,
-          0.3498585993022202
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          1.14,
-          0.86
-        ]
-      },
-      "p": [
-        0.3582715,
-        0.2736498,
-        0.3680787
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [
-          "Forma z 5 meczów · różnica pkt/mecz -0.60"
-        ],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          2.65,
-          2.85,
-          2.85
-        ],
-        "quoted": "2027-01-02T09:29:09.641646+01:00",
-        "players": [
-          {
-            "team": "Cagliari",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          },
-          {
-            "team": "Genoa",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 1
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.04902,
-        "reason": "Prognoza poniżej 40%",
-        "side": 2,
-        "p": [
-          0.3582715,
-          0.2736498,
-          0.3680787
-        ],
-        "models": {
-          "Poisson": [
-            0.35822414822874116,
-            0.2739186024767848,
-            0.36785724929447383
-          ],
-          "elo": [
-            0.4344883274147472,
-            0.2564946448633932,
-            0.30901702772185957
-          ],
-          "dc": [
-            0.3478464286102719,
-            0.2946740417137235,
-            0.35747952967600455
-          ],
-          "calibrated": [
-            0.36218706676918244,
-            0.2641404425616961,
-            0.37367249066912145
-          ],
-          "Ensemble": [
-            0.38172773801165366,
-            0.2684136626861261,
-            0.3498585993022202
-          ],
-          "Rynek": [
-            0.3496933,
-            0.3251534,
-            0.3251534
-          ],
-          "Forma": [
-            0.3591661,
-            0.2685687,
-            0.3722652
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.3254304096751953,
-        0.2781977190681217,
-        0.39637187125668305
-      ],
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Różnica względem progu -3.2 p.p.",
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
-          "Brak pogody",
-          "Forma z 5 meczów · różnica pkt/mecz -0.60"
-        ]
-      }
-    },
-    {
-      "name": "Fiorentina – Lazio",
-      "league": "it.1",
-      "ctx": {
-        "home": "Fiorentina",
-        "away": "Lazio",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Fiorentina – Lazio",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.25,
-            3.7,
-            2.0
-          ],
-          "at": "2027-01-02T09:29:09.641684+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 3,
-                "gf": 4,
-                "ga": 9
-              },
-              {
-                "n": 10,
-                "points": 8,
-                "gf": 14,
+                "n": 17,
+                "points": 30,
+                "gf": 26,
                 "ga": 20
               },
               {
-                "n": 16,
-                "points": 12,
-                "gf": 21,
-                "ga": 34
-              },
-              {
-                "n": 16,
-                "points": 12,
-                "gf": 21,
-                "ga": 34
+                "n": 17,
+                "points": 30,
+                "gf": 26,
+                "ga": 20
               }
             ],
             "venue": {
               "n": 8,
-              "points": 6,
-              "gf": 11,
-              "ga": 17
+              "points": 18,
+              "gf": 14,
+              "ga": 7
             },
-            "gap": 13,
-            "load": 1,
-            "opposition": 1.36,
+            "gap": 20,
+            "load": 0,
+            "opposition": 1.31,
             "clean": 0
           },
           {
             "form": [
               {
                 "n": 5,
-                "points": 13,
-                "gf": 15,
-                "ga": 6
-              },
-              {
-                "n": 10,
-                "points": 26,
-                "gf": 29,
-                "ga": 11
-              },
-              {
-                "n": 16,
-                "points": 42,
-                "gf": 40,
-                "ga": 15
-              },
-              {
-                "n": 16,
-                "points": 42,
-                "gf": 40,
-                "ga": 15
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 22,
-              "gf": 23,
-              "ga": 7
-            },
-            "gap": 15,
-            "load": 0,
-            "opposition": 1.32,
-            "clean": 2
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "P",
-              "P"
-            ],
-            "gf": 14,
-            "ga": 20,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "R",
-              "W",
-              "W"
-            ],
-            "gf": 29,
-            "ga": 11,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.356666666666667,
-          1.8299999999999998
-        ],
-        "over": 0.6173066069692478,
-        "both": 0.6233780313650812,
-        "score": "1:1",
-        "exact": 0.10255869716632254,
-        "models": {
-          "elo": [
-            0.23949706790834743,
-            0.24577468192512122,
-            0.5147282501665313
-          ],
-          "dc": [
-            0.2772860421349549,
-            0.24450776032986515,
-            0.4782061975351799
-          ],
-          "calibrated": [
-            0.27474813468051773,
-            0.21099120298824536,
-            0.5142606623312369
-          ],
-          "temperature": 0.85,
-          "samples": 85
-        },
-        "poisson": [
-          0.2854907379082606,
-          0.22809836878325343,
-          0.48641089330848547
-        ],
-        "ensemble": [
-          0.2480785558746792,
-          0.23219853886057215,
-          0.5197229052647486
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          0.75,
-          2.75
-        ]
-      },
-      "p": [
-        0.2789966,
-        0.2269069,
-        0.4940965
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +2.00",
-          "Dom i wyjazd · różnica pkt/mecz +2.00"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          3.25,
-          3.7,
-          2.0
-        ],
-        "quoted": "2027-01-02T09:29:09.641684+01:00",
-        "players": [
-          {
-            "team": "Fiorentina",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Lazio",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.01181,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 2,
-        "p": [
-          0.2789966,
-          0.2269069,
-          0.4940965
-        ],
-        "models": {
-          "Poisson": [
-            0.2854907379082606,
-            0.22809836878325343,
-            0.48641089330848547
-          ],
-          "elo": [
-            0.23949706790834743,
-            0.24577468192512122,
-            0.5147282501665313
-          ],
-          "dc": [
-            0.2772860421349549,
-            0.24450776032986515,
-            0.4782061975351799
-          ],
-          "calibrated": [
-            0.27474813468051773,
-            0.21099120298824536,
-            0.5142606623312369
-          ],
-          "Ensemble": [
-            0.2480785558746792,
-            0.23219853886057215,
-            0.5197229052647486
-          ],
-          "Rynek": [
-            0.2854388,
-            0.2507232,
-            0.463838
-          ],
-          "Forma": [
-            0.1562336,
-            0.2043839,
-            0.6393825
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.2025764680476398,
-        0.2178722714590616,
-        0.5795512604932986
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +9.4 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Forma z 5 meczów · różnica pkt/mecz +2.00",
-          "Dom i wyjazd · różnica pkt/mecz +2.00"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Torino – Venezia",
-      "league": "it.1",
-      "ctx": {
-        "home": "Torino",
-        "away": "Venezia",
-        "start": "15:00",
-        "state": "pre",
-        "teams": "Torino – Venezia",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.2,
-            3.15,
-            3.2
-          ],
-          "at": "2027-01-02T09:29:09.641706+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Torino",
-      "away": "Venezia",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 7,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 12,
-                "gf": 15,
-                "ga": 16
-              },
-              {
-                "n": 18,
-                "points": 22,
-                "gf": 25,
-                "ga": 28
-              },
-              {
-                "n": 18,
-                "points": 22,
-                "gf": 25,
-                "ga": 28
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 10,
-              "gf": 10,
-              "ga": 13
-            },
-            "gap": 13,
-            "load": 1,
-            "opposition": 1.49,
-            "clean": 2
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 5,
-                "gf": 3,
+                "points": 6,
+                "gf": 9,
                 "ga": 7
               },
               {
                 "n": 10,
-                "points": 11,
-                "gf": 6,
-                "ga": 12
+                "points": 18,
+                "gf": 21,
+                "ga": 14
               },
               {
-                "n": 19,
-                "points": 11,
-                "gf": 15,
-                "ga": 37
+                "n": 14,
+                "points": 20,
+                "gf": 22,
+                "ga": 19
               },
               {
-                "n": 19,
-                "points": 11,
-                "gf": 15,
-                "ga": 37
+                "n": 14,
+                "points": 20,
+                "gf": 22,
+                "ga": 19
               }
             ],
             "venue": {
-              "n": 8,
-              "points": 1,
+              "n": 6,
+              "points": 6,
               "gf": 5,
-              "ga": 17
+              "ga": 8
             },
-            "gap": 13,
-            "load": 1,
-            "opposition": 1.4,
-            "clean": 3
+            "gap": 21,
+            "load": 0,
+            "opposition": 1.5,
+            "clean": 1
           }
         ],
         "h2h": [
@@ -25071,11 +24781,11 @@
         "form": [
           {
             "last": [
+              "P",
+              "W",
               "W",
               "R",
-              "R",
-              "P",
-              "P"
+              "R"
             ],
             "gf": 15,
             "ga": 16,
@@ -25084,68 +24794,68 @@
           {
             "last": [
               "P",
-              "R",
+              "P",
               "W",
-              "R",
-              "P"
+              "P",
+              "W"
             ],
-            "gf": 6,
-            "ga": 12,
+            "gf": 21,
+            "ga": 14,
             "n": 10
           }
         ],
         "rates": [
-          1.43,
-          1.02
+          1.5033333333333334,
+          1.47
         ],
-        "over": 0.44329850009593613,
-        "both": 0.48638972408253794,
+        "over": 0.5708089978236666,
+        "both": 0.5988194676289872,
         "score": "1:1",
-        "exact": 0.12586782526798182,
+        "exact": 0.11299789738037738,
         "models": {
           "elo": [
-            0.5264532435895061,
-            0.24356857695419717,
-            0.22997817945629673
+            0.48048125900300687,
+            0.2512954045271968,
+            0.2682233364697963
           ],
           "dc": [
-            0.4546624738499896,
-            0.28635578060355277,
-            0.2589817455464576
+            0.3762174437764753,
+            0.2622840305980977,
+            0.361498525625427
           ],
           "calibrated": [
-            0.48902015955909106,
-            0.25389837490746847,
-            0.2570814655334405
+            0.39368854910200574,
+            0.23025795233018995,
+            0.37605349856780435
           ],
           "temperature": 0.85,
-          "samples": 85
+          "samples": 59
         },
         "poisson": [
-          0.46473189987142827,
-          0.26621692856067575,
-          0.2690511715678962
+          0.38525727556690537,
+          0.2442043670172372,
+          0.37053835741585706
         ],
         "ensemble": [
-          0.49749005477543135,
-          0.2580761297558856,
-          0.2444338154686831
+          0.4173297845672984,
+          0.24741370709470306,
+          0.33525650833799847
         ],
         "blendVersion": "1.0",
         "blendActive": true,
         "venuePoints": [
-          1.25,
-          0.12
+          2.25,
+          1.0
         ]
       },
       "p": [
-        0.4667635,
-        0.2657383,
-        0.2674982
+        0.3875685,
+        0.2443226,
+        0.368109
       ],
       "evidence": {
         "support": [
-          "Dom i wyjazd · różnica pkt/mecz +1.12"
+          "Dom i wyjazd · różnica pkt/mecz +1.25"
         ],
         "risks": [],
         "blocked": false
@@ -25153,74 +24863,74 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          2.2,
-          3.15,
-          3.2
+          1.95,
+          3.65,
+          3.75
         ],
-        "quoted": "2027-01-02T09:29:09.641706+01:00",
+        "quoted": "2027-01-02T09:34:09.533514+01:00",
         "players": [
           {
-            "team": "Torino",
+            "team": "AS Monaco",
             "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
-            "sample": 1
+            "sample": 0
           },
           {
-            "team": "Venezia",
+            "team": "Nice",
             "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
-            "sample": 1
+            "sample": 0
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": 0.02688,
-        "reason": "Strategia wstrzymana po 20 próbach",
+        "edge": -0.24424,
+        "reason": "Prognoza poniżej 40%",
         "side": 0,
         "p": [
-          0.4667635,
-          0.2657383,
-          0.2674982
+          0.3875685,
+          0.2443226,
+          0.368109
         ],
         "models": {
           "Poisson": [
-            0.46473189987142827,
-            0.26621692856067575,
-            0.2690511715678962
+            0.38525727556690537,
+            0.2442043670172372,
+            0.37053835741585706
           ],
           "elo": [
-            0.5264532435895061,
-            0.24356857695419717,
-            0.22997817945629673
+            0.48048125900300687,
+            0.2512954045271968,
+            0.2682233364697963
           ],
           "dc": [
-            0.4546624738499896,
-            0.28635578060355277,
-            0.2589817455464576
+            0.3762174437764753,
+            0.2622840305980977,
+            0.361498525625427
           ],
           "calibrated": [
-            0.48902015955909106,
-            0.25389837490746847,
-            0.2570814655334405
+            0.39368854910200574,
+            0.23025795233018995,
+            0.37605349856780435
           ],
           "Ensemble": [
-            0.49749005477543135,
-            0.2580761297558856,
-            0.2444338154686831
+            0.4173297845672984,
+            0.24741370709470306,
+            0.33525650833799847
           ],
           "Rynek": [
-            0.4191268,
-            0.2927235,
-            0.2881497
+            0.4867965,
+            0.2600694,
+            0.2531342
           ],
           "Forma": [
-            0.5051687,
-            0.2566906,
-            0.2381407
+            0.4312582,
+            0.2465567,
+            0.3221851
           ]
         }
       },
@@ -25232,16 +24942,159 @@
         "n": 4
       },
       "shadow094": [
-        0.4918985052002601,
-        0.26997912696814924,
-        0.2381223678315906
+        0.3533683144405573,
+        0.2474889716095025,
+        0.3991427139499402
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +6.7 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +1.12"
+          "Dom i wyjazd · różnica pkt/mecz +1.25"
         ],
+        "risks": [
+          "Różnica względem progu -1.2 p.p.",
+          "Dwa zbliżone typy",
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Lorient – AJ Auxerre",
+      "league": "fr.1",
+      "ctx": {
+        "home": "Lorient",
+        "away": "AJ Auxerre",
+        "start": "21:00",
+        "state": "pre",
+        "teams": "Lorient – AJ Auxerre",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.67,
+            3.8,
+            5.5
+          ],
+          "at": "2027-01-02T09:34:09.533535+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 10,
+                "gf": 7,
+                "ga": 3
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 10,
+                "ga": 7
+              },
+              {
+                "n": 17,
+                "points": 26,
+                "gf": 16,
+                "ga": 13
+              },
+              {
+                "n": 17,
+                "points": 26,
+                "gf": 16,
+                "ga": 13
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 11,
+              "gf": 9,
+              "ga": 9
+            },
+            "gap": 20,
+            "load": 0,
+            "opposition": 1.4,
+            "clean": 6
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 7,
+                "ga": 12
+              },
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 7,
+                "ga": 12
+              },
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 7,
+                "ga": 12
+              },
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 7,
+                "ga": 12
+              }
+            ],
+            "venue": {
+              "n": 2,
+              "points": 0,
+              "gf": 3,
+              "ga": 8
+            },
+            "gap": 104,
+            "load": 0,
+            "opposition": 1.2,
+            "clean": 1
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "P",
+              "R",
+              "W"
+            ],
+            "gf": 10,
+            "ga": 7,
+            "n": 10
+          }
+        ]
+      },
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
         "risks": [
           "Brak potwierdzonych składów",
           "Brak pogody"
@@ -25249,27 +25102,27 @@
       }
     },
     {
-      "name": "AS Roma – Frosinone",
-      "league": "it.1",
+      "name": "Toulouse – Angers",
+      "league": "fr.1",
       "ctx": {
-        "home": "AS Roma",
-        "away": "Frosinone",
-        "start": "18:00",
+        "home": "Toulouse",
+        "away": "Angers",
+        "start": "21:00",
         "state": "pre",
-        "teams": "AS Roma – Frosinone",
+        "teams": "Toulouse – Angers",
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.38,
-            5.5,
-            5.75
+            1.5,
+            4.6,
+            6.0
           ],
-          "at": "2027-01-02T09:29:09.641724+01:00"
+          "at": "2027-01-02T09:34:09.533551+01:00"
         }
       },
       "prices": {},
-      "home": "AS Roma",
-      "away": "Frosinone",
+      "home": "Toulouse",
+      "away": "Angers",
       "action": "skip",
       "reason": "Strategia wstrzymana po 20 próbach",
       "profile": {
@@ -25278,77 +25131,77 @@
             "form": [
               {
                 "n": 5,
-                "points": 6,
-                "gf": 10,
+                "points": 8,
+                "gf": 8,
                 "ga": 7
               },
               {
                 "n": 10,
+                "points": 16,
+                "gf": 16,
+                "ga": 13
+              },
+              {
+                "n": 16,
                 "points": 19,
-                "gf": 27,
-                "ga": 14
+                "gf": 22,
+                "ga": 23
               },
               {
-                "n": 18,
-                "points": 39,
-                "gf": 47,
-                "ga": 18
-              },
-              {
-                "n": 18,
-                "points": 39,
-                "gf": 47,
-                "ga": 18
+                "n": 16,
+                "points": 19,
+                "gf": 22,
+                "ga": 23
               }
             ],
             "venue": {
-              "n": 10,
-              "points": 25,
-              "gf": 27,
-              "ga": 9
+              "n": 8,
+              "points": 10,
+              "gf": 9,
+              "ga": 11
             },
-            "gap": 14,
-            "load": 1,
-            "opposition": 1.29,
-            "clean": 3
+            "gap": 22,
+            "load": 0,
+            "opposition": 1.36,
+            "clean": 2
           },
           {
             "form": [
               {
                 "n": 5,
-                "points": 7,
-                "gf": 13,
-                "ga": 17
+                "points": 3,
+                "gf": 4,
+                "ga": 13
               },
               {
                 "n": 10,
-                "points": 17,
-                "gf": 28,
+                "points": 7,
+                "gf": 9,
                 "ga": 25
               },
               {
-                "n": 16,
-                "points": 27,
-                "gf": 37,
-                "ga": 32
+                "n": 14,
+                "points": 11,
+                "gf": 13,
+                "ga": 30
               },
               {
-                "n": 16,
-                "points": 27,
-                "gf": 37,
-                "ga": 32
+                "n": 14,
+                "points": 11,
+                "gf": 13,
+                "ga": 30
               }
             ],
             "venue": {
-              "n": 7,
-              "points": 8,
-              "gf": 12,
-              "ga": 16
+              "n": 6,
+              "points": 4,
+              "gf": 5,
+              "ga": 14
             },
-            "gap": 15,
+            "gap": 21,
             "load": 0,
-            "opposition": 1.4,
-            "clean": 2
+            "opposition": 1.52,
+            "clean": 3
           }
         ],
         "h2h": [
@@ -25361,81 +25214,82 @@
         "form": [
           {
             "last": [
-              "P",
-              "P",
+              "R",
               "P",
               "W",
+              "R",
               "W"
             ],
-            "gf": 27,
-            "ga": 14,
+            "gf": 16,
+            "ga": 13,
             "n": 10
           },
           {
             "last": [
+              "W",
               "P",
-              "W",
-              "R",
-              "W",
+              "P",
+              "P",
               "P"
             ],
-            "gf": 28,
+            "gf": 9,
             "ga": 25,
             "n": 10
           }
         ],
         "rates": [
-          2.346666666666667,
-          1.6199999999999999
+          1.9433333333333334,
+          1.02
         ],
-        "over": 0.7569717105516689,
-        "both": 0.7253501606235235,
-        "score": "2:1",
-        "exact": 0.08446686641237298,
+        "over": 0.568545060824168,
+        "both": 0.5478258007582762,
+        "score": "1:1",
+        "exact": 0.10237364276895776,
         "models": {
           "elo": [
-            0.48234756782203797,
-            0.2510303157146338,
-            0.2666221164633282
+            0.49911971964377033,
+            0.2484623180137162,
+            0.2524179623425134
           ],
           "dc": [
-            0.5344409153325752,
-            0.20779157233565357,
-            0.2577675123317713
+            0.5805813854107168,
+            0.23380471476341308,
+            0.18561389982587012
           ],
           "calibrated": [
-            0.5768075257560644,
-            0.1752850042808442,
-            0.24790746996309135
+            0.6327886575562102,
+            0.19600793807005806,
+            0.17120340437373174
           ],
           "temperature": 0.85,
-          "samples": 85
+          "samples": 59
         },
         "poisson": [
-          0.5402000198606919,
-          0.19627336327942102,
-          0.2635266168598878
+          0.5887712768322332,
+          0.21742493192037976,
+          0.1938037912473867
         ],
         "ensemble": [
-          0.5365734715907794,
-          0.20894548470231525,
-          0.25448104370690544
+          0.5722964697795476,
+          0.22727571603878777,
+          0.20042781418166455
         ],
         "blendVersion": "1.0",
         "blendActive": true,
         "venuePoints": [
-          2.38,
-          1.14
+          1.25,
+          0.67
         ]
       },
       "p": [
-        0.54007,
-        0.196902,
-        0.2630279
+        0.5909889,
+        0.2170998,
+        0.1919113
       ],
       "evidence": {
         "support": [
-          "Dom i wyjazd · różnica pkt/mecz +1.36"
+          "Forma z 5 meczów · różnica pkt/mecz +1.00",
+          "Dom i wyjazd · różnica pkt/mecz +0.58"
         ],
         "risks": [],
         "blocked": false
@@ -25443,14 +25297,14 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.38,
-          5.5,
-          5.75
+          1.5,
+          4.6,
+          6.0
         ],
-        "quoted": "2027-01-02T09:29:09.641724+01:00",
+        "quoted": "2027-01-02T09:34:09.533551+01:00",
         "players": [
           {
-            "team": "AS Roma",
+            "team": "Toulouse",
             "shape": null,
             "reports": [],
             "changed": null,
@@ -25458,7 +25312,7 @@
             "sample": 0
           },
           {
-            "team": "Frosinone",
+            "team": "Angers",
             "shape": null,
             "reports": [],
             "changed": null,
@@ -25468,49 +25322,49 @@
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.2547,
+        "edge": -0.11352,
         "reason": "Strategia wstrzymana po 20 próbach",
         "side": 0,
         "p": [
-          0.54007,
-          0.196902,
-          0.2630279
+          0.5909889,
+          0.2170998,
+          0.1919113
         ],
         "models": {
           "Poisson": [
-            0.5402000198606919,
-            0.19627336327942102,
-            0.2635266168598878
+            0.5887712768322332,
+            0.21742493192037976,
+            0.1938037912473867
           ],
           "elo": [
-            0.48234756782203797,
-            0.2510303157146338,
-            0.2666221164633282
+            0.49911971964377033,
+            0.2484623180137162,
+            0.2524179623425134
           ],
           "dc": [
-            0.5344409153325752,
-            0.20779157233565357,
-            0.2577675123317713
+            0.5805813854107168,
+            0.23380471476341308,
+            0.18561389982587012
           ],
           "calibrated": [
-            0.5768075257560644,
-            0.1752850042808442,
-            0.24790746996309135
+            0.6327886575562102,
+            0.19600793807005806,
+            0.17120340437373174
           ],
           "Ensemble": [
-            0.5365734715907794,
-            0.20894548470231525,
-            0.25448104370690544
+            0.5722964697795476,
+            0.22727571603878777,
+            0.20042781418166455
           ],
           "Rynek": [
-            0.6707317,
-            0.1682927,
-            0.1609756
+            0.6344828,
+            0.2068966,
+            0.1586207
           ],
           "Forma": [
-            0.5376132,
-            0.2087859,
-            0.253601
+            0.6329109,
+            0.2109532,
+            0.1561359
           ]
         }
       },
@@ -25522,15 +25376,16 @@
         "n": 4
       },
       "shadow094": [
-        0.6131961054309663,
-        0.1601022302442829,
-        0.22670166432475078
+        0.6567822661135067,
+        0.21247693429197145,
+        0.13074079959452203
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +14.0 p.p.",
+          "Różnica względem progu +19.1 p.p.",
           "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +1.36"
+          "Forma z 5 meczów · różnica pkt/mecz +1.00",
+          "Dom i wyjazd · różnica pkt/mecz +0.58"
         ],
         "risks": [
           "Brak potwierdzonych składów",
@@ -25539,106 +25394,106 @@
       }
     },
     {
-      "name": "Monza – AC Milan",
-      "league": "it.1",
+      "name": "Troyes – Stade Rennais",
+      "league": "fr.1",
       "ctx": {
-        "home": "Monza",
-        "away": "AC Milan",
-        "start": "20:45",
+        "home": "Troyes",
+        "away": "Stade Rennais",
+        "start": "21:00",
         "state": "pre",
-        "teams": "Monza – AC Milan",
+        "teams": "Troyes – Stade Rennais",
         "reference": {
           "book": "DraftKings",
           "odds": [
-            3.95,
             3.5,
-            1.83
+            3.9,
+            1.95
           ],
-          "at": "2027-01-02T09:29:09.641741+01:00"
+          "at": "2027-01-02T09:34:09.533567+01:00"
         }
       },
       "prices": {},
-      "home": "Monza",
-      "away": "AC Milan",
+      "home": "Troyes",
+      "away": "Stade Rennais",
       "action": "skip",
-      "reason": "Prognoza poniżej 40%",
+      "reason": "Mniej niż 8 meczów historii",
       "profile": {
         "teams": [
           {
             "form": [
               {
                 "n": 5,
-                "points": 12,
-                "gf": 9,
-                "ga": 6
+                "points": 6,
+                "gf": 6,
+                "ga": 8
               },
               {
                 "n": 10,
-                "points": 15,
-                "gf": 17,
-                "ga": 16
+                "points": 10,
+                "gf": 9,
+                "ga": 15
               },
               {
-                "n": 19,
-                "points": 23,
-                "gf": 31,
-                "ga": 36
+                "n": 14,
+                "points": 14,
+                "gf": 13,
+                "ga": 24
               },
               {
-                "n": 19,
-                "points": 23,
-                "gf": 31,
-                "ga": 36
+                "n": 14,
+                "points": 14,
+                "gf": 13,
+                "ga": 24
               }
             ],
             "venue": {
-              "n": 9,
-              "points": 15,
-              "gf": 18,
-              "ga": 13
+              "n": 7,
+              "points": 7,
+              "gf": 9,
+              "ga": 14
             },
-            "gap": 13,
-            "load": 1,
-            "opposition": 1.38,
+            "gap": 21,
+            "load": 0,
+            "opposition": 1.4,
             "clean": 3
           },
           {
             "form": [
               {
                 "n": 5,
-                "points": 11,
-                "gf": 9,
-                "ga": 3
+                "points": 10,
+                "gf": 8,
+                "ga": 9
               },
               {
-                "n": 10,
-                "points": 23,
-                "gf": 21,
-                "ga": 11
+                "n": 5,
+                "points": 10,
+                "gf": 8,
+                "ga": 9
               },
               {
-                "n": 17,
-                "points": 36,
-                "gf": 34,
-                "ga": 18
+                "n": 5,
+                "points": 10,
+                "gf": 8,
+                "ga": 9
               },
               {
-                "n": 17,
-                "points": 36,
-                "gf": 34,
-                "ga": 18
+                "n": 5,
+                "points": 10,
+                "gf": 8,
+                "ga": 9
               }
             ],
             "venue": {
-              "n": 9,
-              "points": 17,
-              "gf": 14,
-              "ga": 9
+              "n": 2,
+              "points": 3,
+              "gf": 2,
+              "ga": 5
             },
-            "gap": 14,
-            "load": 1,
-            "opposition": 1.38,
-            "clean": 3
+            "gap": 105,
+            "load": 0,
+            "opposition": 1.44,
+            "clean": 1
           }
         ],
         "h2h": [
@@ -25652,76 +25507,218 @@
           {
             "last": [
               "W",
-              "W",
-              "W",
               "P",
-              "W"
+              "P",
+              "W",
+              "P"
             ],
-            "gf": 17,
-            "ga": 16,
+            "gf": 9,
+            "ga": 15,
+            "n": 10
+          }
+        ]
+      },
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Sporting CP – Santa Clara",
+      "league": "pt.1",
+      "ctx": {
+        "home": "Sporting CP",
+        "away": "Santa Clara",
+        "start": "21:30",
+        "state": "pre",
+        "teams": "Sporting CP – Santa Clara",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.37,
+            5.0,
+            7.5
+          ],
+          "at": "2027-01-02T09:34:09.536644+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 9,
+                "gf": 11,
+                "ga": 8
+              },
+              {
+                "n": 10,
+                "points": 19,
+                "gf": 20,
+                "ga": 13
+              },
+              {
+                "n": 16,
+                "points": 33,
+                "gf": 35,
+                "ga": 19
+              },
+              {
+                "n": 16,
+                "points": 33,
+                "gf": 35,
+                "ga": 19
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 19,
+              "gf": 18,
+              "ga": 10
+            },
+            "gap": 4,
+            "load": 2,
+            "opposition": 1.46,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 8,
+                "gf": 9,
+                "ga": 5
+              },
+              {
+                "n": 10,
+                "points": 15,
+                "gf": 14,
+                "ga": 9
+              },
+              {
+                "n": 17,
+                "points": 30,
+                "gf": 25,
+                "ga": 13
+              },
+              {
+                "n": 17,
+                "points": 30,
+                "gf": 25,
+                "ga": 13
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 16,
+              "gf": 9,
+              "ga": 4
+            },
+            "gap": 6,
+            "load": 2,
+            "opposition": 1.36,
+            "clean": 5
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "W",
+              "W",
+              "W",
+              "P"
+            ],
+            "gf": 20,
+            "ga": 13,
             "n": 10
           },
           {
             "last": [
-              "R",
-              "R",
               "W",
-              "W",
+              "R",
+              "P",
+              "R",
               "W"
             ],
-            "gf": 21,
-            "ga": 11,
+            "gf": 14,
+            "ga": 9,
             "n": 10
           }
         ],
         "rates": [
-          1.466666666666667,
-          1.47
+          1.5033333333333334,
+          1.17
         ],
-        "over": 0.5624719329712805,
-        "both": 0.5924235744175544,
+        "over": 0.4998207144689458,
+        "both": 0.5362671964165514,
         "score": "1:1",
-        "exact": 0.11435907344852496,
+        "exact": 0.12140238925800816,
         "models": {
           "elo": [
-            0.32954275801792693,
-            0.2580559760672647,
-            0.4124012659148084
+            0.4693878310467898,
+            0.252785004041764,
+            0.2778271649114462
           ],
           "dc": [
-            0.36712169763381386,
-            0.26427647209396016,
-            0.36860183027222604
+            0.43934271435955186,
+            0.27489684046997703,
+            0.28576044517047106
           ],
           "calibrated": [
-            0.3829780050302139,
-            0.232271001063,
-            0.38475099390678613
+            0.4703339438695512,
+            0.24222755666075968,
+            0.28743849946968913
           ],
           "temperature": 0.85,
-          "samples": 85
+          "samples": 77
         },
         "poisson": [
-          0.37627042350969564,
-          0.245979020342196,
-          0.3777505561481078
+          0.4490549055001926,
+          0.2554724581886958,
+          0.29547263631111176
         ],
         "ensemble": [
-          0.35123267315970447,
-          0.2512521450830848,
-          0.39751518175721073
+          0.4647402014744685,
+          0.2550358271086572,
+          0.28022397141687444
         ],
         "blendVersion": "1.0",
         "blendActive": true,
         "venuePoints": [
-          1.88,
-          1.75
+          2.38,
+          2.29
         ]
       },
       "p": [
-        0.3751234,
-        0.2462473,
-        0.3786293
+        0.4502426,
+        0.255399,
+        0.2943585
       ],
       "evidence": {
         "support": [],
@@ -25731,74 +25728,74 @@
       "threshold": 0.4,
       "lab": {
         "odds": [
-          3.95,
-          3.5,
-          1.83
+          1.37,
+          5.0,
+          7.5
         ],
-        "quoted": "2027-01-02T09:29:09.641741+01:00",
+        "quoted": "2027-01-02T09:34:09.536644+01:00",
         "players": [
           {
-            "team": "Monza",
+            "team": "Sporting CP",
             "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
-            "sample": 1
+            "sample": 2
           },
           {
-            "team": "AC Milan",
+            "team": "Santa Clara",
             "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
-            "sample": 0
+            "sample": 2
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.30711,
-        "reason": "Prognoza poniżej 40%",
-        "side": 2,
+        "edge": -0.38317,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
         "p": [
-          0.3751234,
-          0.2462473,
-          0.3786293
+          0.4502426,
+          0.255399,
+          0.2943585
         ],
         "models": {
           "Poisson": [
-            0.37627042350969564,
-            0.245979020342196,
-            0.3777505561481078
+            0.4490549055001926,
+            0.2554724581886958,
+            0.29547263631111176
           ],
           "elo": [
-            0.32954275801792693,
-            0.2580559760672647,
-            0.4124012659148084
+            0.4693878310467898,
+            0.252785004041764,
+            0.2778271649114462
           ],
           "dc": [
-            0.36712169763381386,
-            0.26427647209396016,
-            0.36860183027222604
+            0.43934271435955186,
+            0.27489684046997703,
+            0.28576044517047106
           ],
           "calibrated": [
-            0.3829780050302139,
-            0.232271001063,
-            0.38475099390678613
+            0.4703339438695512,
+            0.24222755666075968,
+            0.28743849946968913
           ],
           "Ensemble": [
-            0.35123267315970447,
-            0.2512521450830848,
-            0.39751518175721073
+            0.4647402014744685,
+            0.2550358271086572,
+            0.28022397141687444
           ],
           "Rynek": [
-            0.2332611,
-            0.2632518,
-            0.5034871
+            0.6864989,
+            0.1881007,
+            0.1254005
           ],
           "Forma": [
-            0.3534398,
-            0.2513185,
-            0.3952417
+            0.4726935,
+            0.2540098,
+            0.2732967
           ]
         }
       },
@@ -25810,15 +25807,15 @@
         "n": 4
       },
       "shadow094": [
-        0.34408067954082944,
-        0.24932302118001734,
-        0.4065962992791532
+        0.4757123510716788,
+        0.25888569608767775,
+        0.2654019528406434
       ],
       "explanation": {
-        "support": [],
+        "support": [
+          "Różnica względem progu +5.0 p.p."
+        ],
         "risks": [
-          "Różnica względem progu -2.1 p.p.",
-          "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
         ]
@@ -25840,7 +25837,7 @@
             4.1,
             1.65
           ],
-          "at": "2027-01-02T09:29:09.681779+01:00"
+          "at": "2027-01-02T09:34:09.579762+01:00"
         }
       },
       "prices": {},
@@ -26023,7 +26020,7 @@
           4.1,
           1.65
         ],
-        "quoted": "2027-01-02T09:29:09.681779+01:00",
+        "quoted": "2027-01-02T09:34:09.579762+01:00",
         "players": [
           {
             "team": "Rayo Vallecano",
@@ -26131,7 +26128,7 @@
             3.2,
             2.7
           ],
-          "at": "2027-01-02T09:29:09.681810+01:00"
+          "at": "2027-01-02T09:34:09.579797+01:00"
         }
       },
       "prices": {},
@@ -26315,7 +26312,7 @@
           3.2,
           2.7
         ],
-        "quoted": "2027-01-02T09:29:09.681810+01:00",
+        "quoted": "2027-01-02T09:34:09.579797+01:00",
         "players": [
           {
             "team": "Levante",
@@ -26423,7 +26420,7 @@
             4.2,
             4.9
           ],
-          "at": "2027-01-02T09:29:09.681829+01:00"
+          "at": "2027-01-02T09:34:09.579835+01:00"
         }
       },
       "prices": {},
@@ -26608,7 +26605,7 @@
           4.2,
           4.9
         ],
-        "quoted": "2027-01-02T09:29:09.681829+01:00",
+        "quoted": "2027-01-02T09:34:09.579835+01:00",
         "players": [
           {
             "team": "Real Sociedad",
@@ -26716,7 +26713,7 @@
             8.0,
             1.19
           ],
-          "at": "2027-01-02T09:29:09.681846+01:00"
+          "at": "2027-01-02T09:34:09.579863+01:00"
         }
       },
       "prices": {},
@@ -26900,7 +26897,7 @@
           8.0,
           1.19
         ],
-        "quoted": "2027-01-02T09:29:09.681846+01:00",
+        "quoted": "2027-01-02T09:34:09.579863+01:00",
         "players": [
           {
             "team": "Espanyol",
@@ -26993,1164 +26990,6 @@
       }
     },
     {
-      "name": "Brest – Marseille",
-      "league": "fr.1",
-      "ctx": {
-        "home": "Brest",
-        "away": "Marseille",
-        "start": "17:00",
-        "state": "pre",
-        "teams": "Brest – Marseille",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.75,
-            3.6,
-            2.45
-          ],
-          "at": "2027-01-02T09:29:09.695291+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Brest",
-      "away": "Marseille",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 9,
-                "gf": 7,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 17,
-                "ga": 11
-              },
-              {
-                "n": 14,
-                "points": 21,
-                "gf": 23,
-                "ga": 17
-              },
-              {
-                "n": 14,
-                "points": 21,
-                "gf": 23,
-                "ga": 17
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 10,
-              "gf": 11,
-              "ga": 7
-            },
-            "gap": 21,
-            "load": 0,
-            "opposition": 1.35,
-            "clean": 4
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 12,
-                "gf": 9,
-                "ga": 5
-              },
-              {
-                "n": 10,
-                "points": 24,
-                "gf": 23,
-                "ga": 12
-              },
-              {
-                "n": 14,
-                "points": 27,
-                "gf": 29,
-                "ga": 18
-              },
-              {
-                "n": 14,
-                "points": 27,
-                "gf": 29,
-                "ga": 18
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 15,
-              "gf": 13,
-              "ga": 7
-            },
-            "gap": 20,
-            "load": 0,
-            "opposition": 1.25,
-            "clean": 4
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "W",
-              "W"
-            ],
-            "gf": 17,
-            "ga": 11,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "W",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 23,
-            "ga": 12,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.5033333333333334,
-          1.38
-        ],
-        "over": 0.5501706433386182,
-        "both": 0.581981774228097,
-        "score": "1:1",
-        "exact": 0.116069634645163,
-        "models": {
-          "elo": [
-            0.3941168233348839,
-            0.2588707754190859,
-            0.3470124012460302
-          ],
-          "dc": [
-            0.39427889165257424,
-            0.266622482615517,
-            0.3390986257319087
-          ],
-          "calibrated": [
-            0.4157623220507858,
-            0.23451626514136034,
-            0.34972141280785396
-          ],
-          "temperature": 0.85,
-          "samples": 59
-        },
-        "poisson": [
-          0.40356446242418714,
-          0.24805134107229088,
-          0.34838419650352165
-        ],
-        "ensemble": [
-          0.40118644567780054,
-          0.2501824846864997,
-          0.3486310696356998
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          1.43,
-          2.14
-        ]
-      },
-      "p": [
-        0.4019102,
-        0.2481811,
-        0.3499087
-      ],
-      "evidence": {
-        "support": [],
-        "risks": [
-          "Dom i wyjazd · różnica pkt/mecz -0.71"
-        ],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          2.75,
-          3.6,
-          2.45
-        ],
-        "quoted": "2027-01-02T09:29:09.695291+01:00",
-        "players": [
-          {
-            "team": "Brest",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Marseille",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": 0.10525,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
-        "p": [
-          0.4019102,
-          0.2481811,
-          0.3499087
-        ],
-        "models": {
-          "Poisson": [
-            0.40356446242418714,
-            0.24805134107229088,
-            0.34838419650352165
-          ],
-          "elo": [
-            0.3941168233348839,
-            0.2588707754190859,
-            0.3470124012460302
-          ],
-          "dc": [
-            0.39427889165257424,
-            0.266622482615517,
-            0.3390986257319087
-          ],
-          "calibrated": [
-            0.4157623220507858,
-            0.23451626514136034,
-            0.34972141280785396
-          ],
-          "Ensemble": [
-            0.40118644567780054,
-            0.2501824846864997,
-            0.3486310696356998
-          ],
-          "Rynek": [
-            0.3464598,
-            0.2646568,
-            0.3888834
-          ],
-          "Forma": [
-            0.370639,
-            0.2506338,
-            0.3787273
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.40606404753671793,
-        0.23793392662632953,
-        0.35600202583695245
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +0.2 p.p."
-        ],
-        "risks": [
-          "Dwa zbliżone typy",
-          "Forma domowa / wyjazdowa: przewaga rywala",
-          "Brak potwierdzonych składów",
-          "Brak pogody",
-          "Dom i wyjazd · różnica pkt/mecz -0.71"
-        ]
-      }
-    },
-    {
-      "name": "AS Monaco – Nice",
-      "league": "fr.1",
-      "ctx": {
-        "home": "AS Monaco",
-        "away": "Nice",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "AS Monaco – Nice",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.95,
-            3.65,
-            3.75
-          ],
-          "at": "2027-01-02T09:29:09.695321+01:00"
-        }
-      },
-      "prices": {},
-      "home": "AS Monaco",
-      "away": "Nice",
-      "action": "skip",
-      "reason": "Prognoza poniżej 40%",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 8,
-                "gf": 9,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 13,
-                "gf": 15,
-                "ga": 16
-              },
-              {
-                "n": 17,
-                "points": 30,
-                "gf": 26,
-                "ga": 20
-              },
-              {
-                "n": 17,
-                "points": 30,
-                "gf": 26,
-                "ga": 20
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 18,
-              "gf": 14,
-              "ga": 7
-            },
-            "gap": 20,
-            "load": 0,
-            "opposition": 1.31,
-            "clean": 0
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 9,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 18,
-                "gf": 21,
-                "ga": 14
-              },
-              {
-                "n": 14,
-                "points": 20,
-                "gf": 22,
-                "ga": 19
-              },
-              {
-                "n": 14,
-                "points": 20,
-                "gf": 22,
-                "ga": 19
-              }
-            ],
-            "venue": {
-              "n": 6,
-              "points": 6,
-              "gf": 5,
-              "ga": 8
-            },
-            "gap": 21,
-            "load": 0,
-            "opposition": 1.5,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "P",
-              "W",
-              "W",
-              "R",
-              "R"
-            ],
-            "gf": 15,
-            "ga": 16,
-            "n": 10
-          },
-          {
-            "last": [
-              "P",
-              "P",
-              "W",
-              "P",
-              "W"
-            ],
-            "gf": 21,
-            "ga": 14,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.5033333333333334,
-          1.47
-        ],
-        "over": 0.5708089978236666,
-        "both": 0.5988194676289872,
-        "score": "1:1",
-        "exact": 0.11299789738037738,
-        "models": {
-          "elo": [
-            0.48048125900300687,
-            0.2512954045271968,
-            0.2682233364697963
-          ],
-          "dc": [
-            0.3762174437764753,
-            0.2622840305980977,
-            0.361498525625427
-          ],
-          "calibrated": [
-            0.39368854910200574,
-            0.23025795233018995,
-            0.37605349856780435
-          ],
-          "temperature": 0.85,
-          "samples": 59
-        },
-        "poisson": [
-          0.38525727556690537,
-          0.2442043670172372,
-          0.37053835741585706
-        ],
-        "ensemble": [
-          0.4173297845672984,
-          0.24741370709470306,
-          0.33525650833799847
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          2.25,
-          1.0
-        ]
-      },
-      "p": [
-        0.3875685,
-        0.2443226,
-        0.368109
-      ],
-      "evidence": {
-        "support": [
-          "Dom i wyjazd · różnica pkt/mecz +1.25"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          1.95,
-          3.65,
-          3.75
-        ],
-        "quoted": "2027-01-02T09:29:09.695321+01:00",
-        "players": [
-          {
-            "team": "AS Monaco",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Nice",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.24424,
-        "reason": "Prognoza poniżej 40%",
-        "side": 0,
-        "p": [
-          0.3875685,
-          0.2443226,
-          0.368109
-        ],
-        "models": {
-          "Poisson": [
-            0.38525727556690537,
-            0.2442043670172372,
-            0.37053835741585706
-          ],
-          "elo": [
-            0.48048125900300687,
-            0.2512954045271968,
-            0.2682233364697963
-          ],
-          "dc": [
-            0.3762174437764753,
-            0.2622840305980977,
-            0.361498525625427
-          ],
-          "calibrated": [
-            0.39368854910200574,
-            0.23025795233018995,
-            0.37605349856780435
-          ],
-          "Ensemble": [
-            0.4173297845672984,
-            0.24741370709470306,
-            0.33525650833799847
-          ],
-          "Rynek": [
-            0.4867965,
-            0.2600694,
-            0.2531342
-          ],
-          "Forma": [
-            0.4312582,
-            0.2465567,
-            0.3221851
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.3533683144405573,
-        0.2474889716095025,
-        0.3991427139499402
-      ],
-      "explanation": {
-        "support": [
-          "Forma domowa / wyjazdowa: przewaga",
-          "Dom i wyjazd · różnica pkt/mecz +1.25"
-        ],
-        "risks": [
-          "Różnica względem progu -1.2 p.p.",
-          "Dwa zbliżone typy",
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Lorient – AJ Auxerre",
-      "league": "fr.1",
-      "ctx": {
-        "home": "Lorient",
-        "away": "AJ Auxerre",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Lorient – AJ Auxerre",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.67,
-            3.8,
-            5.5
-          ],
-          "at": "2027-01-02T09:29:09.695349+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Lorient",
-      "away": "AJ Auxerre",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 7,
-                "ga": 3
-              },
-              {
-                "n": 10,
-                "points": 17,
-                "gf": 10,
-                "ga": 7
-              },
-              {
-                "n": 17,
-                "points": 26,
-                "gf": 16,
-                "ga": 13
-              },
-              {
-                "n": 17,
-                "points": 26,
-                "gf": 16,
-                "ga": 13
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 11,
-              "gf": 9,
-              "ga": 9
-            },
-            "gap": 20,
-            "load": 0,
-            "opposition": 1.4,
-            "clean": 6
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 7,
-                "ga": 12
-              },
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 7,
-                "ga": 12
-              },
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 7,
-                "ga": 12
-              },
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 7,
-                "ga": 12
-              }
-            ],
-            "venue": {
-              "n": 2,
-              "points": 0,
-              "gf": 3,
-              "ga": 8
-            },
-            "gap": 104,
-            "load": 0,
-            "opposition": 1.2,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "W",
-              "P",
-              "R",
-              "W"
-            ],
-            "gf": 10,
-            "ga": 7,
-            "n": 10
-          }
-        ]
-      },
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Toulouse – Angers",
-      "league": "fr.1",
-      "ctx": {
-        "home": "Toulouse",
-        "away": "Angers",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Toulouse – Angers",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.5,
-            4.6,
-            6.0
-          ],
-          "at": "2027-01-02T09:29:09.695374+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Toulouse",
-      "away": "Angers",
-      "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 8,
-                "gf": 8,
-                "ga": 7
-              },
-              {
-                "n": 10,
-                "points": 16,
-                "gf": 16,
-                "ga": 13
-              },
-              {
-                "n": 16,
-                "points": 19,
-                "gf": 22,
-                "ga": 23
-              },
-              {
-                "n": 16,
-                "points": 19,
-                "gf": 22,
-                "ga": 23
-              }
-            ],
-            "venue": {
-              "n": 8,
-              "points": 10,
-              "gf": 9,
-              "ga": 11
-            },
-            "gap": 22,
-            "load": 0,
-            "opposition": 1.36,
-            "clean": 2
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 3,
-                "gf": 4,
-                "ga": 13
-              },
-              {
-                "n": 10,
-                "points": 7,
-                "gf": 9,
-                "ga": 25
-              },
-              {
-                "n": 14,
-                "points": 11,
-                "gf": 13,
-                "ga": 30
-              },
-              {
-                "n": 14,
-                "points": 11,
-                "gf": 13,
-                "ga": 30
-              }
-            ],
-            "venue": {
-              "n": 6,
-              "points": 4,
-              "gf": 5,
-              "ga": 14
-            },
-            "gap": 21,
-            "load": 0,
-            "opposition": 1.52,
-            "clean": 3
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "R",
-              "P",
-              "W",
-              "R",
-              "W"
-            ],
-            "gf": 16,
-            "ga": 13,
-            "n": 10
-          },
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "P",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 25,
-            "n": 10
-          }
-        ],
-        "rates": [
-          1.9433333333333334,
-          1.02
-        ],
-        "over": 0.568545060824168,
-        "both": 0.5478258007582762,
-        "score": "1:1",
-        "exact": 0.10237364276895776,
-        "models": {
-          "elo": [
-            0.49911971964377033,
-            0.2484623180137162,
-            0.2524179623425134
-          ],
-          "dc": [
-            0.5805813854107168,
-            0.23380471476341308,
-            0.18561389982587012
-          ],
-          "calibrated": [
-            0.6327886575562102,
-            0.19600793807005806,
-            0.17120340437373174
-          ],
-          "temperature": 0.85,
-          "samples": 59
-        },
-        "poisson": [
-          0.5887712768322332,
-          0.21742493192037976,
-          0.1938037912473867
-        ],
-        "ensemble": [
-          0.5722964697795476,
-          0.22727571603878777,
-          0.20042781418166455
-        ],
-        "blendVersion": "1.0",
-        "blendActive": true,
-        "venuePoints": [
-          1.25,
-          0.67
-        ]
-      },
-      "p": [
-        0.5909889,
-        0.2170998,
-        0.1919113
-      ],
-      "evidence": {
-        "support": [
-          "Forma z 5 meczów · różnica pkt/mecz +1.00",
-          "Dom i wyjazd · różnica pkt/mecz +0.58"
-        ],
-        "risks": [],
-        "blocked": false
-      },
-      "threshold": 0.4,
-      "lab": {
-        "odds": [
-          1.5,
-          4.6,
-          6.0
-        ],
-        "quoted": "2027-01-02T09:29:09.695374+01:00",
-        "players": [
-          {
-            "team": "Toulouse",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          },
-          {
-            "team": "Angers",
-            "shape": null,
-            "reports": [],
-            "changed": null,
-            "missing": [],
-            "sample": 0
-          }
-        ],
-        "windows": {},
-        "book": "ESPN · DraftKings",
-        "edge": -0.11352,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
-        "p": [
-          0.5909889,
-          0.2170998,
-          0.1919113
-        ],
-        "models": {
-          "Poisson": [
-            0.5887712768322332,
-            0.21742493192037976,
-            0.1938037912473867
-          ],
-          "elo": [
-            0.49911971964377033,
-            0.2484623180137162,
-            0.2524179623425134
-          ],
-          "dc": [
-            0.5805813854107168,
-            0.23380471476341308,
-            0.18561389982587012
-          ],
-          "calibrated": [
-            0.6327886575562102,
-            0.19600793807005806,
-            0.17120340437373174
-          ],
-          "Ensemble": [
-            0.5722964697795476,
-            0.22727571603878777,
-            0.20042781418166455
-          ],
-          "Rynek": [
-            0.6344828,
-            0.2068966,
-            0.1586207
-          ],
-          "Forma": [
-            0.6329109,
-            0.2109532,
-            0.1561359
-          ]
-        }
-      },
-      "coverage": {
-        "missing": [
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "shadow094": [
-        0.6567822661135067,
-        0.21247693429197145,
-        0.13074079959452203
-      ],
-      "explanation": {
-        "support": [
-          "Różnica względem progu +19.1 p.p.",
-          "Forma domowa / wyjazdowa: przewaga",
-          "Forma z 5 meczów · różnica pkt/mecz +1.00",
-          "Dom i wyjazd · różnica pkt/mecz +0.58"
-        ],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Troyes – Stade Rennais",
-      "league": "fr.1",
-      "ctx": {
-        "home": "Troyes",
-        "away": "Stade Rennais",
-        "start": "21:00",
-        "state": "pre",
-        "teams": "Troyes – Stade Rennais",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.5,
-            3.9,
-            1.95
-          ],
-          "at": "2027-01-02T09:29:09.695390+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Troyes",
-      "away": "Stade Rennais",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 6,
-                "gf": 6,
-                "ga": 8
-              },
-              {
-                "n": 10,
-                "points": 10,
-                "gf": 9,
-                "ga": 15
-              },
-              {
-                "n": 14,
-                "points": 14,
-                "gf": 13,
-                "ga": 24
-              },
-              {
-                "n": 14,
-                "points": 14,
-                "gf": 13,
-                "ga": 24
-              }
-            ],
-            "venue": {
-              "n": 7,
-              "points": 7,
-              "gf": 9,
-              "ga": 14
-            },
-            "gap": 21,
-            "load": 0,
-            "opposition": 1.4,
-            "clean": 3
-          },
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 8,
-                "ga": 9
-              },
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 8,
-                "ga": 9
-              },
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 8,
-                "ga": 9
-              },
-              {
-                "n": 5,
-                "points": 10,
-                "gf": 8,
-                "ga": 9
-              }
-            ],
-            "venue": {
-              "n": 2,
-              "points": 3,
-              "gf": 2,
-              "ga": 5
-            },
-            "gap": 105,
-            "load": 0,
-            "opposition": 1.44,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {
-        "form": [
-          {
-            "last": [
-              "W",
-              "P",
-              "P",
-              "W",
-              "P"
-            ],
-            "gf": 9,
-            "ga": 15,
-            "n": 10
-          }
-        ]
-      },
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
       "name": "Brighton & Hove Albion – Manchester United",
       "league": "en.1",
       "ctx": {
@@ -28166,7 +27005,7 @@
             4.1,
             4.0
           ],
-          "at": "2027-01-02T09:29:09.696340+01:00"
+          "at": "2027-01-02T09:34:09.583531+01:00"
         }
       },
       "prices": {},
@@ -28349,7 +27188,7 @@
           4.1,
           4.0
         ],
-        "quoted": "2027-01-02T09:29:09.696340+01:00",
+        "quoted": "2027-01-02T09:34:09.583531+01:00",
         "players": [
           {
             "team": "Brighton & Hove Albion",
@@ -28456,7 +27295,7 @@
             8.0,
             18.0
           ],
-          "at": "2027-01-02T09:29:09.696374+01:00"
+          "at": "2027-01-02T09:34:09.583557+01:00"
         }
       },
       "prices": {},
@@ -28640,7 +27479,7 @@
           8.0,
           18.0
         ],
-        "quoted": "2027-01-02T09:29:09.696374+01:00",
+        "quoted": "2027-01-02T09:34:09.583557+01:00",
         "players": [
           {
             "team": "Arsenal",
@@ -28748,7 +27587,7 @@
             4.3,
             5.75
           ],
-          "at": "2027-01-02T09:29:09.696404+01:00"
+          "at": "2027-01-02T09:34:09.583574+01:00"
         }
       },
       "prices": {},
@@ -28931,7 +27770,7 @@
           4.3,
           5.75
         ],
-        "quoted": "2027-01-02T09:29:09.696404+01:00",
+        "quoted": "2027-01-02T09:34:09.583574+01:00",
         "players": [
           {
             "team": "Brentford",
@@ -29038,7 +27877,7 @@
             7.0,
             11.0
           ],
-          "at": "2027-01-02T09:29:09.696420+01:00"
+          "at": "2027-01-02T09:34:09.583589+01:00"
         }
       },
       "prices": {},
@@ -29222,7 +28061,7 @@
           7.0,
           11.0
         ],
-        "quoted": "2027-01-02T09:29:09.696420+01:00",
+        "quoted": "2027-01-02T09:34:09.583589+01:00",
         "players": [
           {
             "team": "Liverpool",
@@ -29330,7 +28169,7 @@
             3.45,
             4.3
           ],
-          "at": "2027-01-02T09:29:09.696435+01:00"
+          "at": "2027-01-02T09:34:09.583604+01:00"
         }
       },
       "prices": {},
@@ -29513,7 +28352,7 @@
           3.45,
           4.3
         ],
-        "quoted": "2027-01-02T09:29:09.696435+01:00",
+        "quoted": "2027-01-02T09:34:09.583604+01:00",
         "players": [
           {
             "team": "Nottingham Forest",
@@ -29619,7 +28458,7 @@
             3.2,
             4.2
           ],
-          "at": "2027-01-02T09:29:09.696452+01:00"
+          "at": "2027-01-02T09:34:09.583618+01:00"
         }
       },
       "prices": {},
@@ -29800,7 +28639,7 @@
           3.2,
           4.2
         ],
-        "quoted": "2027-01-02T09:29:09.696452+01:00",
+        "quoted": "2027-01-02T09:34:09.583618+01:00",
         "players": [
           {
             "team": "Sunderland",
@@ -29906,7 +28745,7 @@
             3.7,
             3.3
           ],
-          "at": "2027-01-02T09:29:09.696468+01:00"
+          "at": "2027-01-02T09:34:09.583634+01:00"
         }
       },
       "prices": {},
@@ -30089,7 +28928,7 @@
           3.7,
           3.3
         ],
-        "quoted": "2027-01-02T09:29:09.696468+01:00",
+        "quoted": "2027-01-02T09:34:09.583634+01:00",
         "players": [
           {
             "team": "AFC Bournemouth",
@@ -30180,106 +29019,106 @@
       }
     },
     {
-      "name": "Sporting CP – Santa Clara",
-      "league": "pt.1",
+      "name": "Cagliari – Genoa",
+      "league": "it.1",
       "ctx": {
-        "home": "Sporting CP",
-        "away": "Santa Clara",
-        "start": "21:30",
+        "home": "Cagliari",
+        "away": "Genoa",
+        "start": "12:30",
         "state": "pre",
-        "teams": "Sporting CP – Santa Clara",
+        "teams": "Cagliari – Genoa",
         "reference": {
           "book": "DraftKings",
           "odds": [
-            1.37,
-            5.0,
-            7.5
+            2.65,
+            2.85,
+            2.85
           ],
-          "at": "2027-01-02T09:29:09.700185+01:00"
+          "at": "2027-01-02T09:34:09.551215+01:00"
         }
       },
       "prices": {},
-      "home": "Sporting CP",
-      "away": "Santa Clara",
+      "home": "Cagliari",
+      "away": "Genoa",
       "action": "skip",
-      "reason": "Strategia wstrzymana po 20 próbach",
+      "reason": "Prognoza poniżej 40%",
       "profile": {
         "teams": [
           {
             "form": [
               {
                 "n": 5,
-                "points": 9,
-                "gf": 11,
-                "ga": 8
+                "points": 1,
+                "gf": 1,
+                "ga": 7
               },
               {
                 "n": 10,
-                "points": 19,
-                "gf": 20,
-                "ga": 13
-              },
-              {
-                "n": 16,
-                "points": 33,
-                "gf": 35,
+                "points": 4,
+                "gf": 5,
                 "ga": 19
               },
               {
                 "n": 16,
-                "points": 33,
-                "gf": 35,
-                "ga": 19
+                "points": 17,
+                "gf": 11,
+                "ga": 22
+              },
+              {
+                "n": 16,
+                "points": 17,
+                "gf": 11,
+                "ga": 22
               }
             ],
             "venue": {
-              "n": 8,
-              "points": 19,
-              "gf": 18,
-              "ga": 10
+              "n": 7,
+              "points": 8,
+              "gf": 3,
+              "ga": 5
             },
-            "gap": 4,
-            "load": 2,
-            "opposition": 1.46,
-            "clean": 3
+            "gap": 13,
+            "load": 1,
+            "opposition": 1.57,
+            "clean": 2
           },
           {
             "form": [
               {
                 "n": 5,
-                "points": 8,
-                "gf": 9,
-                "ga": 5
+                "points": 4,
+                "gf": 4,
+                "ga": 11
               },
               {
                 "n": 10,
-                "points": 15,
-                "gf": 14,
-                "ga": 9
+                "points": 13,
+                "gf": 10,
+                "ga": 16
               },
               {
-                "n": 17,
-                "points": 30,
-                "gf": 25,
-                "ga": 13
+                "n": 16,
+                "points": 17,
+                "gf": 15,
+                "ga": 27
               },
               {
-                "n": 17,
-                "points": 30,
-                "gf": 25,
-                "ga": 13
+                "n": 16,
+                "points": 17,
+                "gf": 15,
+                "ga": 27
               }
             ],
             "venue": {
               "n": 7,
-              "points": 16,
-              "gf": 9,
-              "ga": 4
+              "points": 6,
+              "gf": 5,
+              "ga": 13
             },
-            "gap": 6,
-            "load": 2,
-            "opposition": 1.36,
-            "clean": 5
+            "gap": 13,
+            "load": 1,
+            "opposition": 1.42,
+            "clean": 3
           }
         ],
         "h2h": [
@@ -30293,153 +29132,155 @@
           {
             "last": [
               "P",
-              "W",
-              "W",
-              "W",
+              "R",
+              "P",
+              "P",
               "P"
             ],
-            "gf": 20,
-            "ga": 13,
+            "gf": 5,
+            "ga": 19,
             "n": 10
           },
           {
             "last": [
-              "W",
-              "R",
+              "P",
               "P",
               "R",
+              "P",
               "W"
             ],
-            "gf": 14,
-            "ga": 9,
+            "gf": 10,
+            "ga": 16,
             "n": 10
           }
         ],
         "rates": [
-          1.5033333333333334,
-          1.17
+          1.21,
+          1.23
         ],
-        "over": 0.4998207144689458,
-        "both": 0.5362671964165514,
+        "over": 0.4407062483387582,
+        "both": 0.4966709943512342,
         "score": "1:1",
-        "exact": 0.12140238925800816,
+        "exact": 0.12972149523086676,
         "models": {
           "elo": [
-            0.4693878310467898,
-            0.252785004041764,
-            0.2778271649114462
+            0.4344883274147472,
+            0.2564946448633932,
+            0.30901702772185957
           ],
           "dc": [
-            0.43934271435955186,
-            0.27489684046997703,
-            0.28576044517047106
+            0.3478464286102719,
+            0.2946740417137235,
+            0.35747952967600455
           ],
           "calibrated": [
-            0.4703339438695512,
-            0.24222755666075968,
-            0.28743849946968913
+            0.36218706676918244,
+            0.2641404425616961,
+            0.37367249066912145
           ],
           "temperature": 0.85,
-          "samples": 77
+          "samples": 85
         },
         "poisson": [
-          0.4490549055001926,
-          0.2554724581886958,
-          0.29547263631111176
+          0.35822414822874116,
+          0.2739186024767848,
+          0.36785724929447383
         ],
         "ensemble": [
-          0.4647402014744685,
-          0.2550358271086572,
-          0.28022397141687444
+          0.38172773801165366,
+          0.2684136626861261,
+          0.3498585993022202
         ],
         "blendVersion": "1.0",
         "blendActive": true,
         "venuePoints": [
-          2.38,
-          2.29
+          1.14,
+          0.86
         ]
       },
       "p": [
-        0.4502426,
-        0.255399,
-        0.2943585
+        0.3582715,
+        0.2736498,
+        0.3680787
       ],
       "evidence": {
         "support": [],
-        "risks": [],
+        "risks": [
+          "Forma z 5 meczów · różnica pkt/mecz -0.60"
+        ],
         "blocked": false
       },
       "threshold": 0.4,
       "lab": {
         "odds": [
-          1.37,
-          5.0,
-          7.5
+          2.65,
+          2.85,
+          2.85
         ],
-        "quoted": "2027-01-02T09:29:09.700185+01:00",
+        "quoted": "2027-01-02T09:34:09.551215+01:00",
         "players": [
           {
-            "team": "Sporting CP",
+            "team": "Cagliari",
             "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
-            "sample": 2
+            "sample": 1
           },
           {
-            "team": "Santa Clara",
+            "team": "Genoa",
             "shape": null,
             "reports": [],
             "changed": null,
             "missing": [],
-            "sample": 2
+            "sample": 1
           }
         ],
         "windows": {},
         "book": "ESPN · DraftKings",
-        "edge": -0.38317,
-        "reason": "Strategia wstrzymana po 20 próbach",
-        "side": 0,
+        "edge": 0.04902,
+        "reason": "Prognoza poniżej 40%",
+        "side": 2,
         "p": [
-          0.4502426,
-          0.255399,
-          0.2943585
+          0.3582715,
+          0.2736498,
+          0.3680787
         ],
         "models": {
           "Poisson": [
-            0.4490549055001926,
-            0.2554724581886958,
-            0.29547263631111176
+            0.35822414822874116,
+            0.2739186024767848,
+            0.36785724929447383
           ],
           "elo": [
-            0.4693878310467898,
-            0.252785004041764,
-            0.2778271649114462
+            0.4344883274147472,
+            0.2564946448633932,
+            0.30901702772185957
           ],
           "dc": [
-            0.43934271435955186,
-            0.27489684046997703,
-            0.28576044517047106
+            0.3478464286102719,
+            0.2946740417137235,
+            0.35747952967600455
           ],
           "calibrated": [
-            0.4703339438695512,
-            0.24222755666075968,
-            0.28743849946968913
+            0.36218706676918244,
+            0.2641404425616961,
+            0.37367249066912145
           ],
           "Ensemble": [
-            0.4647402014744685,
-            0.2550358271086572,
-            0.28022397141687444
+            0.38172773801165366,
+            0.2684136626861261,
+            0.3498585993022202
           ],
           "Rynek": [
-            0.6864989,
-            0.1881007,
-            0.1254005
+            0.3496933,
+            0.3251534,
+            0.3251534
           ],
           "Forma": [
-            0.4726935,
-            0.2540098,
-            0.2732967
+            0.3591661,
+            0.2685687,
+            0.3722652
           ]
         }
       },
@@ -30451,15 +29292,1174 @@
         "n": 4
       },
       "shadow094": [
-        0.4757123510716788,
-        0.25888569608767775,
-        0.2654019528406434
+        0.3254304096751953,
+        0.2781977190681217,
+        0.39637187125668305
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -3.2 p.p.",
+          "Dwa zbliżone typy",
+          "Brak potwierdzonych składów",
+          "Brak pogody",
+          "Forma z 5 meczów · różnica pkt/mecz -0.60"
+        ]
+      }
+    },
+    {
+      "name": "Fiorentina – Lazio",
+      "league": "it.1",
+      "ctx": {
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Fiorentina – Lazio",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            3.25,
+            3.7,
+            2.0
+          ],
+          "at": "2027-01-02T09:34:10.322520+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 3,
+                "gf": 4,
+                "ga": 9
+              },
+              {
+                "n": 10,
+                "points": 8,
+                "gf": 14,
+                "ga": 20
+              },
+              {
+                "n": 16,
+                "points": 12,
+                "gf": 21,
+                "ga": 34
+              },
+              {
+                "n": 16,
+                "points": 12,
+                "gf": 21,
+                "ga": 34
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 6,
+              "gf": 11,
+              "ga": 17
+            },
+            "gap": 13,
+            "load": 1,
+            "opposition": 1.36,
+            "clean": 0
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 13,
+                "gf": 15,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 26,
+                "gf": 29,
+                "ga": 11
+              },
+              {
+                "n": 16,
+                "points": 42,
+                "gf": 40,
+                "ga": 15
+              },
+              {
+                "n": 16,
+                "points": 42,
+                "gf": 40,
+                "ga": 15
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 22,
+              "gf": 23,
+              "ga": 7
+            },
+            "gap": 15,
+            "load": 0,
+            "opposition": 1.32,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "W",
+              "P",
+              "P"
+            ],
+            "gf": 14,
+            "ga": 20,
+            "n": 10
+          },
+          {
+            "last": [
+              "W",
+              "W",
+              "R",
+              "W",
+              "W"
+            ],
+            "gf": 29,
+            "ga": 11,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.356666666666667,
+          1.8299999999999998
+        ],
+        "over": 0.6173066069692478,
+        "both": 0.6233780313650812,
+        "score": "1:1",
+        "exact": 0.10255869716632254,
+        "models": {
+          "elo": [
+            0.23949706790834743,
+            0.24577468192512122,
+            0.5147282501665313
+          ],
+          "dc": [
+            0.2772860421349549,
+            0.24450776032986515,
+            0.4782061975351799
+          ],
+          "calibrated": [
+            0.27474813468051773,
+            0.21099120298824536,
+            0.5142606623312369
+          ],
+          "temperature": 0.85,
+          "samples": 85
+        },
+        "poisson": [
+          0.2854907379082606,
+          0.22809836878325343,
+          0.48641089330848547
+        ],
+        "ensemble": [
+          0.2480785558746792,
+          0.23219853886057215,
+          0.5197229052647486
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          0.75,
+          2.75
+        ]
+      },
+      "p": [
+        0.2789966,
+        0.2269069,
+        0.4940965
+      ],
+      "evidence": {
+        "support": [
+          "Forma z 5 meczów · różnica pkt/mecz +2.00",
+          "Dom i wyjazd · różnica pkt/mecz +2.00"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          3.25,
+          3.7,
+          2.0
+        ],
+        "quoted": "2027-01-02T09:34:10.322520+01:00",
+        "players": [
+          {
+            "team": "Fiorentina",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Lazio",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.01181,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 2,
+        "p": [
+          0.2789966,
+          0.2269069,
+          0.4940965
+        ],
+        "models": {
+          "Poisson": [
+            0.2854907379082606,
+            0.22809836878325343,
+            0.48641089330848547
+          ],
+          "elo": [
+            0.23949706790834743,
+            0.24577468192512122,
+            0.5147282501665313
+          ],
+          "dc": [
+            0.2772860421349549,
+            0.24450776032986515,
+            0.4782061975351799
+          ],
+          "calibrated": [
+            0.27474813468051773,
+            0.21099120298824536,
+            0.5142606623312369
+          ],
+          "Ensemble": [
+            0.2480785558746792,
+            0.23219853886057215,
+            0.5197229052647486
+          ],
+          "Rynek": [
+            0.2854388,
+            0.2507232,
+            0.463838
+          ],
+          "Forma": [
+            0.1562336,
+            0.2043839,
+            0.6393825
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.2025764680476398,
+        0.2178722714590616,
+        0.5795512604932986
       ],
       "explanation": {
         "support": [
-          "Różnica względem progu +5.0 p.p."
+          "Różnica względem progu +9.4 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Forma z 5 meczów · różnica pkt/mecz +2.00",
+          "Dom i wyjazd · różnica pkt/mecz +2.00"
         ],
         "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Torino – Venezia",
+      "league": "it.1",
+      "ctx": {
+        "home": "Torino",
+        "away": "Venezia",
+        "start": "15:00",
+        "state": "pre",
+        "teams": "Torino – Venezia",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.2,
+            3.15,
+            3.2
+          ],
+          "at": "2027-01-02T09:34:10.322554+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Torino",
+      "away": "Venezia",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 7,
+                "ga": 8
+              },
+              {
+                "n": 10,
+                "points": 12,
+                "gf": 15,
+                "ga": 16
+              },
+              {
+                "n": 18,
+                "points": 22,
+                "gf": 25,
+                "ga": 28
+              },
+              {
+                "n": 18,
+                "points": 22,
+                "gf": 25,
+                "ga": 28
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 10,
+              "gf": 10,
+              "ga": 13
+            },
+            "gap": 13,
+            "load": 1,
+            "opposition": 1.49,
+            "clean": 2
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 5,
+                "gf": 3,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 11,
+                "gf": 6,
+                "ga": 12
+              },
+              {
+                "n": 19,
+                "points": 11,
+                "gf": 15,
+                "ga": 37
+              },
+              {
+                "n": 19,
+                "points": 11,
+                "gf": 15,
+                "ga": 37
+              }
+            ],
+            "venue": {
+              "n": 8,
+              "points": 1,
+              "gf": 5,
+              "ga": 17
+            },
+            "gap": 13,
+            "load": 1,
+            "opposition": 1.4,
+            "clean": 3
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "R",
+              "R",
+              "P",
+              "P"
+            ],
+            "gf": 15,
+            "ga": 16,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "R",
+              "W",
+              "R",
+              "P"
+            ],
+            "gf": 6,
+            "ga": 12,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.43,
+          1.02
+        ],
+        "over": 0.44329850009593613,
+        "both": 0.48638972408253794,
+        "score": "1:1",
+        "exact": 0.12586782526798182,
+        "models": {
+          "elo": [
+            0.5264532435895061,
+            0.24356857695419717,
+            0.22997817945629673
+          ],
+          "dc": [
+            0.4546624738499896,
+            0.28635578060355277,
+            0.2589817455464576
+          ],
+          "calibrated": [
+            0.48902015955909106,
+            0.25389837490746847,
+            0.2570814655334405
+          ],
+          "temperature": 0.85,
+          "samples": 85
+        },
+        "poisson": [
+          0.46473189987142827,
+          0.26621692856067575,
+          0.2690511715678962
+        ],
+        "ensemble": [
+          0.49749005477543135,
+          0.2580761297558856,
+          0.2444338154686831
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          1.25,
+          0.12
+        ]
+      },
+      "p": [
+        0.4667635,
+        0.2657383,
+        0.2674982
+      ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +1.12"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          2.2,
+          3.15,
+          3.2
+        ],
+        "quoted": "2027-01-02T09:34:10.322554+01:00",
+        "players": [
+          {
+            "team": "Torino",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 1
+          },
+          {
+            "team": "Venezia",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 1
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": 0.02688,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
+        "p": [
+          0.4667635,
+          0.2657383,
+          0.2674982
+        ],
+        "models": {
+          "Poisson": [
+            0.46473189987142827,
+            0.26621692856067575,
+            0.2690511715678962
+          ],
+          "elo": [
+            0.5264532435895061,
+            0.24356857695419717,
+            0.22997817945629673
+          ],
+          "dc": [
+            0.4546624738499896,
+            0.28635578060355277,
+            0.2589817455464576
+          ],
+          "calibrated": [
+            0.48902015955909106,
+            0.25389837490746847,
+            0.2570814655334405
+          ],
+          "Ensemble": [
+            0.49749005477543135,
+            0.2580761297558856,
+            0.2444338154686831
+          ],
+          "Rynek": [
+            0.4191268,
+            0.2927235,
+            0.2881497
+          ],
+          "Forma": [
+            0.5051687,
+            0.2566906,
+            0.2381407
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.4918985052002601,
+        0.26997912696814924,
+        0.2381223678315906
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +6.7 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +1.12"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "AS Roma – Frosinone",
+      "league": "it.1",
+      "ctx": {
+        "home": "AS Roma",
+        "away": "Frosinone",
+        "start": "18:00",
+        "state": "pre",
+        "teams": "AS Roma – Frosinone",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.38,
+            5.5,
+            5.75
+          ],
+          "at": "2027-01-02T09:34:10.322578+01:00"
+        }
+      },
+      "prices": {},
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "action": "skip",
+      "reason": "Strategia wstrzymana po 20 próbach",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 6,
+                "gf": 10,
+                "ga": 7
+              },
+              {
+                "n": 10,
+                "points": 19,
+                "gf": 27,
+                "ga": 14
+              },
+              {
+                "n": 18,
+                "points": 39,
+                "gf": 47,
+                "ga": 18
+              },
+              {
+                "n": 18,
+                "points": 39,
+                "gf": 47,
+                "ga": 18
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 25,
+              "gf": 27,
+              "ga": 9
+            },
+            "gap": 14,
+            "load": 1,
+            "opposition": 1.29,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 7,
+                "gf": 13,
+                "ga": 17
+              },
+              {
+                "n": 10,
+                "points": 17,
+                "gf": 28,
+                "ga": 25
+              },
+              {
+                "n": 16,
+                "points": 27,
+                "gf": 37,
+                "ga": 32
+              },
+              {
+                "n": 16,
+                "points": 27,
+                "gf": 37,
+                "ga": 32
+              }
+            ],
+            "venue": {
+              "n": 7,
+              "points": 8,
+              "gf": 12,
+              "ga": 16
+            },
+            "gap": 15,
+            "load": 0,
+            "opposition": 1.4,
+            "clean": 2
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "P",
+              "P",
+              "P",
+              "W",
+              "W"
+            ],
+            "gf": 27,
+            "ga": 14,
+            "n": 10
+          },
+          {
+            "last": [
+              "P",
+              "W",
+              "R",
+              "W",
+              "P"
+            ],
+            "gf": 28,
+            "ga": 25,
+            "n": 10
+          }
+        ],
+        "rates": [
+          2.346666666666667,
+          1.6199999999999999
+        ],
+        "over": 0.7569717105516689,
+        "both": 0.7253501606235235,
+        "score": "2:1",
+        "exact": 0.08446686641237298,
+        "models": {
+          "elo": [
+            0.48234756782203797,
+            0.2510303157146338,
+            0.2666221164633282
+          ],
+          "dc": [
+            0.5344409153325752,
+            0.20779157233565357,
+            0.2577675123317713
+          ],
+          "calibrated": [
+            0.5768075257560644,
+            0.1752850042808442,
+            0.24790746996309135
+          ],
+          "temperature": 0.85,
+          "samples": 85
+        },
+        "poisson": [
+          0.5402000198606919,
+          0.19627336327942102,
+          0.2635266168598878
+        ],
+        "ensemble": [
+          0.5365734715907794,
+          0.20894548470231525,
+          0.25448104370690544
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          2.38,
+          1.14
+        ]
+      },
+      "p": [
+        0.54007,
+        0.196902,
+        0.2630279
+      ],
+      "evidence": {
+        "support": [
+          "Dom i wyjazd · różnica pkt/mecz +1.36"
+        ],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          1.38,
+          5.5,
+          5.75
+        ],
+        "quoted": "2027-01-02T09:34:10.322578+01:00",
+        "players": [
+          {
+            "team": "AS Roma",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          },
+          {
+            "team": "Frosinone",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.2547,
+        "reason": "Strategia wstrzymana po 20 próbach",
+        "side": 0,
+        "p": [
+          0.54007,
+          0.196902,
+          0.2630279
+        ],
+        "models": {
+          "Poisson": [
+            0.5402000198606919,
+            0.19627336327942102,
+            0.2635266168598878
+          ],
+          "elo": [
+            0.48234756782203797,
+            0.2510303157146338,
+            0.2666221164633282
+          ],
+          "dc": [
+            0.5344409153325752,
+            0.20779157233565357,
+            0.2577675123317713
+          ],
+          "calibrated": [
+            0.5768075257560644,
+            0.1752850042808442,
+            0.24790746996309135
+          ],
+          "Ensemble": [
+            0.5365734715907794,
+            0.20894548470231525,
+            0.25448104370690544
+          ],
+          "Rynek": [
+            0.6707317,
+            0.1682927,
+            0.1609756
+          ],
+          "Forma": [
+            0.5376132,
+            0.2087859,
+            0.253601
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.6131961054309663,
+        0.1601022302442829,
+        0.22670166432475078
+      ],
+      "explanation": {
+        "support": [
+          "Różnica względem progu +14.0 p.p.",
+          "Forma domowa / wyjazdowa: przewaga",
+          "Dom i wyjazd · różnica pkt/mecz +1.36"
+        ],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Monza – AC Milan",
+      "league": "it.1",
+      "ctx": {
+        "home": "Monza",
+        "away": "AC Milan",
+        "start": "20:45",
+        "state": "pre",
+        "teams": "Monza – AC Milan",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            3.95,
+            3.5,
+            1.83
+          ],
+          "at": "2027-01-02T09:34:10.322601+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Monza",
+      "away": "AC Milan",
+      "action": "skip",
+      "reason": "Prognoza poniżej 40%",
+      "profile": {
+        "teams": [
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 12,
+                "gf": 9,
+                "ga": 6
+              },
+              {
+                "n": 10,
+                "points": 15,
+                "gf": 17,
+                "ga": 16
+              },
+              {
+                "n": 19,
+                "points": 23,
+                "gf": 31,
+                "ga": 36
+              },
+              {
+                "n": 19,
+                "points": 23,
+                "gf": 31,
+                "ga": 36
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 15,
+              "gf": 18,
+              "ga": 13
+            },
+            "gap": 13,
+            "load": 1,
+            "opposition": 1.38,
+            "clean": 3
+          },
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 11,
+                "gf": 9,
+                "ga": 3
+              },
+              {
+                "n": 10,
+                "points": 23,
+                "gf": 21,
+                "ga": 11
+              },
+              {
+                "n": 17,
+                "points": 36,
+                "gf": 34,
+                "ga": 18
+              },
+              {
+                "n": 17,
+                "points": 36,
+                "gf": 34,
+                "ga": 18
+              }
+            ],
+            "venue": {
+              "n": 9,
+              "points": 17,
+              "gf": 14,
+              "ga": 9
+            },
+            "gap": 14,
+            "load": 1,
+            "opposition": 1.38,
+            "clean": 3
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "form": [
+          {
+            "last": [
+              "W",
+              "W",
+              "W",
+              "P",
+              "W"
+            ],
+            "gf": 17,
+            "ga": 16,
+            "n": 10
+          },
+          {
+            "last": [
+              "R",
+              "R",
+              "W",
+              "W",
+              "W"
+            ],
+            "gf": 21,
+            "ga": 11,
+            "n": 10
+          }
+        ],
+        "rates": [
+          1.466666666666667,
+          1.47
+        ],
+        "over": 0.5624719329712805,
+        "both": 0.5924235744175544,
+        "score": "1:1",
+        "exact": 0.11435907344852496,
+        "models": {
+          "elo": [
+            0.32954275801792693,
+            0.2580559760672647,
+            0.4124012659148084
+          ],
+          "dc": [
+            0.36712169763381386,
+            0.26427647209396016,
+            0.36860183027222604
+          ],
+          "calibrated": [
+            0.3829780050302139,
+            0.232271001063,
+            0.38475099390678613
+          ],
+          "temperature": 0.85,
+          "samples": 85
+        },
+        "poisson": [
+          0.37627042350969564,
+          0.245979020342196,
+          0.3777505561481078
+        ],
+        "ensemble": [
+          0.35123267315970447,
+          0.2512521450830848,
+          0.39751518175721073
+        ],
+        "blendVersion": "1.0",
+        "blendActive": true,
+        "venuePoints": [
+          1.88,
+          1.75
+        ]
+      },
+      "p": [
+        0.3751234,
+        0.2462473,
+        0.3786293
+      ],
+      "evidence": {
+        "support": [],
+        "risks": [],
+        "blocked": false
+      },
+      "threshold": 0.4,
+      "lab": {
+        "odds": [
+          3.95,
+          3.5,
+          1.83
+        ],
+        "quoted": "2027-01-02T09:34:10.322601+01:00",
+        "players": [
+          {
+            "team": "Monza",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 1
+          },
+          {
+            "team": "AC Milan",
+            "shape": null,
+            "reports": [],
+            "changed": null,
+            "missing": [],
+            "sample": 0
+          }
+        ],
+        "windows": {},
+        "book": "ESPN · DraftKings",
+        "edge": -0.30711,
+        "reason": "Prognoza poniżej 40%",
+        "side": 2,
+        "p": [
+          0.3751234,
+          0.2462473,
+          0.3786293
+        ],
+        "models": {
+          "Poisson": [
+            0.37627042350969564,
+            0.245979020342196,
+            0.3777505561481078
+          ],
+          "elo": [
+            0.32954275801792693,
+            0.2580559760672647,
+            0.4124012659148084
+          ],
+          "dc": [
+            0.36712169763381386,
+            0.26427647209396016,
+            0.36860183027222604
+          ],
+          "calibrated": [
+            0.3829780050302139,
+            0.232271001063,
+            0.38475099390678613
+          ],
+          "Ensemble": [
+            0.35123267315970447,
+            0.2512521450830848,
+            0.39751518175721073
+          ],
+          "Rynek": [
+            0.2332611,
+            0.2632518,
+            0.5034871
+          ],
+          "Forma": [
+            0.3534398,
+            0.2513185,
+            0.3952417
+          ]
+        }
+      },
+      "coverage": {
+        "missing": [
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "shadow094": [
+        0.34408067954082944,
+        0.24932302118001734,
+        0.4065962992791532
+      ],
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Różnica względem progu -2.1 p.p.",
+          "Dwa zbliżone typy",
           "Brak potwierdzonych składów",
           "Brak pogody"
         ]
@@ -30481,7 +30481,7 @@
             3.5,
             2.3
           ],
-          "at": "2027-01-02T09:29:09.831318+01:00"
+          "at": "2027-01-02T09:34:09.669800+01:00"
         }
       },
       "prices": {},
@@ -30664,7 +30664,7 @@
           3.5,
           2.3
         ],
-        "quoted": "2027-01-02T09:29:09.831318+01:00",
+        "quoted": "2027-01-02T09:34:09.669800+01:00",
         "players": [
           {
             "team": "Dundee",
@@ -30771,7 +30771,7 @@
             3.5,
             2.35
           ],
-          "at": "2027-01-02T09:29:09.831346+01:00"
+          "at": "2027-01-02T09:34:09.669823+01:00"
         }
       },
       "prices": {},
@@ -30954,7 +30954,7 @@
           3.5,
           2.35
         ],
-        "quoted": "2027-01-02T09:29:09.831346+01:00",
+        "quoted": "2027-01-02T09:34:09.669823+01:00",
         "players": [
           {
             "team": "Falkirk",
@@ -31061,7 +31061,7 @@
             5.75,
             8.0
           ],
-          "at": "2027-01-02T09:29:09.831365+01:00"
+          "at": "2027-01-02T09:34:09.669843+01:00"
         }
       },
       "prices": {},
@@ -31151,7 +31151,7 @@
             3.55,
             3.6
           ],
-          "at": "2027-01-02T09:29:09.831383+01:00"
+          "at": "2027-01-02T09:34:09.669858+01:00"
         }
       },
       "prices": {},
@@ -31334,7 +31334,7 @@
           3.55,
           3.6
         ],
-        "quoted": "2027-01-02T09:29:09.831383+01:00",
+        "quoted": "2027-01-02T09:34:09.669858+01:00",
         "players": [
           {
             "team": "Motherwell",
@@ -31440,7 +31440,7 @@
             4.0,
             4.5
           ],
-          "at": "2027-01-02T09:29:09.853434+01:00"
+          "at": "2027-01-02T09:34:09.620293+01:00"
         }
       },
       "prices": {},
@@ -31545,7 +31545,7 @@
             3.4,
             3.65
           ],
-          "at": "2027-01-02T09:29:09.853459+01:00"
+          "at": "2027-01-02T09:34:09.620319+01:00"
         }
       },
       "prices": {},
@@ -31728,7 +31728,7 @@
           3.4,
           3.65
         ],
-        "quoted": "2027-01-02T09:29:09.853459+01:00",
+        "quoted": "2027-01-02T09:34:09.620319+01:00",
         "players": [
           {
             "team": "Girona",
@@ -31835,7 +31835,7 @@
             3.6,
             4.3
           ],
-          "at": "2027-01-02T09:29:09.853477+01:00"
+          "at": "2027-01-02T09:34:09.620336+01:00"
         }
       },
       "prices": {},
@@ -31925,7 +31925,7 @@
             3.05,
             2.8
           ],
-          "at": "2027-01-02T09:29:09.853497+01:00"
+          "at": "2027-01-02T09:34:09.620353+01:00"
         }
       },
       "prices": {},
@@ -32106,7 +32106,7 @@
           3.05,
           2.8
         ],
-        "quoted": "2027-01-02T09:29:09.853497+01:00",
+        "quoted": "2027-01-02T09:34:09.620353+01:00",
         "players": [
           {
             "team": "Granada",
@@ -32211,7 +32211,7 @@
             3.4,
             2.45
           ],
-          "at": "2027-01-02T09:29:09.857014+01:00"
+          "at": "2027-01-02T09:34:09.736191+01:00"
         }
       },
       "prices": {},
@@ -32301,7 +32301,7 @@
             3.4,
             2.65
           ],
-          "at": "2027-01-02T09:29:09.857039+01:00"
+          "at": "2027-01-02T09:34:09.736215+01:00"
         }
       },
       "prices": {},
@@ -32391,7 +32391,7 @@
             3.45,
             2.8
           ],
-          "at": "2027-01-02T09:29:09.857055+01:00"
+          "at": "2027-01-02T09:34:09.736231+01:00"
         }
       },
       "prices": {},
@@ -32574,7 +32574,7 @@
           3.45,
           2.8
         ],
-        "quoted": "2027-01-02T09:29:09.857055+01:00",
+        "quoted": "2027-01-02T09:34:09.736231+01:00",
         "players": [
           {
             "team": "Dunkerque",
@@ -32681,7 +32681,7 @@
             3.15,
             2.95
           ],
-          "at": "2027-01-02T09:29:09.857068+01:00"
+          "at": "2027-01-02T09:34:09.736250+01:00"
         }
       },
       "prices": {},
@@ -32862,7 +32862,7 @@
           3.15,
           2.95
         ],
-        "quoted": "2027-01-02T09:29:09.857068+01:00",
+        "quoted": "2027-01-02T09:34:09.736250+01:00",
         "players": [
           {
             "team": "Grenoble",
@@ -32968,7 +32968,7 @@
             3.65,
             3.65
           ],
-          "at": "2027-01-02T09:29:09.857084+01:00"
+          "at": "2027-01-02T09:34:09.736264+01:00"
         }
       },
       "prices": {},
@@ -33151,7 +33151,7 @@
           3.65,
           3.65
         ],
-        "quoted": "2027-01-02T09:29:09.857084+01:00",
+        "quoted": "2027-01-02T09:34:09.736264+01:00",
         "players": [
           {
             "team": "Montpellier",
@@ -33258,7 +33258,7 @@
             3.45,
             2.65
           ],
-          "at": "2027-01-02T09:29:09.857099+01:00"
+          "at": "2027-01-02T09:34:09.736279+01:00"
         }
       },
       "prices": {},
@@ -33333,202 +33333,6 @@
       }
     },
     {
-      "name": "Cambridge United – Mansfield Town",
-      "league": "en.3",
-      "ctx": {
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Cambridge United – Mansfield Town",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            2.2,
-            3.4,
-            3.2
-          ],
-          "at": "2027-01-02T09:29:09.826137+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Cambridge United",
-      "away": "Mansfield Town",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          {
-            "form": [
-              {
-                "n": 5,
-                "points": 2,
-                "gf": 4,
-                "ga": 12
-              },
-              {
-                "n": 10,
-                "points": 4,
-                "gf": 5,
-                "ga": 18
-              },
-              {
-                "n": 20,
-                "points": 19,
-                "gf": 23,
-                "ga": 33
-              },
-              {
-                "n": 21,
-                "points": 22,
-                "gf": 25,
-                "ga": 34
-              }
-            ],
-            "venue": {
-              "n": 10,
-              "points": 9,
-              "gf": 12,
-              "ga": 19
-            },
-            "gap": 4,
-            "load": 4,
-            "opposition": 1.38,
-            "clean": 1
-          }
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Plymouth Argyle – Luton Town",
-      "league": "en.3",
-      "ctx": {
-        "home": "Plymouth Argyle",
-        "away": "Luton Town",
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Plymouth Argyle – Luton Town",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            3.6,
-            4.0,
-            1.87
-          ],
-          "at": "2027-01-02T09:29:09.826188+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Plymouth Argyle",
-      "away": "Luton Town",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
-      "name": "Stockport County – Burton Albion",
-      "league": "en.3",
-      "ctx": {
-        "home": "Stockport County",
-        "away": "Burton Albion",
-        "start": "16:00",
-        "state": "pre",
-        "teams": "Stockport County – Burton Albion",
-        "reference": {
-          "book": "DraftKings",
-          "odds": [
-            1.28,
-            5.75,
-            9.5
-          ],
-          "at": "2027-01-02T09:29:09.826206+01:00"
-        }
-      },
-      "prices": {},
-      "home": "Stockport County",
-      "away": "Burton Albion",
-      "action": "skip",
-      "reason": "Mniej niż 8 meczów historii",
-      "profile": {
-        "teams": [
-          null,
-          null
-        ],
-        "h2h": [
-          0,
-          0,
-          0
-        ]
-      },
-      "metrics": {},
-      "threshold": 0.4,
-      "coverage": {
-        "missing": [
-          "prognoza",
-          "składy",
-          "pogoda"
-        ],
-        "n": 4
-      },
-      "explanation": {
-        "support": [],
-        "risks": [
-          "Brak potwierdzonych składów",
-          "Brak pogody"
-        ]
-      }
-    },
-    {
       "name": "Gillingham – Exeter City",
       "league": "en.4",
       "ctx": {
@@ -33544,7 +33348,7 @@
             3.45,
             3.25
           ],
-          "at": "2027-01-02T09:29:09.781870+01:00"
+          "at": "2027-01-02T09:34:09.699824+01:00"
         }
       },
       "prices": {},
@@ -33649,12 +33453,208 @@
             3.05,
             2.8
           ],
-          "at": "2027-01-02T09:29:09.781903+01:00"
+          "at": "2027-01-02T09:34:09.699849+01:00"
         }
       },
       "prices": {},
       "home": "Northampton Town",
       "away": "Bristol Rovers",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Cambridge United – Mansfield Town",
+      "league": "en.3",
+      "ctx": {
+        "home": "Cambridge United",
+        "away": "Mansfield Town",
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Cambridge United – Mansfield Town",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            2.2,
+            3.4,
+            3.2
+          ],
+          "at": "2027-01-02T09:34:09.706384+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Cambridge United",
+      "away": "Mansfield Town",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          {
+            "form": [
+              {
+                "n": 5,
+                "points": 2,
+                "gf": 4,
+                "ga": 12
+              },
+              {
+                "n": 10,
+                "points": 4,
+                "gf": 5,
+                "ga": 18
+              },
+              {
+                "n": 20,
+                "points": 19,
+                "gf": 23,
+                "ga": 33
+              },
+              {
+                "n": 21,
+                "points": 22,
+                "gf": 25,
+                "ga": 34
+              }
+            ],
+            "venue": {
+              "n": 10,
+              "points": 9,
+              "gf": 12,
+              "ga": 19
+            },
+            "gap": 4,
+            "load": 4,
+            "opposition": 1.38,
+            "clean": 1
+          }
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Plymouth Argyle – Luton Town",
+      "league": "en.3",
+      "ctx": {
+        "home": "Plymouth Argyle",
+        "away": "Luton Town",
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Plymouth Argyle – Luton Town",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            3.6,
+            4.0,
+            1.87
+          ],
+          "at": "2027-01-02T09:34:09.706410+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Plymouth Argyle",
+      "away": "Luton Town",
+      "action": "skip",
+      "reason": "Mniej niż 8 meczów historii",
+      "profile": {
+        "teams": [
+          null,
+          null
+        ],
+        "h2h": [
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {},
+      "threshold": 0.4,
+      "coverage": {
+        "missing": [
+          "prognoza",
+          "składy",
+          "pogoda"
+        ],
+        "n": 4
+      },
+      "explanation": {
+        "support": [],
+        "risks": [
+          "Brak potwierdzonych składów",
+          "Brak pogody"
+        ]
+      }
+    },
+    {
+      "name": "Stockport County – Burton Albion",
+      "league": "en.3",
+      "ctx": {
+        "home": "Stockport County",
+        "away": "Burton Albion",
+        "start": "16:00",
+        "state": "pre",
+        "teams": "Stockport County – Burton Albion",
+        "reference": {
+          "book": "DraftKings",
+          "odds": [
+            1.28,
+            5.75,
+            9.5
+          ],
+          "at": "2027-01-02T09:34:09.706427+01:00"
+        }
+      },
+      "prices": {},
+      "home": "Stockport County",
+      "away": "Burton Albion",
       "action": "skip",
       "reason": "Mniej niż 8 meczów historii",
       "profile": {
@@ -33702,7 +33702,7 @@
             3.9,
             1.61
           ],
-          "at": "2027-01-02T09:29:10.105519+01:00"
+          "at": "2027-01-02T09:34:10.006132+01:00"
         }
       },
       "prices": {},
@@ -33886,7 +33886,7 @@
           3.9,
           1.61
         ],
-        "quoted": "2027-01-02T09:29:10.105519+01:00",
+        "quoted": "2027-01-02T09:34:10.006132+01:00",
         "players": [
           {
             "team": "Greenock Morton",
@@ -33995,7 +33995,7 @@
             3.25,
             2.4
           ],
-          "at": "2027-01-02T09:29:10.105554+01:00"
+          "at": "2027-01-02T09:34:10.006180+01:00"
         }
       },
       "prices": {},
@@ -34100,7 +34100,7 @@
             3.8,
             1.74
           ],
-          "at": "2027-01-02T09:29:10.105574+01:00"
+          "at": "2027-01-02T09:34:10.006199+01:00"
         }
       },
       "prices": {},
@@ -34190,7 +34190,7 @@
             3.6,
             5.5
           ],
-          "at": "2027-01-02T09:29:10.105592+01:00"
+          "at": "2027-01-02T09:34:10.006216+01:00"
         }
       },
       "prices": {},
@@ -34280,7 +34280,7 @@
             4.5,
             1.48
           ],
-          "at": "2027-01-02T09:29:10.105610+01:00"
+          "at": "2027-01-02T09:34:10.006232+01:00"
         }
       },
       "prices": {},
@@ -34385,7 +34385,7 @@
             4.0,
             4.3
           ],
-          "at": "2027-01-02T09:29:10.034429+01:00"
+          "at": "2027-01-02T09:34:09.887365+01:00"
         }
       },
       "prices": {},
@@ -34522,7 +34522,7 @@
             4.3,
             1.67
           ],
-          "at": "2027-01-02T09:29:10.034464+01:00"
+          "at": "2027-01-02T09:34:09.887391+01:00"
         }
       },
       "prices": {},
@@ -34707,7 +34707,7 @@
           4.3,
           1.67
         ],
-        "quoted": "2027-01-02T09:29:10.034464+01:00",
+        "quoted": "2027-01-02T09:34:09.887391+01:00",
         "players": [
           {
             "team": "AFC Fylde",
@@ -34816,7 +34816,7 @@
             3.65,
             3.0
           ],
-          "at": "2027-01-02T09:29:10.034506+01:00"
+          "at": "2027-01-02T09:34:09.887432+01:00"
         }
       },
       "prices": {},
@@ -34953,7 +34953,7 @@
             3.8,
             2.65
           ],
-          "at": "2027-01-02T09:29:10.034522+01:00"
+          "at": "2027-01-02T09:34:09.887447+01:00"
         }
       },
       "prices": {},
@@ -35075,7 +35075,7 @@
             4.5,
             5.25
           ],
-          "at": "2027-01-02T09:29:10.034538+01:00"
+          "at": "2027-01-02T09:34:09.887463+01:00"
         }
       },
       "prices": {},
@@ -35192,7 +35192,7 @@
             3.9,
             2.3
           ],
-          "at": "2027-01-02T09:29:10.034555+01:00"
+          "at": "2027-01-02T09:34:09.887478+01:00"
         }
       },
       "prices": {},
@@ -35309,7 +35309,7 @@
             3.4,
             1.95
           ],
-          "at": "2027-01-02T09:29:10.034583+01:00"
+          "at": "2027-01-02T09:34:09.887506+01:00"
         }
       },
       "prices": {},
@@ -35426,7 +35426,7 @@
             4.1,
             3.4
           ],
-          "at": "2027-01-02T09:29:10.034597+01:00"
+          "at": "2027-01-02T09:34:09.887518+01:00"
         }
       },
       "prices": {},
@@ -35609,7 +35609,7 @@
           4.1,
           3.4
         ],
-        "quoted": "2027-01-02T09:29:10.034597+01:00",
+        "quoted": "2027-01-02T09:34:09.887518+01:00",
         "players": [
           {
             "team": "Tamworth",
@@ -35717,7 +35717,7 @@
             3.8,
             3.65
           ],
-          "at": "2027-01-02T09:29:10.034610+01:00"
+          "at": "2027-01-02T09:34:09.887533+01:00"
         }
       },
       "prices": {},
@@ -35854,7 +35854,7 @@
             3.75,
             3.6
           ],
-          "at": "2027-01-02T09:29:10.034624+01:00"
+          "at": "2027-01-02T09:34:09.887545+01:00"
         }
       },
       "prices": {},
@@ -35977,33 +35977,33 @@
     }
   ],
   "leagues": [
-    "it.1",
-    "es.1",
-    "de.1",
     "fr.1",
-    "en.1",
     "pt.1",
-    "de.2",
     "nl.1",
+    "de.1",
+    "es.1",
+    "en.1",
+    "de.2",
     "it.2",
     "en.2",
     "be.1",
     "tr.1",
     "gr.1",
+    "it.1",
     "sc.3",
     "sc.4",
     "at.1",
-    "ch.1",
-    "dk.1",
-    "us.1",
-    "br.1",
-    "mx.1",
-    "ar.1",
     "sc.1",
     "es.2",
+    "ch.1",
     "fr.2",
-    "en.3",
+    "dk.1",
     "en.4",
+    "mx.1",
+    "en.3",
+    "ar.1",
+    "br.1",
+    "us.1",
     "sc.2",
     "en.5"
   ],
@@ -37744,9 +37744,9 @@
     }
   },
   "memory": {
-    "decisions": 3024,
+    "decisions": 3080,
     "live": 0,
-    "skipped": 3024,
+    "skipped": 3080,
     "day": "2027-01-02"
   },
   "review": {
@@ -41200,7 +41200,7 @@
         ]
       ]
     },
-    "updated": "2027-01-02T09:29:13+01:00",
+    "updated": "2027-01-02T09:34:13+01:00",
     "bets": [
       {
         "id": "401910172",
@@ -48600,7 +48600,7 @@
           2.24,
           1.68027
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -48716,7 +48716,7 @@
           1.52356,
           2.6
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -48828,7 +48828,7 @@
           2.24,
           1.68027
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -48928,7 +48928,7 @@
           3.05,
           1.40161
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -49060,7 +49060,7 @@
           1.42194,
           2.96
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -49156,7 +49156,7 @@
           3.31,
           1.35336
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -49280,7 +49280,7 @@
           1.16129,
           5.53
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -49380,7 +49380,7 @@
           1.2994,
           3.68
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Rozbieżność modeli"
       },
       {
@@ -49484,7 +49484,7 @@
           1.14925,
           5.83
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       },
       {
@@ -49592,7 +49592,7 @@
           2.04,
           1.80645
         ],
-        "quoted": "2027-01-02T09:29:13+01:00",
+        "quoted": "2027-01-02T09:34:13+01:00",
         "reason": "Kupon zapisany"
       }
     ],
@@ -49612,10 +49612,10 @@
     "held": 420000,
     "free": 591773,
     "closed": 202,
-    "updated": "2027-01-02T09:29:32+01:00"
+    "updated": "2027-01-02T09:34:32+01:00"
   },
   "cs2": {
-    "updated": "2027-01-02T09:29:31.404383+01:00",
+    "updated": "2027-01-02T09:34:30.788835+01:00",
     "events": [
       {
         "id": "d6525c50-b855-4e5f-8617-120b7ab3cec2",
@@ -57464,7 +57464,7 @@
       ]
     },
     "cursor": "eyJ0IjoiMjAyNi0xMi0wNFQwMjowMDowMC4wMDAwMDBaIiwiaWQiOiIxMzkzODc3MC03NjE4LTQwYmEtYmQ3OS0zODcyMzIzZTA2NTgiLCJkaXIiOiJkZXNjIn0",
-    "recovery": "eyJ0IjoiMjAyNi0xMS0yMFQxMjowMDowMC4wMDAwMDBaIiwiaWQiOiJlOGM4YjcxYi00NDNlLTRkMjEtODllZS1hZmUwZTYxNGM0ZmMiLCJkaXIiOiJkZXNjIn0",
+    "recovery": "eyJ0IjoiMjAyNi0xMS0xOVQxODowMDowMC4wMDAwMDBaIiwiaWQiOiJmYjBmNTc3MS1kMzU2LTQ1NjctYTJjYi04Y2Y2N2QzYjg4YTQiLCJkaXIiOiJkZXNjIn0",
     "errors": [
       "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
       "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -57489,7 +57489,7 @@
     ]
   },
   "nhl": {
-    "updated": "2027-01-02T09:29:31+01:00",
+    "updated": "2027-01-02T09:34:31+01:00",
     "errors": [],
     "bets": [
       {
@@ -60556,7 +60556,7 @@
           0.40388
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.60631,
           0.39369
@@ -60607,7 +60607,7 @@
           0.60299
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.42629,
           0.57371
@@ -60658,7 +60658,7 @@
           0.61887
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.3928,
           0.6072
@@ -60709,7 +60709,7 @@
           0.38722
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.61893,
           0.38107
@@ -60760,7 +60760,7 @@
           0.38588
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.63634,
           0.36366
@@ -60811,7 +60811,7 @@
           0.38064
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.5905,
           0.4095
@@ -60862,7 +60862,7 @@
           0.48002
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.50934,
           0.49066
@@ -60913,7 +60913,7 @@
           0.41395
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.64217,
           0.35783
@@ -60964,7 +60964,7 @@
           0.31698
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.73325,
           0.26675
@@ -61015,7 +61015,7 @@
           0.45106
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.57864,
           0.42136
@@ -61066,7 +61066,7 @@
           0.40626
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.54545,
           0.45455
@@ -61117,7 +61117,7 @@
           0.31059
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.67232,
           0.32768
@@ -61168,7 +61168,7 @@
           0.53829
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.45899,
           0.54101
@@ -61219,7 +61219,7 @@
           0.54134
         ],
         "power": 1.0,
-        "quoted": "2027-01-02T09:29:31+01:00",
+        "quoted": "2027-01-02T09:34:30+01:00",
         "first": [
           0.44692,
           0.55308
@@ -63025,7 +63025,7 @@
     ]
   },
   "tennis": {
-    "updated": "2027-01-02T09:29:32+01:00",
+    "updated": "2027-01-02T09:34:31+01:00",
     "errors": [],
     "bets": [],
     "events": [
@@ -63644,6 +63644,132 @@
         "reason": "Za mało historii · minimum 8"
       },
       {
+        "id": "wta:189026",
+        "teams": [
+          "Yuan Yue",
+          "Melisa Ercan"
+        ],
+        "ids": [
+          "wta:2916",
+          "wta:14147"
+        ],
+        "kick": "2027-01-03T00:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          5
+        ],
+        "wins": [
+          4,
+          2
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "wta:189031",
+        "teams": [
+          "You Xiaodi",
+          "Reese Brantmeier"
+        ],
+        "ids": [
+          "wta:2603",
+          "wta:6823"
+        ],
+        "kick": "2027-01-03T00:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          3,
+          7
+        ],
+        "p": [
+          0.36276,
+          0.63724
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.36276,
+          0.63724
+        ],
+        "power": 1.0,
+        "first": [
+          0.36276,
+          0.63724
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189030",
+        "teams": [
+          "Suzan Lamens",
+          "Katherine Sebov"
+        ],
+        "ids": [
+          "wta:5057",
+          "wta:2760"
+        ],
+        "kick": "2027-01-03T00:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          3,
+          4
+        ],
+        "p": [
+          0.47575,
+          0.52425
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.47575,
+          0.52425
+        ],
+        "power": 1.0,
+        "first": [
+          0.47575,
+          0.52425
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
         "id": "atp:187969",
         "teams": [
           "Anastasia Potapova",
@@ -64054,6 +64180,117 @@
         "reason": "Za mało historii · minimum 8"
       },
       {
+        "id": "wta:189024",
+        "teams": [
+          "Tyra Caterina Grant",
+          "Kyoka Okamura"
+        ],
+        "ids": [
+          "wta:14606",
+          "wta:2431"
+        ],
+        "kick": "2027-01-03T02:00:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          2,
+          6
+        ],
+        "p": [
+          0.42925,
+          0.57075
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.42925,
+          0.57075
+        ],
+        "power": 1.0,
+        "first": [
+          0.42925,
+          0.57075
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189025",
+        "teams": [
+          "Renee Alame",
+          "Madison Brengle"
+        ],
+        "ids": [
+          "wta:15947",
+          "wta:445"
+        ],
+        "kick": "2027-01-03T02:00:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          2,
+          10
+        ],
+        "wins": [
+          0,
+          4
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
+        "id": "wta:189027",
+        "teams": [
+          "Sayaka Ishii",
+          "Darya Astakhova"
+        ],
+        "ids": [
+          "wta:11555",
+          "wta:6259"
+        ],
+        "kick": "2027-01-03T02:00:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          7,
+          10
+        ],
+        "wins": [
+          1,
+          4
+        ],
+        "reason": "Za mało historii · minimum 8"
+      },
+      {
         "id": "atp:187963",
         "teams": [
           "Ashlyn Krueger",
@@ -64426,6 +64663,147 @@
         "first": [
           0.4542,
           0.5458
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189022",
+        "teams": [
+          "Aliona Falei",
+          "Ma YeXin"
+        ],
+        "ids": [
+          "wta:14566",
+          "wta:13615"
+        ],
+        "kick": "2027-01-03T03:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          7,
+          4
+        ],
+        "p": [
+          0.61944,
+          0.38056
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.61944,
+          0.38056
+        ],
+        "power": 1.0,
+        "first": [
+          0.61944,
+          0.38056
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189028",
+        "teams": [
+          "Dalma Galfi",
+          "Julia Avdeeva"
+        ],
+        "ids": [
+          "wta:2764",
+          "wta:14444"
+        ],
+        "kick": "2027-01-03T03:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          5,
+          2
+        ],
+        "p": [
+          0.58875,
+          0.41125
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.58875,
+          0.41125
+        ],
+        "power": 1.0,
+        "first": [
+          0.58875,
+          0.41125
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189029",
+        "teams": [
+          "Harmony Tan",
+          "Alevtina Ibragimova"
+        ],
+        "ids": [
+          "wta:3330",
+          "wta:14955"
+        ],
+        "kick": "2027-01-03T03:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          6,
+          5
+        ],
+        "p": [
+          0.51617,
+          0.48383
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.51617,
+          0.48383
+        ],
+        "power": 1.0,
+        "first": [
+          0.51617,
+          0.48383
         ],
         "reason": "Prognoza · brak kursu"
       },
@@ -64855,82 +65233,6 @@
         "reason": "Prognoza · brak kursu"
       },
       {
-        "id": "wta:189031",
-        "teams": [
-          "You Xiaodi",
-          "Reese Brantmeier"
-        ],
-        "ids": [
-          "wta:2603",
-          "wta:6823"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          3,
-          7
-        ],
-        "p": [
-          0.36276,
-          0.63724
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189020",
-        "teams": [
-          "Alicia Dudeney",
-          "Polina Iatcenko"
-        ],
-        "ids": [
-          "wta:10831",
-          "wta:17104"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          3,
-          3
-        ],
-        "p": [
-          0.4543,
-          0.5457
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
         "id": "wta:189021",
         "teams": [
           "Linda Fruhvirtova",
@@ -64940,12 +65242,12 @@
           "wta:6929",
           "wta:3401"
         ],
-        "kick": "2027-01-03T06:00:00+01:00",
+        "kick": "2027-01-03T05:00:00+01:00",
         "state": "pre",
         "league": "WTA",
         "event": "Workday Canberra International",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -64966,45 +65268,16 @@
         ],
         "side": 1,
         "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189022",
-        "teams": [
-          "Aliona Falei",
-          "Ma YeXin"
+        "rawP": [
+          0.35259,
+          0.64741
         ],
-        "ids": [
-          "wta:14566",
-          "wta:13615"
+        "power": 1.0,
+        "first": [
+          0.35259,
+          0.64741
         ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          7,
-          4
-        ],
-        "p": [
-          0.61944,
-          0.38056
-        ],
-        "side": 0,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
+        "reason": "Prognoza · brak kursu"
       },
       {
         "id": "wta:189023",
@@ -65016,12 +65289,12 @@
           "wta:19669",
           "wta:9917"
         ],
-        "kick": "2027-01-03T06:00:00+01:00",
+        "kick": "2027-01-03T05:00:00+01:00",
         "state": "pre",
         "league": "WTA",
         "event": "Workday Canberra International",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -65037,330 +65310,6 @@
           2
         ],
         "reason": "Za mało historii · minimum 8"
-      },
-      {
-        "id": "wta:189024",
-        "teams": [
-          "Tyra Caterina Grant",
-          "Kyoka Okamura"
-        ],
-        "ids": [
-          "wta:14606",
-          "wta:2431"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          2,
-          6
-        ],
-        "p": [
-          0.42925,
-          0.57075
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189025",
-        "teams": [
-          "Renee Alame",
-          "Madison Brengle"
-        ],
-        "ids": [
-          "wta:15947",
-          "wta:445"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          2,
-          10
-        ],
-        "wins": [
-          0,
-          4
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
-        "id": "wta:189026",
-        "teams": [
-          "Yuan Yue",
-          "Melisa Ercan"
-        ],
-        "ids": [
-          "wta:2916",
-          "wta:14147"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          5
-        ],
-        "wins": [
-          4,
-          2
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
-        "id": "wta:189027",
-        "teams": [
-          "Sayaka Ishii",
-          "Darya Astakhova"
-        ],
-        "ids": [
-          "wta:11555",
-          "wta:6259"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          7,
-          10
-        ],
-        "wins": [
-          1,
-          4
-        ],
-        "reason": "Za mało historii · minimum 8"
-      },
-      {
-        "id": "wta:189028",
-        "teams": [
-          "Dalma Galfi",
-          "Julia Avdeeva"
-        ],
-        "ids": [
-          "wta:2764",
-          "wta:14444"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          5,
-          2
-        ],
-        "p": [
-          0.58875,
-          0.41125
-        ],
-        "side": 0,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189029",
-        "teams": [
-          "Harmony Tan",
-          "Alevtina Ibragimova"
-        ],
-        "ids": [
-          "wta:3330",
-          "wta:14955"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          6,
-          5
-        ],
-        "p": [
-          0.51617,
-          0.48383
-        ],
-        "side": 0,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189030",
-        "teams": [
-          "Suzan Lamens",
-          "Katherine Sebov"
-        ],
-        "ids": [
-          "wta:5057",
-          "wta:2760"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          3,
-          4
-        ],
-        "p": [
-          0.47575,
-          0.52425
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189032",
-        "teams": [
-          "Heather Watson",
-          "Elena Pridankina"
-        ],
-        "ids": [
-          "wta:1382",
-          "wta:14946"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          4,
-          4
-        ],
-        "p": [
-          0.45313,
-          0.54687
-        ],
-        "side": 1,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
-      },
-      {
-        "id": "wta:189033",
-        "teams": [
-          "Joanna Garland",
-          "Samira De Stefano"
-        ],
-        "ids": [
-          "wta:3705",
-          "wta:17107"
-        ],
-        "kick": "2027-01-03T06:00:00+01:00",
-        "state": "pre",
-        "league": "WTA",
-        "event": "Workday Canberra International",
-        "status": "STATUS_SCHEDULED",
-        "timed": false,
-        "rank": [
-          null,
-          null
-        ],
-        "book": null,
-        "odds": null,
-        "n": [
-          10,
-          10
-        ],
-        "wins": [
-          6,
-          6
-        ],
-        "p": [
-          0.53226,
-          0.46774
-        ],
-        "side": 0,
-        "agreement": true,
-        "reason": "Niepotwierdzony start"
       },
       {
         "id": "wta:189019",
@@ -65372,12 +65321,12 @@
           "wta:8699",
           "wta:13218"
         ],
-        "kick": "2027-01-03T06:00:00+01:00",
+        "kick": "2027-01-03T05:00:00+01:00",
         "state": "pre",
         "league": "WTA",
         "event": "Workday Canberra International",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -65398,24 +65347,33 @@
         ],
         "side": 0,
         "agreement": true,
-        "reason": "Niepotwierdzony start"
+        "rawP": [
+          0.50094,
+          0.49906
+        ],
+        "power": 1.0,
+        "first": [
+          0.50094,
+          0.49906
+        ],
+        "reason": "Prognoza · brak kursu"
       },
       {
-        "id": "wta:189018",
+        "id": "wta:189032",
         "teams": [
-          "Vendula Valdmannova",
-          "Jizelle Sibai"
+          "Heather Watson",
+          "Elena Pridankina"
         ],
         "ids": [
-          "wta:17702",
-          "wta:17672"
+          "wta:1382",
+          "wta:14946"
         ],
-        "kick": "2027-01-03T06:00:00+01:00",
+        "kick": "2027-01-03T05:00:00+01:00",
         "state": "pre",
         "league": "WTA",
         "event": "Workday Canberra International",
         "status": "STATUS_SCHEDULED",
-        "timed": false,
+        "timed": true,
         "rank": [
           null,
           null
@@ -65424,13 +65382,28 @@
         "odds": null,
         "n": [
           10,
-          1
+          10
         ],
         "wins": [
           4,
-          0
+          4
         ],
-        "reason": "Za mało historii · minimum 8"
+        "p": [
+          0.45313,
+          0.54687
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.45313,
+          0.54687
+        ],
+        "power": 1.0,
+        "first": [
+          0.45313,
+          0.54687
+        ],
+        "reason": "Prognoza · brak kursu"
       },
       {
         "id": "atp:187971",
@@ -65525,6 +65498,132 @@
           0.34182
         ],
         "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189020",
+        "teams": [
+          "Alicia Dudeney",
+          "Polina Iatcenko"
+        ],
+        "ids": [
+          "wta:10831",
+          "wta:17104"
+        ],
+        "kick": "2027-01-03T06:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          3,
+          3
+        ],
+        "p": [
+          0.4543,
+          0.5457
+        ],
+        "side": 1,
+        "agreement": true,
+        "rawP": [
+          0.4543,
+          0.5457
+        ],
+        "power": 1.0,
+        "first": [
+          0.4543,
+          0.5457
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189033",
+        "teams": [
+          "Joanna Garland",
+          "Samira De Stefano"
+        ],
+        "ids": [
+          "wta:3705",
+          "wta:17107"
+        ],
+        "kick": "2027-01-03T06:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          10
+        ],
+        "wins": [
+          6,
+          6
+        ],
+        "p": [
+          0.53226,
+          0.46774
+        ],
+        "side": 0,
+        "agreement": true,
+        "rawP": [
+          0.53226,
+          0.46774
+        ],
+        "power": 1.0,
+        "first": [
+          0.53226,
+          0.46774
+        ],
+        "reason": "Prognoza · brak kursu"
+      },
+      {
+        "id": "wta:189018",
+        "teams": [
+          "Vendula Valdmannova",
+          "Jizelle Sibai"
+        ],
+        "ids": [
+          "wta:17702",
+          "wta:17672"
+        ],
+        "kick": "2027-01-03T06:30:00+01:00",
+        "state": "pre",
+        "league": "WTA",
+        "event": "Workday Canberra International",
+        "status": "STATUS_SCHEDULED",
+        "timed": true,
+        "rank": [
+          null,
+          null
+        ],
+        "book": null,
+        "odds": null,
+        "n": [
+          10,
+          1
+        ],
+        "wins": [
+          4,
+          0
+        ],
+        "reason": "Za mało historii · minimum 8"
       },
       {
         "id": "atp:187960",
@@ -72598,7 +72697,7 @@
       }
     ],
     "count": 14396,
-    "predicted": 73,
+    "predicted": 84,
     "stats": {
       "noBet": {
         "count": 40,
@@ -73220,7 +73319,7 @@
     ]
   },
   "dota": {
-    "updated": "2027-01-02T09:29:32+01:00",
+    "updated": "2027-01-02T09:34:32+01:00",
     "errors": [],
     "bets": [],
     "events": [],
@@ -73979,7 +74078,7 @@
     ]
   },
   "ai": {
-    "updated": "2027-01-02T09:29:32.656986+01:00",
+    "updated": "2027-01-02T09:34:32.456204+01:00",
     "models": {
       "football/pre": {
         "power": 1.0,
@@ -74124,7 +74223,7 @@
     },
     "checks": {
       "football": {
-        "updated": "2027-01-02T09:29:11+01:00",
+        "updated": "2027-01-02T09:34:11+01:00",
         "errors": [],
         "total": 56,
         "missing": 25,
@@ -74134,7 +74233,7 @@
         "partial": 25
       },
       "nba": {
-        "updated": "2027-01-02T09:29:13+01:00",
+        "updated": "2027-01-02T09:34:13+01:00",
         "errors": [],
         "total": 10,
         "missing": 0,
@@ -74144,7 +74243,7 @@
         "partial": 0
       },
       "cs2": {
-        "updated": "2027-01-02T09:29:31.404383+01:00",
+        "updated": "2027-01-02T09:34:30.788835+01:00",
         "errors": [
           "Brak potwierdzenia po 6 h · Beast Gaming – The Huns Esports",
           "Brak potwierdzenia po 6 h · Chicken Coop Esports – Phantom Sense",
@@ -74175,7 +74274,7 @@
         "partial": 9
       },
       "nhl": {
-        "updated": "2027-01-02T09:29:31+01:00",
+        "updated": "2027-01-02T09:34:31+01:00",
         "errors": [],
         "total": 39,
         "missing": 0,
@@ -74185,7 +74284,7 @@
         "partial": 0
       },
       "tennis": {
-        "updated": "2027-01-02T09:29:32+01:00",
+        "updated": "2027-01-02T09:34:31+01:00",
         "errors": [],
         "total": 270,
         "missing": 162,
@@ -74195,7 +74294,7 @@
         "partial": 162
       },
       "dota": {
-        "updated": "2027-01-02T09:29:32+01:00",
+        "updated": "2027-01-02T09:34:32+01:00",
         "errors": [],
         "total": 0,
         "missing": 0,
@@ -74930,7 +75029,7 @@
         "min": 1.74074,
         "max": 1.76923,
         "changes": 1,
-        "at": "2027-01-02T09:29:31+01:00"
+        "at": "2027-01-02T09:34:30+01:00"
       },
       {
         "s": "nba",
@@ -74941,7 +75040,7 @@
         "min": 1.16129,
         "max": 1.17513,
         "changes": 3,
-        "at": "2027-01-02T09:29:13+01:00"
+        "at": "2027-01-02T09:34:13+01:00"
       },
       {
         "s": "nhl",
@@ -78422,8 +78521,8 @@
     "start": "2026-12-31T17:52:15.417832+01:00",
     "end": "2027-01-03T17:52:15.417832+01:00",
     "first": "2026-12-31T17:52:31.488022+01:00",
-    "lastScan": "2027-01-02T09:29:32.674175+01:00",
-    "scans": 222,
+    "lastScan": "2027-01-02T09:34:32.473361+01:00",
+    "scans": 223,
     "maxGap": 60.27,
     "gaps": 55,
     "rows": [
