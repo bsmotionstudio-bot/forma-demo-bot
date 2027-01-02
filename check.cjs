@@ -32,3 +32,9 @@ for(const key of Object.keys(t.accounts)){
 assert(!read('dist/index.html').includes('<nav'))
 assert.equal(vm.runInContext("esc('<b>')",ctx),'&#60;b&#62;')
 console.log('OK · widoki 5.0, kupony i timer')
+const sample={slips:[{k:'A',stake:100,ret:180,legs:['a']},{k:'A',stake:100,ret:0,legs:['b']},{k:'B',stake:100,ret:180,legs:['a']},{k:'A',stake:100,legs:['c']}]}
+const summary=ctx.settlements(sample,'A',new Set())
+assert.equal(summary.profit,80)
+assert.equal(summary.net,-20)
+assert.equal(ctx.settlements(sample,'A',new Set(summary.ids)).wins.length,0)
+assert.equal((ctx.view(t).match(/data-key=/g)||[]).length,10)

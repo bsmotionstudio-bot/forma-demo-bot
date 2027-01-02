@@ -68,3 +68,24 @@ footer,.empty{text-align:center;margin:26px 0}
 .report p{color:var(--sub);font-size:13px}
 .filters{margin-bottom:10px}
 #sport{margin-top:0}
+.modes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:14px}
+.modes button{display:grid;align-content:center;gap:3px;border:1px solid var(--line);background:var(--card);border-radius:13px;padding:10px 3px;transition:background .15s,border-color .15s}
+.modes button[aria-pressed=true]{background:#153931;border-color:var(--mint)}
+.modes button:hover{border-color:var(--mint)}
+.modes span{font-size:13px}
+.modes button:not([aria-pressed=true]) span{color:#c6d4dd}
+.modes b{font-size:15px}
+.modes b:not(.plus,.minus){color:var(--sub)}
+#demoWin{width:min(92vw,400px);max-height:90dvh;padding:0;border:1px solid #65dbab;border-radius:26px;background:#102821;color:#f5fff9;text-align:center;box-shadow:0 20px 90px #0009}
+#demoWin::backdrop{background:#04120fd9;backdrop-filter:blur(5px)}
+.celebrate{position:relative;overflow:hidden;padding:24px 18px;background:radial-gradient(ellipse at 50% 0%,#236950,transparent 70%)}
+.celebrate small{color:#c2dcd3}
+.cup{font-size:54px;margin-top:8px}
+.celebrate h2{margin:0;font-size:21px}
+.prize{font-size:clamp(25px,8vw,36px)}
+.overall{margin-top:16px}
+.winners{max-height:24dvh;overflow:auto;margin:12px 0 18px;font-size:13px}
+.winners .line{gap:10px;text-align:left;border-color:#ffffff20}
+.winners b{white-space:nowrap}
+.celebrate button{width:100%;background:var(--mint);color:#08241b;border-radius:14px}
+@media(max-width:720px){.modes{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.modes button{padding:6px 2px;gap:0}.modes span{font-size:12px}.modes b{font-size:14px}}
